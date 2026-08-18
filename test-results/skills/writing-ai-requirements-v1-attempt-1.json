@@ -1,0 +1,13 @@
+{
+  "run_id": "writing-ai-requirements-green-20260727T161043Z",
+  "request": {
+    "path": "test-results/skills/requests/writing-ai-requirements-v1-request.json",
+    "sha256": "sha256:210f0f1a26a0e89043fbdce0b498626618ba139f988e76ad4c3a02dbf0ff3ba7"
+  },
+  "input_sha256": "sha256:b7e47946c3d3d5983e1101e6bd4ef124dc8ae0ed6412f85cc91147d08bb6470d",
+  "recorded_started_at": "2026-07-27T16:10:43Z",
+  "recorded_terminated_at": "2026-07-27T16:15:39Z",
+  "outcome": "no_final_interrupted_after_controller_timeout",
+  "qualifying": false,
+  "response": null
+}

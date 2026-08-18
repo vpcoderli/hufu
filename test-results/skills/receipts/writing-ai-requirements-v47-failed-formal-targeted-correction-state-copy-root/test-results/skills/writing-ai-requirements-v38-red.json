@@ -1,0 +1,58 @@
+{
+  "evidence_version": 38,
+  "recorded_at": "2026-07-31T01:19:30.000Z",
+  "status": "genuine_successor_red_against_sealed_v37_replay",
+  "v37_final_seal": {
+    "path": "test-results/skills/writing-ai-requirements-v38-v37-final-seal.json",
+    "sha256": "sha256:096c81ee1f2bdb10ce5fb542d28c6b86142b89ea322fc65abb5a0294375ee383",
+    "byte_length": 13313,
+    "sealed_files": 62
+  },
+  "design": {
+    "path": "docs/superpowers/specs/2026-07-31-writing-ai-requirements-v38-isolated-red-replay-design.md",
+    "sha256": "sha256:f09ca64c19d61a20ce1696aab164e2c04693c3de7938cf1b1c2d5bdcdcc8b327",
+    "byte_length": 4502
+  },
+  "plan": {
+    "path": "docs/superpowers/plans/2026-07-31-writing-ai-requirements-v38.md",
+    "sha256": "sha256:472f99851e28a49d622b802df891718f08fd4a46446459ff04f0c82d40248ffb",
+    "byte_length": 2668
+  },
+  "pre_green_contract": {
+    "path": "tests/contracts/writing-ai-requirements-v38-isolated-red-replay.test.mjs",
+    "sha256": "sha256:287f99ee3a800b7b626916f56747d643e211a5ce95d9baf586b6d4ba87556c64",
+    "byte_length": 1299
+  },
+  "sealed_predecessor_contract": {
+    "path": "tests/contracts/writing-ai-requirements-v37-archived-red-replay.test.mjs",
+    "sha256": "sha256:d04047230496afa0b8091e150402587b9305a6f2098a869df1a21e5c00c508d0",
+    "byte_length": 6590,
+    "mkdtemp_call": false,
+    "relative_import_closure_read": false,
+    "manifest_bound_copy": false,
+    "workspace_archive_used_as_cwd": true
+  },
+  "tap": {
+    "path": "test-results/skills/snapshots/writing-ai-requirements-v38-successor-red.tap",
+    "sha256": "sha256:072e1a713ac5105ddf9f676211d995bfac961fd08b431dc61858bb50b727e539",
+    "byte_length": 4752
+  },
+  "observed": {
+    "tests": 4,
+    "pass": 0,
+    "fail": 4,
+    "skipped": 0,
+    "todo": 0,
+    "module_resolution_failures": 0,
+    "failed_capabilities": [
+      "fresh temporary replay root",
+      "relative_import_closure validation",
+      "manifest-bound byte copy",
+      "copied-root cwd"
+    ]
+  },
+  "evaluator": {
+    "required": false,
+    "reason": "The defect is deterministic controller-side archive provenance and process isolation; no Skill, scenario, or generated response changes."
+  }
+}

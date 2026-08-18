@@ -1,0 +1,48 @@
+TAP version 13
+# Subtest: v42 must accept the current Node patch under the default root
+not ok 1 - v42 must accept the current Node patch under the default root
+  ---
+  duration_ms: 90.920333
+  failureType: 'testCodeFailure'
+  error: 'node-family transcript path-occurrences mismatch'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    ensure (file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/helpers/writing-ai-requirements-v42-node-transcript-family.mjs:146:25)
+    assertCompleteTranscript (file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/helpers/writing-ai-requirements-v42-node-transcript-family.mjs:293:5)
+    spawnImpl (file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/helpers/writing-ai-requirements-v42-node-transcript-family.mjs:577:24)
+    spawnVerifiedNodeTest (file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/helpers/writing-ai-requirements-v39-sealed-child-environment.mjs:738:18)
+    replayVerifiedArchivedRed (file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/helpers/writing-ai-requirements-v39-sealed-child-environment.mjs:802:20)
+    async replayVerifiedArchivedRedWithNodeTranscriptFamily (file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/helpers/writing-ai-requirements-v42-node-transcript-family.mjs:570:18)
+    async replayAllVerifiedArchivedRedsWithNodeTranscriptFamily (file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/helpers/writing-ai-requirements-v42-node-transcript-family.mjs:606:18)
+    async TestContext.<anonymous> (file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/test-results/skills/red-contracts/writing-ai-requirements-v43-v42-portability-red.test.mjs:24:5)
+    async Test.run (node:internal/test_runner/test:551:9)
+    async startSubtest (node:internal/test_runner/harness:203:3)
+  ...
+# Subtest: v42 must accept the current Node patch under /private/tmp
+not ok 2 - v42 must accept the current Node patch under /private/tmp
+  ---
+  duration_ms: 85.861291
+  failureType: 'testCodeFailure'
+  error: 'node-family transcript path-occurrences mismatch'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    ensure (file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/helpers/writing-ai-requirements-v42-node-transcript-family.mjs:146:25)
+    assertCompleteTranscript (file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/helpers/writing-ai-requirements-v42-node-transcript-family.mjs:293:5)
+    spawnImpl (file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/helpers/writing-ai-requirements-v42-node-transcript-family.mjs:577:24)
+    spawnVerifiedNodeTest (file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/helpers/writing-ai-requirements-v39-sealed-child-environment.mjs:738:18)
+    replayVerifiedArchivedRed (file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/helpers/writing-ai-requirements-v39-sealed-child-environment.mjs:802:20)
+    async replayVerifiedArchivedRedWithNodeTranscriptFamily (file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/helpers/writing-ai-requirements-v42-node-transcript-family.mjs:570:18)
+    async replayAllVerifiedArchivedRedsWithNodeTranscriptFamily (file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/helpers/writing-ai-requirements-v42-node-transcript-family.mjs:606:18)
+    async TestContext.<anonymous> (file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/test-results/skills/red-contracts/writing-ai-requirements-v43-v42-portability-red.test.mjs:34:7)
+    async Test.run (node:internal/test_runner/test:551:9)
+    async Test.processPendingSubtests (node:internal/test_runner/test:303:7)
+  ...
+1..2
+# tests 2
+# suites 0
+# pass 0
+# fail 2
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 216.487125

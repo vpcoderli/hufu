@@ -1,0 +1,98 @@
+{
+  "evidence_version": 37,
+  "status": "immutable_preproduction_fixed_error_red_closure",
+  "archive_root": "test-results/skills/snapshots/writing-ai-requirements-v37-production-red-closure",
+  "entrypoint": "tests/contracts/writing-ai-requirements-v37-fixed-policy-errors.test.mjs",
+  "expected": {
+    "tests": 20,
+    "pass": 1,
+    "fail": 19,
+    "skipped": 0,
+    "todo": 0,
+    "passing_subtests": [
+      "the ordinary current policy remains a valid control"
+    ],
+    "failing_subtests": [
+      "unknown non-enumerable map key is fixed and non-disclosing",
+      "map symbol description is fixed and non-disclosing",
+      "override map null uses the fixed ordinary-object error",
+      "override map array uses the fixed ordinary-object error",
+      "override map string primitive uses the fixed ordinary-object error",
+      "override map number primitive uses the fixed ordinary-object error",
+      "missing map key uses the fixed structural error",
+      "extra hostile map key uses the fixed structural error",
+      "override-map accessor fails without getter invocation",
+      "single override null uses a fixed base-free error",
+      "single override array uses a fixed base-free error",
+      "single override missing key uses the fixed structural error",
+      "single override extra hostile key uses the fixed structural error",
+      "single-override accessor fails without getter invocation",
+      "root extra hostile key uses the fixed structural error",
+      "root missing key uses the fixed structural error",
+      "root symbol description is fixed and non-disclosing",
+      "root accessor fails without getter invocation",
+      "null root uses the fixed ordinary-object error"
+    ]
+  },
+  "capture_bindings": {
+    "design_sha256": "sha256:d3d6e0fd33481db9d65f694234d7d6e30db680ae40a6bb4172e3a35b7cc01338",
+    "preproduction_test_sha256": "sha256:2e1d4cafcd0e79cb6e90f930704f8a30831907c18b45b82c4b98eeb085b5719b",
+    "preproduction_generator_sha256": "sha256:8020e6544072c535d42fd30ed815f1b4ebb7e282e785c59cd722b45255d11f3e",
+    "preproduction_policy_sha256": "sha256:c0088573a4b4f8167b1c8e5b582c87f8f0b2a99f0c33dffa9d7054b06401554d",
+    "tap_path": "test-results/skills/snapshots/writing-ai-requirements-v37-production-red.tap",
+    "tap_sha256": "sha256:dbbc59f9f68b5a39287f63d9310cc3f5cd8243e0f7691b7dfe97ebb0895069a0",
+    "tap_byte_length": 27025,
+    "production_files_modified_before_red": false
+  },
+  "relative_import_closure": {
+    "tests/contracts/writing-ai-requirements-v37-fixed-policy-errors.test.mjs": [
+      "scripts/generate-requirements-label-policy.mjs"
+    ],
+    "scripts/generate-requirements-label-policy.mjs": [
+      "lib/requirements.mjs"
+    ],
+    "lib/requirements.mjs": [
+      "lib/frontmatter.mjs",
+      "lib/project-profile.mjs"
+    ],
+    "lib/frontmatter.mjs": [],
+    "lib/project-profile.mjs": []
+  },
+  "files": [
+    {
+      "path": "docs/superpowers/specs/2026-07-30-writing-ai-requirements-v37-fixed-policy-errors-design.md",
+      "sha256": "sha256:d3d6e0fd33481db9d65f694234d7d6e30db680ae40a6bb4172e3a35b7cc01338",
+      "byte_length": 9701
+    },
+    {
+      "path": "lib/frontmatter.mjs",
+      "sha256": "sha256:d719d2b081d17c05166bb573ada67dc225636f91e12b644111ba4464592cb2c0",
+      "byte_length": 7159
+    },
+    {
+      "path": "lib/project-profile.mjs",
+      "sha256": "sha256:73267963a6123760b16ba0381510386587c362500192ee0a4cb5f1b02af0d3e9",
+      "byte_length": 14398
+    },
+    {
+      "path": "lib/requirements.mjs",
+      "sha256": "sha256:9dcc27cd7e1631c49bc26c8aec30b03d0e4c92239fbe6522d43acd0e5e70b62c",
+      "byte_length": 54116
+    },
+    {
+      "path": "policies/requirements-label-policy-v36.json",
+      "sha256": "sha256:c0088573a4b4f8167b1c8e5b582c87f8f0b2a99f0c33dffa9d7054b06401554d",
+      "byte_length": 5951
+    },
+    {
+      "path": "scripts/generate-requirements-label-policy.mjs",
+      "sha256": "sha256:8020e6544072c535d42fd30ed815f1b4ebb7e282e785c59cd722b45255d11f3e",
+      "byte_length": 12905
+    },
+    {
+      "path": "tests/contracts/writing-ai-requirements-v37-fixed-policy-errors.test.mjs",
+      "sha256": "sha256:2e1d4cafcd0e79cb6e90f930704f8a30831907c18b45b82c4b98eeb085b5719b",
+      "byte_length": 8193
+    }
+  ]
+}

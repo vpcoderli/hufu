@@ -1,0 +1,339 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ai-sdlc.local/schemas/increment-intent.schema.json",
+  "$comment": "Machine Increment Intent 1.0. lib/artifact-catalog.mjs is the executable authority; cross-field rules (option/chosen agreement, track_decision resolution, per-dimension blocking coverage, ID uniqueness) and the computed frontmatter status stay runtime-only.",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "artifact_type",
+    "intent",
+    "non_goals",
+    "impact_probe",
+    "track_decision",
+    "acceptance",
+    "decisions",
+    "blocking_questions"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "artifact_type": {
+      "const": "increment-intent"
+    },
+    "intent": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "non_goals": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "pattern": "\\S"
+      }
+    },
+    "impact_probe": {
+      "type": "object",
+      "required": [
+        "public_interface_reach",
+        "data_model_reach",
+        "deployment_topology_reach",
+        "module_boundary_reach"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "public_interface_reach": {
+          "$ref": "#/$defs/probeTriple"
+        },
+        "data_model_reach": {
+          "$ref": "#/$defs/probeTriple"
+        },
+        "deployment_topology_reach": {
+          "$ref": "#/$defs/probeTriple"
+        },
+        "module_boundary_reach": {
+          "$ref": "#/$defs/probeTriple"
+        }
+      }
+    },
+    "track_decision": {
+      "type": "object",
+      "required": [
+        "value",
+        "reason",
+        "decision_ref"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "value": {
+          "enum": [
+            "light",
+            "full_chain"
+          ]
+        },
+        "reason": {
+          "anyOf": [
+            {
+              "const": "REQUIRES_FULL_CHAIN"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "decision_ref": {
+          "type": "string",
+          "pattern": "^DEC-[0-9]{6}$"
+        }
+      },
+      "if": {
+        "properties": {
+          "value": {
+            "const": "full_chain"
+          }
+        },
+        "required": [
+          "value"
+        ]
+      },
+      "then": {
+        "properties": {
+          "reason": {
+            "const": "REQUIRES_FULL_CHAIN"
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "reason": {
+            "type": "null"
+          }
+        }
+      }
+    },
+    "acceptance": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "acceptance_id",
+          "given",
+          "when",
+          "then"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "acceptance_id": {
+            "type": "string",
+            "pattern": "^ACC-[0-9]{6}$"
+          },
+          "given": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "when": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "then": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          }
+        }
+      }
+    },
+    "decisions": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/decisionNode"
+      }
+    },
+    "blocking_questions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "question_id",
+          "question",
+          "reason",
+          "fact_refs"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "question_id": {
+            "type": "string",
+            "pattern": "^BQ-[0-9]{6}$"
+          },
+          "question": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "reason": {
+            "const": "REQUIRES_FULL_CHAIN"
+          },
+          "fact_refs": {
+            "type": "array",
+            "minItems": 1,
+            "maxItems": 1,
+            "uniqueItems": true,
+            "items": {
+              "enum": [
+                "public_interface_reach",
+                "data_model_reach",
+                "deployment_topology_reach",
+                "module_boundary_reach"
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "if": {
+    "properties": {
+      "track_decision": {
+        "properties": {
+          "value": {
+            "const": "full_chain"
+          }
+        },
+        "required": [
+          "value"
+        ]
+      }
+    },
+    "required": [
+      "track_decision"
+    ]
+  },
+  "then": {
+    "properties": {
+      "blocking_questions": {
+        "minItems": 1
+      }
+    }
+  },
+  "else": {
+    "properties": {
+      "blocking_questions": {
+        "maxItems": 0
+      }
+    }
+  },
+  "$defs": {
+    "probeTriple": {
+      "type": "object",
+      "required": [
+        "value",
+        "state",
+        "source"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "value": {
+          "type": "boolean"
+        },
+        "state": {
+          "const": "observed"
+        },
+        "source": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        }
+      }
+    },
+    "decisionNode": {
+      "type": "object",
+      "required": [
+        "decision_id",
+        "question",
+        "options",
+        "chosen",
+        "rationale",
+        "provenance",
+        "fact_refs"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "decision_id": {
+          "type": "string",
+          "pattern": "^DEC-[0-9]{6}$"
+        },
+        "question": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "options": {
+          "type": "array",
+          "minItems": 2,
+          "items": {
+            "type": "object",
+            "required": [
+              "label",
+              "rejected_reason"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "label": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S"
+              },
+              "rejected_reason": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              }
+            }
+          }
+        },
+        "chosen": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "rationale": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "provenance": {
+          "enum": [
+            "user-decided",
+            "recommended-accepted",
+            "agent-observed"
+          ]
+        },
+        "fact_refs": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          }
+        }
+      }
+    }
+  }
+}

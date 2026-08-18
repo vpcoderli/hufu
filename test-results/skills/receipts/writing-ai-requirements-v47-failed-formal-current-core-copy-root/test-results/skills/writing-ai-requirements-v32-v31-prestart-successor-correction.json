@@ -1,0 +1,99 @@
+{
+  "evidence_version": 32,
+  "subject_version": 31,
+  "status": "historical_prestart_capture_valid_current_contract_advanced",
+  "recorded_at": "2026-07-30T08:14:28.000Z",
+  "reason": "The v31 invocation truthfully bound the then-current fixed-label, Skill-example, artifact-helper, dead-export, and prestart contract bytes before its sole evaluator. Those sources intentionally contain mutable-current assertions and advanced after v32 installed schema 3.5 canonical strings and only-v32 replay authority. The v31 invocation, raw output, result, aggregate, frozen-runtime record, replay verifier, snapshots, matrix, security contracts, and immutable RED remain byte-identical.",
+  "original_invocation": {
+    "path": "test-results/skills/invocations/writing-ai-requirements-v31-attempt-1-invocation.json",
+    "recorded_started_at": "2026-07-29T13:00:00.000Z"
+  },
+  "successor": {
+    "version": 32,
+    "current_replay_authority": 32,
+    "historical_replay_authority": 31
+  },
+  "original_invocation_records": {
+    "fixed_label_test": {
+      "path": "tests/contracts/writing-ai-requirements-v31-fixed-label.test.mjs",
+      "sha256": "sha256:2372229843ad9e9e98e40d003aba72744bd27e3c12cbdfb69b536de8ca38be61",
+      "byte_length": 4413,
+      "mtime_ms": 1785327845906.3303,
+      "mtime": "2026-07-29T12:24:05.906Z"
+    },
+    "skill_examples_test": {
+      "path": "tests/contracts/writing-ai-requirements-v31-skill-examples.test.mjs",
+      "sha256": "sha256:a8002ce0c82134f88869caf034b1075a5cc6296d66e457db39119bba8dc654a0",
+      "byte_length": 3610,
+      "mtime_ms": 1785327884007.2673,
+      "mtime": "2026-07-29T12:24:44.007Z"
+    },
+    "artifact_helper_test": {
+      "path": "tests/contracts/writing-ai-requirements-v31-artifact-helper.test.mjs",
+      "sha256": "sha256:4f558ea049e34fdaee3cffb93a4b1f4e3889f83313279e162644e002a196a48c",
+      "byte_length": 1864,
+      "mtime_ms": 1785327884007.6104,
+      "mtime": "2026-07-29T12:24:44.008Z"
+    },
+    "dead_export_test": {
+      "path": "tests/contracts/writing-ai-requirements-v31-dead-export.test.mjs",
+      "sha256": "sha256:66da8859cc1857467261c316a5a35d4f9dff3b115702d2a75d8dbf9c8ae5c793",
+      "byte_length": 3755,
+      "mtime_ms": 1785329204505.388,
+      "mtime": "2026-07-29T12:46:44.505Z"
+    },
+    "prestart_test": {
+      "path": "tests/contracts/writing-ai-requirements-v31-prestart-audit.test.mjs",
+      "sha256": "sha256:33863f5e18f08976617b7d0fd9627a1bfc43b036b5261f0c7b4dbbec9d58a794",
+      "byte_length": 6795,
+      "mtime_ms": 1785329612817.408,
+      "mtime": "2026-07-29T12:53:32.817Z"
+    }
+  },
+  "successor_advanced_contracts": {
+    "fixed_label_test": {
+      "path": "tests/contracts/writing-ai-requirements-v31-fixed-label.test.mjs",
+      "sha256": "sha256:63e091f85a0a0bac032af3c823e0bff3fa9b5e88a7029b691c762fb6b0e94333",
+      "byte_length": 3925,
+      "mtime_ms": 1785399244345.3643,
+      "mtime": "2026-07-30T08:14:04.345Z"
+    },
+    "skill_examples_test": {
+      "path": "tests/contracts/writing-ai-requirements-v31-skill-examples.test.mjs",
+      "sha256": "sha256:1c78dfecf8f92b9cca768c3b0f3faa0c70d2f1e7eb831d2e750c9a4f86776708",
+      "byte_length": 3528,
+      "mtime_ms": 1785399244346.2935,
+      "mtime": "2026-07-30T08:14:04.346Z"
+    },
+    "artifact_helper_test": {
+      "path": "tests/contracts/writing-ai-requirements-v31-artifact-helper.test.mjs",
+      "sha256": "sha256:d3d6af2df12331a68e83efcd7906a2b1404928c0ac0dbfe0637a7e6fde32dfbb",
+      "byte_length": 1864,
+      "mtime_ms": 1785399244345.8364,
+      "mtime": "2026-07-30T08:14:04.346Z"
+    },
+    "dead_export_test": {
+      "path": "tests/contracts/writing-ai-requirements-v31-dead-export.test.mjs",
+      "sha256": "sha256:d6c90160bd863e86e5da5a8903fd1cc23142bb0677fb6d39c51bf38215ea4045",
+      "byte_length": 3755,
+      "mtime_ms": 1785399692665.1296,
+      "mtime": "2026-07-30T08:21:32.665Z"
+    },
+    "prestart_test": {
+      "path": "tests/contracts/writing-ai-requirements-v31-prestart-audit.test.mjs",
+      "sha256": "sha256:cc3e6a5217551eaab8886e9872da1b40b5a3abd860c024627d271761eab74bec",
+      "byte_length": 7963,
+      "mtime_ms": 1785399744911.5898,
+      "mtime": "2026-07-30T08:22:24.912Z"
+    }
+  },
+  "immutable_v31_evidence": [
+    "test-results/skills/raw/writing-ai-requirements-v31-attempt-1-green.md",
+    "test-results/skills/results/writing-ai-requirements-v31-attempt-1-result.json",
+    "test-results/skills/writing-ai-requirements-v31.json",
+    "test-results/skills/writing-ai-requirements-v31-frozen-runtime.json",
+    "test-results/skills/invocations/writing-ai-requirements-v31-attempt-1-invocation.json",
+    "test-results/skills/snapshots/writing-ai-requirements-v31-replay-verifier.mjs"
+  ],
+  "audit_rule": "Verify immutable v31 inputs byte-for-byte. For successor-advanced current-facing contracts, retain invocation identities and require each live path mtime to be later than the v31 evaluator start."
+}

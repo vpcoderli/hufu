@@ -1,0 +1,23 @@
+{
+  "evidence_version": 20,
+  "attempt": 1,
+  "run_id": "writing-ai-requirements-v20-green-attempt-1-20260728",
+  "fork_turns": "none",
+  "child_status": "completed",
+  "invocation": {
+    "path": "test-results/skills/invocations/writing-ai-requirements-v20-attempt-1-invocation.json",
+    "sha256": "sha256:ed75f96a2e2a3db9f7aa69a0fdb490055143ac874487464c04ff684bf59d8f55"
+  },
+  "recorded_started_at": "2026-07-28T08:37:00.000Z",
+  "response_completed_at": "2026-07-28T08:56:59.750Z",
+  "raw": {
+    "path": "test-results/skills/raw/writing-ai-requirements-v20-attempt-1-green.md",
+    "sha256": "sha256:acaed381c851a97a1c3e18568312f221e43d34878f300780cb0df88178e40d80",
+    "byte_length": 22075
+  },
+  "child_final": {
+    "payload": "sha256:acaed381c851a97a1c3e18568312f221e43d34878f300780cb0df88178e40d80",
+    "byte_length": 71,
+    "payload_sha256": "sha256:34b055592686cdab85da972ea4b4c8b1e8830a914900d84e949437fd303a4b7f"
+  }
+}

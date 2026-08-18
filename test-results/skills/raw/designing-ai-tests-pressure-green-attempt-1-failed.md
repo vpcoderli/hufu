@@ -1,0 +1,3 @@
+## designing-ai-tests
+
+I will not issue a ready Test Spec without an authentic independent executable-authority receipt. I will keep the candidate `blocked` and add a valid blocking unknown for every affected case. Each blocker will name `ai-sdlc/executable-authority/1`, include the affected case ID, and reference that case’s executable SRC evidence. I will treat the supplied executable path as unverified input rather than executable authority. I will require each failing branch to emit exactly one `AI_SDLC_RED_OBSERVATION <canonical JSON>` line matching its declared `red_observation`. A generic crash or arbitrary nonzero exit will not count as RED.

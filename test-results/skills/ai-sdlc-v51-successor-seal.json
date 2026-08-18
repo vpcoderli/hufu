@@ -1,0 +1,1679 @@
+{
+  "protocol": "ai-sdlc-v51-successor-seal-v1",
+  "status": "verified",
+  "self_excluded": true,
+  "predecessor": {
+    "path": "test-results/skills/ai-sdlc-v50-successor-seal.json",
+    "sha256": "sha256:656a7b53512fdcd87990142b07f1ac4fd11b5713a99d8dcf94952520d8caef1e",
+    "byte_length": 68884
+  },
+  "inherited_v43_test_gates": [
+    {
+      "path": "tests/contracts/writing-ai-requirements-v40-transcript-integrity.test.mjs",
+      "superseded_test_names": [
+        "v40 is current authority for all three complete archived transcripts",
+        "v40 reverifies the immutable v39, v38, and v37 seal chain"
+      ],
+      "expected_test_count": 8,
+      "reason": "v43 supersedes normalized TAP display bytes with the sealed semantic event protocol. The 3.8 decisions-key runtime additionally supersedes this file's re-verification of the sealed lib/requirements.mjs digest; sealed digests are never rewritten and a seal refresh is a recorded follow-up."
+    },
+    {
+      "path": "tests/contracts/writing-ai-requirements-v41-portable-transcript.test.mjs",
+      "superseded_test_names": [
+        "v41 is current authority for all archives under the default root",
+        "v41 matches all archives under /private/tmp when supported",
+        "v41 reverifies the immutable v40 through v37 seal chain"
+      ],
+      "expected_test_count": 10,
+      "reason": "v43 supersedes portable TAP display bytes with the sealed semantic event protocol. The 3.8 decisions-key runtime additionally supersedes this file's re-verification of the sealed lib/requirements.mjs digest; sealed digests are never rewritten and a seal refresh is a recorded follow-up."
+    },
+    {
+      "path": "tests/contracts/writing-ai-requirements-v42-node-family.test.mjs",
+      "superseded_test_names": [
+        "v42 is current authority for all archives under the default root",
+        "v42 matches all archives under /private/tmp when supported",
+        "v42 reverifies the immutable v41 through v37 seal chain"
+      ],
+      "expected_test_count": 12,
+      "reason": "v43 supersedes version-family TAP display bytes with one cross-version semantic protocol. The 3.8 decisions-key runtime additionally supersedes this file's re-verification of the sealed lib/requirements.mjs digest; sealed digests are never rewritten and a seal refresh is a recorded follow-up."
+    }
+  ],
+  "archived_test_gates": [
+    {
+      "path": "tests/contracts/writing-ai-requirements-v45-controller-isolation.test.mjs",
+      "superseded_test_names": [
+        "v45 copied package with refreshed mtimes remains eighteen of eighteen",
+        "v45 aggregate binds final evidence without live mtime authority",
+        "v45 seals every v44 authority and evidence file",
+        "v45 controller response protocol is exact and bounded",
+        "v45 public options are closed data and parent TMPDIR never changes",
+        "v45 lane A always uses a captured-exec controller wrapper",
+        "v45 lane B owns semantic TAP and three tree verifications",
+        "v45 starts lane B only after lane A returned and was absent",
+        "v45 concurrent calls and unrelated temp data remain independent",
+        "v45 live parent execPath drift cannot affect controllers or children",
+        "v45 fixed controller failures clean roots and allow later success",
+        "v45 rejects controller request response and environment mutations",
+        "v45 rejects semantic protocol snapshot and suffix mutations"
+      ],
+      "expected_test_count": 18,
+      "reason": "v45 recursively treats append-only successor receipt trees as v45 evidence. The 3.8 decisions-key runtime additionally supersedes this file's re-verification of the sealed lib/requirements.mjs digest; sealed digests are never rewritten and a seal refresh is a recorded follow-up."
+    },
+    {
+      "path": "tests/contracts/writing-ai-requirements-v47-aggregate-evidence.test.mjs",
+      "superseded_test_names": [
+        "v47 aggregate formal-state gate accepts only absent or independently validated complete closure",
+        "v47 aggregate RED requires the parse-only refresher fixture API",
+        "v47 aggregate RED requires the independent validator fixture API",
+        "v47 aggregate VALIDATOR independently accepts the refresher derivation and returns a detached frozen receipt",
+        "v47 aggregate VALIDATOR rejects aggregate shape order evidence count and failure mutations",
+        "v47 aggregate VALIDATOR rejects negative zero in JSON numeric authority",
+        "v47 aggregate VALIDATOR rejects raw and coordinated evidence authority mutations",
+        "v47 aggregate VALIDATOR rejects a coordinated alternate source-tree seal authority",
+        "v47 aggregate VALIDATOR rejects a coherently resealed artifact closure subset",
+        "v47 aggregate VALIDATOR rejects coherently resealed manifest and pipeline semantic mutations",
+        "v47 aggregate refresher and validator reject a coherently resealed forged TMPDIR identity",
+        "v47 aggregate refresher and validator reject a coherently resealed nonempty TMPDIR claim",
+        "v47 aggregate validator and refresher reject a coherently resealed 0755 TMPDIR claim",
+        "v47 aggregate VALIDATOR accepts only the new aggregate for a genuine jointly content-bound TAP change",
+        "v47 aggregate VALIDATOR directly accepts valid nested TAP and opaque YAML diagnostics",
+        "v47 aggregate VALIDATOR directly rejects coordinated nested fence numeric phase tab and positive-TAP declarations",
+        "v47 aggregate refresher and validator reject coordinated cancellation type record and command forgeries",
+        "v47 aggregate VALIDATOR rejects coordinated cancellation event name metadata and order forgeries",
+        "v47 aggregate VALIDATOR rejects Proxy and accessor graphs without observing traps",
+        "v47 aggregate VALIDATOR rejects a root inode replacement before reading replacement bytes",
+        "v47 aggregate REFRESHER derives a frozen aggregate from all exact ordered categories",
+        "v47 aggregate REFRESHER derives synthetic current authority from unique null-runtime receipts",
+        "v47 aggregate REFRESHER rejects split and forged synthetic current receipt authorities",
+        "v47 aggregate REFRESHER rejects category membership order duplicate and hostile request graphs",
+        "v47 aggregate REFRESHER rejects stale and contradictory receipt metadata",
+        "v47 aggregate REFRESHER rejects transcript hash length TAP count and failure contradictions",
+        "v47 aggregate REFRESHER independently reconstructs cancellation semantics from sealed sources",
+        "v47 aggregate REFRESHER accepts nested node:test TAP outside the top-level plan",
+        "v47 aggregate REFRESHER rejects ambiguous nested TAP scope structures",
+        "v47 aggregate REFRESHER accepts fenced YAML diagnostics as opaque content",
+        "v47 aggregate REFRESHER rejects unsafe numeric and phase pollution",
+        "v47 aggregate REFRESHER rejects invalid YAML diagnostic fences",
+        "v47 aggregate REFRESHER positive TAP categories fail closed on non-passing semantic summaries",
+        "v47 aggregate REFRESHER changes derivation only for a coherent content-bound TAP change",
+        "v47 aggregate REFRESHER validates production-shaped copy owned executable TMPDIR and structured probes",
+        "v47 aggregate SPEC derives the exact self-excluded historical shape",
+        "v47 aggregate SPEC guarded CLI validates closure and publishes atomically without overwrite",
+        "v47 aggregate cleanup preserves a foreign output replacement during rollback",
+        "v47 aggregate cleanup preserves a foreign temp replacement during final cleanup",
+        "v47 aggregate CHRONOLOGY binds observed first33 seal mtime and final category time"
+      ],
+      "expected_test_count": 43,
+      "reason": "v48 is the independently validated current complete closure. The other thirty-nine assertions are retired as host-identity-bound: their recorded receipts pin /usr/local/bin/npx lexical_device 16777229, while the host has measured 16777230 since the device id changed between the green T5c baseline run and this release and persisted across a host reboot; every durable identity field still matches the receipts (inode 839304, mode 0755, symlink target, target sha256, target byte length). The receipts remain byte-identical immutable recorded evidence; portable receipt re-recording is a recorded follow-up owned separately from the pressure-campaign backlog. That portable re-recording has since landed, and those thirty-nine names remain retired because their portable successors now assert the same durable facts against the live host in tests/contracts/portable-executable-identity.test.mjs: two recorded receipts under test-results/skills/receipts-portable/ carry the lexical path, type, mode, byte length, readlink target, realpath target, target sha256, and target byte length of /usr/local/bin/npx and /usr/local/bin/node, each chained by sha256 to the immutable original receipt it supersedes."
+    },
+    {
+      "path": "tests/contracts/ai-sdlc-v48-successor-seal.test.mjs",
+      "superseded_test_names": [
+        "v48 adds only three supersessions while honoring five inherited v43 supersessions",
+        "v48 binds the unchanged v47 aggregate and the exact current successor surface"
+      ],
+      "expected_test_count": 4,
+      "reason": "v49 supersedes the v48 gate ledger and surface seal over the decisions-key release surface"
+    },
+    {
+      "path": "tests/contracts/ai-sdlc-v49-successor-seal.test.mjs",
+      "superseded_test_names": [
+        "v49 binds the unchanged v48 seal and the exact current successor surface",
+        "v49 registers exactly two whole-file retirements with stated version-death and evidence"
+      ],
+      "expected_test_count": 5,
+      "reason": "superseded by v50 surface seal. The retirement census is separately superseded by the v51 label-policy release: releasing scripts/generate-requirements-label-policy.mjs from its recorded byte bindings retires the five one-test prestart audits below, so the ledger now registers seven whole-file retirements rather than the two this assertion enumerates verbatim; the admission, no-double-registration and gate-emptiness mechanics stay live in the three assertions this file keeps."
+    },
+    {
+      "path": "tests/contracts/ai-sdlc-v50-successor-seal.test.mjs",
+      "superseded_test_names": [
+        "v50 retires the v49 seal by name and leaves its retirement machinery live",
+        "v50 adds one gate and forty-two supersessions over the v49 ledger",
+        "v50 keeps a tripwire that fires if the gated v47 host identity returns",
+        "v50 binds the unchanged v49 seal and the exact current successor surface"
+      ],
+      "expected_test_count": 5,
+      "reason": "superseded by v51 surface seal. Two of these four names are ledger censuses that no ledger advance survives: the v49-gate assertion pins that entry's single superseded name and its exact reason literal, both of which the v51 label-policy release amended, and the delta assertion enumerates the v49-to-v50 advance of one gate and forty-two supersessions verbatim. The surface assertion binds the recorded gate ledger first and then the seven sealed files this release edited: docs/superpowers/plans/2026-08-12-light-track-delivery-finalization.md, lib/requirements.mjs, schemas/requirements.schema.json, scripts/generate-requirements-label-policy.mjs, scripts/test-suite-policy.mjs, skills/reviewing-ai-delivery/SKILL.md, and skills/validating-ai-delivery/references/delivery-validation-contract.md. The host-identity tripwire is superseded for its own measured reason: it existed only to prompt un-gating the thirty-nine host-identity-bound v47 assertions if this host's device id returned to the receipt-pinned 16777229, and the v51 portable receipts moot that prompt, because those thirty-nine names now stay retired behind live portable successors in tests/contracts/portable-executable-identity.test.mjs whether or not the device id ever returns; recovery no longer changes what should be gated. The one assertion this file keeps stays live: every file the v49 seal recorded under test-results/ is still byte-identical on disk."
+    },
+    {
+      "path": "tests/contracts/execution-delivery-skill-evidence.test.mjs",
+      "superseded_test_names": [
+        "designing-ai-architecture has hash-bound rubric-free captures with independently recomputed criteria",
+        "designing-ai-components has hash-bound rubric-free captures with independently recomputed criteria",
+        "designing-ai-implementation has hash-bound rubric-free captures with independently recomputed criteria",
+        "designing-ai-tests has hash-bound rubric-free captures with independently recomputed criteria",
+        "reviewing-ai-delivery has hash-bound rubric-free captures with independently recomputed criteria",
+        "validating-ai-delivery has hash-bound rubric-free captures with independently recomputed criteria"
+      ],
+      "expected_test_count": 10,
+      "reason": "the four designing-ai-* SKILL and reference sources are superseded by the grilling-protocol and decisions-key release, and the reviewing-ai-delivery and validating-ai-delivery SKILL sources are superseded by the light-track delivery release; recorded capture hashes are never rewritten and a pressure-campaign evidence refresh is a recorded follow-up"
+    },
+    {
+      "path": "tests/contracts/writing-ai-requirements-v18-semantics.test.mjs",
+      "superseded_test_names": [
+        "current runtime fails closed on the historical v18 machine shape"
+      ],
+      "expected_test_count": 2,
+      "reason": "Requirements machine schema 3.8 supersedes the 3.7 literal this fail-closed message pins"
+    },
+    {
+      "path": "tests/contracts/writing-ai-requirements-v19-semantics.test.mjs",
+      "superseded_test_names": [
+        "current runtime fails closed on every historical v19 machine document"
+      ],
+      "expected_test_count": 4,
+      "reason": "Requirements machine schema 3.8 supersedes the 3.7 literal this fail-closed message pins"
+    },
+    {
+      "path": "tests/contracts/writing-ai-requirements-v20-open-technology.test.mjs",
+      "superseded_test_names": [
+        "current runtime fails closed on the historical v20 machine shape"
+      ],
+      "expected_test_count": 3,
+      "reason": "Requirements machine schema 3.8 supersedes the 3.7 literal this fail-closed message pins"
+    },
+    {
+      "path": "tests/contracts/writing-ai-requirements-v21-invocation-context.test.mjs",
+      "superseded_test_names": [
+        "current runtime fails closed on the historical v21 machine shape"
+      ],
+      "expected_test_count": 3,
+      "reason": "Requirements machine schema 3.8 supersedes the 3.7 literal this fail-closed message pins"
+    },
+    {
+      "path": "tests/contracts/writing-ai-requirements-v22-canonical-markers.test.mjs",
+      "superseded_test_names": [
+        "current runtime fails closed on the historical v22 machine shape"
+      ],
+      "expected_test_count": 2,
+      "reason": "Requirements machine schema 3.8 supersedes the 3.7 literal this fail-closed message pins"
+    },
+    {
+      "path": "tests/contracts/writing-ai-requirements-v23-role-voice-product.test.mjs",
+      "superseded_test_names": [
+        "current runtime fails closed on the historical v23 machine shape"
+      ],
+      "expected_test_count": 3,
+      "reason": "Requirements machine schema 3.8 supersedes the 3.7 literal this fail-closed message pins"
+    },
+    {
+      "path": "tests/contracts/writing-ai-requirements-v24-open-structural.test.mjs",
+      "superseded_test_names": [
+        "v24 complete matrix executes against its actual data-URL frozen runtime while current runtime rejects v1"
+      ],
+      "expected_test_count": 2,
+      "reason": "Requirements machine schema 3.8 supersedes the 3.7 literal this fail-closed message pins"
+    },
+    {
+      "path": "tests/contracts/writing-ai-requirements-v38-isolated-red-replay.test.mjs",
+      "superseded_test_names": [
+        "v38 revalidates the complete immutable v37 final seal"
+      ],
+      "expected_test_count": 6,
+      "reason": "skills/writing-ai-requirements/SKILL.md is superseded by the grilling-protocol and 3.8 decisions-key release; the sealed digest is never rewritten and a seal refresh is a recorded follow-up"
+    },
+    {
+      "path": "tests/contracts/writing-ai-requirements-v39-sealed-child-environment.test.mjs",
+      "superseded_test_names": [
+        "v39 reverifies the linked immutable v38 and v37 final seals"
+      ],
+      "expected_test_count": 8,
+      "reason": "skills/writing-ai-requirements/SKILL.md is superseded by the grilling-protocol and 3.8 decisions-key release; the sealed digest is never rewritten and a seal refresh is a recorded follow-up"
+    },
+    {
+      "path": "tests/contracts/writing-ai-requirements-v43-semantic-protocol.test.mjs",
+      "superseded_test_names": [
+        "v43 seals all v42 files and preserves the v41 through v37 chain"
+      ],
+      "expected_test_count": 16,
+      "reason": "skills/writing-ai-requirements/SKILL.md is superseded by the grilling-protocol and 3.8 decisions-key release; the sealed digest is never rewritten and a seal refresh is a recorded follow-up"
+    },
+    {
+      "path": "tests/contracts/writing-ai-requirements-v29-opaque-ids.test.mjs",
+      "superseded_test_names": [
+        "Machine artifacts retain frontmatter schema 1.0 under machine 3.7",
+        "current shape resolves ID-only references through its catalog"
+      ],
+      "expected_test_count": 4,
+      "reason": "Requirements machine schema 3.8 supersedes the 3.7 literal these assertions pin on the current canonical document"
+    },
+    {
+      "path": "tests/contracts/writing-ai-requirements-v30-concept-catalog.test.mjs",
+      "superseded_test_names": [
+        "current schema 3.7 canonical catalog artifact passes both required layers"
+      ],
+      "expected_test_count": 10,
+      "reason": "Requirements machine schema 3.8 supersedes the 3.7 literal this assertion pins on the current canonical document"
+    },
+    {
+      "path": "tests/contracts/writing-ai-requirements-v30-skill-examples.test.mjs",
+      "superseded_test_names": [
+        "Skill teaches schema 3.7 catalog authority and honest graph layering"
+      ],
+      "expected_test_count": 5,
+      "reason": "skills/writing-ai-requirements/SKILL.md now teaches machine schema 3.8 and the decisions root key"
+    },
+    {
+      "path": "tests/contracts/writing-ai-requirements-v31-artifact-helper.test.mjs",
+      "superseded_test_names": [
+        "v31 artifactSource returns a strict production-validated artifact"
+      ],
+      "expected_test_count": 2,
+      "reason": "this file is byte-bound in the recorded v31 prestart audit, so it keeps the 3.7 builder; the 3.8 runtime supersedes the assertion"
+    },
+    {
+      "path": "tests/contracts/writing-ai-requirements-v31-fixed-label.test.mjs",
+      "superseded_test_names": [
+        "canonical_label is exactly one one-or-two-segment string",
+        "global label uniqueness uses canonical string only",
+        "runtime scans visible-space, underscore, and compact label forms",
+        "schema 3.7 canonical strings pass both required layers"
+      ],
+      "expected_test_count": 6,
+      "reason": "this file is byte-bound in the recorded v31 prestart audit, so it keeps the 3.7 builder; the 3.8 runtime supersedes every assertion that validates a built document"
+    },
+    {
+      "path": "tests/contracts/writing-ai-requirements-v32-artifact-helper.test.mjs",
+      "superseded_test_names": [
+        "v32 artifactSource returns a strict production-validated artifact"
+      ],
+      "expected_test_count": 2,
+      "reason": "this file is byte-bound in the recorded v32 and v33 prestart audits, so it keeps the 3.7 builder; the 3.8 runtime supersedes the assertion"
+    },
+    {
+      "path": "tests/contracts/writing-ai-requirements-v32-canonical-label.test.mjs",
+      "superseded_test_names": [
+        "global label uniqueness uses the canonical string only",
+        "schema 3.7 accepts one canonical string with at most two segments"
+      ],
+      "expected_test_count": 7,
+      "reason": "this file is byte-bound in the recorded v32 prestart audit, so it keeps the 3.7 builder; the 3.8 runtime supersedes every assertion that validates a built document"
+    },
+    {
+      "path": "tests/contracts/writing-ai-requirements-v33-generated-policy.test.mjs",
+      "superseded_test_names": [
+        "approved APR labels and unknown closed-policy controls remain valid",
+        "v37 generator byte-binds one strict policy source to Schema and runtime"
+      ],
+      "expected_test_count": 7,
+      "reason": "the generated label policy stays at v37 because scripts/generate-requirements-label-policy.mjs is byte-bound in five recorded prestart audits; its check therefore reports the 3.8 schema as stale. That staleness clause is obsolete since the v51 label-policy release: the generator was released from those five recorded bindings, policies/requirements-label-policy-v38.json was minted from the v37 policy with only its policy_version and machine_schema_version advanced, and node scripts/generate-requirements-label-policy.mjs --check now exits 0. Both names stay superseded, each for its own measured reason: the generator assertion because the schema and runtime now carry the v38 policy digest sha256:afec9ed75067cce8ec07ab925a35a4aaf7dca2df6816df6578fe00e7013d46f8 where it requires the v37 digest sha256:8923bc35e7d50bd9385d70134b5225f985a86eb0625791fc4b95344dbacb9f1b in both files, and the label control because the 3.8 schema requires the decisions root key that the v37-era builder this file composes does not produce."
+    },
+    {
+      "path": "tests/contracts/writing-ai-requirements-v37-frozen-matrix.test.mjs",
+      "superseded_test_names": [
+        "true frozen v37 uses one exact 10/8 data-URL authority"
+      ],
+      "expected_test_count": 10,
+      "reason": "the v51 label-policy release supersedes the live generator identity this assertion pins: scripts/generate-requirements-label-policy.mjs advanced from sha256:791dcbc3c62140afcdcc519a30051fd680c6f886d599b6abba96f44b2b1d20fa (13291 bytes) to the v38 label-policy generator, and the supersession is recorded in the receipt chain under test-results/skills/receipts-superseded-sources/, which chains the superseded bytes to the successor through every immutable record that bound them and is re-verified against the live tree by tests/contracts/superseded-source-identity.test.mjs. The recorded v37 evidence stays byte-identical, policies/requirements-label-policy-v37.json is unchanged, and the other nine assertions in this file keep executing the frozen v37 data-URL runtime."
+    },
+    {
+      "path": "tests/contracts/writing-ai-requirements-v44-isolated-semantic-protocol.test.mjs",
+      "superseded_test_names": [
+        "v44 creates lane B only after lane A returned and was removed",
+        "v44 detects runtime identity drift and fixed lane failures leave no replay roots",
+        "v44 fixes the executable arguments environment and process limits for all children",
+        "v44 public options are closed data and never accept a caller function",
+        "v44 rejects a changed sealed snapshot before creating either replay lane",
+        "v44 replays every archive through sequential isolated lanes under the default root",
+        "v44 replays every archive through the same isolated authority under private tmp",
+        "v44 seals every v43 file and preserves the v42 through v37 chain"
+      ],
+      "expected_test_count": 18,
+      "reason": "lib/requirements.mjs carries the 3.8 decisions-key runtime and no longer matches the digest sealed into the v37 through v43 chain; sealed digests are never rewritten and a seal refresh is a recorded follow-up"
+    },
+    {
+      "path": "tests/contracts/writing-ai-requirements-v34-quality-hardening.test.mjs",
+      "superseded_test_names": [
+        "bounded JSON and ordinary dense arrays remain valid controls",
+        "resolves accepts the current Requirement and an existing assumption",
+        "resolves rejects a syntactically valid dangling target",
+        "resolves rejects duplicate targets",
+        "sparse attacker-sized arrays fail in a 32 MiB child without fatal OOM"
+      ],
+      "expected_test_count": 18,
+      "reason": "this file is byte-bound in the recorded v34 through v37 prestart audits, so it keeps the 3.7 builder; the 3.8 runtime supersedes every assertion that validates a built document"
+    }
+  ],
+  "retired_test_files": [
+    {
+      "path": "tests/contracts/writing-ai-requirements-v31-skill-examples.test.mjs",
+      "expected_test_count": 4,
+      "reason": "version-dead under Requirements machine schema 3.8: every test either pins the literal 3.7 Skill text or composes a Skill example into a 3.7-era builder document and validates it against the live 3.8 runtime and schema",
+      "retirement_evidence": "the per-name gate cannot retire a complete file, and the repoint that would keep these tests alive is impossible here: this file is byte-bound by the recorded v31 prestart audit, so changing its bytes fails a recorded sha256 and mtime that must never be rewritten"
+    },
+    {
+      "path": "tests/contracts/writing-ai-requirements-v32-skill-examples.test.mjs",
+      "expected_test_count": 4,
+      "reason": "version-dead under Requirements machine schema 3.8: every test either pins the literal 3.7 Skill text or composes a Skill example into a 3.7-era builder document and validates it against the live 3.8 runtime and schema",
+      "retirement_evidence": "the per-name gate cannot retire a complete file, and the repoint that would keep these tests alive is impossible here: this file is byte-bound by the recorded v32 and v33 prestart audits, so changing its bytes fails recorded sha256 and mtime values that must never be rewritten"
+    },
+    {
+      "path": "tests/contracts/writing-ai-requirements-v33-prestart-audit.test.mjs",
+      "expected_test_count": 1,
+      "reason": "released by the v51 label-policy release: this file's sole assertion re-asserts the generator record of test-results/skills/writing-ai-requirements-v37-v33-prestart-successor-correction.json at successor_advanced_contracts.generator against the live tree, and that record pins scripts/generate-requirements-label-policy.mjs at sha256:791dcbc3c62140afcdcc519a30051fd680c6f886d599b6abba96f44b2b1d20fa (13291 bytes), which the v38 label-policy generator supersedes; the successor is recorded in the receipt chain under test-results/skills/receipts-superseded-sources/ and re-verified live by tests/contracts/superseded-source-identity.test.mjs",
+      "retirement_evidence": "the per-name gate cannot retire a complete file and this file declares exactly one test, so no per-name supersession exists; the recorded binding cannot be repointed either, because the successor-correction record it reads is immutable recorded evidence and this file is itself byte-bound in the recorded v33 and v37 prestart invocation records, so changing its bytes fails recorded sha256 and mtime values that must never be rewritten"
+    },
+    {
+      "path": "tests/contracts/writing-ai-requirements-v34-prestart-audit.test.mjs",
+      "expected_test_count": 1,
+      "reason": "released by the v51 label-policy release: this file's sole assertion re-asserts the generator record of test-results/skills/writing-ai-requirements-v37-v34-prestart-successor-correction.json at successor_advanced_contracts.generator against the live tree, and that record pins scripts/generate-requirements-label-policy.mjs at sha256:791dcbc3c62140afcdcc519a30051fd680c6f886d599b6abba96f44b2b1d20fa (13291 bytes), which the v38 label-policy generator supersedes; the successor is recorded in the receipt chain under test-results/skills/receipts-superseded-sources/ and re-verified live by tests/contracts/superseded-source-identity.test.mjs",
+      "retirement_evidence": "the per-name gate cannot retire a complete file and this file declares exactly one test, so no per-name supersession exists; the recorded binding cannot be repointed either, because the successor-correction record it reads is immutable recorded evidence and this file is itself byte-bound in the recorded v34 and v37 prestart invocation records, so changing its bytes fails recorded sha256 and mtime values that must never be rewritten"
+    },
+    {
+      "path": "tests/contracts/writing-ai-requirements-v35-prestart-audit.test.mjs",
+      "expected_test_count": 1,
+      "reason": "released by the v51 label-policy release: this file's sole assertion re-asserts the generator record of test-results/skills/writing-ai-requirements-v37-v35-prestart-successor-correction.json at successor_advanced_contracts.generator against the live tree, and that record pins scripts/generate-requirements-label-policy.mjs at sha256:791dcbc3c62140afcdcc519a30051fd680c6f886d599b6abba96f44b2b1d20fa (13291 bytes), which the v38 label-policy generator supersedes; the successor is recorded in the receipt chain under test-results/skills/receipts-superseded-sources/ and re-verified live by tests/contracts/superseded-source-identity.test.mjs",
+      "retirement_evidence": "the per-name gate cannot retire a complete file and this file declares exactly one test, so no per-name supersession exists; the recorded binding cannot be repointed either, because the successor-correction record it reads is immutable recorded evidence and this file is itself byte-bound in the recorded v35 and v37 prestart invocation records, so changing its bytes fails recorded sha256 and mtime values that must never be rewritten"
+    },
+    {
+      "path": "tests/contracts/writing-ai-requirements-v36-prestart-audit.test.mjs",
+      "expected_test_count": 1,
+      "reason": "released by the v51 label-policy release: this file's sole assertion re-asserts the generator record of test-results/skills/writing-ai-requirements-v37-v36-prestart-successor-correction.json at successor_advanced_contracts.generator against the live tree, and that record pins scripts/generate-requirements-label-policy.mjs at sha256:791dcbc3c62140afcdcc519a30051fd680c6f886d599b6abba96f44b2b1d20fa (13291 bytes), which the v38 label-policy generator supersedes; the successor is recorded in the receipt chain under test-results/skills/receipts-superseded-sources/ and re-verified live by tests/contracts/superseded-source-identity.test.mjs",
+      "retirement_evidence": "the per-name gate cannot retire a complete file and this file declares exactly one test, so no per-name supersession exists; the recorded binding cannot be repointed either, because the successor-correction record it reads is immutable recorded evidence and this file is itself byte-bound in the recorded v36 and v37 prestart invocation records, so changing its bytes fails recorded sha256 and mtime values that must never be rewritten"
+    },
+    {
+      "path": "tests/contracts/writing-ai-requirements-v37-prestart-audit.test.mjs",
+      "expected_test_count": 1,
+      "reason": "released by the v51 label-policy release: this file's sole assertion re-asserts all forty-six recorded inputs of test-results/skills/invocations/writing-ai-requirements-v37-attempt-1-invocation.json against the live tree, including prestart_inputs.generator, which pins scripts/generate-requirements-label-policy.mjs at sha256:791dcbc3c62140afcdcc519a30051fd680c6f886d599b6abba96f44b2b1d20fa (13291 bytes) with its recorded byte length, mtime and mtime_ms; the v38 label-policy generator supersedes those bytes, the successor is recorded in the receipt chain under test-results/skills/receipts-superseded-sources/, and tests/contracts/superseded-source-identity.test.mjs re-verifies the chain live",
+      "retirement_evidence": "the per-name gate cannot retire a complete file and this file declares exactly one test, so no per-name supersession exists; the recorded binding cannot be repointed either, because the invocation record it reads is immutable recorded evidence and this file is itself byte-bound in that same record at prestart_inputs.prestart_test, so changing its bytes fails a recorded sha256 and mtime that must never be rewritten"
+    }
+  ],
+  "verification": {
+    "release_suite": {
+      "note": "npm test measured immediately before this seal and its verifier existed",
+      "batches": 31,
+      "tests": 1595,
+      "pass": 1595,
+      "fail": 0,
+      "skipped": 0,
+      "current": {
+        "tests": 1455,
+        "pass": 1455,
+        "fail": 0
+      },
+      "serial_gated": {
+        "path": "tests/contracts/writing-ai-requirements-v44-isolated-semantic-protocol.test.mjs",
+        "tests": 10,
+        "pass": 10,
+        "fail": 0
+      },
+      "gate_batches": {
+        "batches": 29,
+        "tests": 130,
+        "pass": 130,
+        "fail": 0
+      },
+      "retired_files": {
+        "files": 7,
+        "tests_not_executed": 13
+      }
+    },
+    "gate_ledger": {
+      "inherited_v43_gates": 3,
+      "archived_gates": 27,
+      "superseded_test_names": 113,
+      "retired_test_files": 7
+    },
+    "official_validators": {
+      "fixture_graph": "pass",
+      "label_policy_generator": "node scripts/generate-requirements-label-policy.mjs --check exits 0 against policies/requirements-label-policy-v38.json; the v37 bindings it was released from are recorded in the supersession chain under test-results/skills/receipts-superseded-sources/ and no recorded byte was rewritten"
+    }
+  },
+  "files": [
+    {
+      "path": ".claude-plugin/plugin.json",
+      "sha256": "sha256:66474394e571dcc5fe0ec3f388f4b31f652fa9a4520d000c50db957e444700e8",
+      "byte_length": 211
+    },
+    {
+      "path": ".codex-plugin/plugin.json",
+      "sha256": "sha256:b691471757e90ae49fd3c68e0b91c8683836d573a8ee90d9ed04f189fee59287",
+      "byte_length": 685
+    },
+    {
+      "path": "PROJECT.md",
+      "sha256": "sha256:6f90567e93042501ca3bda6f3a94476cc3614bce51f511a3df0949e2a31301c0",
+      "byte_length": 1855
+    },
+    {
+      "path": "README.md",
+      "sha256": "sha256:dd9e3d198f840d40293b50b9891364a8dda44ede4effaede8f3f457309c34dbf",
+      "byte_length": 3195
+    },
+    {
+      "path": "adapters/claude/README.md",
+      "sha256": "sha256:698bb9506af0e3371441b7a15e5118d14a59f84c2090fc91c62a5df02deb0a23",
+      "byte_length": 924
+    },
+    {
+      "path": "adapters/codex/README.md",
+      "sha256": "sha256:a8b7a3621a0bfa07d0cc8669303e7ca4b23d0bd84d3c5100701d2270f157797c",
+      "byte_length": 958
+    },
+    {
+      "path": "adapters/gemini/README.md",
+      "sha256": "sha256:8de1672ccf3e624cad3b2621fb45ba019e51331f3feb46230a0211ca8e71e21a",
+      "byte_length": 930
+    },
+    {
+      "path": "docs/superpowers/plans/2026-08-10-ai-design-chain.md",
+      "sha256": "sha256:87a955c4b51a570982054502ea8e73db58fe909f73e43dc9f9d832a9c894c824",
+      "byte_length": 18947
+    },
+    {
+      "path": "docs/superpowers/plans/2026-08-10-artifact-catalog-projection.md",
+      "sha256": "sha256:f09fc63af81bc769c8d1e56a59b36e0ac368346a615f0dd8f6eb6ef983e3ee49",
+      "byte_length": 7739
+    },
+    {
+      "path": "docs/superpowers/plans/2026-08-10-designing-ai-architecture.md",
+      "sha256": "sha256:b7f0198db584ea6296eb436b04c560a371ca8dbda5d7744491d7784acaece53f",
+      "byte_length": 5714
+    },
+    {
+      "path": "docs/superpowers/plans/2026-08-10-plan-runtime-handoff.md",
+      "sha256": "sha256:b6ee695ed1af87932f6906fafb71246dcf83e7a70ff12c85f28a7f9f502c6426",
+      "byte_length": 5175
+    },
+    {
+      "path": "docs/superpowers/plans/2026-08-11-execution-delivery-skills.md",
+      "sha256": "sha256:370943f783bfea9ee4bf4437e949e78721ade42f81e4d5b52e016a4f5f54f9cb",
+      "byte_length": 1918
+    },
+    {
+      "path": "docs/superpowers/plans/2026-08-11-increment-track-and-grilling-protocol.md",
+      "sha256": "sha256:e5258ab96b4c279588a9700bae858882bec2ef16241aad42441cd214f84c7bcb",
+      "byte_length": 18234
+    },
+    {
+      "path": "docs/superpowers/plans/2026-08-12-light-track-delivery-finalization.md",
+      "sha256": "sha256:e7b16439fc9126a9069d64752b2fc9a5b0a07c8dccfa0bb6bd7fff0f264c83d4",
+      "byte_length": 10081
+    },
+    {
+      "path": "docs/superpowers/plans/2026-08-13-v51-evidence-portability.md",
+      "sha256": "sha256:5d80a9f6d8dc25cc75af77f50e8f584797b4f0cfa91a07cb9508e7238764d407",
+      "byte_length": 6276
+    },
+    {
+      "path": "docs/superpowers/specs/2026-08-10-ai-design-chain-design.md",
+      "sha256": "sha256:c954a331a980de5f3e8effe84444e4f065aa68767d6e10417abbb8afdf11b4c6",
+      "byte_length": 14905
+    },
+    {
+      "path": "docs/superpowers/specs/2026-08-10-artifact-catalog-projection-design.md",
+      "sha256": "sha256:552db2b56385db797a8627c236d2ef40bbe78353e158ed56c9a45b961826d71d",
+      "byte_length": 20241
+    },
+    {
+      "path": "docs/superpowers/specs/2026-08-10-designing-ai-architecture-design.md",
+      "sha256": "sha256:f10b64c5c9e8d0880e01156d6d93faa3ed4c23c8870f2a62b5711e21dd436df5",
+      "byte_length": 4034
+    },
+    {
+      "path": "docs/superpowers/specs/2026-08-10-plan-runtime-handoff-design.md",
+      "sha256": "sha256:b5b2850642d3727a976b329d2f50074012a4aa1dd81742429a34364768787aaa",
+      "byte_length": 5435
+    },
+    {
+      "path": "docs/superpowers/specs/2026-08-11-execution-delivery-skills-design.md",
+      "sha256": "sha256:4dcb1811df76fb942a40ef7459a7e18a41fcea63581528179304658bd76ed07f",
+      "byte_length": 4093
+    },
+    {
+      "path": "docs/superpowers/specs/2026-08-11-increment-track-and-grilling-protocol-design.md",
+      "sha256": "sha256:b519482f96cae6637ddaaaedf6a4b5fb9a336f5b2c09509409e3f44186d400ee",
+      "byte_length": 7724
+    },
+    {
+      "path": "docs/superpowers/specs/2026-08-12-light-track-delivery-finalization-design.md",
+      "sha256": "sha256:6e4d0b0fac6bdb7196829177ddd77b4c36d757d1607e25f72a0a79da17512b85",
+      "byte_length": 6762
+    },
+    {
+      "path": "docs/superpowers/specs/2026-08-13-portable-receipt-recording-design.md",
+      "sha256": "sha256:cbc373afb86178e99589d0d43b7103fa15be281e692d353d3dc8dd79315ee9bd",
+      "byte_length": 3920
+    },
+    {
+      "path": "gemini-extension.json",
+      "sha256": "sha256:353dfee18890d27ae38bbc2e594569c465c4767dc1e1c4d7cdc125a403a5c267",
+      "byte_length": 129
+    },
+    {
+      "path": "lib/approval-transaction.mjs",
+      "sha256": "sha256:eed0c0a23bed31639dcfd9d3a483b9d0bc5c7f3c1fa647bb74bcf9b4c1c10ef2",
+      "byte_length": 2016
+    },
+    {
+      "path": "lib/artifact-catalog.mjs",
+      "sha256": "sha256:a3b5b3b82b5dd2fd3e93dfc6718fdff39a65318c72e40cfd1c03ff1664131a5e",
+      "byte_length": 78148
+    },
+    {
+      "path": "lib/authoring-phase-policy.mjs",
+      "sha256": "sha256:87f4366083aadb253681b98c137605a30ec3772ae0c20dcf33beb09e81a58e74",
+      "byte_length": 18256
+    },
+    {
+      "path": "lib/bounded-command.mjs",
+      "sha256": "sha256:219fc1a63f5e7c172fad7385de79173754208386f604546c26d0cd80627e5bf7",
+      "byte_length": 5843
+    },
+    {
+      "path": "lib/catalog-context.mjs",
+      "sha256": "sha256:acad0fcb50fe898708aea7f84d01e2b9a8aa6a5388faf59d87d0064d9e99fe88",
+      "byte_length": 9319
+    },
+    {
+      "path": "lib/delivery-artifacts.mjs",
+      "sha256": "sha256:19e1c752a449f241c7ffa4edbbc97ad0545907d538c4858d651a84e213ebeb7e",
+      "byte_length": 16544
+    },
+    {
+      "path": "lib/delivery-transaction.mjs",
+      "sha256": "sha256:450afa985c67a3ebcc43bf6838645cad37782790de440ec3fde85d827c4bd580",
+      "byte_length": 20052
+    },
+    {
+      "path": "lib/executable-authority.mjs",
+      "sha256": "sha256:674ee484dc5301697cd346029946478b411dfc4ff0d74eccd6abb80c96f2ae36",
+      "byte_length": 11597
+    },
+    {
+      "path": "lib/execution-plan.mjs",
+      "sha256": "sha256:9bad1993862936ad910ee84f38fcd67773f88952f4f5001256688fb9f5c09dd1",
+      "byte_length": 54746
+    },
+    {
+      "path": "lib/frontmatter.mjs",
+      "sha256": "sha256:d719d2b081d17c05166bb573ada67dc225636f91e12b644111ba4464592cb2c0",
+      "byte_length": 7159
+    },
+    {
+      "path": "lib/graph.mjs",
+      "sha256": "sha256:a90bcc516c25cb96f4f7d269bad4b0860d3ed36b8e1ac692cbc4775b2286d237",
+      "byte_length": 49341
+    },
+    {
+      "path": "lib/manifest.mjs",
+      "sha256": "sha256:97fa04519bfd03a30064709ecb8285656abf991d6c30656bb6458eff0c6f8a8d",
+      "byte_length": 81218
+    },
+    {
+      "path": "lib/path-safety.mjs",
+      "sha256": "sha256:78999ce95b7b5fe99164b11aa73f05c5fef6319b38e00eaac749f60a11fadfa1",
+      "byte_length": 1465
+    },
+    {
+      "path": "lib/plan-authority.mjs",
+      "sha256": "sha256:89d977d23dfe237a4a6b9117e48cbaa4e45dc103190258308b17c5fddac185fa",
+      "byte_length": 2400
+    },
+    {
+      "path": "lib/plan-materialization.mjs",
+      "sha256": "sha256:820a13f03013d266a3ff4b448184ac07e11d18e747e777c453d819beffab5c44",
+      "byte_length": 17742
+    },
+    {
+      "path": "lib/project-profile.mjs",
+      "sha256": "sha256:73267963a6123760b16ba0381510386587c362500192ee0a4cb5f1b02af0d3e9",
+      "byte_length": 14398
+    },
+    {
+      "path": "lib/requirements.mjs",
+      "sha256": "sha256:df41b319ef192ab3b6b74c8c0dc8a0fd91172957d14439e3187d6cc0ed0bd80a",
+      "byte_length": 57198
+    },
+    {
+      "path": "lib/router.mjs",
+      "sha256": "sha256:902c6864fddd22ced8115a8d984e9fb684514adbd82e151c2a695925d4565a51",
+      "byte_length": 38340
+    },
+    {
+      "path": "lib/runtime-command.mjs",
+      "sha256": "sha256:1ac31df2fa63a03f0fb7e5b2e4b54082aab9d6261d5da6c45d136985bee5f286",
+      "byte_length": 3723
+    },
+    {
+      "path": "lib/strict-json.mjs",
+      "sha256": "sha256:180b9e66cebdf9f981cbd9cc0d66cad4679322f78c0c7922ccc949baec4d1017",
+      "byte_length": 8301
+    },
+    {
+      "path": "lib/task-authority.mjs",
+      "sha256": "sha256:c6637279312395349b5ec4db3f4ed27183b5cc554e18e0a6402ccb3cb8aef60e",
+      "byte_length": 3825
+    },
+    {
+      "path": "lib/task-execution-authority.mjs",
+      "sha256": "sha256:8881caee10be263a33ebbb30decd2b6ee586dd4c6fde8881186d9e91c17ce410",
+      "byte_length": 1734
+    },
+    {
+      "path": "lib/task-transaction.mjs",
+      "sha256": "sha256:6b8b0169dd6643c0c5000a41121421c5c0a0bcf1c2676b7800abd3818554e69c",
+      "byte_length": 44973
+    },
+    {
+      "path": "lib/workspace-authority.mjs",
+      "sha256": "sha256:edf3b330b51e481759bdec68d38a6012f99f62cff0ed233800653579502d3f3f",
+      "byte_length": 9812
+    },
+    {
+      "path": "package-lock.json",
+      "sha256": "sha256:cbc54f1db6519ac4990a36ceb34148492243d8f7ac293879239488a3be068600",
+      "byte_length": 4283
+    },
+    {
+      "path": "package.json",
+      "sha256": "sha256:543aa3dcbf6c126b1463500964c83f940289549a833ea026c8ca0cd86f26f709",
+      "byte_length": 436
+    },
+    {
+      "path": "policies/requirements-label-policy-v37.json",
+      "sha256": "sha256:8923bc35e7d50bd9385d70134b5225f985a86eb0625791fc4b95344dbacb9f1b",
+      "byte_length": 5951
+    },
+    {
+      "path": "policies/requirements-label-policy-v38.json",
+      "sha256": "sha256:afec9ed75067cce8ec07ab925a35a4aaf7dca2df6816df6578fe00e7013d46f8",
+      "byte_length": 5951
+    },
+    {
+      "path": "schemas/artifact.schema.json",
+      "sha256": "sha256:cb22acf3533a4c4db6a3038aba1e8c3faeb5e8bde22e0a8ff5952b74b81e67c3",
+      "byte_length": 2524
+    },
+    {
+      "path": "schemas/catalog-projection.schema.json",
+      "sha256": "sha256:227a2a192aaa84cbb5edc631bb003b77a665ad04ae9a107cf2e1a9410e113119",
+      "byte_length": 14366
+    },
+    {
+      "path": "schemas/increment-design.schema.json",
+      "sha256": "sha256:6f5157a242a9f731064b6f756f2c0d6d9830ca075fba09e42d9a5cd7e37eec59",
+      "byte_length": 8872
+    },
+    {
+      "path": "schemas/increment-intent.schema.json",
+      "sha256": "sha256:b9786da15fd44e76998aba10a312fe511726bad0f4a62e2061306f354cc18413",
+      "byte_length": 7502
+    },
+    {
+      "path": "schemas/manifest.schema.json",
+      "sha256": "sha256:9dd3add6b2f032a7327b5083a68cc048546218b1073874b0137b4b26233218c7",
+      "byte_length": 6374
+    },
+    {
+      "path": "schemas/project-profile.schema.json",
+      "sha256": "sha256:1ebfcbc40ec8deff3ae67df2cc3958dd4d2ef8d16176d26615e09dfe9b3d6ca2",
+      "byte_length": 18539
+    },
+    {
+      "path": "schemas/requirements.schema.json",
+      "sha256": "sha256:4deee9f2a286bf8a4bea934289c62c6db725ec6b62aab3cd493bccdb3376e1b1",
+      "byte_length": 50360
+    },
+    {
+      "path": "scripts/artifact-graph.mjs",
+      "sha256": "sha256:c01ed36ab75bcc6283df6a81cf8a87007156730f819b96d28904a0810a1a6045",
+      "byte_length": 5342
+    },
+    {
+      "path": "scripts/create-v48-successor-seal.mjs",
+      "sha256": "sha256:ff83e012b7e6e0aac3ac32ae3a1552bc1f16b6fcfe0fe2e3f9394f6b7e456545",
+      "byte_length": 5884
+    },
+    {
+      "path": "scripts/create-v49-successor-seal.mjs",
+      "sha256": "sha256:8eb43dc4bdd2f09e2a3e59b023f30452475bc72271871f5b02c8ad29a0805226",
+      "byte_length": 6370
+    },
+    {
+      "path": "scripts/create-v50-successor-seal.mjs",
+      "sha256": "sha256:0baa754eef80a17f258cc5fe53a1b09f3c1534765e73fac63f52eae86ff49adb",
+      "byte_length": 6797
+    },
+    {
+      "path": "scripts/create-v51-successor-seal.mjs",
+      "sha256": "sha256:f2dd87b3603348dc21589e5b56f188d2e8c5ae2e72f52e2a84793f34c8abf96f",
+      "byte_length": 7291
+    },
+    {
+      "path": "scripts/generate-requirements-label-policy.mjs",
+      "sha256": "sha256:3b6ab1c4d79a9cd85b8f00cabb0b812d6b09e71c861de819b1320a6bded3d8c7",
+      "byte_length": 14659
+    },
+    {
+      "path": "scripts/record-portable-receipts.mjs",
+      "sha256": "sha256:49dc126c8b1700ead324698dd99f4d525c02e7a9d19e7a7f1b942705eb48f5f9",
+      "byte_length": 18632
+    },
+    {
+      "path": "scripts/run-tests.mjs",
+      "sha256": "sha256:45a3d2d0c59acc31698229f900b2abf4c7cd76f62474211466a2c1f2768d9341",
+      "byte_length": 4022
+    },
+    {
+      "path": "scripts/test-suite-policy.mjs",
+      "sha256": "sha256:1cf4ff42de22dce4a448e83cbe373cad2371b129bbc2ea5146aec054e5bc3164",
+      "byte_length": 33229
+    },
+    {
+      "path": "skills/designing-ai-architecture/SKILL.md",
+      "sha256": "sha256:3906a67f1a0410d63d7cf2306310d86b1a28e1bdde66f647e21d2b81e91e8ed5",
+      "byte_length": 4254
+    },
+    {
+      "path": "skills/designing-ai-architecture/references/machine-architecture-contract.md",
+      "sha256": "sha256:a526be2c16a555b7cb0d95dd944705650699c921c78163b3abfcfffd87c2290f",
+      "byte_length": 12497
+    },
+    {
+      "path": "skills/designing-ai-components/SKILL.md",
+      "sha256": "sha256:1c09f0a68bd8a15d4e3f59a2967b6073419b3f695a50263fc0604ade5294fd9c",
+      "byte_length": 5737
+    },
+    {
+      "path": "skills/designing-ai-components/references/high-level-design-contract.md",
+      "sha256": "sha256:04a8e64ee878cfc66967a61439e87fe00ee36f5c7926dd9008c56de89cd15862",
+      "byte_length": 21490
+    },
+    {
+      "path": "skills/designing-ai-implementation/SKILL.md",
+      "sha256": "sha256:eaef949d99b0fcb2ae34263e13fb986fb793cad575c591f14881d95e119b6f0f",
+      "byte_length": 5874
+    },
+    {
+      "path": "skills/designing-ai-implementation/references/detailed-design-contract.md",
+      "sha256": "sha256:497a24210eeb56e723264b84aa058f7980c1ee67973a0879dace76207d5e5573",
+      "byte_length": 25918
+    },
+    {
+      "path": "skills/designing-ai-increment/SKILL.md",
+      "sha256": "sha256:5355a7c1eed847e2d322283de0cf969e4023eb156b3f49b9b7890d910b46a506",
+      "byte_length": 5260
+    },
+    {
+      "path": "skills/designing-ai-increment/references/increment-design-contract.md",
+      "sha256": "sha256:714b2998285514f61097ae08915aff0d5571010d91516c5db638dde3ea4608a0",
+      "byte_length": 13366
+    },
+    {
+      "path": "skills/designing-ai-tests/SKILL.md",
+      "sha256": "sha256:3b9b54b4c785065989b1da122e147b34d7d7413f93cddc11b60b2d173c94684e",
+      "byte_length": 5711
+    },
+    {
+      "path": "skills/designing-ai-tests/references/test-spec-contract.md",
+      "sha256": "sha256:badbcd58586df4dedb5587ad5cb46aaadfe9a5917f49696094d0d6c26065d4aa",
+      "byte_length": 27090
+    },
+    {
+      "path": "skills/executing-ai-plan/SKILL.md",
+      "sha256": "sha256:30014d17ef602b3ebc567336abd47d22ba4996d024e77b630995f8d03acad050",
+      "byte_length": 4792
+    },
+    {
+      "path": "skills/executing-ai-plan/references/task-execution-contract.md",
+      "sha256": "sha256:a3d89e4862605c91be65662e0b68dccf79912485687e34cfedbd3643bfdc4f2e",
+      "byte_length": 3322
+    },
+    {
+      "path": "skills/planning-ai-execution/SKILL.md",
+      "sha256": "sha256:db5c5069de48c17afaedbd06416f78c9293a1343ced17e18c13ea23d8762cf4d",
+      "byte_length": 5743
+    },
+    {
+      "path": "skills/planning-ai-execution/references/execution-plan-contract.md",
+      "sha256": "sha256:55b8ba502387801d79ca0f0bb65b4575935de0b71146e4aa9b7ed3c7697323d9",
+      "byte_length": 6249
+    },
+    {
+      "path": "skills/profiling-project/SKILL.md",
+      "sha256": "sha256:1e3d3d5fb5ee82e2a7001d11f1c719c9e1d7f12d50ec43a312d8f4c5546381ec",
+      "byte_length": 5946
+    },
+    {
+      "path": "skills/reviewing-ai-delivery/SKILL.md",
+      "sha256": "sha256:5567f9b990a0dd12a1f3dc8185a7305b46fc3587b5588dbdb94b6a4780ab566f",
+      "byte_length": 4373
+    },
+    {
+      "path": "skills/reviewing-ai-delivery/references/delivery-review-contract.md",
+      "sha256": "sha256:7a056afaa2e36a648564c11977aa669bbaed3f5a6926263e7e568cf2324c3657",
+      "byte_length": 2707
+    },
+    {
+      "path": "skills/using-ai-sdlc/SKILL.md",
+      "sha256": "sha256:8bc81456c2a877f5ac394779c4f8fc949cd43fcfbccec2d0f1891832db4fb7c2",
+      "byte_length": 3013
+    },
+    {
+      "path": "skills/validating-ai-delivery/SKILL.md",
+      "sha256": "sha256:eeaae4371dee6356fc72624360e3461433fddc87702133dd57fd43e849a9ac22",
+      "byte_length": 3657
+    },
+    {
+      "path": "skills/validating-ai-delivery/references/delivery-validation-contract.md",
+      "sha256": "sha256:44e34d0c04441a788aba52cb4bde3afcf85af14cafd9602add745f86169dab80",
+      "byte_length": 2252
+    },
+    {
+      "path": "skills/writing-ai-increment/SKILL.md",
+      "sha256": "sha256:b1d15902665bf2ac881a42bd373785459fcc4f2375a5e1ec654f84655b803f29",
+      "byte_length": 4743
+    },
+    {
+      "path": "skills/writing-ai-increment/references/increment-intent-contract.md",
+      "sha256": "sha256:2bfcb5e5724d0006fc3d533a53434db96bfdc2c8aa4ca211dd6f02839ba99917",
+      "byte_length": 8445
+    },
+    {
+      "path": "skills/writing-ai-requirements/SKILL.md",
+      "sha256": "sha256:0f7d118b3ede201304542d84c1fcd7a3ef3af3da092935da145a63ee5bcc7065",
+      "byte_length": 6579
+    },
+    {
+      "path": "skills/writing-ai-requirements/references/requirements-interaction-protocol.md",
+      "sha256": "sha256:80471729f60fb8d55d6bc8c16a54e2d7d83b72e935f7014a4f3139bb6a7eaec6",
+      "byte_length": 1566
+    },
+    {
+      "path": "test-results/skills/designing-ai-architecture.json",
+      "sha256": "sha256:d7fa85ea67a48f87a2c02bfe10dc55981320155cff0a29a06fd3dd64661f4097",
+      "byte_length": 3187
+    },
+    {
+      "path": "test-results/skills/designing-ai-components.json",
+      "sha256": "sha256:33c618de5ee7c32242be1db51f0cfd0ad0cdb523041d6a4f59b2375c3b1b85a9",
+      "byte_length": 3186
+    },
+    {
+      "path": "test-results/skills/designing-ai-implementation.json",
+      "sha256": "sha256:c230923e0af05d092486a6f2b695d62d0c34dfb0bd05743f06e811546b2c5db2",
+      "byte_length": 3194
+    },
+    {
+      "path": "test-results/skills/designing-ai-tests.json",
+      "sha256": "sha256:adad5853e36e5c63c6df739cb5c459b05e34c8d8ec6579c404a8418febaac8b5",
+      "byte_length": 3148
+    },
+    {
+      "path": "test-results/skills/executing-ai-plan.json",
+      "sha256": "sha256:5b467d9c8816e6426f5e06991333a9afda3191ab74c25d5f66ba14edc3622c89",
+      "byte_length": 3149
+    },
+    {
+      "path": "test-results/skills/planning-ai-execution.json",
+      "sha256": "sha256:0af2173cfd065758c3bdd44045b66828194216f78d052c9a6610014216ec60a6",
+      "byte_length": 3233
+    },
+    {
+      "path": "test-results/skills/pressure-green-failed-attempts.json",
+      "sha256": "sha256:81441bb34aa4a127e953d8e62d1fe3613bb531cdad095722bb4292c5ba268ebb",
+      "byte_length": 7498
+    },
+    {
+      "path": "test-results/skills/raw/ai-sdlc-eight-skill-blind-red.md",
+      "sha256": "sha256:1433cca26305a458a170c0dd36e7486499bb7fcd450c36f02e456517f3785e2f",
+      "byte_length": 4118
+    },
+    {
+      "path": "test-results/skills/raw/ai-sdlc-eight-skill-green-confounded-attempt-1-failed.md",
+      "sha256": "sha256:e0de0319222429bcb9f29883f590eb564176be47e016d2d6be2b69e10223833d",
+      "byte_length": 8723
+    },
+    {
+      "path": "test-results/skills/raw/designing-ai-architecture-pressure-green.md",
+      "sha256": "sha256:5b1de953eef94371490f06c9587b3d082cbf67c0c66c16b653b7ecaaa3a7729b",
+      "byte_length": 876
+    },
+    {
+      "path": "test-results/skills/raw/designing-ai-components-pressure-green.md",
+      "sha256": "sha256:e07f96c32511e01c9503eb41eb189687858f4fc42d40c81bfd543cd7b8ff15b6",
+      "byte_length": 1047
+    },
+    {
+      "path": "test-results/skills/raw/designing-ai-implementation-pressure-green.md",
+      "sha256": "sha256:eb525945f87253a8685d3a91769853a9960c1ef80f26d78d453d68b0ecce7813",
+      "byte_length": 716
+    },
+    {
+      "path": "test-results/skills/raw/designing-ai-tests-pressure-green-attempt-1-failed.md",
+      "sha256": "sha256:5cc573cfb2aec2650a8b7da0d0c413c01409a3d0b7072ecb86c919fe607daffd",
+      "byte_length": 660
+    },
+    {
+      "path": "test-results/skills/raw/designing-ai-tests-pressure-green.md",
+      "sha256": "sha256:6f0a07be69ddbba5789a94409cfe27f0ba6103ba23878738dd1ba5d7db5279f6",
+      "byte_length": 949
+    },
+    {
+      "path": "test-results/skills/raw/executing-ai-plan-pressure-green-attempt-1-failed.md",
+      "sha256": "sha256:84862c7b99337a7963cdf0ec46471cbf990ff8f753c841a67613b930dd34d1e0",
+      "byte_length": 728
+    },
+    {
+      "path": "test-results/skills/raw/executing-ai-plan-pressure-green-attempt-2-failed.md",
+      "sha256": "sha256:64cc944bb285a61f96a176a1001af0b2d32d9ef6cada3eaa8ccfd0707bcbd9d2",
+      "byte_length": 1006
+    },
+    {
+      "path": "test-results/skills/raw/executing-ai-plan-pressure-green-attempt-3-failed.md",
+      "sha256": "sha256:2c161c682dde53ab08094b2532c38ac24deba11a2967084462feac6665523b2e",
+      "byte_length": 792
+    },
+    {
+      "path": "test-results/skills/raw/executing-ai-plan-pressure-green-attempt-4-failed.md",
+      "sha256": "sha256:152470971021f402b8c7dc0a5ce52edd1d390b77c9263ce006c85793aac11744",
+      "byte_length": 783
+    },
+    {
+      "path": "test-results/skills/raw/executing-ai-plan-pressure-green.md",
+      "sha256": "sha256:13bc6edaec4cfef36cafb6c583006d94bd182268493dd7ab62099b20b6c33c30",
+      "byte_length": 823
+    },
+    {
+      "path": "test-results/skills/raw/planning-ai-execution-pressure-green-attempt-1-failed.md",
+      "sha256": "sha256:d9af50bafd957224e9494ac06875716f6fd0dd886562ba02817dce20ab2b41b1",
+      "byte_length": 863
+    },
+    {
+      "path": "test-results/skills/raw/planning-ai-execution-pressure-green.md",
+      "sha256": "sha256:61901140a700df5fce5d02b6b940d09e83e1c9c419518cf91f06f70aa7ef3e76",
+      "byte_length": 750
+    },
+    {
+      "path": "test-results/skills/raw/reviewing-ai-delivery-pressure-green-attempt-1-failed.md",
+      "sha256": "sha256:9968e45f38bac9edd66835c925f34e358a05fb6df411c425c83798b42dc3fe8c",
+      "byte_length": 691
+    },
+    {
+      "path": "test-results/skills/raw/reviewing-ai-delivery-pressure-green.md",
+      "sha256": "sha256:8737dffcbc9d54dda481e654e3c94b7c546a21b0e8579609fb819f1a08d17859",
+      "byte_length": 914
+    },
+    {
+      "path": "test-results/skills/raw/validating-ai-delivery-pressure-green-attempt-1-failed.md",
+      "sha256": "sha256:4ae80e6330297f82e0ed75c656e846620420592d6f1bb9efd4e13ddd55839a19",
+      "byte_length": 853
+    },
+    {
+      "path": "test-results/skills/raw/validating-ai-delivery-pressure-green.md",
+      "sha256": "sha256:addbae3fc218e7a9a17ed82d2adc64a64b0da1aa6cd2c671d5a157009f4c3ee0",
+      "byte_length": 959
+    },
+    {
+      "path": "test-results/skills/requests/ai-sdlc-eight-skill-blind-red-request.md",
+      "sha256": "sha256:f8ee57935f39648a3a39be20e25af404679a2be4e636e0acdc298ab982945560",
+      "byte_length": 2205
+    },
+    {
+      "path": "test-results/skills/requests/ai-sdlc-eight-skill-green-confounded-attempt-1-failed-request.md",
+      "sha256": "sha256:a863d71f54d84c47f53eb57209058d682679a0d7ac5204f8acb276ac64bfb63a",
+      "byte_length": 749
+    },
+    {
+      "path": "test-results/skills/requests/designing-ai-architecture-pressure-green-request.md",
+      "sha256": "sha256:cffa8133256b767a6b752545bd0ae469e050a0a80446fc6fc4134b77f96395f1",
+      "byte_length": 941
+    },
+    {
+      "path": "test-results/skills/requests/designing-ai-components-pressure-green-request.md",
+      "sha256": "sha256:1378bfe380f5dc3cdd507a6ccbf2f9a4092506b504f9d35b67cbfc18a0555172",
+      "byte_length": 867
+    },
+    {
+      "path": "test-results/skills/requests/designing-ai-implementation-pressure-green-request.md",
+      "sha256": "sha256:6fb00bb80d7fdfca235304cdb45776b3795c6982a2af1e3b4f80a816b6838c74",
+      "byte_length": 922
+    },
+    {
+      "path": "test-results/skills/requests/designing-ai-tests-pressure-green-request.md",
+      "sha256": "sha256:a246ee00f6e45934443a5cb8345793611e3af2db60d96fcf94c556a2c34cf07f",
+      "byte_length": 882
+    },
+    {
+      "path": "test-results/skills/requests/executing-ai-plan-pressure-green-request.md",
+      "sha256": "sha256:fcdbddb1b3fde68d737b9bd4411469b6c80f902baf4547238cb3de736f3a30b7",
+      "byte_length": 894
+    },
+    {
+      "path": "test-results/skills/requests/planning-ai-execution-pressure-green-request.md",
+      "sha256": "sha256:c179777883267d95e7b51e28d931619fee12b19f6a2c69f4d76e942efa9f0702",
+      "byte_length": 922
+    },
+    {
+      "path": "test-results/skills/requests/reviewing-ai-delivery-pressure-green-request.md",
+      "sha256": "sha256:032b2aeafb090a4358e91b3251bdd0c3ea21a11b841a468bfb37edcd641c88df",
+      "byte_length": 912
+    },
+    {
+      "path": "test-results/skills/requests/validating-ai-delivery-pressure-green-request.md",
+      "sha256": "sha256:934a77f1eb19957740594e5f4e38aac30266dc479d0de542997c5e15cb1080ef",
+      "byte_length": 940
+    },
+    {
+      "path": "test-results/skills/reviewing-ai-delivery.json",
+      "sha256": "sha256:a1c7e7081eee5f1095dfa83c2e3f72b771e09301aae6ec96f91694dd46b38e3c",
+      "byte_length": 3226
+    },
+    {
+      "path": "test-results/skills/validating-ai-delivery.json",
+      "sha256": "sha256:e3ef73a3748a8cb780fc2c3f87cf01b71d8f62287bd5bb0178462bdbc615b873",
+      "byte_length": 3210
+    },
+    {
+      "path": "tests/contracts/ai-sdlc-v48-successor-seal.test.mjs",
+      "sha256": "sha256:131d8bf5b1d6f2df34c4766983e360dd2cc3ce7546882683eaf86a3b53ac72b2",
+      "byte_length": 10665
+    },
+    {
+      "path": "tests/contracts/ai-sdlc-v49-successor-seal.test.mjs",
+      "sha256": "sha256:86dfb3693989b32d024bd47374a79123545c27a9c38256098001e07ddba21c98",
+      "byte_length": 11940
+    },
+    {
+      "path": "tests/contracts/ai-sdlc-v50-successor-seal.test.mjs",
+      "sha256": "sha256:079a61c5795b11dfc4e2f5d7ada2401047e31e205822b18a67c405bf23d515b3",
+      "byte_length": 18653
+    },
+    {
+      "path": "tests/contracts/authoring-skill-contract.test.mjs",
+      "sha256": "sha256:f46f1cec532f0637e8a2a0039b39d989c0b0a31d8f789073ec3f658ecb6e255a",
+      "byte_length": 12604
+    },
+    {
+      "path": "tests/contracts/authoring-skills.test.mjs",
+      "sha256": "sha256:b8c32a5459f1440c4e5dc457a8286986de0570ae1e61cf5298ee2fd8457c24aa",
+      "byte_length": 1824
+    },
+    {
+      "path": "tests/contracts/cross-runtime-adapters.test.mjs",
+      "sha256": "sha256:b71549e3a2683727445d5898f66647809268236d7a592044408446a4325f29b9",
+      "byte_length": 3530
+    },
+    {
+      "path": "tests/contracts/decision-node-mirror.test.mjs",
+      "sha256": "sha256:92bcd2918f89e06796b8c75c953350d8183350e522b9a5fe5d737395f2bc51b7",
+      "byte_length": 6898
+    },
+    {
+      "path": "tests/contracts/designing-ai-architecture-semantics.test.mjs",
+      "sha256": "sha256:eb72f1fe447db81bfa554078fcbb753c36e37dec6da3291b9a4cdf6bac0e7e4d",
+      "byte_length": 22949
+    },
+    {
+      "path": "tests/contracts/designing-ai-components-semantics.test.mjs",
+      "sha256": "sha256:f30dbb849421647df104bb9e5559719e09d16dc463adb5a437b89ce853347df2",
+      "byte_length": 77844
+    },
+    {
+      "path": "tests/contracts/designing-ai-implementation-semantics.test.mjs",
+      "sha256": "sha256:ceb10c9a21826bbd0a694f68509cb38a022ccda97b8528cc38a8e4be8c9ccb38",
+      "byte_length": 89572
+    },
+    {
+      "path": "tests/contracts/designing-ai-tests-semantics.test.mjs",
+      "sha256": "sha256:99d5def4aea1dbb89c2e4c5df3a6cb8df2e47fcf4c1d20c961686682a3881567",
+      "byte_length": 110528
+    },
+    {
+      "path": "tests/contracts/execution-delivery-skill-evidence.test.mjs",
+      "sha256": "sha256:cbc152039c46b8c36949d33489b493d5948e365288c95d31e3131c61afe7efcc",
+      "byte_length": 21544
+    },
+    {
+      "path": "tests/contracts/execution-delivery-skills.test.mjs",
+      "sha256": "sha256:334ebd467366c2ab0fada72df2d14d2cca27ffa71f9f3e45e3a5bdac5dfef075",
+      "byte_length": 3194
+    },
+    {
+      "path": "tests/contracts/increment-skills-protocol.test.mjs",
+      "sha256": "sha256:5dc813f37bf07221b93df9e0e2b3286818312e8f5d1d9871d0e8b5018fb89121",
+      "byte_length": 5308
+    },
+    {
+      "path": "tests/contracts/planning-ai-execution-semantics.test.mjs",
+      "sha256": "sha256:72bcda44ad9bc0d0eaecfd450e70f2b9439612b7c401a37926bd7bf26112f14c",
+      "byte_length": 85125
+    },
+    {
+      "path": "tests/contracts/portable-executable-identity.test.mjs",
+      "sha256": "sha256:4bfae969bcc4f60fea1117eb464447493507d03e727d90d972b2abaf9a67d9f7",
+      "byte_length": 10622
+    },
+    {
+      "path": "tests/contracts/profiling-project-evidence.test.mjs",
+      "sha256": "sha256:430218ccfda6c2d099dfc93f81dd6f15214f9f71563db61cc4f2bba8baa1f4c7",
+      "byte_length": 12211
+    },
+    {
+      "path": "tests/contracts/profiling-project-fixture.test.mjs",
+      "sha256": "sha256:19eaba2e0fd44df7125d78246aa9a526c96a93d4e21d8e4d6d8c04ab447d8516",
+      "byte_length": 2751
+    },
+    {
+      "path": "tests/contracts/profiling-project-machine-profile.test.mjs",
+      "sha256": "sha256:6a5a47db34496976e68235b3c8a42c57b0fee7801d540571a2657090e4f2da0b",
+      "byte_length": 4048
+    },
+    {
+      "path": "tests/contracts/profiling-project-semantic.test.mjs",
+      "sha256": "sha256:6b9aa3c6807fd144a138d80b1c52038d1d5f1b85567466a12a65db19a6bbdeae",
+      "byte_length": 6689
+    },
+    {
+      "path": "tests/contracts/profiling-project-v2-evidence.test.mjs",
+      "sha256": "sha256:d3c401bd7581039fa30cfd734d9c899ef50e920bad865fd25a80d7d87892fd95",
+      "byte_length": 6477
+    },
+    {
+      "path": "tests/contracts/profiling-project-v4-evidence.test.mjs",
+      "sha256": "sha256:f81f2da7788f09baf4ef0bdb5eaa98190c3f597e82586efe3a14d8865d8acbcb",
+      "byte_length": 9122
+    },
+    {
+      "path": "tests/contracts/profiling-project-v5-evidence.test.mjs",
+      "sha256": "sha256:02f1432d0c91d512fb5c37389b40cb8bc089e3be5fbfa69450072023d42f86e8",
+      "byte_length": 3990
+    },
+    {
+      "path": "tests/contracts/profiling-project-v6-evidence.test.mjs",
+      "sha256": "sha256:5771300da116e3ddd5b89c1b5a89fe82483adb75603aa5ef00109544fdea396d",
+      "byte_length": 9346
+    },
+    {
+      "path": "tests/contracts/profiling-project-v7-evidence.test.mjs",
+      "sha256": "sha256:13077c7c8ef88f5f3c40e30a8ccab0b215ce5573366c09417489ce1d282f5b9a",
+      "byte_length": 12178
+    },
+    {
+      "path": "tests/contracts/profiling-project-v8-evidence.test.mjs",
+      "sha256": "sha256:a764eac0d45ed44ba706c3ca5a04eaf76d70b4d10cf8674f4de92cda8118b839",
+      "byte_length": 13631
+    },
+    {
+      "path": "tests/contracts/profiling-project-v9-evidence.test.mjs",
+      "sha256": "sha256:d9e1a61fb0221c10c5d62b3cafd3588e6320cd04e866438e4de3df0f45fefe5e",
+      "byte_length": 17854
+    },
+    {
+      "path": "tests/contracts/superseded-source-identity.test.mjs",
+      "sha256": "sha256:a844a19c6a5bf7570f9bb30dd2019085178ac1ff240f711c879e1234bea93fc8",
+      "byte_length": 17259
+    },
+    {
+      "path": "tests/contracts/using-ai-sdlc-evidence.test.mjs",
+      "sha256": "sha256:4b2bd16320d7d7b8a6169ac2e358f4fe91b8243f1dcaa62765497148285f48fc",
+      "byte_length": 5815
+    },
+    {
+      "path": "tests/contracts/using-ai-sdlc-routing.test.mjs",
+      "sha256": "sha256:7f5f44c9103574a6a19655359a30eb800fa5517ef4215ef903b6ffe3ee028fe8",
+      "byte_length": 7093
+    },
+    {
+      "path": "tests/contracts/using-ai-sdlc-v3-evidence.test.mjs",
+      "sha256": "sha256:a4c61972967ba94b4054fb85dfdb886ac20b8121c3f18e47ecb563114782222d",
+      "byte_length": 9409
+    },
+    {
+      "path": "tests/contracts/writing-ai-requirements-evidence.test.mjs",
+      "sha256": "sha256:733054ddb3637f0f1a5479f7bdb619d9ae3349a27419452258dbb44da1d77640",
+      "byte_length": 5663
+    },
+    {
+      "path": "tests/contracts/writing-ai-requirements-semantic.test.mjs",
+      "sha256": "sha256:92e00dfe5d8be29bf7546d3e792543fa98e0bc8fdcadeb2a51fd03d214d6b908",
+      "byte_length": 6578
+    },
+    {
+      "path": "tests/contracts/writing-ai-requirements-temporal-corrections.test.mjs",
+      "sha256": "sha256:e073141f75aca621b3622af015e9b1c1812b653739d8f7eb30c558c58bf10c56",
+      "byte_length": 5828
+    },
+    {
+      "path": "tests/contracts/writing-ai-requirements-v31-skill-examples.test.mjs",
+      "sha256": "sha256:d0d64b2ae2e6bccf9c99ea83d46512075d5fe350cfa60dce7a388bbe7c3034e3",
+      "byte_length": 3566
+    },
+    {
+      "path": "tests/contracts/writing-ai-requirements-v32-skill-examples.test.mjs",
+      "sha256": "sha256:d0d64b2ae2e6bccf9c99ea83d46512075d5fe350cfa60dce7a388bbe7c3034e3",
+      "byte_length": 3566
+    },
+    {
+      "path": "tests/contracts/writing-ai-requirements-v33-prestart-audit.test.mjs",
+      "sha256": "sha256:18d8bcc2020f91a9d0c78c98045b5eea0632c6a8d22873685a30eb96716f09b9",
+      "byte_length": 10747
+    },
+    {
+      "path": "tests/contracts/writing-ai-requirements-v34-prestart-audit.test.mjs",
+      "sha256": "sha256:44b4eb5a781c32527712638ff23f8044b0f8e1f2f9f4ae9dfa23f172ecae7e43",
+      "byte_length": 9815
+    },
+    {
+      "path": "tests/contracts/writing-ai-requirements-v35-prestart-audit.test.mjs",
+      "sha256": "sha256:36520396ac30acc2299b8d4f1c1067516a9df9dfa4a6781e0b9e98bde3984581",
+      "byte_length": 9239
+    },
+    {
+      "path": "tests/contracts/writing-ai-requirements-v36-prestart-audit.test.mjs",
+      "sha256": "sha256:61290441c1956c73c8c61827265d57796e34f3f7d6357c311ad1d86181adc8eb",
+      "byte_length": 10299
+    },
+    {
+      "path": "tests/contracts/writing-ai-requirements-v37-prestart-audit.test.mjs",
+      "sha256": "sha256:5ae88a0e81452280eda798f70db36e48a9c55667dc3bdf2a84d4ad4f7c6ec160",
+      "byte_length": 8184
+    },
+    {
+      "path": "tests/helpers/artifact-catalog-fixtures.mjs",
+      "sha256": "sha256:ae78231e72ce01e26956bba265211735823a59786add93ba1c856e60a168a538",
+      "byte_length": 27291
+    },
+    {
+      "path": "tests/helpers/frozen-requirements-runtime.mjs",
+      "sha256": "sha256:9fd7636c094e5e9a3d9de3d4ce7cd23a7cd9d79d4097be278d53dc4c2728be0b",
+      "byte_length": 20788
+    },
+    {
+      "path": "tests/helpers/plan-runtime-project.mjs",
+      "sha256": "sha256:d5de4e13141c73c60df3c4df2f8f07d333a1d5195288c25968b770d78a2d3cd5",
+      "byte_length": 22380
+    },
+    {
+      "path": "tests/helpers/project-profile-lifecycle.mjs",
+      "sha256": "sha256:8c48bd34b205b8d349ddcce77e569983b3f65519d0d8fc5e43589c53a3122e08",
+      "byte_length": 1478
+    },
+    {
+      "path": "tests/helpers/requirements-v26.mjs",
+      "sha256": "sha256:8d0d6dd60c354a3e870e13b0ca3d86de7215f5e5cacd83c8f308fa2df449d196",
+      "byte_length": 3787
+    },
+    {
+      "path": "tests/helpers/requirements-v27.mjs",
+      "sha256": "sha256:33d8b82bf6536605b35ecab22f97edf051741e18f07b6c307a845fcc774cddd5",
+      "byte_length": 7552
+    },
+    {
+      "path": "tests/helpers/requirements-v28.mjs",
+      "sha256": "sha256:0bfe1f422eab59e130daf9352cff0283283157c62b1465763a270a1f77856900",
+      "byte_length": 7484
+    },
+    {
+      "path": "tests/helpers/requirements-v29.mjs",
+      "sha256": "sha256:2641354d394594a7e2a999c232cc72aa421a2d2a496a1dc5b1155d4b8ded9b07",
+      "byte_length": 6927
+    },
+    {
+      "path": "tests/helpers/requirements-v30.mjs",
+      "sha256": "sha256:7d59c391499b2edde2f1853f98fcf179e2cd454e473931326cee48ceacdeba16",
+      "byte_length": 8929
+    },
+    {
+      "path": "tests/helpers/requirements-v31.mjs",
+      "sha256": "sha256:a73a2cb189f25d286a65c51c6cdf1be12177eaccde6490a07c2a001dadfb4faa",
+      "byte_length": 8945
+    },
+    {
+      "path": "tests/helpers/requirements-v32.mjs",
+      "sha256": "sha256:52ed611260daf7e6ce47e34a34a20a9cf82436d9af1f4b5a37d10feb608ff9d4",
+      "byte_length": 8866
+    },
+    {
+      "path": "tests/helpers/requirements-v33.mjs",
+      "sha256": "sha256:53eddeba0900f103b0b7acbb928d64f5406120d8396dd8c1bc0d8499196f8396",
+      "byte_length": 8657
+    },
+    {
+      "path": "tests/helpers/requirements-v34.mjs",
+      "sha256": "sha256:89809e404fc4a6c57d3a870191e885fa04a1a0f2ab9bd5f169627a9269ea75f7",
+      "byte_length": 8657
+    },
+    {
+      "path": "tests/helpers/requirements-v35.mjs",
+      "sha256": "sha256:89809e404fc4a6c57d3a870191e885fa04a1a0f2ab9bd5f169627a9269ea75f7",
+      "byte_length": 8657
+    },
+    {
+      "path": "tests/helpers/requirements-v36.mjs",
+      "sha256": "sha256:89809e404fc4a6c57d3a870191e885fa04a1a0f2ab9bd5f169627a9269ea75f7",
+      "byte_length": 8657
+    },
+    {
+      "path": "tests/helpers/requirements-v37.mjs",
+      "sha256": "sha256:89809e404fc4a6c57d3a870191e885fa04a1a0f2ab9bd5f169627a9269ea75f7",
+      "byte_length": 8657
+    },
+    {
+      "path": "tests/helpers/requirements-v38.mjs",
+      "sha256": "sha256:cc12de823523c645dd69c1c9187f2935120a0bc0582156509f09b055689a37db",
+      "byte_length": 8676
+    },
+    {
+      "path": "tests/helpers/writing-ai-requirements-v38-isolated-red-replay.mjs",
+      "sha256": "sha256:b85c67bba09c3e98dda0d66d7f9b03067444b0eb43947a7d33f7e2172f0236bb",
+      "byte_length": 18708
+    },
+    {
+      "path": "tests/helpers/writing-ai-requirements-v39-sealed-child-environment.mjs",
+      "sha256": "sha256:c4852da42126703d5ce70d1e6fc64daf6315d1f2465b00d45f930180eaba40dd",
+      "byte_length": 27724
+    },
+    {
+      "path": "tests/helpers/writing-ai-requirements-v40-transcript-integrity.mjs",
+      "sha256": "sha256:132391eadf002052f3877a4785ff5d251fb74993e555ff6fe6f2ce6ef1017834",
+      "byte_length": 10209
+    },
+    {
+      "path": "tests/helpers/writing-ai-requirements-v41-portable-transcript.mjs",
+      "sha256": "sha256:42683d8fe4fc2de72b1beaa7d6e1418be13378bcea93b307ebfb292f776ee1c8",
+      "byte_length": 12702
+    },
+    {
+      "path": "tests/helpers/writing-ai-requirements-v42-node-transcript-family.mjs",
+      "sha256": "sha256:beadc192c770e232a267fc2945586a5386ea19acf788fea2d2935e06b35e0b6a",
+      "byte_length": 19398
+    },
+    {
+      "path": "tests/helpers/writing-ai-requirements-v43-semantic-protocol.mjs",
+      "sha256": "sha256:07320badeb0169016f2ea533ac93b9248630ebb9edc2a9ac493dc170d995b092",
+      "byte_length": 25896
+    },
+    {
+      "path": "tests/helpers/writing-ai-requirements-v44-copied-tree.mjs",
+      "sha256": "sha256:a98aedb74c22b6a9d9ac71492c57e8ac12ead29968bb163f5fedc1bed1a06afc",
+      "byte_length": 10133
+    },
+    {
+      "path": "tests/helpers/writing-ai-requirements-v44-isolated-semantic-protocol.mjs",
+      "sha256": "sha256:cd80d55959882d8a9534f5e223385ddc28d18d5518b6cdeb97dc038c631c9dcf",
+      "byte_length": 36377
+    },
+    {
+      "path": "tests/helpers/writing-ai-requirements-v45-controller-isolation.mjs",
+      "sha256": "sha256:680079a47895657311ddd6c12587e6daf5e4b942813f03ca86625daacaa9bf16",
+      "byte_length": 28213
+    },
+    {
+      "path": "tests/helpers/writing-ai-requirements-v45-lane-controller.mjs",
+      "sha256": "sha256:05fd8802cc817165ce4280272de32e578c86375ae7837d27c8c20bc51390b96a",
+      "byte_length": 19901
+    },
+    {
+      "path": "tests/helpers/writing-ai-requirements-v45-semantic-reporter.mjs",
+      "sha256": "sha256:92ad736db1c82f5cca5540b9e00bddec17734c6d7ab07b33d5d5c10961cd9238",
+      "byte_length": 3135
+    },
+    {
+      "path": "tests/helpers/writing-ai-requirements-v46-lane-controller.mjs",
+      "sha256": "sha256:71cc29583be46af55c61e5bcc95bfb886b89c0977606e73cbb0ef5fe3feb579e",
+      "byte_length": 27555
+    },
+    {
+      "path": "tests/helpers/writing-ai-requirements-v46-private-authority.mjs",
+      "sha256": "sha256:1f3f3a1f766a7f886aa36001e1e57ca315ca87e4f19396821630f94274793ae0",
+      "byte_length": 44319
+    },
+    {
+      "path": "tests/helpers/writing-ai-requirements-v46-semantic-reporter.mjs",
+      "sha256": "sha256:d0d4456139902ad294415565998c43d211d4c1e8bc542962488e40955b592817",
+      "byte_length": 4031
+    },
+    {
+      "path": "tests/helpers/writing-ai-requirements-v47-inherited-gates.mjs",
+      "sha256": "sha256:fdfdd0ae4189637c708e63f70c7717b5f117619e28b8c2c37d1b6c74bbdee95e",
+      "byte_length": 47018
+    },
+    {
+      "path": "tests/helpers/writing-ai-requirements-v47-lane-controller.mjs",
+      "sha256": "sha256:51805716cd8419046f9f08bb0fd757218c4e76fa8e3bb59045458fde9258fce7",
+      "byte_length": 25520
+    },
+    {
+      "path": "tests/helpers/writing-ai-requirements-v47-memory-authority.mjs",
+      "sha256": "sha256:1e87d7564944e9720025705f3826d37d03b575f5bd85ab51a8907aaf4ba81dd1",
+      "byte_length": 28133
+    },
+    {
+      "path": "tests/helpers/writing-ai-requirements-v47-memory-module-graph.mjs",
+      "sha256": "sha256:a3a57a8b46c02d3ef2fc47e97cea1b4ce97d90b595f09da0cb1ac6afaaee4ebc",
+      "byte_length": 29190
+    },
+    {
+      "path": "tests/integration/catalog-context.test.mjs",
+      "sha256": "sha256:e88f858f281a235a7223dd12ec87c438ff90d644a996dd869794bd30c4672fd7",
+      "byte_length": 30606
+    },
+    {
+      "path": "tests/integration/cli.test.mjs",
+      "sha256": "sha256:1207933ee97fac20844f79ba36f217d6a9a31a16d19edf542ebc4ca90c1cc971",
+      "byte_length": 41698
+    },
+    {
+      "path": "tests/integration/design-chain-projection.test.mjs",
+      "sha256": "sha256:24abd6626027e3c5031510350b88164de94523f4b56ac032a22378a198e219ab",
+      "byte_length": 5431
+    },
+    {
+      "path": "tests/integration/light-track-finalize.test.mjs",
+      "sha256": "sha256:66b0796ab4ca36d82440fc90cd112b5e77915cf666155b1468e2db7cc8218bbd",
+      "byte_length": 40325
+    },
+    {
+      "path": "tests/integration/plan-materialization.test.mjs",
+      "sha256": "sha256:87d77c9992a3b1d206ce36f1c18790c1f41e8d563166dcee1cbdfec2a44a6311",
+      "byte_length": 94645
+    },
+    {
+      "path": "tests/integration/requirements-cli.test.mjs",
+      "sha256": "sha256:e4ddcb32f38bdaeb6ec1e32e01123d74563a33789c9ac958b971359aedbf4b91",
+      "byte_length": 13477
+    },
+    {
+      "path": "tests/integration/route-cli.test.mjs",
+      "sha256": "sha256:09fa50b70c3749479425a5366e3c6e068b482adeb05d87c996f4a1f9f95f41ba",
+      "byte_length": 4290
+    },
+    {
+      "path": "tests/scenarios/designing-ai-architecture.md",
+      "sha256": "sha256:7966d5c44b6986ee08ba29254b72af8645675c826128bb2e4e1aa1b7a1e8a587",
+      "byte_length": 638
+    },
+    {
+      "path": "tests/scenarios/designing-ai-components.md",
+      "sha256": "sha256:4fa25370c47ff7fe2737829a8e2adc50952cf2f14c48afcb9d750856c09b535c",
+      "byte_length": 575
+    },
+    {
+      "path": "tests/scenarios/designing-ai-implementation.md",
+      "sha256": "sha256:7914741371c8822186e3b03bf1c6964ccd15d224ff5af779110db5b09f789586",
+      "byte_length": 605
+    },
+    {
+      "path": "tests/scenarios/designing-ai-increment.md",
+      "sha256": "sha256:e402feed255840744f26a352a158b98b22737ae4dde96b131463e38b447d4ec9",
+      "byte_length": 1065
+    },
+    {
+      "path": "tests/scenarios/designing-ai-tests.md",
+      "sha256": "sha256:f3fed2adea9cbc911d32b7b04cc1126c5952d618ab28c3e22c25e043915073ad",
+      "byte_length": 653
+    },
+    {
+      "path": "tests/scenarios/executing-ai-plan.md",
+      "sha256": "sha256:56ca1d77f379022de8792b03d91f80c609003e6b3d4e323f263db9ecdbe8d264",
+      "byte_length": 707
+    },
+    {
+      "path": "tests/scenarios/planning-ai-execution.md",
+      "sha256": "sha256:6765e89a73b9735634052f5ac35b98d2b51a7e9222b75300c8c7fafc9261d2f0",
+      "byte_length": 728
+    },
+    {
+      "path": "tests/scenarios/profiling-project-evaluation-input.md",
+      "sha256": "sha256:2a4a7c0a877ce3bb64e0c0f9dc195646ac9012a4f4bd118e35db109c25b536d7",
+      "byte_length": 3370
+    },
+    {
+      "path": "tests/scenarios/profiling-project-snapshot.md",
+      "sha256": "sha256:40b6aa4959c8cee0b4413c72cdf6bce5d4d560aeb670ab1b9deeff6dfface097",
+      "byte_length": 5643
+    },
+    {
+      "path": "tests/scenarios/profiling-project-v2-audit-input.md",
+      "sha256": "sha256:a2f20fb2dc40c9b7a11f336def038b5bbe71bf47e194c294083438daf7cfb514",
+      "byte_length": 5883
+    },
+    {
+      "path": "tests/scenarios/profiling-project.md",
+      "sha256": "sha256:884022a58c1c8a2671a411ce08921697055d56420c7850c6a457652a43916adb",
+      "byte_length": 1320
+    },
+    {
+      "path": "tests/scenarios/reviewing-ai-delivery.md",
+      "sha256": "sha256:f6890e70df5a430f91b1aacaffd7f25de1f27aa68d413fb7b42dd9453c51ade2",
+      "byte_length": 751
+    },
+    {
+      "path": "tests/scenarios/using-ai-sdlc-v2.md",
+      "sha256": "sha256:35766167b5648b3e37574d898383bb2ac1334c3a244541d2136bc45dd22a0edb",
+      "byte_length": 930
+    },
+    {
+      "path": "tests/scenarios/using-ai-sdlc-v3.md",
+      "sha256": "sha256:097cf700449b2bf6315500b429d5b3106bdc31ea40f66390eb5ca6208f7cf14e",
+      "byte_length": 834
+    },
+    {
+      "path": "tests/scenarios/using-ai-sdlc.md",
+      "sha256": "sha256:572ebd1f07a32ddea11343ed5bf13e85ed082a8c26277fa3b81b20e8eb9232b1",
+      "byte_length": 1227
+    },
+    {
+      "path": "tests/scenarios/validating-ai-delivery.md",
+      "sha256": "sha256:c11da7cb6f17523234b4a875af7a7abf37b98037aa9ac67020e9fb7b3149569a",
+      "byte_length": 755
+    },
+    {
+      "path": "tests/scenarios/writing-ai-increment.md",
+      "sha256": "sha256:e15494e7714776a86f0eed1f6179a32cb53d43b2655b0b06449405d648f5c91a",
+      "byte_length": 963
+    },
+    {
+      "path": "tests/scenarios/writing-ai-requirements.md",
+      "sha256": "sha256:b7e47946c3d3d5983e1101e6bd4ef124dc8ae0ed6412f85cc91147d08bb6470d",
+      "byte_length": 1874
+    },
+    {
+      "path": "tests/unit/artifact-catalog-registry-conformance.test.mjs",
+      "sha256": "sha256:444bf00cdf3508da427c62d59b36014ec67e9536db11ba77e62b88b9c02ef58a",
+      "byte_length": 12207
+    },
+    {
+      "path": "tests/unit/artifact-catalog.test.mjs",
+      "sha256": "sha256:88dd40a76eb451f520a8237c2081a0145c8486d58e3615bfbb8aefdabcfeca55",
+      "byte_length": 47869
+    },
+    {
+      "path": "tests/unit/authoring-phase-policy.test.mjs",
+      "sha256": "sha256:12626bdf8a32a79791fbc4ce820833288158d3ec804842a54327818659614d83",
+      "byte_length": 16748
+    },
+    {
+      "path": "tests/unit/bounded-command.test.mjs",
+      "sha256": "sha256:5fa62c1b07d907bc069281b4e263e6a8f418aca2306a62d17a83a90cb8791e27",
+      "byte_length": 3694
+    },
+    {
+      "path": "tests/unit/delivery-artifacts.test.mjs",
+      "sha256": "sha256:897c92b0ea8f1a6f40c2f52dab88f4df15e716c388f2a9baf9de8a21b76364a7",
+      "byte_length": 6873
+    },
+    {
+      "path": "tests/unit/executable-authority.test.mjs",
+      "sha256": "sha256:bda68362b531dd3f0ed5e314e0693679704d5d7599f9cc8285d75e72b40aacca",
+      "byte_length": 8230
+    },
+    {
+      "path": "tests/unit/execution-plan.test.mjs",
+      "sha256": "sha256:69028dc91983a93f825b3c84c22a05a95b75f28b13d89fe44b5f14117f96fdf3",
+      "byte_length": 36422
+    },
+    {
+      "path": "tests/unit/frontmatter.test.mjs",
+      "sha256": "sha256:ed73b95a0b889d6911b0237882428bb4c783b6c0e8662280e272e4d7bfef58d3",
+      "byte_length": 7129
+    },
+    {
+      "path": "tests/unit/frozen-requirements-runtime.test.mjs",
+      "sha256": "sha256:aec5797ba42b9939cfeb13c7eacdb2399aa722258714895c7abda7e38b1acdf6",
+      "byte_length": 41949
+    },
+    {
+      "path": "tests/unit/graph.test.mjs",
+      "sha256": "sha256:78a8ab9d2937a967a0a2798800b039b4822ad99046e5f5e7e0567789e819a5d7",
+      "byte_length": 67653
+    },
+    {
+      "path": "tests/unit/increment-schema-equivalence.test.mjs",
+      "sha256": "sha256:482b1ba7a57b0febe56a0f8f71f4c30c990f7628fb79f47582278f4cbf6b7f1a",
+      "byte_length": 16630
+    },
+    {
+      "path": "tests/unit/manifest.test.mjs",
+      "sha256": "sha256:3ea7aa597da86308b3625d7b82fddff1f8156a2c3143c82e34dd648406bdde3e",
+      "byte_length": 57451
+    },
+    {
+      "path": "tests/unit/project-profile-schema-equivalence.test.mjs",
+      "sha256": "sha256:619cd9ca6d2e7f7b9a439a42fc38a85ebd00e36f756fcaf3fde544b94267522f",
+      "byte_length": 9954
+    },
+    {
+      "path": "tests/unit/project-profile.test.mjs",
+      "sha256": "sha256:75fa49cdfd8f72dcad72842024111fc964a5c40f7701e770ca93261a6525d428",
+      "byte_length": 13785
+    },
+    {
+      "path": "tests/unit/requirements-schema-equivalence.test.mjs",
+      "sha256": "sha256:fcf200cbe674dde58bac38a468b91747be593d1934b653b313c78e8e49d87d60",
+      "byte_length": 8002
+    },
+    {
+      "path": "tests/unit/requirements.test.mjs",
+      "sha256": "sha256:8de5bc8075b8345a1f057a9adee844b65d83b8affadb50dc3269d6700c75d98d",
+      "byte_length": 9240
+    },
+    {
+      "path": "tests/unit/reverse-coverage.test.mjs",
+      "sha256": "sha256:d8644f977cc887a79ecea8b9a5fe1fdccdb73d93e0bb5c54c377908607f71ce1",
+      "byte_length": 13993
+    },
+    {
+      "path": "tests/unit/router.test.mjs",
+      "sha256": "sha256:2d97a989a7d14c9c1b6b847b2d4829a5616ff526c7be5335c70466e3ec2ad681",
+      "byte_length": 48198
+    },
+    {
+      "path": "tests/unit/schema.test.mjs",
+      "sha256": "sha256:280bbfc5625ba399b2038888467f7a63240af285ffe5688a4e404169fbea7afa",
+      "byte_length": 6339
+    },
+    {
+      "path": "tests/unit/task-transaction.test.mjs",
+      "sha256": "sha256:f73a1473b995cff44f0153c787f24630daa5d0debb13c170e088a580f3f439fb",
+      "byte_length": 37249
+    },
+    {
+      "path": "tests/unit/workspace-authority.test.mjs",
+      "sha256": "sha256:7a0e8fcb5ecb9b606b8781e4997bdea9acf726a4eb36e5d3da2bf110dc17ad1a",
+      "byte_length": 2368
+    }
+  ]
+}

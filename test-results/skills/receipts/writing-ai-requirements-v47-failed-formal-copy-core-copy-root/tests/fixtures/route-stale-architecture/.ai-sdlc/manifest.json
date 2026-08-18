@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0",
+  "project_id": "route-fixture",
+  "workflow_state": "DESIGN_DERIVATION",
+  "artifacts": {
+    "ARCH-ROUTE-001": {
+      "artifact_id": "ARCH-ROUTE-001",
+      "artifact_type": "architecture",
+      "status": "stale",
+      "path": ".ai-sdlc/artifacts/ARCH-ROUTE-001.md",
+      "content_hash": "sha256:4c5fb592fc7853c5fc4a56110d82c191d39827e8d153bfa36932402b224f18ec",
+      "depends_on": [
+        "REQ-ROUTE-001"
+      ],
+      "satisfies": [
+        "REQ-ROUTE-001"
+      ],
+      "verified_by": [],
+      "implemented_by": [],
+      "supersedes": []
+    },
+    "PROF-ROUTE-001": {
+      "artifact_id": "PROF-ROUTE-001",
+      "artifact_type": "project-profile",
+      "status": "ready",
+      "path": ".ai-sdlc/artifacts/PROF-ROUTE-001.md",
+      "content_hash": "sha256:a9222f917c45227e3527eb5ff2bf03946e69a0f347860fa8b50598441bc41642",
+      "depends_on": [],
+      "satisfies": [],
+      "verified_by": [],
+      "implemented_by": [],
+      "supersedes": []
+    },
+    "REQ-ROUTE-001": {
+      "artifact_id": "REQ-ROUTE-001",
+      "artifact_type": "requirements",
+      "status": "approved",
+      "path": ".ai-sdlc/artifacts/REQ-ROUTE-001.md",
+      "content_hash": "sha256:3e04d694412e45a92223cb095d0ab7d65a232b077e663a2798a75c0ac8ff3120",
+      "depends_on": [
+        "PROF-ROUTE-001"
+      ],
+      "satisfies": [],
+      "verified_by": [],
+      "implemented_by": [],
+      "supersedes": []
+    }
+  },
+  "edges": [],
+  "approvals": [
+    {
+      "artifact_id": "REQ-ROUTE-001",
+      "approved_by": "fixture-reviewer",
+      "content_hash": "sha256:3e04d694412e45a92223cb095d0ab7d65a232b077e663a2798a75c0ac8ff3120"
+    }
+  ],
+  "invalidations": [],
+  "execution_state": {
+    "active_tasks": [],
+    "completed_tasks": []
+  }
+}

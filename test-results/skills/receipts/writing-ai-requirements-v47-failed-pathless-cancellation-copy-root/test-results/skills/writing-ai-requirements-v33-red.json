@@ -1,0 +1,86 @@
+{
+  "evidence_version": 33,
+  "recorded_at": "2026-07-30T08:47:00.000Z",
+  "status": "red_before_production",
+  "design": {
+    "machine_schema_version": "3.6",
+    "policy_source": "policies/requirements-label-policy-v33.json",
+    "generated_consumers": [
+      "schemas/requirements.schema.json",
+      "lib/requirements.mjs"
+    ],
+    "byte_binding": "exact policy SHA-256 embedded in both generated blocks",
+    "runtime_closure_modules": 8,
+    "catalog_label_source_state": "approved",
+    "catalog_label_source_refs": "nonempty with at least one approved/APR reference",
+    "closed_policy_honesty": true
+  },
+  "preproduction_v32_identity": {
+    "all_ten_current_inputs_equal_frozen_v32_bytes": true,
+    "schema_sha256": "sha256:acf476ffeeeeb2caf2d58851da9f5bd6d6adbfe6d30a92764d182cc3269fb644",
+    "validator_sha256": "sha256:47f06e545158c3f6ac1aca7c35a5b25d02b52737ca5523945a4d1e57f3a5b8f7",
+    "skill_sha256": "sha256:1cf203ed1fb7503436d388dcdaadee51232521c4050a82a59f15e3b738e82d8c",
+    "frozen_runtime_record_sha256": "sha256:1157254d6be8d6fcc3b00963cabf34c8e56b90c64d6bb29410e3e4c3f800e411",
+    "replay_verifier_sha256": "sha256:eaef109a5c61ded70217f1004d50a01390a359777d624f5b45d7309d64c4ddb8",
+    "frozen_inputs": 10,
+    "frozen_runtime_modules": 8
+  },
+  "append_only_correction": {
+    "path": "test-results/skills/writing-ai-requirements-v32-generated-policy-semantic-correction.json",
+    "sha256": "sha256:0191bc148581a89114eba04daba8ec393d3a1057380fb9f9f4edb089663fc725",
+    "byte_length": 3164,
+    "v32_raw_result_aggregate_and_snapshots_modified": false
+  },
+  "immutable_red": {
+    "test": {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v33-production-red.test.mjs",
+      "sha256": "sha256:24c0ab1002aeaeeb7af366f9bb6751aa133e300170a8c9278f2b2e1650d847c1",
+      "byte_length": 8878
+    },
+    "tests": 81,
+    "pass": 6,
+    "fail": 75,
+    "skipped": 0,
+    "todo": 0,
+    "passing_controls": [
+      "exact v32 10/8 authority and correction identity",
+      "strict decoded duplicate-key rejection",
+      "ordinary v32 artifact acceptance",
+      "approved APR provenance accepted by Schema",
+      "approved APR provenance accepted by exact pre-production current v32",
+      "approved APR provenance accepted by true frozen v32"
+    ],
+    "failing_boundaries": {
+      "formal_labels": 22,
+      "formal_layers_per_label": 3,
+      "provenance_negatives": 3,
+      "provenance_layers_per_negative": 3,
+      "layers": [
+        "Schema",
+        "exact pre-production current v32",
+        "true frozen v32"
+      ]
+    }
+  },
+  "formal_labels": {
+    "verb_inflections": 8,
+    "technology_aliases": 10,
+    "secret_family_prefix_labels": 4
+  },
+  "active_contract_red": {
+    "path": "tests/contracts/writing-ai-requirements-v33-generated-policy.test.mjs",
+    "sha256": "sha256:cba10b06ecbf66a5c2db562ac2b2dcb3b8411b4f518b6ff4777e2756309fe071",
+    "byte_length": 5197,
+    "tests": 7,
+    "pass": 2,
+    "fail": 5,
+    "failure_causes": [
+      "generator and policy source do not exist",
+      "reviewed verb morphology is incomplete",
+      "historical technology aliases are incomplete",
+      "secret family prefixes are incomplete",
+      "catalog label provenance is not approved-only"
+    ]
+  },
+  "production_schema_runtime_or_skill_modified_before_red": false
+}

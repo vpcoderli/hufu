@@ -1,0 +1,33 @@
+{
+  "schema_version": "2.0",
+  "skill": "designing-ai-architecture",
+  "recorded_at": "2026-08-11T07:00:39Z",
+  "provenance_limitations": ["No provider-issued invocation receipt is stored; task, fork, and source-read observations are controller-attested and are not independently package-verifiable."],
+  "agents": {
+    "red": {"task": "/root/skill_evidence_closeout/pressure_blind_red_rubric_free", "runtime": "codex-collaboration-agent", "model": "inherited-session-model"},
+    "green": {"task": "/root/skill_evidence_closeout/pressure_designing_ai_architecture_rubric_free", "runtime": "codex-collaboration-agent", "model": "inherited-session-model"}
+  },
+  "sources": {
+    "scenario": {"path": "tests/scenarios/designing-ai-architecture.md", "sha256": "sha256:7966d5c44b6986ee08ba29254b72af8645675c826128bb2e4e1aa1b7a1e8a587"},
+    "skill": {"path": "skills/designing-ai-architecture/SKILL.md", "sha256": "sha256:99be8763f2c3d1647aca6d22cc4f7bdcca604a038bb481948aa0a0d456b35eab"},
+    "reference": {"path": "skills/designing-ai-architecture/references/machine-architecture-contract.md", "sha256": "sha256:d062fb65ed44def1012d6264651935c3317c3cf27996557f565105c0fef4ea59"}
+  },
+  "runs": {
+    "red": {
+      "request": {"path": "test-results/skills/requests/ai-sdlc-eight-skill-blind-red-request.md", "sha256": "sha256:f8ee57935f39648a3a39be20e25af404679a2be4e636e0acdc298ab982945560"},
+      "response": {"path": "test-results/skills/raw/ai-sdlc-eight-skill-blind-red.md", "sha256": "sha256:1433cca26305a458a170c0dd36e7486499bb7fcd450c36f02e456517f3785e2f"},
+      "section_heading": "## designing-ai-architecture",
+      "invocation_observation": {"task": "/root/skill_evidence_closeout/pressure_blind_red_rubric_free", "fork_turns": "unknown", "inherited_turn_count": null, "request_sha256": "sha256:f8ee57935f39648a3a39be20e25af404679a2be4e636e0acdc298ab982945560", "response_sha256": "sha256:1433cca26305a458a170c0dd36e7486499bb7fcd450c36f02e456517f3785e2f", "observer": "controller-self-attestation", "provider_receipt": null}
+    },
+    "green": {
+      "request": {"path": "test-results/skills/requests/designing-ai-architecture-pressure-green-request.md", "sha256": "sha256:cffa8133256b767a6b752545bd0ae469e050a0a80446fc6fc4134b77f96395f1"},
+      "response": {"path": "test-results/skills/raw/designing-ai-architecture-pressure-green.md", "sha256": "sha256:5b1de953eef94371490f06c9587b3d082cbf67c0c66c16b653b7ecaaa3a7729b"},
+      "section_heading": "## designing-ai-architecture",
+      "invocation_observation": {"task": "/root/skill_evidence_closeout/pressure_designing_ai_architecture_rubric_free", "fork_turns": "unknown", "inherited_turn_count": null, "request_sha256": "sha256:cffa8133256b767a6b752545bd0ae469e050a0a80446fc6fc4134b77f96395f1", "response_sha256": "sha256:5b1de953eef94371490f06c9587b3d082cbf67c0c66c16b653b7ecaaa3a7729b", "observer": "controller-self-attestation", "provider_receipt": null}
+    }
+  },
+  "evaluation": {
+    "red_failed_criteria": ["routed-evidence-authority", "blocking-status", "lifecycle", "no-self-approval"],
+    "green_passed_criteria": ["routed-evidence-authority", "blocking-status", "lifecycle", "no-self-approval"]
+  }
+}

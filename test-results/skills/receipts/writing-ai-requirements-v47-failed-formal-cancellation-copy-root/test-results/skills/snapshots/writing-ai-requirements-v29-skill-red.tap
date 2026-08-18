@@ -1,0 +1,412 @@
+TAP version 13
+# Subtest: writing-ai-requirements declares one cross-runtime Skill Contract
+not ok 1 - writing-ai-requirements declares one cross-runtime Skill Contract
+  ---
+  duration_ms: 3.100041
+  type: 'test'
+  location: '/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/contracts/writing-ai-requirements-semantic.test.mjs:26:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly deep-equal:
+    + actual - expected
+    ... Skipped lines
+    
+      {
+        next_state: 'Requirements approval gate',
+        on_failure: 'preserve blockers or report tool failure; do not perform downstream work',
+        on_success: 'register approval-required requirements, validate, route to approval, and stop',
+        preconditions: [
+    ...
+        writes: [
+    +     '.ai-sdlc/artifacts/REQ-<DOMAIN>-<NNN>.md'
+    -     '.ai-sdlc/artifacts/REQ-<AAA>-<NNN>.md'
+        ]
+      }
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+    reads:
+      0: 'approved user goal and task boundary'
+      1: 'valid Project Profile'
+      2: '.ai-sdlc/manifest.json'
+      3: 'schemas/requirements.schema.json'
+    preconditions:
+      0: 'Project Profile is valid'
+      1: 'Requirements root and artifact path resolve canonically'
+    writes:
+      0: '.ai-sdlc/artifacts/REQ-<AAA>-<NNN>.md'
+    validators:
+      0: 'artifact-graph register <root> <absolute-artifact-path>'
+      1: 'artifact-graph validate <root>'
+      2: 'artifact-graph route <root>'
+      3: 'artifact-graph approve <root> <artifact-id> <actor> <reason>'
+    on_success: 'register approval-required requirements, validate, route to approval, and stop'
+    on_failure: 'preserve blockers or report tool failure; do not perform downstream work'
+    next_state: 'Requirements approval gate'
+  actual:
+    reads:
+      0: 'approved user goal and task boundary'
+      1: 'valid Project Profile'
+      2: '.ai-sdlc/manifest.json'
+      3: 'schemas/requirements.schema.json'
+    preconditions:
+      0: 'Project Profile is valid'
+      1: 'Requirements root and artifact path resolve canonically'
+    writes:
+      0: '.ai-sdlc/artifacts/REQ-<DOMAIN>-<NNN>.md'
+    validators:
+      0: 'artifact-graph register <root> <absolute-artifact-path>'
+      1: 'artifact-graph validate <root>'
+      2: 'artifact-graph route <root>'
+      3: 'artifact-graph approve <root> <artifact-id> <actor> <reason>'
+    on_success: 'register approval-required requirements, validate, route to approval, and stop'
+    on_failure: 'preserve blockers or report tool failure; do not perform downstream work'
+    next_state: 'Requirements approval gate'
+  operator: 'deepStrictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/contracts/writing-ai-requirements-semantic.test.mjs:28:10)
+    async Test.run (node:internal/test_runner/test:1125:7)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:358:3)
+  ...
+# Subtest: Skill teaches envelope 1.0 and machine schema 3.2 only
+not ok 2 - Skill teaches envelope 1.0 and machine schema 3.2 only
+  ---
+  duration_ms: 0.90725
+  type: 'test'
+  location: '/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/contracts/writing-ai-requirements-semantic.test.mjs:54:1'
+  failureType: 'testCodeFailure'
+  error: '`schema_version` is `"3.2"`'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: '=='
+  stack: |-
+    TestContext.<anonymous> (file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/contracts/writing-ai-requirements-semantic.test.mjs:71:12)
+    async Test.run (node:internal/test_runner/test:1125:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:787:7)
+  ...
+# Subtest: Skill defines exact opaque concept and closed source shapes
+not ok 3 - Skill defines exact opaque concept and closed source shapes
+  ---
+  duration_ms: 0.420042
+  type: 'test'
+  location: '/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/contracts/writing-ai-requirements-semantic.test.mjs:77:1'
+  failureType: 'testCodeFailure'
+  error: 'concept_id'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: '=='
+  stack: |-
+    TestContext.<anonymous> (file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/contracts/writing-ai-requirements-semantic.test.mjs:91:12)
+    async Test.run (node:internal/test_runner/test:1125:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:787:7)
+  ...
+# Subtest: Skill makes all identifier and source strings structurally safe
+not ok 4 - Skill makes all identifier and source strings structurally safe
+  ---
+  duration_ms: 0.386083
+  type: 'test'
+  location: '/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/contracts/writing-ai-requirements-semantic.test.mjs:100:1'
+  failureType: 'testCodeFailure'
+  error: '^TRM-[0-9]{6}$'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: '=='
+  stack: |-
+    TestContext.<anonymous> (file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/contracts/writing-ai-requirements-semantic.test.mjs:109:12)
+    async Test.run (node:internal/test_runner/test:1125:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:787:7)
+  ...
+# Subtest: Skill teaches field-local frames without quality_attribute
+not ok 5 - Skill teaches field-local frames without quality_attribute
+  ---
+  duration_ms: 0.556875
+  type: 'test'
+  location: '/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/contracts/writing-ai-requirements-semantic.test.mjs:116:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    The input was expected to not match the regular expression /`quality_claim`/. Input:
+    
+    '---\n' +
+      'name: writing-ai-requirements\n' +
+      'description: Use when software goals lack approved, testable machine requirements.\n' +
+      '---\n' +
+      '\n' +
+      '# Writing AI Requirements\n' +
+      '\n' +
+      '## Skill Contract\n' +
+      '\n' +
+      '```yaml\n' +
+      'skill_contract: {"reads":["approved user goal and task boundary","valid Project Profile",".ai-sdlc/manifest.json","schemas/requirements.schema.json"],"preconditions":["Project Profile is valid","Requirements root and artifact path resolve canonically"],"writes":[".ai-sdlc/artifacts/REQ-<DOMAIN>-<NNN>.md"],"validators":["artifact-graph register <root> <absolute-artifact-path>","artifact-graph validate <root>","artifact-graph route <root>","artifact-graph approve <root> <artifact-id> <actor> <reason>"],"on_success":"register approval-required requirements, validate, route to approval, and stop","on_failure":"preserve blockers or report tool failure; do not perform downstream work","next_state":"Requirements approval gate"}\n' +
+      '```\n' +
+      '\n' +
+      'This cross-runtime core governs Codex, Claude, Gemini, and other coding agents.\n' +
+      'Adapters translate discovery and invocation syntax only; they never change\n' +
+      'artifact semantics, gate order, or validation.\n' +
+      '\n' +
+      '## Requirements Contract\n' +
+      '\n' +
+      'Machine requirements make acceptance and non-goals explicit.\n' +
+      '\n' +
+      'Use this exact frontmatter envelope:\n' +
+      '\n' +
+      '```yaml\n' +
+      'schema_version: "1.0"\n' +
+      'artifact_id: REQ-<DOMAIN>-<NNN>\n' +
+      'artifact_type: requirements\n' +
+      'project_id: <manifest-project-id>\n' +
+      'status: approval-required\n' +
+      'depends_on: ["PROF-SYS-001"]\n' +
+      'satisfies: []\n' +
+      'verified_by: []\n' +
+      'implemented_by: []\n' +
+      'supersedes: []\n' +
+      '```\n' +
+      '\n' +
+      'Emit exactly one `## Machine Requirements` JSON block conforming to\n' +
+      '`schemas/requirements.schema.json`. Machine `schema_version` is `"3.1"`.\n' +
+      'Exact root keys are `schema_version`, `artifact_type`, `goals`, `non_goals`,\n' +
+      '`global_constraints`, `terminology`, `assumptions`, `blocking_questions`, and\n' +
+      '`requirements`. Never emit prose leaves, `text`, `display_text`,\n' +
+      '`semantic_declarations`, or compatibility side tables. v1 and v2 fail closed.\n' +
+      '\n' +
+      'Every former prose position is exactly:\n' +
+      '\n' +
+      '```json\n' +
+      '{"semantic_classification":"outcome","subject":{"concept_kind":"request","symbol":"cancellation_request"},"predicate":{"lemma":"produces","polarity":"positive"},"object":{"concept_kind":"outcome","symbol":"cancellation_result"},"qualifiers":[],"source_state":"approved","source_refs":["user:request"]}\n' +
+      '```\n' +
+      '\n' +
+      '`concept_kind` is only `actor|domain_entity|state|event|metric|value|rule|`\n' +
+      '`request|outcome|quality_attribute|unknown|redaction`. Every concept has\n' +
+      'exactly `concept_kind` and one lower_snake symbol, never a phrase or clause.\n' +
+      'There are no token arrays, display strings, side registries, or\n' +
+      'natural-language parsing. Reserved grammar and known technology/architecture\n' +
+      'symbols fail regardless of `concept_kind`; never mislabel a technology under\n' +
+      'another `concept_kind` to bypass the architecture boundary. Unknown names use explicit\n' +
+      '`unknown`. Redaction uses one closed `redacted_*` symbol in\n' +
+      'the same two-key shape. Technology and external-system concepts are forbidden.\n' +
+      'Never use marker strings.\n' +
+      '\n' +
+      'Use field-local frames and predicates:\n' +
+      '\n' +
+      '- goals and requirement statement: `product_behavior|product_state|`\n' +
+      '  `product_rule`; non-goal: negative `non_goal`; global constraint:\n' +
+      '  `product_rule|quality_claim`.\n' +
+      '- definition: `definition/defines`; assumption and impact:\n' +
+      '  `assumption/assumes`, `assumption_impact/blocks|changes`, with\n' +
+      '  `assumed|unknown`; question: `question/requires_resolution` with unknown\n' +
+      '  subject, object, and source; question impact: `question_impact/blocks|changes`.\n' +
+      '- actor: `actor/acts_as`; precondition: `precondition/exists|requires|is`;\n' +
+      '  trigger: `trigger/initiates`; outcome: `outcome/produces|reports|preserves`;\n' +
+      '  failure: `failure_behavior/reports|preserves|rejects`; behavioral constraint:\n' +
+      '  `product_rule/requires|permits|prohibits`.\n' +
+      '- acceptance `given/when/then` uses precondition/trigger/outcome. Quality unit\n' +
+      '  and load unit use `measurement_unit/measured_in`; start and end use\n' +
+      '  `measurement_boundary/starts_at|ends_at`; population uses\n' +
+      '  `measurement_population/applies_to`.\n' +
+      '\n' +
+      "Apply the Schema's subject and object kind enums directly at each position.\n" +
+      'In particular: trigger is actor/event/request to request/event; outcome never\n' +
+      'has actor as object; measurement unit and boundary subjects are metric;\n' +
+      'population is metric to actor/domain_entity/request/outcome. Do not infer a\n' +
+      'role from a symbol, casing, or surrounding prose.\n' +
+      '\n' +
+      'Logical, cardinal, comparison, conditional, and temporal meaning exists only in\n' +
+      'closed `scope`, `cardinality`, `comparison`, `condition_ref`, or `temporal_ref`\n' +
+      'qualifiers. `condition_ref` is REQ or ASM; `temporal_ref` is REQ only.\n' +
+      'References resolve to stable IDs. IDs are unique;\n' +
+      '`requirement_id` equals frontmatter `artifact_id`. Arrays are ordinary, dense,\n' +
+      'and use own data properties. Runtime additionally requires exact ordinary\n' +
+      'object/array prototypes, exact own keys, and enumerable writable configurable\n' +
+      'data descriptors; this descriptor hardening is runtime-only, not JSON Schema.\n' +
+      '\n' +
+      'Quality prose is forbidden. A `quality_claim` object is exactly one canonical\n' +
+      'quality attribute and must match exactly one structured quality constraint with numeric\n' +
+      'threshold, operator, load, percentile, unit, start, end, load unit, and\n' +
+      'population. Recursively inspect every frame and qualifier; reserved quality or\n' +
+      'technology concepts cannot hide in scope or comparison qualifiers.\n' +
+      '\n' +
+      'Sanitize every string, symbol, ID, term, and opaque source reference with\n' +
+      '`sanitizeStream` before persistence. Reject raw secrets or hashes; represent\n' +
+      'redaction only with its closed two-key concept.\n' +
+      '\n' +
+      '## Write, Register, Validate, Route\n' +
+      '\n' +
+      'Resolve canonical absolute root and artifact paths. Registration and approval\n' +
+      'verify stable Requirement and Project Profile bytes, content hash, inode,\n' +
+      'canonical path, and symlink status in one transaction.\n' +
+      '\n' +
+      '1. Write only the artifact; never edit Manifest status.\n' +
+      '2. Register each artifact with `artifact-graph register`.\n' +
+      '3. Run `artifact-graph validate`.\n' +
+      '4. Run `artifact-graph route` and stop at the approval gate.\n' +
+      '\n' +
+      'Approve only with an explicit actor and reason, then route again. Approval does\n' +
+      'not authorize coding. For simulation, emit one artifact and run no command.\n'
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+  actual: |-
+    ---
+    name: writing-ai-requirements
+    description: Use when software goals lack approved, testable machine requirements.
+    ---
+    
+    # Writing AI Requirements
+    
+    ## Skill Contract
+    
+    ```yaml
+    skill_contract: {"reads":["approved user goal and task boundary","valid Project Profile",".ai-sdlc/manifest.json","schemas/requirements.schema.json"],"preconditions":["Project Profile is valid","Requirements root and artifact path resolve canonically"],"writes":[".ai-sdlc/artifacts/REQ-<DOMAIN>-<NNN>.md"],"validators":["artifact-graph register <root> <absolute-artifact-path>","artifact-graph validate <root>","artifact-graph route <root>","artifact-graph approve <root> <artifact-id> <actor> <reason>"],"on_success":"register approval-required requirements, validate, route to approval, and stop","on_failure":"preserve blockers or report tool failure; do not perform downstream work","next_state":"Requirements approval gate"}
+    ```
+    
+    This cross-runtime core governs Codex, Claude, Gemini, and other coding agents.
+    Adapters translate discovery and invocation syntax only; they never change
+    artifact semantics, gate order, or validation.
+    
+    ## Requirements Contract
+    
+    Machine requirements make acceptance and non-goals explicit.
+    
+    Use this exact frontmatter envelope:
+    
+    ```yaml
+    schema_version: "1.0"
+    artifact_id: REQ-<DOMAIN>-<NNN>
+    artifact_type: requirements
+    project_id: <manifest-project-id>
+    status: approval-required
+    depends_on: ["PROF-SYS-001"]
+    satisfies: []
+    verified_by: []
+    implemented_by: []
+    supersedes: []
+    ```
+    
+    Emit exactly one `## Machine Requirements` JSON block conforming to
+    `schemas/requirements.schema.json`. Machine `schema_version` is `"3.1"`.
+    Exact root keys are `schema_version`, `artifact_type`, `goals`, `non_goals`,
+    `global_constraints`, `terminology`, `assumptions`, `blocking_questions`, and
+    `requirements`. Never emit prose leaves, `text`, `display_text`,
+    `semantic_declarations`, or compatibility side tables. v1 and v2 fail closed.
+    
+    Every former prose position is exactly:
+    
+    ```json
+    {"semantic_classification":"outcome","subject":{"concept_kind":"request","symbol":"cancellation_request"},"predicate":{"lemma":"produces","polarity":"positive"},"object":{"concept_kind":"outcome","symbol":"cancellation_result"},"qualifiers":[],"source_state":"approved","source_refs":["user:request"]}
+    ```
+    
+    `concept_kind` is only `actor|domain_entity|state|event|metric|value|rule|`
+    `request|outcome|quality_attribute|unknown|redaction`. Every concept has
+    exactly `concept_kind` and one lower_snake symbol, never a phrase or clause.
+    There are no token arrays, display strings, side registries, or
+    natural-language parsing. Reserved grammar and known technology/architecture
+    symbols fail regardless of `concept_kind`; never mislabel a technology under
+    another `concept_kind` to bypass the architecture boundary. Unknown names use explicit
+    `unknown`. Redaction uses one closed `redacted_*` symbol in
+    the same two-key shape. Technology and external-system concepts are forbidden.
+    Never use marker strings.
+    
+    Use field-local frames and predicates:
+    
+    - goals and requirement statement: `product_behavior|product_state|`
+      `product_rule`; non-goal: negative `non_goal`; global constraint:
+      `product_rule|quality_claim`.
+    - definition: `definition/defines`; assumption and impact:
+      `assumption/assumes`, `assumption_impact/blocks|changes`, with
+      `assumed|unknown`; question: `question/requires_resolution` with unknown
+      subject, object, and source; question impact: `question_impact/blocks|changes`.
+    - actor: `actor/acts_as`; precondition: `precondition/exists|requires|is`;
+      trigger: `trigger/initiates`; outcome: `outcome/produces|reports|preserves`;
+      failure: `failure_behavior/reports|preserves|rejects`; behavioral constraint:
+      `product_rule/requires|permits|prohibits`.
+    - acceptance `given/when/then` uses precondition/trigger/outcome. Quality unit
+      and load unit use `measurement_unit/measured_in`; start and end use
+      `measurement_boundary/starts_at|ends_at`; population uses
+      `measurement_population/applies_to`.
+    
+    Apply the Schema's subject and object kind enums directly at each position.
+    In particular: trigger is actor/event/request to request/event; outcome never
+    has actor as object; measurement unit and boundary subjects are metric;
+    population is metric to actor/domain_entity/request/outcome. Do not infer a
+    role from a symbol, casing, or surrounding prose.
+    
+    Logical, cardinal, comparison, conditional, and temporal meaning exists only in
+    closed `scope`, `cardinality`, `comparison`, `condition_ref`, or `temporal_ref`
+    qualifiers. `condition_ref` is REQ or ASM; `temporal_ref` is REQ only.
+    References resolve to stable IDs. IDs are unique;
+    `requirement_id` equals frontmatter `artifact_id`. Arrays are ordinary, dense,
+    and use own data properties. Runtime additionally requires exact ordinary
+    object/array prototypes, exact own keys, and enumerable writable configurable
+    data descriptors; this descriptor hardening is runtime-only, not JSON Schema.
+    
+    Quality prose is forbidden. A `quality_claim` object is exactly one canonical
+    quality attribute and must match exactly one structured quality constraint with numeric
+    threshold, operator, load, percentile, unit, start, end, load unit, and
+    population. Recursively inspect every frame and qualifier; reserved quality or
+    technology concepts cannot hide in scope or comparison qualifiers.
+    
+    Sanitize every string, symbol, ID, term, and opaque source reference with
+    `sanitizeStream` before persistence. Reject raw secrets or hashes; represent
+    redaction only with its closed two-key concept.
+    
+    ## Write, Register, Validate, Route
+    
+    Resolve canonical absolute root and artifact paths. Registration and approval
+    verify stable Requirement and Project Profile bytes, content hash, inode,
+    canonical path, and symlink status in one transaction.
+    
+    1. Write only the artifact; never edit Manifest status.
+    2. Register each artifact with `artifact-graph register`.
+    3. Run `artifact-graph validate`.
+    4. Run `artifact-graph route` and stop at the approval gate.
+    
+    Approve only with an explicit actor and reason, then route again. Approval does
+    not authorize coding. For simulation, emit one artifact and run no command.
+    
+  operator: 'doesNotMatch'
+  stack: |-
+    TestContext.<anonymous> (file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/contracts/writing-ai-requirements-semantic.test.mjs:135:10)
+    async Test.run (node:internal/test_runner/test:1125:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:787:7)
+  ...
+# Subtest: Skill co-locates quality and embeds relations
+not ok 6 - Skill co-locates quality and embeds relations
+  ---
+  duration_ms: 0.317791
+  type: 'test'
+  location: '/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/contracts/writing-ai-requirements-semantic.test.mjs:139:1'
+  failureType: 'testCodeFailure'
+  error: 'condition'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: '=='
+  stack: |-
+    TestContext.<anonymous> (file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/contracts/writing-ai-requirements-semantic.test.mjs:148:12)
+    async Test.run (node:internal/test_runner/test:1125:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:787:7)
+  ...
+# Subtest: Skill uses write-register-validate-route and a real approval gate
+ok 7 - Skill uses write-register-validate-route and a real approval gate
+  ---
+  duration_ms: 0.594583
+  type: 'test'
+  ...
+1..7
+# tests 7
+# suites 0
+# pass 1
+# fail 6
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 38.319584

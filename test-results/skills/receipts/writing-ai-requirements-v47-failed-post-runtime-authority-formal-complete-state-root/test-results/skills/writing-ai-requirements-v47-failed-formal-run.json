@@ -1,0 +1,47 @@
+{
+  "protocol": "ai-sdlc-v47-failed-formal-run-v1",
+  "status": "rolled_back_before_artifact_seal",
+  "failed_stage": "cancellation_probe",
+  "diagnosis": {
+    "kind": "sealed_child_environment_missing_npx_path",
+    "collector_child_environment": {
+      "LANG": "C",
+      "LC_ALL": "C",
+      "TZ": "UTC"
+    },
+    "probe_command_authority": "bare_npx_command_name",
+    "direct_reproduction_status": 1,
+    "direct_reproduction_error": "spawnSync npx ENOENT",
+    "runtime_matrix_semantics_failed": false
+  },
+  "archived_source_tree_seal": {
+    "path": "test-results/skills/seals/writing-ai-requirements-v47-failed-pathless-cancellation-source-tree-seal.json",
+    "sha256": "sha256:867c26a8b40a3e0e2007ee28074501d31d3867f281e440cfd13de0d7ca46eaad",
+    "byte_length": 257310,
+    "record_count": 1174
+  },
+  "archived_pipeline_request": {
+    "path": "test-results/skills/receipts/writing-ai-requirements-v47-failed-pathless-cancellation-pipeline-request.json",
+    "sha256": "sha256:e7409c938635183df2eb968f69ed982b84ace33c712fd77cf1251b74c81eafdf",
+    "byte_length": 22391,
+    "category_count": 34
+  },
+  "archived_copy_root": {
+    "path": "test-results/skills/receipts/writing-ai-requirements-v47-failed-pathless-cancellation-copy-root",
+    "source_tree_seal_verified": true,
+    "verified_seal_sha256": "sha256:867c26a8b40a3e0e2007ee28074501d31d3867f281e440cfd13de0d7ca46eaad"
+  },
+  "archived_caller_tmpdir": {
+    "path": "test-results/skills/receipts/writing-ai-requirements-v47-failed-pathless-cancellation-caller-tmpdir",
+    "mode": "0700",
+    "empty": true
+  },
+  "rollback_state": {
+    "aggregate_request_absent": true,
+    "artifact_seal_absent": true,
+    "aggregate_absent": true,
+    "formal_transcripts_absent": true,
+    "formal_category_receipts_absent": true
+  },
+  "successor_source_seal_required": true
+}

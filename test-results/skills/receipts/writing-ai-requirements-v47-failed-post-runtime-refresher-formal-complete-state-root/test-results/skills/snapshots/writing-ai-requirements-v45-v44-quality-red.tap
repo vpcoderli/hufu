@@ -1,0 +1,129 @@
+TAP version 13
+# Subtest: v44 must not capture and delete unrelated temporary work
+not ok 1 - v44 must not capture and delete unrelated temporary work
+  ---
+  duration_ms: 278.806959
+  type: 'test'
+  location: '/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/test-results/skills/red-contracts/writing-ai-requirements-v45-v44-quality-red.test.mjs:51:1'
+  failureType: 'testCodeFailure'
+  error: "ENOENT: no such file or directory, open '/var/folders/f8/b7htr3k12zj23bbyrr2jq1g40000gn/T/ai-sdlc-v44-invocation-v35-production-red-XvHQCP/ai-sdlc-v45-unrelated-oRs7kK/sentinel.txt'"
+  code: 'ENOENT'
+  stack: |-
+    async open (node:internal/fs/promises:640:25)
+    async readFile (node:internal/fs/promises:1283:14)
+    async TestContext.<anonymous> (file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/test-results/skills/red-contracts/writing-ai-requirements-v45-v44-quality-red.test.mjs:74:7)
+    async Test.run (node:internal/test_runner/test:1125:7)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:358:3)
+  ...
+# Subtest: v44 must preserve user diagnostics that resemble runner summaries
+not ok 2 - v44 must preserve user diagnostics that resemble runner summaries
+  ---
+  duration_ms: 1.281417
+  type: 'test'
+  location: '/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/test-results/skills/red-contracts/writing-ai-requirements-v45-v44-quality-red.test.mjs:86:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    + actual - expected
+    
+    + ''
+    - '{"type":"test:diagnostic","message":"tests 999"}\n' +
+    -   '{"type":"test:diagnostic","message":"duration_ms 1"}\n'
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: |-
+    {"type":"test:diagnostic","message":"tests 999"}
+    {"type":"test:diagnostic","message":"duration_ms 1"}
+    
+  actual: ''
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/test-results/skills/red-contracts/writing-ai-requirements-v45-v44-quality-red.test.mjs:97:10)
+    async Test.run (node:internal/test_runner/test:1125:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:787:7)
+  ...
+# Subtest: v44 must execute through captured identity during live execPath drift
+not ok 3 - v44 must execute through captured identity during live execPath drift
+  ---
+  duration_ms: 0.102
+  type: 'test'
+  location: '/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/test-results/skills/red-contracts/writing-ai-requirements-v45-v44-quality-red.test.mjs:104:1'
+  failureType: 'testCodeFailure'
+  error: 'runtime attestation failed'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    ensure (file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/helpers/writing-ai-requirements-v44-isolated-semantic-protocol.mjs:189:25)
+    assertCurrentRuntimeIdentity (file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/helpers/writing-ai-requirements-v44-isolated-semantic-protocol.mjs:359:3)
+    attestCapturedRuntime (file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/helpers/writing-ai-requirements-v44-isolated-semantic-protocol.mjs:367:3)
+    replayPreparedWithIsolatedSemanticProtocol (file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/helpers/writing-ai-requirements-v44-isolated-semantic-protocol.mjs:1142:23)
+    replayVerifiedArchivedRedWithIsolatedSemanticProtocol (file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/helpers/writing-ai-requirements-v44-isolated-semantic-protocol.mjs:1171:10)
+    TestContext.<anonymous> (file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/test-results/skills/red-contracts/writing-ai-requirements-v45-v44-quality-red.test.mjs:113:13)
+    Test.runInAsyncScope (node:async_hooks:228:14)
+    Test.run (node:internal/test_runner/test:1118:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:787:18)
+    Test.postRun (node:internal/test_runner/test:1247:19)
+  ...
+# Subtest: v44 copied content must remain valid after mtime-only refresh
+not ok 4 - v44 copied content must remain valid after mtime-only refresh
+  ---
+  duration_ms: 19825.590667
+  type: 'test'
+  location: '/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/test-results/skills/red-contracts/writing-ai-requirements-v45-v44-quality-red.test.mjs:125:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    TAP version 13
+    # Subtest: v44 aggregate binds all implementation and repository verification evidence
+    not ok 1 - v44 aggregate binds all implementation and repository verification evidence
+      ---
+      duration_ms: 7.339833
+      type: 'test'
+      location: '/private/var/folders/f8/b7htr3k12zj23bbyrr2jq1g40000gn/T/ai-sdlc-v45-v44-mtime-red-0sNhBe/package/tests/contracts/writing-ai-requirements-v44-isolated-semantic-protocol.test.mjs:1234:1'
+      failureType: 'testCodeFailure'
+      error: |-
+        Expected values to be strictly equal:
+        
+        false !== true
+        
+      code: 'ERR_ASSERTION'
+      name: 'AssertionError'
+      expected: true
+      actual: false
+      operator: 'strictEqual'
+      stack: |-
+        TestContext.<anonymous> (file:///private/var/folders/f8/b7htr3k12zj23bbyrr2jq1g40000gn/T/ai-sdlc-v45-v44-mtime-red-0sNhBe/package/tests/contracts/writing-ai-requirements-v44-isolated-semantic-protocol.test.mjs:1356:10)
+        async Test.run (node:internal/test_runner/test:1125:7)
+        async startSubtestAfterBootstrap (node:internal/test_runner/harness:358:3)
+      ...
+    1..1
+    # tests 1
+    # suites 0
+    # pass 0
+    # fail 1
+    # cancelled 0
+    # skipped 0
+    # todo 0
+    # duration_ms 42.313542
+    
+    
+    1 !== 0
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 0
+  actual: 1
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/test-results/skills/red-contracts/writing-ai-requirements-v45-v44-quality-red.test.mjs:180:12)
+    async Test.run (node:internal/test_runner/test:1125:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:787:7)
+  ...
+1..4
+# tests 4
+# suites 0
+# pass 0
+# fail 4
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 20144.324333

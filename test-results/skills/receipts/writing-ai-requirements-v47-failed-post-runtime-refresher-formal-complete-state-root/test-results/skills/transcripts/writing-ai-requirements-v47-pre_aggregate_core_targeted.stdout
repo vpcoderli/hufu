@@ -1,0 +1,2068 @@
+TAP version 13
+# Subtest: v47 pathless correction preserves the sealed v46 probe and rejects mutated candidate bytes
+ok 1 - v47 pathless correction preserves the sealed v46 probe and rejects mutated candidate bytes
+  ---
+  duration_ms: 1.120125
+  type: 'test'
+  ...
+# Subtest: v47 pathless cancellation correction preserves the failed archive and runs the exact matrix in a closed environment
+ok 2 - v47 pathless cancellation correction preserves the failed archive and runs the exact matrix in a closed environment
+  ---
+  duration_ms: 121581.237542
+  type: 'test'
+  ...
+# Subtest: v47 memory cancellation and FIFO fixtures are hermetic under formal state without PATH
+ok 3 - v47 memory cancellation and FIFO fixtures are hermetic under formal state without PATH
+  ---
+  duration_ms: 21383.523042
+  type: 'test'
+  ...
+# Subtest: v47 successor correction excludes only later-version copy roots without mutating v45 authority
+ok 4 - v47 successor correction excludes only later-version copy roots without mutating v45 authority
+  ---
+  duration_ms: 24601.581458
+  type: 'test'
+  ...
+# Subtest: v36 current validator keeps five public exports
+ok 5 - v36 current validator keeps five public exports
+  ---
+  duration_ms: 0.411333
+  type: 'test'
+  ...
+# Subtest: mutable replay helper grants authority only to v37
+ok 6 - mutable replay helper grants authority only to v37
+  ---
+  duration_ms: 0.104166
+  type: 'test'
+  ...
+# Subtest: immutable v25-v34 verifiers retain only their own authority
+ok 7 - immutable v25-v34 verifiers retain only their own authority
+  ---
+  duration_ms: 8.922459
+  type: 'test'
+  ...
+# Subtest: v35 freezes exactly ten inputs, eight runtime modules, and two generator inputs
+ok 8 - v35 freezes exactly ten inputs, eight runtime modules, and two generator inputs
+  ---
+  duration_ms: 0.32475
+  type: 'test'
+  ...
+# Subtest: v35 has one fresh evaluator result bound to exact-five artifacts
+ok 9 - v35 has one fresh evaluator result bound to exact-five artifacts
+  ---
+  duration_ms: 2.318333
+  type: 'test'
+  ...
+# Subtest: v35 exact-five raw passes frozen Schema and graph validator
+ok 10 - v35 exact-five raw passes frozen Schema and graph validator
+  ---
+  duration_ms: 308.709791
+  type: 'test'
+  ...
+# Subtest: v35 frozen exact-five lifecycle blocks then routes after resolution
+ok 11 - v35 frozen exact-five lifecycle blocks then routes after resolution
+  ---
+  duration_ms: 1081.119041
+  type: 'test'
+  ...
+# Subtest: v35 aggregate binds the sole evaluator and final counts
+ok 12 - v35 aggregate binds the sole evaluator and final counts
+  ---
+  duration_ms: 0.375584
+  type: 'test'
+  ...
+# Subtest: true frozen v35 uses one exact 10/8 data-URL authority
+ok 13 - true frozen v35 uses one exact 10/8 data-URL authority
+  ---
+  duration_ms: 285.287875
+  type: 'test'
+  ...
+# Subtest: true frozen v35 executes strict raw JSON grammar and duplicate audit
+ok 14 - true frozen v35 executes strict raw JSON grammar and duplicate audit
+  ---
+  duration_ms: 0.792458
+  type: 'test'
+  ...
+# Subtest: true frozen v35 accepts the canonical 3.7 catalog artifact
+ok 15 - true frozen v35 accepts the canonical 3.7 catalog artifact
+  ---
+  duration_ms: 24.471542
+  type: 'test'
+  ...
+# Subtest: true frozen v35 closes catalog, labels, sources, maps, and quality
+ok 16 - true frozen v35 closes catalog, labels, sources, maps, and quality
+  ---
+  duration_ms: 6.919375
+  type: 'test'
+  ...
+# Subtest: true frozen v35 rejects six reconstruction attacks in both layers
+ok 17 - true frozen v35 rejects six reconstruction attacks in both layers
+  ---
+  duration_ms: 2.685833
+  type: 'test'
+  ...
+# Subtest: true frozen v35 preserves intentional Schema/runtime graph layering
+ok 18 - true frozen v35 preserves intentional Schema/runtime graph layering
+  ---
+  duration_ms: 2.260833
+  type: 'test'
+  ...
+# Subtest: true frozen v35 audits every frame family through catalog kinds
+ok 19 - true frozen v35 audits every frame family through catalog kinds
+  ---
+  duration_ms: 7.83125
+  type: 'test'
+  ...
+# Subtest: true frozen v35 audits ID-only qualifiers and quality roles
+ok 20 - true frozen v35 audits ID-only qualifiers and quality roles
+  ---
+  duration_ms: 3.24625
+  type: 'test'
+  ...
+# Subtest: true frozen v35 rejects hostile JavaScript containers independently
+ok 21 - true frozen v35 rejects hostile JavaScript containers independently
+  ---
+  duration_ms: 1.963709
+  type: 'test'
+  ...
+# Subtest: true frozen v35 artifact validator binds exact-ten frontmatter
+ok 22 - true frozen v35 artifact validator binds exact-ten frontmatter
+  ---
+  duration_ms: 1.056791
+  type: 'test'
+  ...
+# Subtest: v34 evaluator evidence and all ten frozen inputs remain byte-bound
+ok 23 - v34 evaluator evidence and all ten frozen inputs remain byte-bound
+  ---
+  duration_ms: 3.956709
+  type: 'test'
+  ...
+# Subtest: the unmodified current reviewed policy is a valid control
+ok 24 - the unmodified current reviewed policy is a valid control
+  ---
+  duration_ms: 6.015583
+  type: 'test'
+  ...
+# Subtest: stop missing override uses the fixed map structure error
+ok 25 - stop missing override uses the fixed map structure error
+  ---
+  duration_ms: 0.9945
+  type: 'test'
+  ...
+# Subtest: stop with audited explicit forms generates safely
+ok 26 - stop with audited explicit forms generates safely
+  ---
+  duration_ms: 0.774291
+  type: 'test'
+  ...
+# Subtest: run missing override uses the fixed map structure error
+ok 27 - run missing override uses the fixed map structure error
+  ---
+  duration_ms: 0.370584
+  type: 'test'
+  ...
+# Subtest: run with audited explicit forms generates safely
+ok 28 - run with audited explicit forms generates safely
+  ---
+  duration_ms: 0.860583
+  type: 'test'
+  ...
+# Subtest: plan missing override uses the fixed map structure error
+ok 29 - plan missing override uses the fixed map structure error
+  ---
+  duration_ms: 0.443458
+  type: 'test'
+  ...
+# Subtest: plan with audited explicit forms generates safely
+ok 30 - plan with audited explicit forms generates safely
+  ---
+  duration_ms: 0.663625
+  type: 'test'
+  ...
+# Subtest: v35 prestart binds exact authority before its sole evaluator
+ok 31 - v35 prestart binds exact authority before its sole evaluator
+  ---
+  duration_ms: 259.071916
+  type: 'test'
+  ...
+# Subtest: v35 exact verifier is O_NOFOLLOW stable-read and data-URL imported
+ok 32 - v35 exact verifier is O_NOFOLLOW stable-read and data-URL imported
+  ---
+  duration_ms: 3.955792
+  type: 'test'
+  ...
+# Subtest: v35 imports verified exact Buffer after verifier path replacement
+ok 33 - v35 imports verified exact Buffer after verifier path replacement
+  ---
+  duration_ms: 2.677875
+  type: 'test'
+  ...
+# Subtest: v35 rejects verifier path replacement between open and descriptor read
+ok 34 - v35 rejects verifier path replacement between open and descriptor read
+  ---
+  duration_ms: 2.060333
+  type: 'test'
+  ...
+# Subtest: v35 rejects descriptor-time verifier mutation after read
+ok 35 - v35 rejects descriptor-time verifier mutation after read
+  ---
+  duration_ms: 1.939791
+  type: 'test'
+  ...
+# Subtest: v35 O_NOFOLLOW loader rejects a final verifier symlink
+ok 36 - v35 O_NOFOLLOW loader rejects a final verifier symlink
+  ---
+  duration_ms: 1.399125
+  type: 'test'
+  ...
+# Subtest: v35 exact verifier ignores a hostile mutable-helper decoy
+ok 37 - v35 exact verifier ignores a hostile mutable-helper decoy
+  ---
+  duration_ms: 258.840875
+  type: 'test'
+  ...
+# Subtest: v36 current validator keeps five public exports
+ok 38 - v36 current validator keeps five public exports
+  ---
+  duration_ms: 0.445334
+  type: 'test'
+  ...
+# Subtest: mutable replay helper grants authority only to v37
+ok 39 - mutable replay helper grants authority only to v37
+  ---
+  duration_ms: 0.10475
+  type: 'test'
+  ...
+# Subtest: immutable v25-v34 verifiers retain only their own authority
+ok 40 - immutable v25-v34 verifiers retain only their own authority
+  ---
+  duration_ms: 9.104916
+  type: 'test'
+  ...
+# Subtest: v36 freezes exactly ten inputs, eight runtime modules, and two generator inputs
+ok 41 - v36 freezes exactly ten inputs, eight runtime modules, and two generator inputs
+  ---
+  duration_ms: 0.313917
+  type: 'test'
+  ...
+# Subtest: v36 has one fresh evaluator result bound to exact-five artifacts
+ok 42 - v36 has one fresh evaluator result bound to exact-five artifacts
+  ---
+  duration_ms: 2.438959
+  type: 'test'
+  ...
+# Subtest: v36 exact-five raw passes frozen Schema and graph validator
+ok 43 - v36 exact-five raw passes frozen Schema and graph validator
+  ---
+  duration_ms: 316.250458
+  type: 'test'
+  ...
+# Subtest: v36 frozen exact-five lifecycle blocks then routes after resolution
+ok 44 - v36 frozen exact-five lifecycle blocks then routes after resolution
+  ---
+  duration_ms: 1092.103291
+  type: 'test'
+  ...
+# Subtest: v36 aggregate binds the sole evaluator and final counts
+ok 45 - v36 aggregate binds the sole evaluator and final counts
+  ---
+  duration_ms: 0.424375
+  type: 'test'
+  ...
+# Subtest: true frozen v36 uses one exact 10/8 data-URL authority
+ok 46 - true frozen v36 uses one exact 10/8 data-URL authority
+  ---
+  duration_ms: 289.057875
+  type: 'test'
+  ...
+# Subtest: true frozen v36 executes strict raw JSON grammar and duplicate audit
+ok 47 - true frozen v36 executes strict raw JSON grammar and duplicate audit
+  ---
+  duration_ms: 0.78
+  type: 'test'
+  ...
+# Subtest: true frozen v36 accepts the canonical 3.7 catalog artifact
+ok 48 - true frozen v36 accepts the canonical 3.7 catalog artifact
+  ---
+  duration_ms: 24.779583
+  type: 'test'
+  ...
+# Subtest: true frozen v36 closes catalog, labels, sources, maps, and quality
+ok 49 - true frozen v36 closes catalog, labels, sources, maps, and quality
+  ---
+  duration_ms: 7.151125
+  type: 'test'
+  ...
+# Subtest: true frozen v36 rejects six reconstruction attacks in both layers
+ok 50 - true frozen v36 rejects six reconstruction attacks in both layers
+  ---
+  duration_ms: 2.69825
+  type: 'test'
+  ...
+# Subtest: true frozen v36 preserves intentional Schema/runtime graph layering
+ok 51 - true frozen v36 preserves intentional Schema/runtime graph layering
+  ---
+  duration_ms: 2.084334
+  type: 'test'
+  ...
+# Subtest: true frozen v36 audits every frame family through catalog kinds
+ok 52 - true frozen v36 audits every frame family through catalog kinds
+  ---
+  duration_ms: 7.8895
+  type: 'test'
+  ...
+# Subtest: true frozen v36 audits ID-only qualifiers and quality roles
+ok 53 - true frozen v36 audits ID-only qualifiers and quality roles
+  ---
+  duration_ms: 3.378375
+  type: 'test'
+  ...
+# Subtest: true frozen v36 rejects hostile JavaScript containers independently
+ok 54 - true frozen v36 rejects hostile JavaScript containers independently
+  ---
+  duration_ms: 1.933458
+  type: 'test'
+  ...
+# Subtest: true frozen v36 artifact validator binds exact-ten frontmatter
+ok 55 - true frozen v36 artifact validator binds exact-ten frontmatter
+  ---
+  duration_ms: 1.039625
+  type: 'test'
+  ...
+# Subtest: the ordinary current policy remains a valid control
+ok 56 - the ordinary current policy remains a valid control
+  ---
+  duration_ms: 7.693
+  type: 'test'
+  ...
+# Subtest: a non-enumerable unknown policy-root key is rejected
+ok 57 - a non-enumerable unknown policy-root key is rejected
+  ---
+  duration_ms: 0.850958
+  type: 'test'
+  ...
+# Subtest: a symbol policy-root key is rejected
+ok 58 - a symbol policy-root key is rejected
+  ---
+  duration_ms: 0.484334
+  type: 'test'
+  ...
+# Subtest: an accessor policy-root field is rejected without invocation
+ok 59 - an accessor policy-root field is rejected without invocation
+  ---
+  duration_ms: 0.672708
+  type: 'test'
+  ...
+# Subtest: a non-enumerable unknown override-map key is rejected
+ok 60 - a non-enumerable unknown override-map key is rejected
+  ---
+  duration_ms: 0.507417
+  type: 'test'
+  ...
+# Subtest: a symbol override-map key is rejected
+ok 61 - a symbol override-map key is rejected
+  ---
+  duration_ms: 0.541792
+  type: 'test'
+  ...
+# Subtest: an accessor reviewed-base override is rejected without invocation
+ok 62 - an accessor reviewed-base override is rejected without invocation
+  ---
+  duration_ms: 0.426083
+  type: 'test'
+  ...
+# Subtest: a non-enumerable unknown single-override key is rejected
+ok 63 - a non-enumerable unknown single-override key is rejected
+  ---
+  duration_ms: 0.417334
+  type: 'test'
+  ...
+# Subtest: a symbol single-override key is rejected
+ok 64 - a symbol single-override key is rejected
+  ---
+  duration_ms: 0.582417
+  type: 'test'
+  ...
+# Subtest: an accessor override field is rejected without invocation
+ok 65 - an accessor override field is rejected without invocation
+  ---
+  duration_ms: 0.450042
+  type: 'test'
+  ...
+# Subtest: v36 prestart binds exact authority before its sole evaluator
+ok 66 - v36 prestart binds exact authority before its sole evaluator
+  ---
+  duration_ms: 260.179458
+  type: 'test'
+  ...
+# Subtest: v36 exact verifier is O_NOFOLLOW stable-read and data-URL imported
+ok 67 - v36 exact verifier is O_NOFOLLOW stable-read and data-URL imported
+  ---
+  duration_ms: 4.085542
+  type: 'test'
+  ...
+# Subtest: v36 imports verified exact Buffer after verifier path replacement
+ok 68 - v36 imports verified exact Buffer after verifier path replacement
+  ---
+  duration_ms: 2.722667
+  type: 'test'
+  ...
+# Subtest: v36 rejects verifier path replacement between open and descriptor read
+ok 69 - v36 rejects verifier path replacement between open and descriptor read
+  ---
+  duration_ms: 1.989083
+  type: 'test'
+  ...
+# Subtest: v36 rejects descriptor-time verifier mutation after read
+ok 70 - v36 rejects descriptor-time verifier mutation after read
+  ---
+  duration_ms: 1.945125
+  type: 'test'
+  ...
+# Subtest: v36 O_NOFOLLOW loader rejects a final verifier symlink
+ok 71 - v36 O_NOFOLLOW loader rejects a final verifier symlink
+  ---
+  duration_ms: 1.615875
+  type: 'test'
+  ...
+# Subtest: v36 exact verifier ignores a hostile mutable-helper decoy
+ok 72 - v36 exact verifier ignores a hostile mutable-helper decoy
+  ---
+  duration_ms: 259.065208
+  type: 'test'
+  ...
+# Subtest: Skill teaches descriptor-safe policy closure before value reads
+ok 73 - Skill teaches descriptor-safe policy closure before value reads
+  ---
+  duration_ms: 1.494583
+  type: 'test'
+  ...
+# Subtest: v36 archive manifest binds the complete self-contained v35 RED closure
+ok 74 - v36 archive manifest binds the complete self-contained v35 RED closure
+  ---
+  duration_ms: 6.681375
+  type: 'test'
+  ...
+# Subtest: v36 archive imports only its frozen v34 preproduction closure
+ok 75 - v36 archive imports only its frozen v34 preproduction closure
+  ---
+  duration_ms: 0.3975
+  type: 'test'
+  ...
+# Subtest: v36 independently replays the archived v35 RED as exact 8/5/3
+ok 76 - v36 independently replays the archived v35 RED as exact 8/5/3
+  ---
+  duration_ms: 70.699375
+  type: 'test'
+  ...
+# Subtest: v36 archive manifest binds the complete hostile own-key RED closure
+ok 77 - v36 archive manifest binds the complete hostile own-key RED closure
+  ---
+  duration_ms: 1.949459
+  type: 'test'
+  ...
+# Subtest: v36 hostile RED imports only its frozen v35 preproduction closure
+ok 78 - v36 hostile RED imports only its frozen v35 preproduction closure
+  ---
+  duration_ms: 0.568167
+  type: 'test'
+  ...
+# Subtest: v36 independently replays hostile own-key RED as exact 10/1/9
+ok 79 - v36 independently replays hostile own-key RED as exact 10/1/9
+  ---
+  duration_ms: 68.328917
+  type: 'test'
+  ...
+# Subtest: v36 correction binds immutable v35 evidence to its archive replay
+ok 80 - v36 correction binds immutable v35 evidence to its archive replay
+  ---
+  duration_ms: 3.068625
+  type: 'test'
+  ...
+# Subtest: v37 manifest binds the complete fixed-error RED closure
+ok 81 - v37 manifest binds the complete fixed-error RED closure
+  ---
+  duration_ms: 4.136625
+  type: 'test'
+  ...
+# Subtest: v37 RED imports only its archived v36 production closure
+ok 82 - v37 RED imports only its archived v36 production closure
+  ---
+  duration_ms: 0.460167
+  type: 'test'
+  ...
+# Subtest: v37 independently replays fixed-error RED as exact 20/1/19
+ok 83 - v37 independently replays fixed-error RED as exact 20/1/19
+  ---
+  duration_ms: 75.2805
+  type: 'test'
+  ...
+# Subtest: v37 current validator keeps five public exports
+ok 84 - v37 current validator keeps five public exports
+  ---
+  duration_ms: 0.435042
+  type: 'test'
+  ...
+# Subtest: mutable replay helper grants authority only to v37
+ok 85 - mutable replay helper grants authority only to v37
+  ---
+  duration_ms: 0.106875
+  type: 'test'
+  ...
+# Subtest: immutable v25-v34 verifiers retain only their own authority
+ok 86 - immutable v25-v34 verifiers retain only their own authority
+  ---
+  duration_ms: 9.091959
+  type: 'test'
+  ...
+# Subtest: v37 freezes exactly ten inputs, eight runtime modules, and two generator inputs
+ok 87 - v37 freezes exactly ten inputs, eight runtime modules, and two generator inputs
+  ---
+  duration_ms: 0.325625
+  type: 'test'
+  ...
+# Subtest: v37 has one fresh evaluator result bound to exact-five artifacts
+ok 88 - v37 has one fresh evaluator result bound to exact-five artifacts
+  ---
+  duration_ms: 2.810666
+  type: 'test'
+  ...
+# Subtest: v37 exact-five raw passes frozen Schema and graph validator
+ok 89 - v37 exact-five raw passes frozen Schema and graph validator
+  ---
+  duration_ms: 303.965541
+  type: 'test'
+  ...
+# Subtest: v37 frozen exact-five lifecycle blocks then routes after resolution
+ok 90 - v37 frozen exact-five lifecycle blocks then routes after resolution
+  ---
+  duration_ms: 1094.11425
+  type: 'test'
+  ...
+# Subtest: v37 aggregate binds the sole evaluator and final counts
+ok 91 - v37 aggregate binds the sole evaluator and final counts
+  ---
+  duration_ms: 0.391791
+  type: 'test'
+  ...
+# Subtest: the ordinary current policy remains a valid control
+ok 92 - the ordinary current policy remains a valid control
+  ---
+  duration_ms: 8.224833
+  type: 'test'
+  ...
+# Subtest: unknown non-enumerable map key is fixed and non-disclosing
+ok 93 - unknown non-enumerable map key is fixed and non-disclosing
+  ---
+  duration_ms: 0.724834
+  type: 'test'
+  ...
+# Subtest: map symbol description is fixed and non-disclosing
+ok 94 - map symbol description is fixed and non-disclosing
+  ---
+  duration_ms: 0.917291
+  type: 'test'
+  ...
+# Subtest: override map null uses the fixed ordinary-object error
+ok 95 - override map null uses the fixed ordinary-object error
+  ---
+  duration_ms: 0.452458
+  type: 'test'
+  ...
+# Subtest: override map array uses the fixed ordinary-object error
+ok 96 - override map array uses the fixed ordinary-object error
+  ---
+  duration_ms: 0.451333
+  type: 'test'
+  ...
+# Subtest: override map string primitive uses the fixed ordinary-object error
+ok 97 - override map string primitive uses the fixed ordinary-object error
+  ---
+  duration_ms: 0.471458
+  type: 'test'
+  ...
+# Subtest: override map number primitive uses the fixed ordinary-object error
+ok 98 - override map number primitive uses the fixed ordinary-object error
+  ---
+  duration_ms: 0.345833
+  type: 'test'
+  ...
+# Subtest: missing map key uses the fixed structural error
+ok 99 - missing map key uses the fixed structural error
+  ---
+  duration_ms: 0.417042
+  type: 'test'
+  ...
+# Subtest: extra hostile map key uses the fixed structural error
+ok 100 - extra hostile map key uses the fixed structural error
+  ---
+  duration_ms: 0.659083
+  type: 'test'
+  ...
+# Subtest: override-map accessor fails without getter invocation
+ok 101 - override-map accessor fails without getter invocation
+  ---
+  duration_ms: 0.456959
+  type: 'test'
+  ...
+# Subtest: single override null uses a fixed base-free error
+ok 102 - single override null uses a fixed base-free error
+  ---
+  duration_ms: 0.346708
+  type: 'test'
+  ...
+# Subtest: single override array uses a fixed base-free error
+ok 103 - single override array uses a fixed base-free error
+  ---
+  duration_ms: 0.317042
+  type: 'test'
+  ...
+# Subtest: single override missing key uses the fixed structural error
+ok 104 - single override missing key uses the fixed structural error
+  ---
+  duration_ms: 0.334333
+  type: 'test'
+  ...
+# Subtest: single override extra hostile key uses the fixed structural error
+ok 105 - single override extra hostile key uses the fixed structural error
+  ---
+  duration_ms: 0.3525
+  type: 'test'
+  ...
+# Subtest: single-override accessor fails without getter invocation
+ok 106 - single-override accessor fails without getter invocation
+  ---
+  duration_ms: 0.309125
+  type: 'test'
+  ...
+# Subtest: root extra hostile key uses the fixed structural error
+ok 107 - root extra hostile key uses the fixed structural error
+  ---
+  duration_ms: 0.427541
+  type: 'test'
+  ...
+# Subtest: root missing key uses the fixed structural error
+ok 108 - root missing key uses the fixed structural error
+  ---
+  duration_ms: 0.2675
+  type: 'test'
+  ...
+# Subtest: root symbol description is fixed and non-disclosing
+ok 109 - root symbol description is fixed and non-disclosing
+  ---
+  duration_ms: 0.264292
+  type: 'test'
+  ...
+# Subtest: root accessor fails without getter invocation
+ok 110 - root accessor fails without getter invocation
+  ---
+  duration_ms: 0.26925
+  type: 'test'
+  ...
+# Subtest: null root uses the fixed ordinary-object error
+ok 111 - null root uses the fixed ordinary-object error
+  ---
+  duration_ms: 0.033042
+  type: 'test'
+  ...
+# Subtest: true frozen v37 uses one exact 10/8 data-URL authority
+ok 112 - true frozen v37 uses one exact 10/8 data-URL authority
+  ---
+  duration_ms: 288.86375
+  type: 'test'
+  ...
+# Subtest: true frozen v37 executes strict raw JSON grammar and duplicate audit
+ok 113 - true frozen v37 executes strict raw JSON grammar and duplicate audit
+  ---
+  duration_ms: 0.812083
+  type: 'test'
+  ...
+# Subtest: true frozen v37 accepts the canonical 3.7 catalog artifact
+ok 114 - true frozen v37 accepts the canonical 3.7 catalog artifact
+  ---
+  duration_ms: 25.169834
+  type: 'test'
+  ...
+# Subtest: true frozen v37 closes catalog, labels, sources, maps, and quality
+ok 115 - true frozen v37 closes catalog, labels, sources, maps, and quality
+  ---
+  duration_ms: 7.318625
+  type: 'test'
+  ...
+# Subtest: true frozen v37 rejects six reconstruction attacks in both layers
+ok 116 - true frozen v37 rejects six reconstruction attacks in both layers
+  ---
+  duration_ms: 2.713209
+  type: 'test'
+  ...
+# Subtest: true frozen v37 preserves intentional Schema/runtime graph layering
+ok 117 - true frozen v37 preserves intentional Schema/runtime graph layering
+  ---
+  duration_ms: 2.132458
+  type: 'test'
+  ...
+# Subtest: true frozen v37 audits every frame family through catalog kinds
+ok 118 - true frozen v37 audits every frame family through catalog kinds
+  ---
+  duration_ms: 8.13875
+  type: 'test'
+  ...
+# Subtest: true frozen v37 audits ID-only qualifiers and quality roles
+ok 119 - true frozen v37 audits ID-only qualifiers and quality roles
+  ---
+  duration_ms: 3.361083
+  type: 'test'
+  ...
+# Subtest: true frozen v37 rejects hostile JavaScript containers independently
+ok 120 - true frozen v37 rejects hostile JavaScript containers independently
+  ---
+  duration_ms: 1.937625
+  type: 'test'
+  ...
+# Subtest: true frozen v37 artifact validator binds exact-ten frontmatter
+ok 121 - true frozen v37 artifact validator binds exact-ten frontmatter
+  ---
+  duration_ms: 1.029708
+  type: 'test'
+  ...
+# Subtest: v37 prestart binds exact authority before its sole evaluator
+ok 122 - v37 prestart binds exact authority before its sole evaluator
+  ---
+  duration_ms: 262.283458
+  type: 'test'
+  ...
+# Subtest: v37 exact verifier is O_NOFOLLOW stable-read and data-URL imported
+ok 123 - v37 exact verifier is O_NOFOLLOW stable-read and data-URL imported
+  ---
+  duration_ms: 3.899042
+  type: 'test'
+  ...
+# Subtest: v37 imports verified exact Buffer after verifier path replacement
+ok 124 - v37 imports verified exact Buffer after verifier path replacement
+  ---
+  duration_ms: 2.586459
+  type: 'test'
+  ...
+# Subtest: v37 rejects verifier path replacement between open and descriptor read
+ok 125 - v37 rejects verifier path replacement between open and descriptor read
+  ---
+  duration_ms: 2.084833
+  type: 'test'
+  ...
+# Subtest: v37 rejects descriptor-time verifier mutation after read
+ok 126 - v37 rejects descriptor-time verifier mutation after read
+  ---
+  duration_ms: 1.910792
+  type: 'test'
+  ...
+# Subtest: v37 O_NOFOLLOW loader rejects a final verifier symlink
+ok 127 - v37 O_NOFOLLOW loader rejects a final verifier symlink
+  ---
+  duration_ms: 1.374375
+  type: 'test'
+  ...
+# Subtest: v37 exact verifier ignores a hostile mutable-helper decoy
+ok 128 - v37 exact verifier ignores a hostile mutable-helper decoy
+  ---
+  duration_ms: 252.0615
+  type: 'test'
+  ...
+# Subtest: Skill teaches fixed non-disclosing structural policy errors
+ok 129 - Skill teaches fixed non-disclosing structural policy errors
+  ---
+  duration_ms: 1.4645
+  type: 'test'
+  ...
+# Subtest: v37 corrections preserve archived errors and bind fixed current assertions
+ok 130 - v37 corrections preserve archived errors and bind fixed current assertions
+  ---
+  duration_ms: 2.576375
+  type: 'test'
+  ...
+# Subtest: v38 revalidates the complete immutable v37 final seal
+ok 131 - v38 revalidates the complete immutable v37 final seal
+  ---
+  duration_ms: 8.529416
+  type: 'test'
+  ...
+# Subtest: v38 binds its genuine 4/0/4 RED and validates the exact import graph
+ok 132 - v38 binds its genuine 4/0/4 RED and validates the exact import graph
+  ---
+  duration_ms: 4.108667
+  type: 'test'
+  ...
+# Subtest: v38 copies only seven bound files, replays 20/1/19, and cleans up
+ok 133 - v38 copies only seven bound files, replays 20/1/19, and cleans up
+  ---
+  duration_ms: 77.410292
+  type: 'test'
+  ...
+# Subtest: v38 rejects unsafe records and false import graphs before replay
+ok 134 - v38 rejects unsafe records and false import graphs before replay
+  ---
+  duration_ms: 11.427584
+  type: 'test'
+  ...
+# Subtest: v38 rejects current-production decoys and symlinks in copied trees
+ok 135 - v38 rejects current-production decoys and symlinks in copied trees
+  ---
+  duration_ms: 5.809708
+  type: 'test'
+  ...
+# Subtest: v38 aggregate records deterministic proof with no behavior evaluator
+ok 136 - v38 aggregate records deterministic proof with no behavior evaluator
+  ---
+  duration_ms: 0.527583
+  type: 'test'
+  ...
+# Subtest: v39 reverifies the linked immutable v38 and v37 final seals
+ok 137 - v39 reverifies the linked immutable v38 and v37 final seals
+  ---
+  duration_ms: 10.155209
+  type: 'test'
+  ...
+# Subtest: v39 binds the genuine hostile-import 3/0/3 RED without an evaluator
+ok 138 - v39 binds the genuine hostile-import 3/0/3 RED without an evaluator
+  ---
+  duration_ms: 0.634042
+  type: 'test'
+  ...
+# Subtest: v39 safely replays all three frozen archives and removes every copy
+ok 139 - v39 safely replays all three frozen archives and removes every copy
+  ---
+  duration_ms: 235.828791
+  type: 'test'
+  ...
+# Subtest: v39 excludes hostile host capabilities and blocks a real preload sentinel
+ok 140 - v39 excludes hostile host capabilities and blocks a real preload sentinel
+  ---
+  duration_ms: 79.9545
+  type: 'test'
+  ...
+# Subtest: v39 spawn seam exposes only fixed executable, arguments, limits, and allowlist
+ok 141 - v39 spawn seam exposes only fixed executable, arguments, limits, and allowlist
+  ---
+  duration_ms: 0.318917
+  type: 'test'
+  ...
+# Subtest: v39 fails closed on timeout and spawn errors without waiting
+ok 142 - v39 fails closed on timeout and spawn errors without waiting
+  ---
+  duration_ms: 0.168
+  type: 'test'
+  ...
+# Subtest: v39 rejects signal, status, stderr, and full-TAP pollution
+ok 143 - v39 rejects signal, status, stderr, and full-TAP pollution
+  ---
+  duration_ms: 0.145166
+  type: 'test'
+  ...
+# Subtest: v39 aggregate binds the final controller-isolation proof and verification
+ok 144 - v39 aggregate binds the final controller-isolation proof and verification
+  ---
+  duration_ms: 0.728834
+  type: 'test'
+  ...
+# Subtest: v40 reverifies the immutable v39, v38, and v37 seal chain
+ok 145 - v40 reverifies the immutable v39, v38, and v37 seal chain
+  ---
+  duration_ms: 11.134375
+  type: 'test'
+  ...
+# Subtest: v40 binds the genuine fake-TAP transcript-integrity 4/0/4 RED
+ok 146 - v40 binds the genuine fake-TAP transcript-integrity 4/0/4 RED
+  ---
+  duration_ms: 0.3635
+  type: 'test'
+  ...
+# Subtest: v40 stable-loads three independent normalized transcript identities
+ok 147 - v40 stable-loads three independent normalized transcript identities
+  ---
+  duration_ms: 0.955333
+  type: 'test'
+  ...
+# Subtest: v40 is current authority for all three complete archived transcripts
+ok 148 - v40 is current authority for all three complete archived transcripts
+  ---
+  duration_ms: 238.61225
+  type: 'test'
+  ...
+# Subtest: v40 normalization changes only exact root and duration values
+ok 149 - v40 normalization changes only exact root and duration values
+  ---
+  duration_ms: 0.10325
+  type: 'test'
+  ...
+# Subtest: v40 rejects every transcript-structure difference in full
+ok 150 - v40 rejects every transcript-structure difference in full
+  ---
+  duration_ms: 89.969042
+  type: 'test'
+  ...
+# Subtest: v40 rejects a changed snapshot before starting the replay child
+ok 151 - v40 rejects a changed snapshot before starting the replay child
+  ---
+  duration_ms: 1.092167
+  type: 'test'
+  ...
+# Subtest: v40 aggregate binds final transcript evidence with no evaluator
+ok 152 - v40 aggregate binds final transcript evidence with no evaluator
+  ---
+  duration_ms: 0.731708
+  type: 'test'
+  ...
+# Subtest: v41 reverifies the immutable v40 through v37 seal chain
+ok 153 - v41 reverifies the immutable v40 through v37 seal chain
+  ---
+  duration_ms: 12.682333
+  type: 'test'
+  ...
+# Subtest: v41 binds the genuine runtime-portability 2/0/2 RED
+ok 154 - v41 binds the genuine runtime-portability 2/0/2 RED
+  ---
+  duration_ms: 0.317667
+  type: 'test'
+  ...
+# Subtest: v41 stable-loads three portable transcript identities
+ok 155 - v41 stable-loads three portable transcript identities
+  ---
+  duration_ms: 0.959875
+  type: 'test'
+  ...
+# Subtest: v41 normalization is narrow, longest-first, and separator-safe
+ok 156 - v41 normalization is narrow, longest-first, and separator-safe
+  ---
+  duration_ms: 0.689458
+  type: 'test'
+  ...
+# Subtest: v41 is current authority for all archives under the default root
+ok 157 - v41 is current authority for all archives under the default root
+  ---
+  duration_ms: 236.359875
+  type: 'test'
+  ...
+# Subtest: v41 matches all archives under /private/tmp when supported
+ok 158 - v41 matches all archives under /private/tmp when supported
+  ---
+  duration_ms: 230.765875
+  type: 'test'
+  ...
+# Subtest: v41 accepts logical or physical aliases and internal positions
+ok 159 - v41 accepts logical or physical aliases and internal positions
+  ---
+  duration_ms: 21.987667
+  type: 'test'
+  ...
+# Subtest: v41 rejects every preserved structure or frame difference
+ok 160 - v41 rejects every preserved structure or frame difference
+  ---
+  duration_ms: 125.556958
+  type: 'test'
+  ...
+# Subtest: v41 rejects a changed snapshot before starting the replay child
+ok 161 - v41 rejects a changed snapshot before starting the replay child
+  ---
+  duration_ms: 1.133292
+  type: 'test'
+  ...
+# Subtest: v41 aggregate binds portable evidence with no evaluator
+ok 162 - v41 aggregate binds portable evidence with no evaluator
+  ---
+  duration_ms: 0.716208
+  type: 'test'
+  ...
+# Subtest: v42 reverifies the immutable v41 through v37 seal chain
+ok 163 - v42 reverifies the immutable v41 through v37 seal chain
+  ---
+  duration_ms: 13.422375
+  type: 'test'
+  ...
+# Subtest: v42 binds real Node20/21 RED and both empirical corrections
+ok 164 - v42 binds real Node20/21 RED and both empirical corrections
+  ---
+  duration_ms: 0.64275
+  type: 'test'
+  ...
+# Subtest: v42 selector is strict and replay runtime family cannot be forged
+ok 165 - v42 selector is strict and replay runtime family cannot be forged
+  ---
+  duration_ms: 0.836375
+  type: 'test'
+  ...
+# Subtest: v42 stable-loads nine distinct sealed family identities
+ok 166 - v42 stable-loads nine distinct sealed family identities
+  ---
+  duration_ms: 2.295833
+  type: 'test'
+  ...
+# Subtest: v42 proves every exact sealed-family structural relationship
+ok 167 - v42 proves every exact sealed-family structural relationship
+  ---
+  duration_ms: 1.41825
+  type: 'test'
+  ...
+# Subtest: v42 is current authority for all archives under the default root
+ok 168 - v42 is current authority for all archives under the default root
+  ---
+  duration_ms: 236.619959
+  type: 'test'
+  ...
+# Subtest: v42 matches all archives under /private/tmp when supported
+ok 169 - v42 matches all archives under /private/tmp when supported
+  ---
+  duration_ms: 233.307625
+  type: 'test'
+  ...
+# Subtest: v42 accepts root aliases and Node internal position changes
+ok 170 - v42 accepts root aliases and Node internal position changes
+  ---
+  duration_ms: 21.601125
+  type: 'test'
+  ...
+# Subtest: v42 rejects both wrong families without fallback and snapshot tampering
+ok 171 - v42 rejects both wrong families without fallback and snapshot tampering
+  ---
+  duration_ms: 5.217542
+  type: 'test'
+  ...
+# Subtest: v42 rejects extra, missing, reordered, duplicate, or wrong type lines
+ok 172 - v42 rejects extra, missing, reordered, duplicate, or wrong type lines
+  ---
+  duration_ms: 49.322833
+  type: 'test'
+  ...
+# Subtest: v42 preserves every prior transcript and frame rejection
+ok 173 - v42 preserves every prior transcript and frame rejection
+  ---
+  duration_ms: 130.344458
+  type: 'test'
+  ...
+# Subtest: v42 aggregate binds the six-runtime matrix with no evaluator
+ok 174 - v42 aggregate binds the six-runtime matrix with no evaluator
+  ---
+  duration_ms: 0.967708
+  type: 'test'
+  ...
+# Subtest: v43 seals all v42 files and preserves the v41 through v37 chain
+ok 175 - v43 seals all v42 files and preserves the v41 through v37 chain
+  ---
+  duration_ms: 15.894917
+  type: 'test'
+  ...
+# Subtest: v43 binds the pre-GREEN prototype and genuine v42 RED
+ok 176 - v43 binds the pre-GREEN prototype and genuine v42 RED
+  ---
+  duration_ms: 0.399834
+  type: 'test'
+  ...
+# Subtest: v43 reporter source and data URL emit only canonical semantic JSONL
+ok 177 - v43 reporter source and data URL emit only canonical semantic JSONL
+  ---
+  duration_ms: 0.554084
+  type: 'test'
+  ...
+# Subtest: v43 strictly parses and attests the module-captured Node identity
+ok 178 - v43 strictly parses and attests the module-captured Node identity
+  ---
+  duration_ms: 11.875583
+  type: 'test'
+  ...
+# Subtest: v43 stable-loads one complete semantic snapshot per archive
+ok 179 - v43 stable-loads one complete semantic snapshot per archive
+  ---
+  duration_ms: 1.486166
+  type: 'test'
+  ...
+# Subtest: v43 has no runtime-family selector, fallback, or narrowed engine range
+ok 180 - v43 has no runtime-family selector, fallback, or narrowed engine range
+  ---
+  duration_ms: 0.384667
+  type: 'test'
+  ...
+# Subtest: v43 is the single current authority under the default root
+ok 181 - v43 is the single current authority under the default root
+  ---
+  duration_ms: 482.394334
+  type: 'test'
+  ...
+# Subtest: v43 is the same single authority under /private/tmp
+ok 182 - v43 is the same single authority under /private/tmp
+  ---
+  duration_ms: 485.029959
+  type: 'test'
+  ...
+# Subtest: v43 rejects every full-protocol outcome and byte mutation
+ok 183 - v43 rejects every full-protocol outcome and byte mutation
+  ---
+  duration_ms: 464.24775
+  type: 'test'
+  ...
+# Subtest: v43 rejects a tampered sealed semantic snapshot before child spawn
+ok 184 - v43 rejects a tampered sealed semantic snapshot before child spawn
+  ---
+  duration_ms: 24.378834
+  type: 'test'
+  ...
+# Subtest: v43 fails closed for every TAP and protocol child result failure
+ok 185 - v43 fails closed for every TAP and protocol child result failure
+  ---
+  duration_ms: 335.117542
+  type: 'test'
+  ...
+# Subtest: v43 rejects child option drift between the TAP and protocol lanes
+ok 186 - v43 rejects child option drift between the TAP and protocol lanes
+  ---
+  duration_ms: 21.036959
+  type: 'test'
+  ...
+# Subtest: v43 rejects reflection hazards without invoking or disclosing them
+ok 187 - v43 rejects reflection hazards without invoking or disclosing them
+  ---
+  duration_ms: 90.286958
+  type: 'test'
+  ...
+# Subtest: v43 keeps current-call identity immutable and detects later exec drift
+ok 188 - v43 keeps current-call identity immutable and detects later exec drift
+  ---
+  duration_ms: 180.698417
+  type: 'test'
+  ...
+# Subtest: v43 gives both children identical sealed controls and no NODE_OPTIONS
+ok 189 - v43 gives both children identical sealed controls and no NODE_OPTIONS
+  ---
+  duration_ms: 161.8025
+  type: 'test'
+  ...
+# Subtest: v43 aggregate binds all runtime and repository verification evidence
+ok 190 - v43 aggregate binds all runtime and repository verification evidence
+  ---
+  duration_ms: 1.743708
+  type: 'test'
+  ...
+# Subtest: v44 seals every v43 file and preserves the v42 through v37 chain
+ok 191 - v44 seals every v43 file and preserves the v42 through v37 chain
+  ---
+  duration_ms: 18.781625
+  type: 'test'
+  ...
+# Subtest: v44 binds genuine consistency RED and the 156-capture probe
+ok 192 - v44 binds genuine consistency RED and the 156-capture probe
+  ---
+  duration_ms: 17.68725
+  type: 'test'
+  ...
+# Subtest: v44 reporter fixes failure fields and makes non-allowlisted events visible
+ok 193 - v44 reporter fixes failure fields and makes non-allowlisted events visible
+  ---
+  duration_ms: 0.784708
+  type: 'test'
+  ...
+# Subtest: v44 strictly parses and attests its module-captured Node identity
+ok 194 - v44 strictly parses and attests its module-captured Node identity
+  ---
+  duration_ms: 11.52225
+  type: 'test'
+  ...
+# Subtest: v44 stable-loads one complete failure-semantic snapshot per archive
+ok 195 - v44 stable-loads one complete failure-semantic snapshot per archive
+  ---
+  duration_ms: 1.403792
+  type: 'test'
+  ...
+# Subtest: v44 has no version selector, fallback, normalization, or narrowed engine range
+ok 196 - v44 has no version selector, fallback, normalization, or narrowed engine range
+  ---
+  duration_ms: 0.33425
+  type: 'test'
+  ...
+# Subtest: v44 replays every archive through sequential isolated lanes under the default root
+ok 197 - v44 replays every archive through sequential isolated lanes under the default root
+  ---
+  duration_ms: 761.914834
+  type: 'test'
+  ...
+# Subtest: v44 replays every archive through the same isolated authority under private tmp
+ok 198 - v44 replays every archive through the same isolated authority under private tmp
+  ---
+  duration_ms: 759.632625
+  type: 'test'
+  ...
+# Subtest: v44 creates lane B only after lane A returned and was removed
+ok 199 - v44 creates lane B only after lane A returned and was removed
+  ---
+  duration_ms: 745.059542
+  type: 'test'
+  ...
+# Subtest: v44 public options are closed data and never accept a caller function
+ok 200 - v44 public options are closed data and never accept a caller function
+  ---
+  duration_ms: 135.986208
+  type: 'test'
+  ...
+# Subtest: v44 fixes the executable arguments environment and process limits for all children
+ok 201 - v44 fixes the executable arguments environment and process limits for all children
+  ---
+  duration_ms: 256.300291
+  type: 'test'
+  ...
+# Subtest: v44 rejects every wrong missing extra or reordered failure field
+ok 202 - v44 rejects every wrong missing extra or reordered failure field
+  ---
+  duration_ms: 0.558417
+  type: 'test'
+  ...
+# Subtest: v44 rejects cancellation TypeError diagnostic unknown and output negative cases
+ok 203 - v44 rejects cancellation TypeError diagnostic unknown and output negative cases
+  ---
+  duration_ms: 0.3675
+  type: 'test'
+  ...
+# Subtest: v44 rejects all prior outcome order name prefix suffix and whitespace mutations
+ok 204 - v44 rejects all prior outcome order name prefix suffix and whitespace mutations
+  ---
+  duration_ms: 0.332625
+  type: 'test'
+  ...
+# Subtest: v44 rejects a changed sealed snapshot before creating either replay lane
+ok 205 - v44 rejects a changed sealed snapshot before creating either replay lane
+  ---
+  duration_ms: 25.301084
+  type: 'test'
+  ...
+# Subtest: v44 copied-tree verifier rejects every manifest identity mutation fixture
+ok 206 - v44 copied-tree verifier rejects every manifest identity mutation fixture
+  ---
+  duration_ms: 35.684
+  type: 'test'
+  ...
+# Subtest: v44 detects runtime identity drift and fixed lane failures leave no replay roots
+ok 207 - v44 detects runtime identity drift and fixed lane failures leave no replay roots
+  ---
+  duration_ms: 1319.004958
+  type: 'test'
+  ...
+# Subtest: v44 aggregate binds all implementation and repository verification evidence
+ok 208 - v44 aggregate binds all implementation and repository verification evidence
+  ---
+  duration_ms: 9.257167
+  type: 'test'
+  ...
+# Subtest: v46 seals every final v45 authority file
+ok 209 - v46 seals every final v45 authority file
+  ---
+  duration_ms: 8.415792
+  type: 'test'
+  ...
+# Subtest: v46 binds three genuine v45 quality failures
+ok 210 - v46 binds three genuine v45 quality failures
+  ---
+  duration_ms: 0.693625
+  type: 'test'
+  ...
+# Subtest: v46 dependency graph is complete and content-bound
+ok 211 - v46 dependency graph is complete and content-bound
+  ---
+  duration_ms: 0.778041
+  type: 'test'
+  ...
+# Subtest: v46 controller has no live package helper import
+ok 212 - v46 controller has no live package helper import
+  ---
+  duration_ms: 0.564125
+  type: 'test'
+  ...
+# Subtest: v46 lane A executes one private verified authority graph
+ok 213 - v46 lane A executes one private verified authority graph
+  ---
+  duration_ms: 326.963416
+  type: 'test'
+  ...
+# Subtest: v46 creates lane B authority only after lane A authority is absent
+ok 214 - v46 creates lane B authority only after lane A authority is absent
+  ---
+  duration_ms: 327.182041
+  type: 'test'
+  ...
+# Subtest: v46 gap dependency mutation fails before changed code executes
+ok 215 - v46 gap dependency mutation fails before changed code executes
+  ---
+  duration_ms: 3010.855167
+  type: 'test'
+  ...
+# Subtest: v46 cancellation evidence agrees on all thirteen runtimes
+ok 216 - v46 cancellation evidence agrees on all thirteen runtimes
+  ---
+  duration_ms: 0.6825
+  type: 'test'
+  ...
+# Subtest: v46 reporter preserves cancelled events and removes only a valid suffix
+ok 217 - v46 reporter preserves cancelled events and removes only a valid suffix
+  ---
+  duration_ms: 1.188167
+  type: 'test'
+  ...
+# Subtest: v46 public Proxy rejection invokes zero traps
+ok 218 - v46 public Proxy rejection invokes zero traps
+  ---
+  duration_ms: 0.430458
+  type: 'test'
+  ...
+# Subtest: v46 rejects authority request response and source mutations
+ok 219 - v46 rejects authority request response and source mutations
+  ---
+  duration_ms: 999.296875
+  type: 'test'
+  ...
+# Subtest: v46 replays all archives without caller TMPDIR mutation
+ok 220 - v46 replays all archives without caller TMPDIR mutation
+  ---
+  duration_ms: 1680.688917
+  type: 'test'
+  ...
+# Subtest: v46 copied package with refreshed mtimes remains fourteen of fourteen
+ok 221 - v46 copied package with refreshed mtimes remains fourteen of fourteen
+  ---
+  duration_ms: 9821.796292
+  type: 'test'
+  ...
+# Subtest: v46 aggregate binds final evidence without live mtime authority
+ok 222 - v46 aggregate binds final evidence without live mtime authority
+  ---
+  duration_ms: 2.573125
+  type: 'test'
+  ...
+# Subtest: v47 graph builder exposes the public graph API
+ok 223 - v47 graph builder exposes the public graph API
+  ---
+  duration_ms: 1.323833
+  type: 'test'
+  ...
+# Subtest: v47 graph builder fixes the seven-module DAG and source identities
+ok 224 - v47 graph builder fixes the seven-module DAG and source identities
+  ---
+  duration_ms: 5.271208
+  type: 'test'
+  ...
+# Subtest: v47 graph builder emits canonical bottom-up in-memory module records
+ok 225 - v47 graph builder emits canonical bottom-up in-memory module records
+  ---
+  duration_ms: 57.989542
+  type: 'test'
+  ...
+# Subtest: v47 graph builder uses only canonical padded RFC4648 data URLs
+ok 226 - v47 graph builder uses only canonical padded RFC4648 data URLs
+  ---
+  duration_ms: 0.132542
+  type: 'test'
+  ...
+# Subtest: v47 graph builder receipt binds roots and contains no module modes or buffers
+ok 227 - v47 graph builder receipt binds roots and contains no module modes or buffers
+  ---
+  duration_ms: 59.516833
+  type: 'test'
+  ...
+# Subtest: v47 graph builder rejects missing duplicate reordered unknown and cyclic modules
+ok 228 - v47 graph builder rejects missing duplicate reordered unknown and cyclic modules
+  ---
+  duration_ms: 36.425042
+  type: 'test'
+  ...
+# Subtest: v47 graph builder rejects missing duplicate reordered and unknown import specifiers
+ok 229 - v47 graph builder rejects missing duplicate reordered and unknown import specifiers
+  ---
+  duration_ms: 40.666625
+  type: 'test'
+  ...
+# Subtest: v47 graph builder rejects nonliteral dynamic imports and invalid UTF8
+ok 230 - v47 graph builder rejects nonliteral dynamic imports and invalid UTF8
+  ---
+  duration_ms: 30.358875
+  type: 'test'
+  ...
+# Subtest: v47 graph builder contract scanner distinguishes grammar from string and regex contents
+ok 231 - v47 graph builder contract scanner distinguishes grammar from string and regex contents
+  ---
+  duration_ms: 0.429291
+  type: 'test'
+  ...
+# Subtest: v47 graph builder contract scanner directly rejects dependency and encoding mutations
+ok 232 - v47 graph builder contract scanner directly rejects dependency and encoding mutations
+  ---
+  duration_ms: 0.161791
+  type: 'test'
+  ...
+# Subtest: v47 graph builder rejects hostile property descriptors without invoking getters
+ok 233 - v47 graph builder rejects hostile property descriptors without invoking getters
+  ---
+  duration_ms: 42.6345
+  type: 'test'
+  ...
+# Subtest: v47 graph builder verification returns detached deeply frozen canonical data
+ok 234 - v47 graph builder verification returns detached deeply frozen canonical data
+  ---
+  duration_ms: 50.21925
+  type: 'test'
+  ...
+# Subtest: v47 graph builder contract DAG validator directly rejects a real cycle
+ok 235 - v47 graph builder contract DAG validator directly rejects a real cycle
+  ---
+  duration_ms: 0.25575
+  type: 'test'
+  ...
+# Subtest: v47 graph builder rejects every base64 hash and length identity mutation
+ok 236 - v47 graph builder rejects every base64 hash and length identity mutation
+  ---
+  duration_ms: 55.653542
+  type: 'test'
+  ...
+# Subtest: v47 lane controller accepts one canonical stdin request
+ok 237 - v47 lane controller accepts one canonical stdin request
+  ---
+  duration_ms: 213.866542
+  type: 'test'
+  ...
+# Subtest: v47 lane controller bounds canonical stdin and never transports graph bytes in argv or env
+ok 238 - v47 lane controller bounds canonical stdin and never transports graph bytes in argv or env
+  ---
+  duration_ms: 128.002292
+  type: 'test'
+  ...
+# Subtest: v47 lane controller rejects noncanonical reporter data URLs and mismatched source identities
+ok 239 - v47 lane controller rejects noncanonical reporter data URLs and mismatched source identities
+  ---
+  duration_ms: 522.505792
+  type: 'test'
+  ...
+# Subtest: v47 lane controller derives the exact maximum canonical request byte length
+ok 240 - v47 lane controller derives the exact maximum canonical request byte length
+  ---
+  duration_ms: 241.138166
+  type: 'test'
+  ...
+# Subtest: v47 lane controller rejects duplicate noncanonical missing extra and reordered request JSON
+ok 241 - v47 lane controller rejects duplicate noncanonical missing extra and reordered request JSON
+  ---
+  duration_ms: 414.560792
+  type: 'test'
+  ...
+# Subtest: v47 lane controller rejects all graph identity transformation root and topology mutations before import
+ok 242 - v47 lane controller rejects all graph identity transformation root and topology mutations before import
+  ---
+  duration_ms: 1272.693541
+  type: 'test'
+  ...
+# Subtest: v47 lane controller response validator rejects root receipt and actual entrypoint mutations
+ok 243 - v47 lane controller response validator rejects root receipt and actual entrypoint mutations
+  ---
+  duration_ms: 301.272167
+  type: 'test'
+  ...
+# Subtest: v47 lane controller source has no filesystem module loader authority
+ok 244 - v47 lane controller source has no filesystem module loader authority
+  ---
+  duration_ms: 1.900542
+  type: 'test'
+  ...
+# Subtest: v47 memory authority exposes the strict two-lane replay API
+ok 245 - v47 memory authority exposes the strict two-lane replay API
+  ---
+  duration_ms: 0.724917
+  type: 'test'
+  ...
+# Subtest: v47 memory authority async controller transport is bounded closed and residue-free
+ok 246 - v47 memory authority async controller transport is bounded closed and residue-free
+  ---
+  duration_ms: 27.523875
+  type: 'test'
+  ...
+# Subtest: v47 memory authority rejects controller close before stdin finish
+ok 247 - v47 memory authority rejects controller close before stdin finish
+  ---
+  duration_ms: 0.521042
+  type: 'test'
+  ...
+# Subtest: v47 memory authority terminates live children before rejecting malformed stdio
+ok 248 - v47 memory authority terminates live children before rejecting malformed stdio
+  ---
+  duration_ms: 0.507583
+  type: 'test'
+  ...
+# Subtest: v47 memory authority hard-bounds rejection when a child never closes
+ok 249 - v47 memory authority hard-bounds rejection when a child never closes
+  ---
+  duration_ms: 2026.386708
+  type: 'test'
+  ...
+# Subtest: v47 memory authority enforces strict A cleanup observer then B lifecycle
+ok 250 - v47 memory authority enforces strict A cleanup observer then B lifecycle
+  ---
+  duration_ms: 711.773708
+  type: 'test'
+  ...
+# Subtest: v47 memory authority cleans the invocation root on controller failure
+ok 251 - v47 memory authority cleans the invocation root on controller failure
+  ---
+  duration_ms: 248.84775
+  type: 'test'
+  ...
+# Subtest: v47 memory authority executes captured bytes after live and legacy decoys change
+ok 252 - v47 memory authority executes captured bytes after live and legacy decoys change
+  ---
+  duration_ms: 4448.232458
+  type: 'test'
+  ...
+# Subtest: v47 memory authority rejects hostile hook containers without observation
+ok 253 - v47 memory authority rejects hostile hook containers without observation
+  ---
+  duration_ms: 0.499584
+  type: 'test'
+  ...
+# Subtest: v47 memory authority revalidates invocation root identity after capture hooks
+ok 254 - v47 memory authority revalidates invocation root identity after capture hooks
+  ---
+  duration_ms: 57.383458
+  type: 'test'
+  ...
+# Subtest: v47 memory authority replay validator binds exact archive semantics and root
+ok 255 - v47 memory authority replay validator binds exact archive semantics and root
+  ---
+  duration_ms: 277.064667
+  type: 'test'
+  ...
+# Subtest: v47 memory authority returns a detached deeply frozen public receipt
+ok 256 - v47 memory authority returns a detached deeply frozen public receipt
+  ---
+  duration_ms: 689.236875
+  type: 'test'
+  ...
+# Subtest: v47 memory authority removes hostile hook causes from the public error
+ok 257 - v47 memory authority removes hostile hook causes from the public error
+  ---
+  duration_ms: 34.008541
+  type: 'test'
+  ...
+# Subtest: v47 memory authority preserves exact v36 and v37 archived RED lane counts
+ok 258 - v47 memory authority preserves exact v36 and v37 archived RED lane counts
+  ---
+  duration_ms: 1344.056375
+  type: 'test'
+  ...
+# Subtest: v47 inherited gates rehash sealed evidence and expose only current semantics
+ok 259 - v47 inherited gates rehash sealed evidence and expose only current semantics
+  ---
+  duration_ms: 15.701375
+  type: 'test'
+  ...
+# Subtest: v47 inherited gates reject mutated missing and reordered evidence data
+ok 260 - v47 inherited gates reject mutated missing and reordered evidence data
+  ---
+  duration_ms: 13.885167
+  type: 'test'
+  ...
+# Subtest: v47 inherited gates reject every broader retained v46 semantic family
+ok 261 - v47 inherited gates reject every broader retained v46 semantic family
+  ---
+  duration_ms: 18.063583
+  type: 'test'
+  ...
+# Subtest: v47 inherited gates freeze the complete exact memory mutation label set
+ok 262 - v47 inherited gates freeze the complete exact memory mutation label set
+  ---
+  duration_ms: 0.240625
+  type: 'test'
+  ...
+# Subtest: v47 inherited gates execute exact rejecting mutation families against real verifiers
+ok 263 - v47 inherited gates execute exact rejecting mutation families against real verifiers
+  ---
+  duration_ms: 9653.801416
+  type: 'test'
+  ...
+# Subtest: v47 inherited gates reject a fabricated decoy proof provider
+ok 264 - v47 inherited gates reject a fabricated decoy proof provider
+  ---
+  duration_ms: 0.123833
+  type: 'test'
+  ...
+# Subtest: v47 inherited gates bind decoy labels to successful real authority proof
+ok 265 - v47 inherited gates bind decoy labels to successful real authority proof
+  ---
+  duration_ms: 0.223167
+  type: 'test'
+  ...
+# Subtest: v47 quality decoy cleanup proves copied parent absence without swallowed removal errors
+ok 266 - v47 quality decoy cleanup proves copied parent absence without swallowed removal errors
+  ---
+  duration_ms: 0.325709
+  type: 'test'
+  ...
+# Subtest: v47 quality decoy labels bind isolated deterministic semantic experiments
+ok 267 - v47 quality decoy labels bind isolated deterministic semantic experiments
+  ---
+  duration_ms: 0.244125
+  type: 'test'
+  ...
+# Subtest: v47 quality module position mutations use seven byte-distinct candidates
+ok 268 - v47 quality module position mutations use seven byte-distinct candidates
+  ---
+  duration_ms: 0.059625
+  type: 'test'
+  ...
+# Subtest: v47 quality inherited documents and observed path closure reject unknown fields
+ok 269 - v47 quality inherited documents and observed path closure reject unknown fields
+  ---
+  duration_ms: 16.794083
+  type: 'test'
+  ...
+# Subtest: v47 quality mutation label verifier rejects root and nested Proxy with zero traps
+ok 270 - v47 quality mutation label verifier rejects root and nested Proxy with zero traps
+  ---
+  duration_ms: 0.186375
+  type: 'test'
+  ...
+# Subtest: v47 inherited preflight rejects root Proxy with zero traps
+ok 271 - v47 inherited preflight rejects root Proxy with zero traps
+  ---
+  duration_ms: 6.874667
+  type: 'test'
+  ...
+# Subtest: v47 inherited preflight rejects nested continuity Proxy with zero traps
+ok 272 - v47 inherited preflight rejects nested continuity Proxy with zero traps
+  ---
+  duration_ms: 6.409167
+  type: 'test'
+  ...
+# Subtest: v47 inherited preflight rejects nested array Proxy with zero traps
+ok 273 - v47 inherited preflight rejects nested array Proxy with zero traps
+  ---
+  duration_ms: 10.331875
+  type: 'test'
+  ...
+# Subtest: v47 inherited preflight rejects nested record Proxy with zero traps
+ok 274 - v47 inherited preflight rejects nested record Proxy with zero traps
+  ---
+  duration_ms: 6.622291
+  type: 'test'
+  ...
+# Subtest: v47 inherited preflight rejects top-level continuity accessor without invoking it
+ok 275 - v47 inherited preflight rejects top-level continuity accessor without invoking it
+  ---
+  duration_ms: 6.355209
+  type: 'test'
+  ...
+# Subtest: v47 inherited preflight rejects nested accessor without invoking it
+ok 276 - v47 inherited preflight rejects nested accessor without invoking it
+  ---
+  duration_ms: 8.626084
+  type: 'test'
+  ...
+# Subtest: v47 collector CHRONOLOGY makes artifact-seal verification uniquely last
+ok 277 - v47 collector CHRONOLOGY makes artifact-seal verification uniquely last
+  ---
+  duration_ms: 2.015167
+  type: 'test'
+  ...
+# Subtest: v47 collector CHRONOLOGY owns the real-time first33 seal last pipeline
+ok 278 - v47 collector CHRONOLOGY owns the real-time first33 seal last pipeline
+  ---
+  duration_ms: 4415.979083
+  type: 'test'
+  ...
+# Subtest: v47 collector CHRONOLOGY exposes a closed guarded default pipeline dispatch
+ok 279 - v47 collector CHRONOLOGY exposes a closed guarded default pipeline dispatch
+  ---
+  duration_ms: 0.4585
+  type: 'test'
+  ...
+# Subtest: v47 collector ORIGIN rejects coherent evidence replacement before artifact sealing
+ok 280 - v47 collector ORIGIN rejects coherent evidence replacement before artifact sealing
+  ---
+  duration_ms: 3703.179666
+  type: 'test'
+  ...
+# Subtest: v47 collector EXECUTABLE rejects fake current runtime and lexical target swap pre-payload
+ok 281 - v47 collector EXECUTABLE rejects fake current runtime and lexical target swap pre-payload
+  ---
+  duration_ms: 1.576541
+  type: 'test'
+  ...
+# Subtest: v47 collector EXECUTABLE resolves matrix runtime through trusted current Node and npx-cli
+ok 282 - v47 collector EXECUTABLE resolves matrix runtime through trusted current Node and npx-cli
+  ---
+  duration_ms: 586.958125
+  type: 'test'
+  ...
+# Subtest: v47 collector EXECUTABLE rejects matrix target drift before and after payload
+ok 283 - v47 collector EXECUTABLE rejects matrix target drift before and after payload
+  ---
+  duration_ms: 327.456375
+  type: 'test'
+  ...
+# Subtest: v47 collector TOCTOU never unlinks a foreign replacement or opens through a swapped ancestor
+ok 284 - v47 collector TOCTOU never unlinks a foreign replacement or opens through a swapped ancestor
+  ---
+  duration_ms: 27.647416
+  type: 'test'
+  ...
+# Subtest: v47 collector CHRONOLOGY rolls back a linked output without deleting a foreign replacement
+ok 285 - v47 collector CHRONOLOGY rolls back a linked output without deleting a foreign replacement
+  ---
+  duration_ms: 18.973625
+  type: 'test'
+  ...
+# Subtest: v47 collector CHRONOLOGY documents the canonical guarded pipeline request
+ok 286 - v47 collector CHRONOLOGY documents the canonical guarded pipeline request
+  ---
+  duration_ms: 0.482208
+  type: 'test'
+  ...
+# Subtest: v47 collector fixture exposes the exact immutable production category table
+ok 287 - v47 collector fixture exposes the exact immutable production category table
+  ---
+  duration_ms: 0.384583
+  type: 'test'
+  ...
+# Subtest: v47 multi-file descriptors serialize shared legacy copy and stable-read ownership
+ok 288 - v47 multi-file descriptors serialize shared legacy copy and stable-read ownership
+  ---
+  duration_ms: 0.079333
+  type: 'test'
+  ...
+# Subtest: v47 collector fixture closes exact pre-aggregate and syntax source lists
+ok 289 - v47 collector fixture closes exact pre-aggregate and syntax source lists
+  ---
+  duration_ms: 0.229
+  type: 'test'
+  ...
+# Subtest: v47 collector fixture exports exact immutable post-aggregate command descriptors
+ok 290 - v47 collector fixture exports exact immutable post-aggregate command descriptors
+  ---
+  duration_ms: 1.846042
+  type: 'test'
+  ...
+# Subtest: v47 collector binds the aggregate launcher correction only into post targeted closures
+ok 291 - v47 collector binds the aggregate launcher correction only into post targeted closures
+  ---
+  duration_ms: 0.048458
+  type: 'test'
+  ...
+# Subtest: v47 collector fixture binds the pathless cancellation correction only into exact targeted closures
+ok 292 - v47 collector fixture binds the pathless cancellation correction only into exact targeted closures
+  ---
+  duration_ms: 0.515
+  type: 'test'
+  ...
+# Subtest: v47 collector fixture uses exact spawnSync argv and binary options
+ok 293 - v47 collector fixture uses exact spawnSync argv and binary options
+  ---
+  duration_ms: 402.928584
+  type: 'test'
+  ...
+# Subtest: v47 collector fixture derives reported runtime from the captured executable
+ok 294 - v47 collector fixture derives reported runtime from the captured executable
+  ---
+  duration_ms: 483.041458
+  type: 'test'
+  ...
+# Subtest: v47 collector fixture rejects raw output at or above its bound
+ok 295 - v47 collector fixture rejects raw output at or above its bound
+  ---
+  duration_ms: 803.311292
+  type: 'test'
+  ...
+# Subtest: v47 collector fixture independently parses unambiguous TAP and exact ordered failures
+ok 296 - v47 collector fixture independently parses unambiguous TAP and exact ordered failures
+  ---
+  duration_ms: 566.435584
+  type: 'test'
+  ...
+# Subtest: v47 collector TAP parser counts nested node:test results outside the top-level plan
+ok 297 - v47 collector TAP parser counts nested node:test results outside the top-level plan
+  ---
+  duration_ms: 330.849
+  type: 'test'
+  ...
+# Subtest: v47 collector TAP parser rejects ambiguous nested scope structures
+ok 298 - v47 collector TAP parser rejects ambiguous nested scope structures
+  ---
+  duration_ms: 1681.681958
+  type: 'test'
+  ...
+# Subtest: v47 collector TAP parser accepts fenced YAML diagnostics as opaque content
+ok 299 - v47 collector TAP parser accepts fenced YAML diagnostics as opaque content
+  ---
+  duration_ms: 320.845708
+  type: 'test'
+  ...
+# Subtest: v47 collector TAP parser rejects unsafe numeric and phase pollution
+ok 300 - v47 collector TAP parser rejects unsafe numeric and phase pollution
+  ---
+  duration_ms: 5776.89875
+  type: 'test'
+  ...
+# Subtest: v47 collector TAP parser rejects invalid YAML diagnostic fences
+ok 301 - v47 collector TAP parser rejects invalid YAML diagnostic fences
+  ---
+  duration_ms: 721.359042
+  type: 'test'
+  ...
+# Subtest: v47 collector positive TAP categories fail closed on non-passing semantic summaries
+ok 302 - v47 collector positive TAP categories fail closed on non-passing semantic summaries
+  ---
+  duration_ms: 1440.582709
+  type: 'test'
+  ...
+# Subtest: v47 collector fixture rejects receipt and execution metadata mutations
+ok 303 - v47 collector fixture rejects receipt and execution metadata mutations
+  ---
+  duration_ms: 483.791083
+  type: 'test'
+  ...
+# Subtest: v47 collector fixture rejects category table missing extra duplicate and reorder
+ok 304 - v47 collector fixture rejects category table missing extra duplicate and reorder
+  ---
+  duration_ms: 0.536583
+  type: 'test'
+  ...
+# Subtest: v47 collector fixture rejects hostile Proxy and accessor graphs without observation
+ok 305 - v47 collector fixture rejects hostile Proxy and accessor graphs without observation
+  ---
+  duration_ms: 319.735917
+  type: 'test'
+  ...
+# Subtest: v47 collector fixture returns detached deeply frozen data and writes no formal artifacts
+ok 306 - v47 collector fixture returns detached deeply frozen data and writes no formal artifacts
+  ---
+  duration_ms: 341.353708
+  type: 'test'
+  ...
+# Subtest: v47 collector SPEC binds the exact thirteen-runtime cancellation matrix
+ok 307 - v47 collector SPEC binds the exact thirteen-runtime cancellation matrix
+  ---
+  duration_ms: 6073.181958
+  type: 'test'
+  ...
+# Subtest: v47 collector cancellation authority rejects every structural and semantic mutation
+ok 308 - v47 collector cancellation authority rejects every structural and semantic mutation
+  ---
+  duration_ms: 14214.942791
+  type: 'test'
+  ...
+# Subtest: v47 collector SPEC accepts only the exact five ordered future-Skill ENOENT failures
+ok 309 - v47 collector SPEC accepts only the exact five ordered future-Skill ENOENT failures
+  ---
+  duration_ms: 1279.581625
+  type: 'test'
+  ...
+# Subtest: v47 collector SPEC CLI dispatches real structured seal TMPDIR and residue probes
+ok 310 - v47 collector SPEC CLI dispatches real structured seal TMPDIR and residue probes
+  ---
+  duration_ms: 129.544333
+  type: 'test'
+  ...
+# Subtest: v47 collector SPEC validates exact predecessor-seal structured evidence
+ok 311 - v47 collector SPEC validates exact predecessor-seal structured evidence
+  ---
+  duration_ms: 1869.945875
+  type: 'test'
+  ...
+# Subtest: v47 collector SPEC validates exact source-tree-seal structured evidence
+ok 312 - v47 collector SPEC validates exact source-tree-seal structured evidence
+  ---
+  duration_ms: 1786.336708
+  type: 'test'
+  ...
+# Subtest: v47 collector SPEC validates exact artifact-seal structured evidence
+ok 313 - v47 collector SPEC validates exact artifact-seal structured evidence
+  ---
+  duration_ms: 1794.372958
+  type: 'test'
+  ...
+# Subtest: v47 collector SPEC validates exact caller-TMPDIR structured evidence
+ok 314 - v47 collector SPEC validates exact caller-TMPDIR structured evidence
+  ---
+  duration_ms: 1526.901625
+  type: 'test'
+  ...
+# Subtest: v47 collector SPEC validates exact zero-residue structured evidence
+ok 315 - v47 collector SPEC validates exact zero-residue structured evidence
+  ---
+  duration_ms: 1296.767833
+  type: 'test'
+  ...
+# Subtest: v47 collector QUALITY rejects an intermediate sealed-record symlink escape
+ok 316 - v47 collector QUALITY rejects an intermediate sealed-record symlink escape
+  ---
+  duration_ms: 26.947167
+  type: 'test'
+  ...
+# Subtest: v47 collector QUALITY rejects a chained intermediate symlink around the seal file
+ok 317 - v47 collector QUALITY rejects a chained intermediate symlink around the seal file
+  ---
+  duration_ms: 25.943083
+  type: 'test'
+  ...
+# Subtest: v47 collector QUALITY rejects a sealed-record ancestor replaced by a symlink
+ok 318 - v47 collector QUALITY rejects a sealed-record ancestor replaced by a symlink
+  ---
+  duration_ms: 28.678667
+  type: 'test'
+  ...
+# Subtest: v47 collector QUALITY enforces a closed child environment without observing hostile graphs
+ok 319 - v47 collector QUALITY enforces a closed child environment without observing hostile graphs
+  ---
+  duration_ms: 0.334166
+  type: 'test'
+  ...
+# Subtest: v47 collector QUALITY binds the exact closed environment without exposing values
+ok 320 - v47 collector QUALITY binds the exact closed environment without exposing values
+  ---
+  duration_ms: 647.167083
+  type: 'test'
+  ...
+# Subtest: v47 collector FIXTURE injects deterministic executable and launcher authority
+ok 321 - v47 collector FIXTURE injects deterministic executable and launcher authority
+  ---
+  duration_ms: 560.458291
+  type: 'test'
+  ...
+# Subtest: v47 collector cancellation payload keeps the closed child environment without launcher authority
+ok 322 - v47 collector cancellation payload keeps the closed child environment without launcher authority
+  ---
+  duration_ms: 327.592833
+  type: 'test'
+  ...
+# Subtest: v47 collector PATH authority derives and receipt-binds the exact child PATH
+ok 323 - v47 collector PATH authority derives and receipt-binds the exact child PATH
+  ---
+  duration_ms: 321.722416
+  type: 'test'
+  ...
+# Subtest: v47 collector cancellation receipt rejects fabricated launcher authority
+ok 324 - v47 collector cancellation receipt rejects fabricated launcher authority
+  ---
+  duration_ms: 330.800667
+  type: 'test'
+  ...
+# Subtest: v47 collector EXECUTABLE authority rejects a lexical alias of the current executable
+ok 325 - v47 collector EXECUTABLE authority rejects a lexical alias of the current executable
+  ---
+  duration_ms: 0.521459
+  type: 'test'
+  ...
+# Subtest: v47 collector TREE authority rejects a sealed contract changed immediately before the real command
+ok 326 - v47 collector TREE authority rejects a sealed contract changed immediately before the real command
+  ---
+  duration_ms: 273.854792
+  type: 'test'
+  ...
+# Subtest: v47 collector TREE authority binds pre and post snapshots and rebuilds current disk
+ok 327 - v47 collector TREE authority binds pre and post snapshots and rebuilds current disk
+  ---
+  duration_ms: 369.943833
+  type: 'test'
+  ...
+# Subtest: v47 collector SPEC observes source-tree and copied-root authority independently
+ok 328 - v47 collector SPEC observes source-tree and copied-root authority independently
+  ---
+  duration_ms: 321.179791
+  type: 'test'
+  ...
+# Subtest: v47 collector SPEC exposes an independent literal targeted source vector
+ok 329 - v47 collector SPEC exposes an independent literal targeted source vector
+  ---
+  duration_ms: 0.429125
+  type: 'test'
+  ...
+# Subtest: v47 source-tree seal builder exports the guarded pure contract surface
+ok 330 - v47 source-tree seal builder exports the guarded pure contract surface
+  ---
+  duration_ms: 0.048167
+  type: 'test'
+  ...
+# Subtest: v47 source-tree seal independently closes the complete existing file universe
+ok 331 - v47 source-tree seal independently closes the complete existing file universe
+  ---
+  duration_ms: 137.866
+  type: 'test'
+  ...
+# Subtest: v47 source-tree seal rejects included symlinks and enumeration root or ancestor swaps
+ok 332 - v47 source-tree seal rejects included symlinks and enumeration root or ancestor swaps
+  ---
+  duration_ms: 5.3075
+  type: 'test'
+  ...
+# Subtest: v47 source-tree seal rejects an included FIFO without opening or hanging on it
+ok 333 - v47 source-tree seal rejects an included FIFO without opening or hanging on it
+  ---
+  duration_ms: 29.688292
+  type: 'test'
+  ...
+# Subtest: v47 source-tree seal rejects a file inserted after the last enumerated snapshot
+ok 334 - v47 source-tree seal rejects a file inserted after the last enumerated snapshot
+  ---
+  duration_ms: 18.485291
+  type: 'test'
+  ...
+# Subtest: v47 source-tree seal writer revalidates every input after linking its output
+ok 335 - v47 source-tree seal writer revalidates every input after linking its output
+  ---
+  duration_ms: 59.483917
+  type: 'test'
+  ...
+# Subtest: v47 source-tree seal guarded writer is atomic no-overwrite and preserves foreign output
+ok 336 - v47 source-tree seal guarded writer is atomic no-overwrite and preserves foreign output
+  ---
+  duration_ms: 113.035334
+  type: 'test'
+  ...
+# Subtest: v47 source-tree seal CLI emits one compact receipt and remains guarded
+ok 337 - v47 source-tree seal CLI emits one compact receipt and remains guarded
+  ---
+  duration_ms: 137.184417
+  type: 'test'
+  ...
+# Subtest: v47 pipeline preparation CLI dispatch is canonical cwd-bound and passes no injections
+ok 338 - v47 pipeline preparation CLI dispatch is canonical cwd-bound and passes no injections
+  ---
+  duration_ms: 148.175959
+  type: 'test'
+  ...
+# Subtest: v47 pipeline preparation binds copy cwd TMPDIR tree and exact runtime executables
+ok 339 - v47 pipeline preparation binds copy cwd TMPDIR tree and exact runtime executables
+  ---
+  duration_ms: 1826.127959
+  type: 'test'
+  ...
+# Subtest: v47 pipeline preparation fails closed on output source copy and request mutations
+ok 340 - v47 pipeline preparation fails closed on output source copy and request mutations
+  ---
+  duration_ms: 1261.055458
+  type: 'test'
+  ...
+# Subtest: v47 pipeline preparation revalidates sealed source and copied bytes after callbacks
+ok 341 - v47 pipeline preparation revalidates sealed source and copied bytes after callbacks
+  ---
+  duration_ms: 1146.247292
+  type: 'test'
+  ...
+# Subtest: v47 pipeline preparation preserves and rejects hostile caller TMPDIR mutations
+ok 342 - v47 pipeline preparation preserves and rejects hostile caller TMPDIR mutations
+  ---
+  duration_ms: 1252.457583
+  type: 'test'
+  ...
+# Subtest: v47 production pipeline execution binds the live caller TMPDIR to preparation identity
+ok 343 - v47 production pipeline execution binds the live caller TMPDIR to preparation identity
+  ---
+  duration_ms: 485.41025
+  type: 'test'
+  ...
+1..343
+# tests 343
+# suites 0
+# pass 343
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 286262.182083

@@ -1,0 +1,112 @@
+TAP version 13
+# Subtest: v42 returned runtime metadata must resist a plain callback spoof
+not ok 1 - v42 returned runtime metadata must resist a plain callback spoof
+  ---
+  duration_ms: 83.081166
+  type: 'test'
+  location: '/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/test-results/skills/red-contracts/writing-ai-requirements-v43-v42-boundary-red.test.mjs:13:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    + actual - expected
+    
+    + '99.1.2'
+    - '24.14.1'
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: '24.14.1'
+  actual: '99.1.2'
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/test-results/skills/red-contracts/writing-ai-requirements-v43-v42-boundary-red.test.mjs:34:10)
+    async Test.run (node:internal/test_runner/test:1125:7)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:358:3)
+  ...
+# Subtest: v42 must reject an options Proxy without traps or disclosure
+not ok 2 - v42 must reject an options Proxy without traps or disclosure
+  ---
+  duration_ms: 0.684333
+  type: 'test'
+  location: '/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/test-results/skills/red-contracts/writing-ai-requirements-v43-v42-boundary-red.test.mjs:37:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly deep-equal:
+    + actual - expected
+    
+      {
+    +   disclosed: true,
+    -   disclosed: false,
+        rejected: true,
+    +   traps: 1
+    -   traps: 0
+      }
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+    traps: 0
+    rejected: true
+    disclosed: false
+  actual:
+    traps: 1
+    rejected: true
+    disclosed: true
+  operator: 'deepStrictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/test-results/skills/red-contracts/writing-ai-requirements-v43-v42-boundary-red.test.mjs:56:10)
+    async Test.run (node:internal/test_runner/test:1125:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:787:7)
+  ...
+# Subtest: v42 must reject a function Proxy without applying its trap
+not ok 3 - v42 must reject a function Proxy without applying its trap
+  ---
+  duration_ms: 76.32425
+  type: 'test'
+  location: '/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/test-results/skills/red-contracts/writing-ai-requirements-v43-v42-boundary-red.test.mjs:70:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    
+    1 !== 0
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 0
+  actual: 1
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/test-results/skills/red-contracts/writing-ai-requirements-v43-v42-boundary-red.test.mjs:83:10)
+    async Test.run (node:internal/test_runner/test:1125:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:787:7)
+  ...
+# Subtest: v42 must reject empty SemVer prerelease identifiers
+not ok 4 - v42 must reject empty SemVer prerelease identifiers
+  ---
+  duration_ms: 0.133417
+  type: 'test'
+  location: '/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/test-results/skills/red-contracts/writing-ai-requirements-v43-v42-boundary-red.test.mjs:86:1'
+  failureType: 'testCodeFailure'
+  error: 'Missing expected exception.'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+  operator: 'throws'
+  stack: |-
+    TestContext.<anonymous> (file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/test-results/skills/red-contracts/writing-ai-requirements-v43-v42-boundary-red.test.mjs:87:10)
+    Test.runInAsyncScope (node:async_hooks:228:14)
+    Test.run (node:internal/test_runner/test:1118:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:787:18)
+    Test.postRun (node:internal/test_runner/test:1247:19)
+    Test.run (node:internal/test_runner/test:1175:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:787:7)
+  ...
+1..4
+# tests 4
+# suites 0
+# pass 0
+# fail 4
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 195.283541

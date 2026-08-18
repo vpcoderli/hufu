@@ -1,0 +1,48 @@
+{
+  "evidence_version": 32,
+  "attempt": 1,
+  "run_id": "writing-ai-requirements-v32-green-attempt-1-20260730",
+  "fork_turns": "none",
+  "child_status": "completed",
+  "invocation": {
+    "path": "test-results/skills/invocations/writing-ai-requirements-v32-attempt-1-invocation.json",
+    "sha256": "sha256:7bff714c74c2b8b48b381ad81aee23c162347807590595a320c68eaf150c319f"
+  },
+  "recorded_started_at": "2026-07-30T08:27:30.000Z",
+  "response_completed_at": "2026-07-30T08:37:39.405Z",
+  "full_suite_count_boundary": {
+    "original_envelope": {
+      "tests": 708,
+      "pass": 703,
+      "fail": 5,
+      "expected_future_skill_enoent": 5,
+      "unexpected_failures": 0,
+      "skipped": 0,
+      "todo": 0
+    },
+    "append_only_correction": {
+      "path": "test-results/skills/writing-ai-requirements-v32-pre-evaluator-count-correction.json",
+      "sha256": "sha256:0a361a751e954757a8eaea9b59a2ff0be52dcd0109f5d8945d1cae5f6709f728",
+      "byte_length": 1759,
+      "corrected_full": {
+        "tests": 709,
+        "pass": 704,
+        "fail": 5,
+        "expected_future_skill_enoent": 5,
+        "unexpected_failures": 0,
+        "skipped": 0,
+        "todo": 0
+      }
+    }
+  },
+  "raw": {
+    "path": "test-results/skills/raw/writing-ai-requirements-v32-attempt-1-green.md",
+    "sha256": "sha256:500ff684bddd594d0d621f19815514d5be5235fb4ce18bb04f17b5b9c62ba497",
+    "byte_length": 33576
+  },
+  "child_final": {
+    "payload": "sha256:500ff684bddd594d0d621f19815514d5be5235fb4ce18bb04f17b5b9c62ba497",
+    "byte_length": 71,
+    "payload_sha256": "sha256:5814db52931e1deb03d3a942dee9c905c8012521104c860fa2741c72b06f73f2"
+  }
+}

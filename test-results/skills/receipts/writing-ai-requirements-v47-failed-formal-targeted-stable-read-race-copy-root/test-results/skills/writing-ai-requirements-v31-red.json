@@ -1,0 +1,107 @@
+{
+  "evidence_version": 31,
+  "recorded_at": "2026-07-29T12:29:16.000Z",
+  "status": "immutable_exact_v30_production_red",
+  "stable_command": "node --test --test-reporter=tap test-results/skills/snapshots/writing-ai-requirements-v31-production-red.test.mjs",
+  "stable_exit_code": 1,
+  "stable_tests": 7,
+  "stable_pass": 2,
+  "stable_fail": 5,
+  "stable_cancelled": 0,
+  "stable_skipped": 0,
+  "stable_todo": 0,
+  "live_contract_observation": {
+    "command": "node --test --test-reporter=tap tests/contracts/writing-ai-requirements-v31-strict-json.test.mjs tests/contracts/writing-ai-requirements-v31-fixed-label.test.mjs tests/contracts/writing-ai-requirements-v31-skill-examples.test.mjs tests/contracts/writing-ai-requirements-v31-artifact-helper.test.mjs",
+    "exit_code": 1,
+    "tests": 18,
+    "pass": 5,
+    "fail": 13,
+    "cancelled": 0,
+    "skipped": 0,
+    "todo": 0
+  },
+  "defect_classes": {
+    "duplicate_decoded_object_keys": true,
+    "strict_json_lexing_and_unicode": true,
+    "fixed_canonical_label_contract": true,
+    "runtime_label_form_safety": true,
+    "visible_label_uniqueness": true,
+    "skill_and_artifact_helper_guidance": true
+  },
+  "stable_test": {
+    "path": "test-results/skills/snapshots/writing-ai-requirements-v31-production-red.test.mjs",
+    "sha256": "sha256:fac71ee774c07c245f0338ee891c00399eef32dfdf2c9baf49980e29d93377b6",
+    "byte_length": 10263,
+    "mtime_ms": 1785328010349,
+    "mtime": "2026-07-29T12:26:50.349Z"
+  },
+  "stable_tap": {
+    "path": "test-results/skills/snapshots/writing-ai-requirements-v31-production-red.tap",
+    "sha256": "sha256:9a11a78bb462a4d7e734e3c554100938a935992d02c6aa89d5b491682511d679",
+    "byte_length": 5214,
+    "mtime_ms": 1785328052436,
+    "mtime": "2026-07-29T12:27:32.436Z"
+  },
+  "exact_v30_authority": {
+    "record": {
+      "path": "test-results/skills/writing-ai-requirements-v30-frozen-runtime.json",
+      "sha256": "sha256:3859dde901fb64c20999b373b965063839bcaa50c548628aee12d348456f61ad",
+      "byte_length": 3765
+    },
+    "skill": "sha256:a3bc142e0e330b682609e0d9e5bb37a59f265384c7d3d9b3ddb6885000e8453d",
+    "schema": "sha256:1babfd649a1ef80acc44b2dee723de566a40bca20e171904db4ad47b35d4f220",
+    "validator": "sha256:6e98e0c98551e0a4722c365f023b2b86913c73efee709365c8276b2bc43c2c98",
+    "replay_verifier": "sha256:74cd6afdf8914f5de9c13c0be06df3b8525d38d43a1ef3a6c72df5f37dac3083",
+    "frozen_inputs": 10,
+    "runtime_modules": 8,
+    "mutable_current_imports_in_stable_test": 0
+  },
+  "v30_red_history": {
+    "append_only_correction": {
+      "path": "test-results/skills/writing-ai-requirements-v30-production-red-stability-correction.json",
+      "sha256": "sha256:7eda01279e2054638ca2f1899460eb7f0fa2cd7164767042eeedc64d2c96a187",
+      "byte_length": 1971
+    },
+    "stable_rebound": {
+      "path": "test-results/skills/writing-ai-requirements-v31-v30-production-red-rebound.json",
+      "sha256": "sha256:64a036329035ed68045984fe51223b738beb429160b2a5bf0c516eda07d1e3de",
+      "byte_length": 2422,
+      "tests": 6,
+      "pass": 2,
+      "fail": 4
+    }
+  },
+  "frozen_preproduction_inputs": {
+    "helper": "sha256:a73a2cb189f25d286a65c51c6cdf1be12177eaccde6490a07c2a001dadfb4faa",
+    "strict_json_contract": "sha256:52f1798071fdbfbabc61a3afeb5a9afe5d669c8ec87e6190205aec3766010a1b",
+    "fixed_label_contract": "sha256:2372229843ad9e9e98e40d003aba72744bd27e3c12cbdfb69b536de8ca38be61",
+    "skill_examples_contract": "sha256:a8002ce0c82134f88869caf034b1075a5cc6296d66e457db39119bba8dc654a0",
+    "artifact_helper_contract": "sha256:4f558ea049e34fdaee3cffb93a4b1f4e3889f83313279e162644e002a196a48c"
+  },
+  "production_before_change": {
+    "skill": {
+      "sha256": "sha256:a3bc142e0e330b682609e0d9e5bb37a59f265384c7d3d9b3ddb6885000e8453d",
+      "byte_length": 6668
+    },
+    "schema": {
+      "sha256": "sha256:1babfd649a1ef80acc44b2dee723de566a40bca20e171904db4ad47b35d4f220",
+      "byte_length": 33179
+    },
+    "validator": {
+      "sha256": "sha256:6e98e0c98551e0a4722c365f023b2b86913c73efee709365c8276b2bc43c2c98",
+      "byte_length": 41588
+    },
+    "frozen_helper": {
+      "sha256": "sha256:74cd6afdf8914f5de9c13c0be06df3b8525d38d43a1ef3a6c72df5f37dac3083",
+      "byte_length": 20788
+    }
+  },
+  "semantic_categories": {
+    "authority_and_identity": "pass",
+    "v30_red_rebound": "pass",
+    "duplicate_key_and_strict_json": "fail_before_v31",
+    "fixed_label_schema": "fail_before_v31",
+    "label_safety": "fail_before_v31",
+    "visible_label_uniqueness": "fail_before_v31"
+  }
+}

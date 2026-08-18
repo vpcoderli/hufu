@@ -1,0 +1,58 @@
+{
+  "protocol": "ai-sdlc-v47-failed-formal-run-v1",
+  "status": "rolled_back_before_artifact_seal",
+  "failed_stage": "pre_aggregate_core_current",
+  "diagnosis": {
+    "kind": "non_hermetic_contract_fixtures_under_formal_preparation_state",
+    "collector_child_environment": {
+      "LANG": "C",
+      "LC_ALL": "C",
+      "TZ": "UTC"
+    },
+    "exact_reproduction_command": "/usr/local/bin/node --test --test-reporter=tap tests/contracts/writing-ai-requirements-v47-memory-evidence.test.mjs",
+    "exact_reproduction_status": 1,
+    "tests": 119,
+    "pass": 115,
+    "fail": 4,
+    "failed_tests": [
+      "v47 collector SPEC binds the exact thirteen-runtime cancellation matrix",
+      "v47 collector cancellation payload keeps the closed child environment without launcher authority",
+      "v47 collector cancellation receipt rejects fabricated launcher authority",
+      "v47 source-tree seal rejects an included FIFO without opening or hanging on it"
+    ],
+    "production_fail_closed_semantics_failed": false,
+    "legacy_cancellation_fixture_observed_formal_pipeline_request": true,
+    "fifo_fixture_depended_on_process_path": true
+  },
+  "archived_source_tree_seal": {
+    "path": "test-results/skills/seals/writing-ai-requirements-v47-failed-formal-current-core-source-tree-seal.json",
+    "sha256": "sha256:7db28c8c61936b86487d05b44066b05c4c54d041265ad337c85f0a34552b3c8e",
+    "byte_length": 258273,
+    "record_count": 1178
+  },
+  "archived_pipeline_request": {
+    "path": "test-results/skills/receipts/writing-ai-requirements-v47-failed-formal-current-core-pipeline-request.json",
+    "sha256": "sha256:2a8e603ae21824b5ba9deb32a5d4884a6eb59540abe0cee9ea78988660c1855c",
+    "byte_length": 22391,
+    "category_count": 34
+  },
+  "archived_copy_root": {
+    "path": "test-results/skills/receipts/writing-ai-requirements-v47-failed-formal-current-core-copy-root",
+    "file_count": 1179,
+    "source_tree_seal_verified": true,
+    "verified_seal_sha256": "sha256:7db28c8c61936b86487d05b44066b05c4c54d041265ad337c85f0a34552b3c8e"
+  },
+  "archived_caller_tmpdir": {
+    "path": "test-results/skills/receipts/writing-ai-requirements-v47-failed-formal-current-core-caller-tmpdir",
+    "mode": "0700",
+    "empty": true
+  },
+  "rollback_state": {
+    "aggregate_request_absent": true,
+    "artifact_seal_absent": true,
+    "aggregate_absent": true,
+    "formal_transcripts_absent": true,
+    "formal_category_receipts_absent": true
+  },
+  "successor_source_seal_required": true
+}

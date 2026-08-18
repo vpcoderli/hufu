@@ -1,0 +1,73 @@
+{
+  "evidence_version": 39,
+  "recorded_at": "2026-07-31T01:53:04.000Z",
+  "status": "genuine_hostile_child_environment_red_before_v39_helper",
+  "command": "node --test --test-reporter=tap tests/contracts/writing-ai-requirements-v39-sealed-child-environment.test.mjs",
+  "observed": {
+    "tests": 3,
+    "pass": 0,
+    "fail": 3,
+    "skipped": 0,
+    "todo": 0,
+    "old_v38_nested_counts_before_sentinel_assertion": {
+      "tests": 20,
+      "pass": 1,
+      "fail": 19,
+      "skipped": 0,
+      "todo": 0
+    },
+    "hostile_node_options_data_import_wrote_sentinel": true,
+    "old_v38_spreads_host_environment": true,
+    "old_v38_has_bounded_timeout": false,
+    "old_v36_v37_controllers_derive_child_env_from_process_env": true,
+    "old_v36_v37_controllers_pass_derived_env_to_spawn": true,
+    "old_v36_v37_controllers_have_bounded_timeout": false
+  },
+  "failed_capabilities": [
+    "exclude executable NODE_OPTIONS from the replay child",
+    "construct the complete child environment from an explicit allowlist",
+    "bound every historical RED replay spawn with a timeout"
+  ],
+  "source_identities": [
+    {
+      "path": "docs/superpowers/specs/2026-07-31-writing-ai-requirements-v39-sealed-child-environment-design.md",
+      "sha256": "sha256:b3d8ce0606c01786c492edc25681b75d2e1eb6b86abc37626e9f9465894ed25d",
+      "byte_length": 5859
+    },
+    {
+      "path": "docs/superpowers/plans/2026-07-31-writing-ai-requirements-v39.md",
+      "sha256": "sha256:21cfd85555699ee215160ed8ea0d04c427d9ccf0c5d2c8feef081d5f618c69ec",
+      "byte_length": 3394
+    },
+    {
+      "path": "tests/contracts/writing-ai-requirements-v39-sealed-child-environment.test.mjs",
+      "sha256": "sha256:8874e0914cbf4a29ed3205a10e338337de3d8b7e1e4e0ff4da1a964df9e37c0e",
+      "byte_length": 3297
+    },
+    {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v39-hostile-env-red.tap",
+      "sha256": "sha256:5b035e4cc71812fd5d492077d65eccf051074e77971a4346bfbab4718c612ff4",
+      "byte_length": 4580
+    },
+    {
+      "path": "tests/helpers/writing-ai-requirements-v38-isolated-red-replay.mjs",
+      "sha256": "sha256:b85c67bba09c3e98dda0d66d7f9b03067444b0eb43947a7d33f7e2172f0236bb",
+      "byte_length": 18708
+    },
+    {
+      "path": "tests/contracts/writing-ai-requirements-v36-v35-archived-red-replay.test.mjs",
+      "sha256": "sha256:0118721a9733340de18eb60aa76c14b3eb6edf2884ab2211d824260767f22b18",
+      "byte_length": 11418
+    },
+    {
+      "path": "tests/contracts/writing-ai-requirements-v37-archived-red-replay.test.mjs",
+      "sha256": "sha256:d04047230496afa0b8091e150402587b9305a6f2098a869df1a21e5c00c508d0",
+      "byte_length": 6590
+    },
+    {
+      "path": "test-results/skills/writing-ai-requirements-v39-v38-final-seal.json",
+      "sha256": "sha256:8f9a7008ff4af50886f9bfe9d48cec7e354e5bb531534a3b5c030f8f2f17741b",
+      "byte_length": 2250
+    }
+  ]
+}

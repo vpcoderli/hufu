@@ -1,0 +1,87 @@
+{
+  "evidence_version": 28,
+  "phase": "red",
+  "recorded_at": "2026-07-29T08:17:08.157Z",
+  "status": "replayable_failure",
+  "command": "node --test --test-reporter=tap test-results/skills/snapshots/writing-ai-requirements-v28-red-v27-adversarial.test.mjs",
+  "exit_code": 1,
+  "tests": 6,
+  "passed": 1,
+  "failed": 5,
+  "cancelled": 0,
+  "skipped": 0,
+  "todo": 0,
+  "unexpected_failures": 0,
+  "test": {
+    "path": "test-results/skills/snapshots/writing-ai-requirements-v28-red-v27-adversarial.test.mjs",
+    "sha256": "sha256:0c037cb2850639e3874dd44277bec79c053eaad05474903526a9a2697879e393",
+    "byte_length": 17143,
+    "mtime_ms": 1785312773572.738,
+    "mtime": "2026-07-29T08:12:53.573Z"
+  },
+  "tap": {
+    "path": "test-results/skills/snapshots/writing-ai-requirements-v28-red-v27-adversarial.tap",
+    "sha256": "sha256:f1f7b298559a3daa39194eeab27fc12a1e94d34bb8b4c3986ac093ae2b2b2501",
+    "byte_length": 8947,
+    "mtime_ms": 1785312912550.2676,
+    "mtime": "2026-07-29T08:15:12.550Z"
+  },
+  "v27_correction": {
+    "path": "test-results/skills/writing-ai-requirements-v27-symbol-ref-correction.json",
+    "sha256": "sha256:41bff3ade48c85c65e4f96b9d84a3ee87c4bb2f44157752b7db6d5f360f8ed2f",
+    "byte_length": 7246,
+    "mtime_ms": 1785313017497.8142,
+    "mtime": "2026-07-29T08:16:57.498Z",
+    "recorded_at": "2026-07-29T08:15:32.204Z",
+    "history_policy": "append_only"
+  },
+  "exact_v27_authority": {
+    "runtime_record": {
+      "path": "test-results/skills/writing-ai-requirements-v27-frozen-runtime.json",
+      "sha256": "sha256:c3375664522dec10b4b628cfc8135846605bceeaec6b713231c34c4f471f4155",
+      "byte_length": 3697
+    },
+    "verifier": {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v27-replay-verifier.mjs",
+      "sha256": "sha256:0ef140cb06a6c0d691d304e9d2ae27b4f75981f43ae98835afd0f2f06be957f3",
+      "byte_length": 20788
+    },
+    "exact_frozen_input_count": 10,
+    "exact_runtime_module_count": 8,
+    "stable_data_url_import": true
+  },
+  "formal_adversarial_matrix": {
+    "case_count": 15,
+    "case_ids": [
+      "connector-token",
+      "token-array-clause-assembly",
+      "known-postgresql-disguised-as-domain",
+      "goal-quality-attribute-role",
+      "trigger-subject-role",
+      "outcome-object-actor-role",
+      "measurement-unit-subject-role",
+      "measurement-population-object-role",
+      "quality-attribute-in-scope-qualifier",
+      "multiple-quality-attributes-one-claim",
+      "non-enumerable-text",
+      "getter-backed-object",
+      "prototype-inherited-display-text",
+      "condition-ref-to-question",
+      "temporal-ref-to-assumption"
+    ],
+    "schema_wrong_accepts": 15,
+    "captured_current_v27_wrong_accepts": 14,
+    "true_frozen_v27_wrong_accepts": 14,
+    "schema_runtime_mismatches": 1,
+    "descriptor_attack_count": 3,
+    "captured_current_v27_descriptor_wrong_accepts": 3,
+    "true_frozen_v27_descriptor_wrong_accepts": 3
+  },
+  "immutability": {
+    "production_version_at_red": 27,
+    "production_files_modified_before_red": 0,
+    "v27_original_files_modified": 0,
+    "red_test_and_tap_are_immutable_successor_inputs": true,
+    "further_red_edits_require_version_29": true
+  }
+}

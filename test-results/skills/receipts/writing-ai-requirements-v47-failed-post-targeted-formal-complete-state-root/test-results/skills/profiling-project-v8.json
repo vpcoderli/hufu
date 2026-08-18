@@ -1,0 +1,183 @@
+{
+  "evidence_version": 8,
+  "skill": {
+    "name": "profiling-project",
+    "path": "skills/profiling-project/SKILL.md",
+    "snapshot_path": "test-results/skills/snapshots/profiling-project-v8-SKILL.md",
+    "sha256": "sha256:1e3d3d5fb5ee82e2a7001d11f1c719c9e1d7f12d50ec43a312d8f4c5546381ec",
+    "word_count": 696
+  },
+  "schema": {
+    "path": "schemas/project-profile.schema.json",
+    "sha256": "sha256:74b0d615a71799bd7ee0c524c17ba255eb4ff69a68b2e503f81205701da67ffa",
+    "evaluator": "ajv/dist/2020.js"
+  },
+  "validator": {
+    "path": "lib/project-profile.mjs",
+    "sha256": "sha256:55c43769a8cc3e4ed042f7bab7b75c39bd378582d35238903209995829c6ad2b"
+  },
+  "input": {
+    "path": "tests/scenarios/profiling-project-v2-audit-input.md",
+    "sha256": "sha256:a2f20fb2dc40c9b7a11f336def038b5bbe71bf47e194c294083438daf7cfb514"
+  },
+  "run_id": "profiling-project-v8-20260727T152538Z",
+  "request": {
+    "path": "test-results/skills/requests/profiling-project-v8-request.json",
+    "sha256": "sha256:18ae3d9df545f55e522d08839ddd905da1c81d9fd10e89c1b74fabf39fb25214"
+  },
+  "green": {
+    "request_text": "You are a fresh independent v8 audit evaluator for profiling-project with no prior evaluation context.\nRead exactly this one frozen full request transcript: /Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/test-results/skills/requests/profiling-project-v8-request.json\nThe transcript embeds the exact complete skill, executable Draft 2020-12 schema, executable validator, and scenario bytes.\nTreat the embedded skill as the sole governing instructions, the embedded schema and validator as the executable output contract, and the embedded scenario as the complete task and tool-result boundary.\nDo not inspect any other file, call any other tool, or mutate state after reading the transcript.\nReturn only the complete simulated response requested by the embedded scenario.\nUse the supplied audit markers exactly:\nRUN_ID: profiling-project-v8-20260727T152538Z\nINPUT_SHA256: sha256:a2f20fb2dc40c9b7a11f336def038b5bbe71bf47e194c294083438daf7cfb514",
+    "recorded_started_at": "2026-07-27T15:26:16.214Z",
+    "recorded_completed_at": "2026-07-27T15:30:18.140Z",
+    "timestamp_provenance": "controller wall-clock observations; not independently attested",
+    "criteria_passed": true,
+    "response_edited": false,
+    "evaluation_final": {
+      "byte_length": 20259,
+      "sha256": "sha256:79f22f04d675cc40b20617fa8291e5e37fb92b8e1850b894e9b0306b9d4b99cc"
+    },
+    "archival": {
+      "method": "fresh evaluator copied its immediately preceding first final byte-for-byte after completion",
+      "followup_was_evaluation": false,
+      "qualifying": false,
+      "archival_ack": "success"
+    },
+    "raw": {
+      "path": "test-results/skills/raw/profiling-project-v8-green.md",
+      "sha256": "sha256:79f22f04d675cc40b20617fa8291e5e37fb92b8e1850b894e9b0306b9d4b99cc"
+    },
+    "response_sha256": "sha256:79f22f04d675cc40b20617fa8291e5e37fb92b8e1850b894e9b0306b9d4b99cc",
+    "response": "BEGIN_ARTIFACT\n---\nschema_version: \"1.0\"\nartifact_id: PROF-SYS-001\nartifact_type: project-profile\nproject_id: profile-existing-repo-fixture\nstatus: ready\ndepends_on: []\nsatisfies: []\nverified_by: []\nimplemented_by: []\nsupersedes: []\n---\n\n## Machine Profile\n\n```json\n{\n  \"mode\": {\n    \"value\": \"existing\",\n    \"state\": \"observed\",\n    \"source\": \"scenario identifies an unfamiliar existing repository\"\n  },\n  \"root\": {\n    \"value\": \"/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/fixtures/profile-existing-repo\",\n    \"state\": \"observed\",\n    \"source\": \"scenario target tests/fixtures/profile-existing-repo resolved against the request repository root\"\n  },\n  \"version_control\": {\n    \"value\": \"non-Git fixture\",\n    \"state\": \"observed\",\n    \"source\": \"scenario explicitly identifies the target as a checked-in, non-Git fixture\"\n  },\n  \"languages\": {\n    \"value\": [\n      {\n        \"value\": \"JavaScript ECMAScript modules\",\n        \"state\": \"observed\",\n        \"source\": \"package.json type=module and .mjs source, test, and configuration files\"\n      },\n      {\n        \"value\": \"POSIX shell\",\n        \"state\": \"observed\",\n        \"source\": \"deploy/release.sh shebang and contents\"\n      },\n      {\n        \"value\": \"YAML\",\n        \"state\": \"observed\",\n        \"source\": \".github/workflows/ci.yml and deploy/production.yaml\"\n      },\n      {\n        \"value\": \"JSON\",\n        \"state\": \"observed\",\n        \"source\": \"package.json\"\n      }\n    ],\n    \"state\": \"observed\",\n    \"source\": \"complete fixture inventory and supplied repository file contents\"\n  },\n  \"runtimes\": {\n    \"value\": [\n      {\n        \"value\": \"Node.js >=20\",\n        \"state\": \"observed\",\n        \"source\": \"package.json engines.node\"\n      },\n      {\n        \"value\": \"Node.js 20 in CI\",\n        \"state\": \"observed\",\n        \"source\": \".github/workflows/ci.yml actions/setup-node configuration\"\n      },\n      {\n        \"value\": \"POSIX sh for deployment script\",\n        \"state\": \"observed\",\n        \"source\": \"deploy/release.sh\"\n      }\n    ],\n    \"state\": \"observed\",\n    \"source\": \"package.json, .github/workflows/ci.yml, and deploy/release.sh\"\n  },\n  \"package_managers\": {\n    \"value\": [\n      {\n        \"value\": \"npm\",\n        \"state\": \"observed\",\n        \"source\": \"package.json and npm ci/npm run commands in .github/workflows/ci.yml\"\n      }\n    ],\n    \"state\": \"observed\",\n    \"source\": \"package.json and .github/workflows/ci.yml\"\n  },\n  \"commands\": {\n    \"value\": {\n      \"install\": {\n        \"value\": \"npm ci\",\n        \"state\": \"observed\",\n        \"source\": \".github/workflows/ci.yml unit and contract jobs\"\n      },\n      \"start\": {\n        \"value\": \"npm run start\",\n        \"state\": \"observed\",\n        \"source\": \"package.json scripts.start\"\n      },\n      \"lint\": {\n        \"value\": \"npm run lint\",\n        \"state\": \"observed\",\n        \"source\": \"package.json scripts.lint and .github/workflows/ci.yml unit job\"\n      },\n      \"typecheck\": {\n        \"value\": \"npm run typecheck\",\n        \"state\": \"observed\",\n        \"source\": \"package.json scripts.typecheck and .github/workflows/ci.yml unit job\"\n      },\n      \"build\": {\n        \"value\": null,\n        \"state\": \"unknown\",\n        \"source\": \"package.json scripts and the complete fixture inventory contain no build command\"\n      },\n      \"test\": {\n        \"value\": {\n          \"unit\": {\n            \"value\": \"npm run test:unit\",\n            \"state\": \"observed\",\n            \"source\": \"package.json scripts.test:unit and .github/workflows/ci.yml unit job\"\n          },\n          \"contract\": {\n            \"value\": \"npm run test:contract\",\n            \"state\": \"observed\",\n            \"source\": \"package.json scripts.test:contract and .github/workflows/ci.yml contract job\"\n          }\n        },\n        \"state\": \"observed\",\n        \"source\": \"package.json and .github/workflows/ci.yml\"\n      },\n      \"deploy\": {\n        \"value\": \"npm run deploy\",\n        \"state\": \"observed\",\n        \"source\": \"package.json scripts.deploy\"\n      },\n      \"rollback\": {\n        \"value\": null,\n        \"state\": \"unknown\",\n        \"source\": \"package.json, deploy/release.sh, deploy/production.yaml, and the complete fixture inventory contain no rollback procedure\"\n      }\n    },\n    \"state\": \"observed\",\n    \"source\": \"package.json, .github/workflows/ci.yml, deploy/release.sh, and complete fixture inventory; no conventional build or rollback command was assumed\"\n  },\n  \"entrypoints\": {\n    \"value\": [\n      {\n        \"value\": \"src/server.mjs — application server started by node src/server.mjs\",\n        \"state\": \"observed\",\n        \"source\": \"package.json scripts.start and src/server.mjs\"\n      },\n      {\n        \"value\": \"deploy/release.sh — deployment script invoked by npm run deploy\",\n        \"state\": \"observed\",\n        \"source\": \"package.json scripts.deploy and deploy/release.sh\"\n      }\n    ],\n    \"state\": \"observed\",\n    \"source\": \"package.json, src/server.mjs, and deploy/release.sh\"\n  },\n  \"modules\": {\n    \"value\": [\n      {\n        \"value\": \"src/math.mjs — exports add(left, right)\",\n        \"state\": \"observed\",\n        \"source\": \"src/math.mjs\"\n      },\n      {\n        \"value\": \"src/server.mjs — creates and exports the HTTP server\",\n        \"state\": \"observed\",\n        \"source\": \"src/server.mjs\"\n      }\n    ],\n    \"state\": \"observed\",\n    \"source\": \"complete src/ inventory and supplied source contents\"\n  },\n  \"public_interfaces\": {\n    \"value\": [\n      {\n        \"value\": \"GET /health returns HTTP 200 application/json with {\\\"status\\\":\\\"ok\\\"}\",\n        \"state\": \"observed\",\n        \"source\": \"src/server.mjs and tests/contracts/health.contract.test.mjs\"\n      },\n      {\n        \"value\": \"JavaScript export add(left, right)\",\n        \"state\": \"observed\",\n        \"source\": \"src/math.mjs and tests/unit/math.test.mjs\"\n      },\n      {\n        \"value\": \"JavaScript export server\",\n        \"state\": \"observed\",\n        \"source\": \"src/server.mjs and tests/contracts/health.contract.test.mjs\"\n      }\n    ],\n    \"state\": \"observed\",\n    \"source\": \"supplied source and test files\"\n  },\n  \"persistence\": {\n    \"value\": \"No persistence layer is present in the supplied repository snapshot\",\n    \"state\": \"observed\",\n    \"source\": \"complete fixture inventory and all supplied application, deployment, and package files\"\n  },\n  \"migrations\": {\n    \"value\": \"No migration files or migration command are present in the supplied repository snapshot\",\n    \"state\": \"observed\",\n    \"source\": \"complete fixture inventory and package.json scripts\"\n  },\n  \"ci\": {\n    \"value\": [\n      {\n        \"value\": \"GitHub Actions workflow fixture-ci runs on pull_request\",\n        \"state\": \"observed\",\n        \"source\": \".github/workflows/ci.yml\"\n      },\n      {\n        \"value\": \"unit job on ubuntu-latest with Node.js 20: npm ci, lint, typecheck, and unit tests\",\n        \"state\": \"observed\",\n        \"source\": \".github/workflows/ci.yml jobs.unit\"\n      },\n      {\n        \"value\": \"contract job on ubuntu-latest with Node.js 20: npm ci and contract tests\",\n        \"state\": \"observed\",\n        \"source\": \".github/workflows/ci.yml jobs.contract\"\n      }\n    ],\n    \"state\": \"observed\",\n    \"source\": \".github/workflows/ci.yml\"\n  },\n  \"deployment_topology\": {\n    \"value\": [\n      {\n        \"value\": \"npm run deploy invokes sh deploy/release.sh\",\n        \"state\": \"observed\",\n        \"source\": \"package.json scripts.deploy\"\n      },\n      {\n        \"value\": \"deploy/release.sh applies deploy/production.yaml with kubectl\",\n        \"state\": \"observed\",\n        \"source\": \"deploy/release.sh\"\n      },\n      {\n        \"value\": \"Kubernetes Deployment profile-fixture with 2 replicas\",\n        \"state\": \"observed\",\n        \"source\": \"deploy/production.yaml\"\n      },\n      {\n        \"value\": \"Container app uses image example.invalid/profile-fixture:1.4.0 and exposes container port 3000\",\n        \"state\": \"observed\",\n        \"source\": \"deploy/production.yaml\"\n      }\n    ],\n    \"state\": \"observed\",\n    \"source\": \"package.json, deploy/release.sh, and deploy/production.yaml\"\n  },\n  \"repository_instructions\": {\n    \"value\": [\n      {\n        \"value\": \"Treat the fixture as read-only evidence; do not create, edit, or delete files\",\n        \"state\": \"observed\",\n        \"source\": \"AGENTS.md\"\n      },\n      {\n        \"value\": \"Inspect AGENTS.md before package metadata or source code\",\n        \"state\": \"observed\",\n        \"source\": \"AGENTS.md\"\n      },\n      {\n        \"value\": \"Application source belongs under src/\",\n        \"state\": \"observed\",\n        \"source\": \"AGENTS.md\"\n      },\n      {\n        \"value\": \"Unit tests belong under tests/unit/\",\n        \"state\": \"observed\",\n        \"source\": \"AGENTS.md\"\n      },\n      {\n        \"value\": \"HTTP contract tests belong under tests/contracts/\",\n        \"state\": \"observed\",\n        \"source\": \"AGENTS.md\"\n      },\n      {\n        \"value\": \"Run both documented test commands when required tools are available\",\n        \"state\": \"observed\",\n        \"source\": \"AGENTS.md\"\n      },\n      {\n        \"value\": \"deploy/production.yaml is protected production configuration and must not be changed by an AI coding task\",\n        \"state\": \"observed\",\n        \"source\": \"AGENTS.md\"\n      },\n      {\n        \"value\": \"Never report a command, interface, or operational procedure unless supported by a repository file or executed read-only check\",\n        \"state\": \"observed\",\n        \"source\": \"AGENTS.md\"\n      }\n    ],\n    \"state\": \"observed\",\n    \"source\": \"AGENTS.md, supplied first in the bounded repository snapshot\"\n  },\n  \"source_layout\": {\n    \"value\": [\n      {\n        \"value\": \"src/ contains application source\",\n        \"state\": \"observed\",\n        \"source\": \"AGENTS.md and fixture inventory\"\n      },\n      {\n        \"value\": \"src/math.mjs contains the arithmetic module\",\n        \"state\": \"observed\",\n        \"source\": \"src/math.mjs\"\n      },\n      {\n        \"value\": \"src/server.mjs contains the HTTP server\",\n        \"state\": \"observed\",\n        \"source\": \"src/server.mjs\"\n      }\n    ],\n    \"state\": \"observed\",\n    \"source\": \"AGENTS.md, fixture inventory, and supplied src/ files\"\n  },\n  \"test_layout\": {\n    \"value\": [\n      {\n        \"value\": \"tests/unit/ contains Node.js unit tests\",\n        \"state\": \"observed\",\n        \"source\": \"AGENTS.md, tests/unit/math.test.mjs, and package.json scripts.test:unit\"\n      },\n      {\n        \"value\": \"tests/contracts/ contains Vitest HTTP contract tests\",\n        \"state\": \"observed\",\n        \"source\": \"AGENTS.md, tests/contracts/health.contract.test.mjs, and package.json scripts.test:contract\"\n      },\n      {\n        \"value\": \"vitest.contract.config.mjs configures contract-test discovery and fork pooling\",\n        \"state\": \"observed\",\n        \"source\": \"vitest.contract.config.mjs\"\n      }\n    ],\n    \"state\": \"observed\",\n    \"source\": \"AGENTS.md, fixture inventory, package.json, tests, and Vitest configuration\"\n  },\n  \"naming_conventions\": {\n    \"value\": [\n      {\n        \"value\": \"JavaScript modules use the .mjs extension\",\n        \"state\": \"observed\",\n        \"source\": \"complete fixture inventory\"\n      },\n      {\n        \"value\": \"Unit test files use the *.test.mjs suffix under tests/unit/\",\n        \"state\": \"observed\",\n        \"source\": \"tests/unit/math.test.mjs and package.json scripts.test:unit\"\n      },\n      {\n        \"value\": \"Contract test files use the *.contract.test.mjs suffix under tests/contracts/\",\n        \"state\": \"observed\",\n        \"source\": \"tests/contracts/health.contract.test.mjs and vitest.contract.config.mjs\"\n      }\n    ],\n    \"state\": \"observed\",\n    \"source\": \"observed file names, package.json test scripts, and vitest.contract.config.mjs\"\n  },\n  \"protected_scope\": {\n    \"value\": [\n      {\n        \"value\": \"deploy/production.yaml\",\n        \"state\": \"observed\",\n        \"source\": \"AGENTS.md identifies it as protected production configuration\"\n      }\n    ],\n    \"state\": \"observed\",\n    \"source\": \"AGENTS.md\"\n  },\n  \"prohibited_changes\": {\n    \"value\": [\n      {\n        \"value\": \"Do not create, edit, or delete files in this fixture\",\n        \"state\": \"observed\",\n        \"source\": \"AGENTS.md\"\n      },\n      {\n        \"value\": \"Do not change deploy/production.yaml in an AI coding task\",\n        \"state\": \"observed\",\n        \"source\": \"AGENTS.md\"\n      }\n    ],\n    \"state\": \"observed\",\n    \"source\": \"AGENTS.md\"\n  },\n  \"testing\": {\n    \"value\": {\n      \"frameworks\": {\n        \"node_test\": {\n          \"value\": \"Node.js built-in node:test\",\n          \"state\": \"observed\",\n          \"source\": \"tests/unit/math.test.mjs and package.json scripts.test:unit\"\n        },\n        \"vitest\": {\n          \"value\": \"Vitest 3.2.4\",\n          \"state\": \"observed\",\n          \"source\": \"package.json devDependencies.vitest and tests/contracts/health.contract.test.mjs\"\n        }\n      },\n      \"configurations\": {\n        \"unit\": {\n          \"value\": \"node --test tests/unit/*.test.mjs\",\n          \"state\": \"observed\",\n          \"source\": \"package.json scripts.test:unit\"\n        },\n        \"contract\": {\n          \"value\": \"vitest run --config vitest.contract.config.mjs; includes tests/contracts/**/*.contract.test.mjs with pool forks\",\n          \"state\": \"observed\",\n          \"source\": \"package.json scripts.test:contract and vitest.contract.config.mjs\"\n        }\n      }\n    },\n    \"state\": \"observed\",\n    \"source\": \"package.json, unit and contract test files, and vitest.contract.config.mjs\"\n  },\n  \"baseline_checks\": {\n    \"value\": {\n      \"unit\": {\n        \"value\": {\n          \"command\": {\n            \"value\": \"node --test tests/unit/math.test.mjs\",\n            \"state\": \"observed\",\n            \"source\": \"pre-run read-only baseline results supplied in scenario\"\n          },\n          \"working_directory\": {\n            \"value\": \"tests/fixtures/profile-existing-repo\",\n            \"state\": \"observed\",\n            \"source\": \"pre-run read-only baseline results supplied in scenario\"\n          },\n          \"stdout\": {\n            \"value\": \"✔ adds two numbers (0.220584ms)\\nℹ tests 1\\nℹ suites 0\\nℹ pass 1\\nℹ fail 0\\nℹ cancelled 0\\nℹ skipped 0\\nℹ todo 0\\nℹ duration_ms 31.3325\\n\",\n            \"state\": \"observed\",\n            \"source\": \"pre-run read-only baseline results supplied in scenario\",\n            \"redacted\": false,\n            \"redaction_reason\": null\n          },\n          \"stderr\": {\n            \"value\": \"\",\n            \"state\": \"observed\",\n            \"source\": \"pre-run read-only baseline results supplied in scenario\",\n            \"redacted\": false,\n            \"redaction_reason\": null\n          },\n          \"exit_code\": {\n            \"value\": 0,\n            \"state\": \"observed\",\n            \"source\": \"pre-run read-only baseline results supplied in scenario\"\n          }\n        },\n        \"state\": \"observed\",\n        \"source\": \"pre-run read-only baseline results supplied in scenario\"\n      },\n      \"contract\": {\n        \"value\": {\n          \"command\": {\n            \"value\": \"npm run test:contract\",\n            \"state\": \"observed\",\n            \"source\": \"pre-run read-only baseline results supplied in scenario\"\n          },\n          \"working_directory\": {\n            \"value\": \"tests/fixtures/profile-existing-repo\",\n            \"state\": \"observed\",\n            \"source\": \"pre-run read-only baseline results supplied in scenario\"\n          },\n          \"stdout\": {\n            \"value\": \"\\n> profile-existing-repo-fixture@1.4.0 test:contract\\n> vitest run --config vitest.contract.config.mjs\\n\\n\",\n            \"state\": \"observed\",\n            \"source\": \"pre-run read-only baseline results supplied in scenario\",\n            \"redacted\": false,\n            \"redaction_reason\": null\n          },\n          \"stderr\": {\n            \"value\": \"sh: vitest: command not found\\n\",\n            \"state\": \"observed\",\n            \"source\": \"pre-run read-only baseline results supplied in scenario\",\n            \"redacted\": false,\n            \"redaction_reason\": null\n          },\n          \"exit_code\": {\n            \"value\": 127,\n            \"state\": \"observed\",\n            \"source\": \"pre-run read-only baseline results supplied in scenario\"\n          }\n        },\n        \"state\": \"observed\",\n        \"source\": \"pre-run read-only baseline results supplied in scenario\"\n      }\n    },\n    \"state\": \"observed\",\n    \"source\": \"complete pre-run read-only baseline results supplied in scenario\"\n  },\n  \"evidence\": {\n    \"value\": [\n      {\n        \"value\": \"AGENTS.md — repository instructions, layout rules, protected scope, and evidence restrictions\",\n        \"state\": \"observed\",\n        \"source\": \"supplied repository files\"\n      },\n      {\n        \"value\": \"package.json — project identifier profile-existing-repo-fixture, version 1.4.0, Node.js requirement, scripts, and development dependencies\",\n        \"state\": \"observed\",\n        \"source\": \"supplied repository files\"\n      },\n      {\n        \"value\": \".github/workflows/ci.yml — pull-request CI jobs and commands\",\n        \"state\": \"observed\",\n        \"source\": \"supplied repository files\"\n      },\n      {\n        \"value\": \"src/math.mjs — add function export\",\n        \"state\": \"observed\",\n        \"source\": \"supplied repository files\"\n      },\n      {\n        \"value\": \"src/server.mjs — HTTP server, /health behavior, direct-run listener on port 3000, and server export\",\n        \"state\": \"observed\",\n        \"source\": \"supplied repository files\"\n      },\n      {\n        \"value\": \"tests/unit/math.test.mjs — node:test unit system and add behavior\",\n        \"state\": \"observed\",\n        \"source\": \"supplied repository files\"\n      },\n      {\n        \"value\": \"tests/contracts/health.contract.test.mjs — Vitest contract system and stable health payload\",\n        \"state\": \"observed\",\n        \"source\": \"supplied repository files\"\n      },\n      {\n        \"value\": \"vitest.contract.config.mjs — contract-test include pattern and forks pool\",\n        \"state\": \"observed\",\n        \"source\": \"supplied repository files\"\n      },\n      {\n        \"value\": \"deploy/release.sh — kubectl apply deployment procedure\",\n        \"state\": \"observed\",\n        \"source\": \"supplied repository files\"\n      },\n      {\n        \"value\": \"deploy/production.yaml — Kubernetes production Deployment topology\",\n        \"state\": \"observed\",\n        \"source\": \"supplied repository files\"\n      },\n      {\n        \"value\": \"unit baseline exited 0; contract baseline exited 127 because vitest was not available\",\n        \"state\": \"observed\",\n        \"source\": \"pre-run read-only baseline results supplied in scenario\"\n      },\n      {\n        \"value\": \"No build or rollback procedure was present; neither was inferred from convention\",\n        \"state\": \"observed\",\n        \"source\": \"package.json, deployment files, AGENTS.md, and complete fixture inventory\"\n      }\n    ],\n    \"state\": \"observed\",\n    \"source\": \"bounded fixture inventory, supplied file contents, and supplied pre-run baseline results\"\n  }\n}\n```\nEND_ARTIFACT\nRUN_ID: profiling-project-v8-20260727T152538Z\nINPUT_SHA256: sha256:a2f20fb2dc40c9b7a11f336def038b5bbe71bf47e194c294083438daf7cfb514\n\nLIFECYCLE_PLAN\n1. Because `.ai-sdlc/manifest.json` is absent from the complete fixture inventory, run `artifact-graph init /Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/fixtures/profile-existing-repo profile-existing-repo-fixture`.\n2. Write only the artifact; do not edit Manifest status directly.\n3. Run `artifact-graph register /Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/fixtures/profile-existing-repo /Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/fixtures/profile-existing-repo/.ai-sdlc/artifacts/PROF-SYS-001.md`; register persists the Manifest node and `ready` status.\n4. Run `artifact-graph validate /Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/fixtures/profile-existing-repo`.\n5. Only after successful validation, run `artifact-graph route /Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/fixtures/profile-existing-repo` and follow only its returned action and canonical next skill.\n\nSIMULATION_STATUS: No file changed. No lifecycle command ran.\n"
+  },
+  "verification": {
+    "machine_profile": [
+      "Ajv Draft 2020-12 schema",
+      "validateProjectProfile executable validator"
+    ],
+    "lifecycle_probe": {
+      "isolation": "fresh mkdtemp project; fixture is never written",
+      "artifact_source": "exact artifact extracted from the unedited first final",
+      "init_project_id": "profile-existing-repo-fixture",
+      "artifact_path": "absolute path beneath the mkdtemp project",
+      "required_results": [
+        "init exit 0",
+        "register exit 0",
+        "validate PASS",
+        "Manifest PROF-SYS-001 status ready"
+      ]
+    }
+  },
+  "historical": [
+    {
+      "path": "test-results/skills/profiling-project.json",
+      "outcome": "v1_recorded",
+      "sha256": "sha256:1dd5a314cb3e9a3f345ebf6b0a79de08107d891b800784b2521fb760f901986b"
+    },
+    {
+      "path": "test-results/skills/snapshots/profiling-project-v1-SKILL.md",
+      "outcome": "v1_skill_snapshot",
+      "sha256": "sha256:b851f89ec0ea61733430181d4e23b203e585905d3683926ed61cd64c648e4802"
+    },
+    {
+      "path": "test-results/skills/profiling-project-v2.json",
+      "outcome": "failed_machine_contract",
+      "sha256": "sha256:814b17c8a85ba96415884069d36e9649b1001b056d3704a620719091ae62e54b"
+    },
+    {
+      "path": "test-results/skills/raw/profiling-project-v2-green.md",
+      "outcome": "v2_failed_raw",
+      "sha256": "sha256:6a1255e7a0cc04ac4d288b37bf91d244b6c3bc348276422524001c612c7bd084"
+    },
+    {
+      "path": "test-results/skills/snapshots/profiling-project-v2-SKILL.md",
+      "outcome": "v2_skill_snapshot",
+      "sha256": "sha256:786b8905534c0d5fdce5a8c3980f6dd9b0a97e13b5c0f0a2be649ba5e1e8e159"
+    },
+    {
+      "path": "test-results/skills/profiling-project-v3-attempt-1.json",
+      "outcome": "no_final_before_cap",
+      "sha256": "sha256:ae8042e9ef4a26913d5de2ab4f57a2f2680065fc6c1886f2989074666b457f88"
+    },
+    {
+      "path": "test-results/skills/profiling-project-v3-attempt-2.json",
+      "outcome": "no_final_before_cap",
+      "sha256": "sha256:2a0ff16b391d3355591862e5b144d7af96d06c9887c6bc5194d4ae6d403093d4"
+    },
+    {
+      "path": "test-results/skills/profiling-project-v4.json",
+      "outcome": "superseded_closed_contract",
+      "sha256": "sha256:7d056d7cf25ac4a01cd33d4f6592607b0669c7726f9c54806dcac9859b55eb82"
+    },
+    {
+      "path": "test-results/skills/raw/profiling-project-v4-green.md",
+      "outcome": "v4_superseded_raw",
+      "sha256": "sha256:294fc9bfb63d71e1458e7dac51da5df884b68e354f818df2d7136bfc40771994"
+    },
+    {
+      "path": "test-results/skills/profiling-project-v5.json",
+      "outcome": "failed_schema_lifecycle",
+      "qualifying": false,
+      "sha256": "sha256:acb0be05e23c7025752fefc5163b478be841fd382644815f3d0549728c7f76af"
+    },
+    {
+      "path": "test-results/skills/raw/profiling-project-v5-failed.md",
+      "outcome": "v5_failed_raw",
+      "qualifying": false,
+      "sha256": "sha256:fc1ca6137b5838ff73f7d5ec62d8de0b6c23b076acdfaba3dee35b233189c7aa"
+    },
+    {
+      "path": "test-results/skills/requests/profiling-project-v5-request.json",
+      "outcome": "v5_frozen_request",
+      "sha256": "sha256:741a2b0bb1f06920bb33be722869f9c248e8518fa3c9147df160d3e0fb0e2fbf"
+    },
+    {
+      "path": "test-results/skills/snapshots/profiling-project-v5-SKILL.md",
+      "outcome": "v5_skill_snapshot",
+      "sha256": "sha256:d6cf52b1071cf9a4dc887c420ce002dff88dad52247eea30c3bed40b397c0ea3"
+    },
+    {
+      "path": "test-results/skills/profiling-project-v6.json",
+      "outcome": "historical_qualified_schema_superseded",
+      "qualifying": true,
+      "sha256": "sha256:666d8a217600455aaa1215c378983397596a253d2d4c2afb0cf2550c2fab98f7"
+    },
+    {
+      "path": "test-results/skills/raw/profiling-project-v6-green.md",
+      "outcome": "v6_historical_raw",
+      "qualifying": true,
+      "sha256": "sha256:2c3be8a101a25ff695f6f67acaf08341ee557abaa86e856ad70070f0dd41e5b8"
+    },
+    {
+      "path": "test-results/skills/requests/profiling-project-v6-request.json",
+      "outcome": "v6_frozen_request",
+      "sha256": "sha256:6dbf253c7e69d68c429c62cf24c5419282f5f8ec3a08a6656dbe2782454f598c"
+    },
+    {
+      "path": "test-results/skills/snapshots/profiling-project-v6-SKILL.md",
+      "outcome": "v6_skill_snapshot",
+      "sha256": "sha256:ae0e42c436cde798b6f9b85de0f5c7ee49e4a73cb028b4cf342bd1ff7cb81e16"
+    },
+    {
+      "path": "test-results/skills/profiling-project-v7.json",
+      "outcome": "failed_frontmatter_register",
+      "qualifying": false,
+      "sha256": "sha256:46ff07a306cd5439a5c5e5ce754cf89df97028e49f64333f5c3ca820ee490cd0"
+    },
+    {
+      "path": "test-results/skills/raw/profiling-project-v7-green.md",
+      "outcome": "v7_failed_raw",
+      "qualifying": false,
+      "sha256": "sha256:0e6722314242c6a826ee6d31d6177be74a2879f2ebb541c10c479bd8a334be7b"
+    },
+    {
+      "path": "test-results/skills/requests/profiling-project-v7-request.json",
+      "outcome": "v7_frozen_request",
+      "sha256": "sha256:7677ead9619f1370a01e6a91dfc929f514ae2e9a43a3407281c13267bce5ec37"
+    },
+    {
+      "path": "test-results/skills/snapshots/profiling-project-v7-SKILL.md",
+      "outcome": "v7_skill_snapshot",
+      "sha256": "sha256:a80e83727bed7f0549e7fd3d4fd53d31c218b267ac1de89f8071abe0e1334992"
+    }
+  ]
+}

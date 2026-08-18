@@ -1,0 +1,105 @@
+✖ v25 RED: captured-current-v24 and true-frozen-v24 reject all 12 formal probes (675.589833ms)
+✖ v25 RED: a product declaration cannot authorize an adjacent clause (592.2105ms)
+✖ v25 RED: the successor verifier authorizes only v25 (1.434208ms)
+✖ v25 RED: declaration structure has one schema/runtime acceptance set (607.329375ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 0
+ℹ fail 4
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1921.263375
+
+✖ failing tests:
+
+test at test-results/skills/snapshots/writing-ai-requirements-v25-red-v24-protocol.test.mjs:272:1
+✖ v25 RED: captured-current-v24 and true-frozen-v24 reject all 12 formal probes (675.589833ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  84 !== 0
+  
+      at TestContext.<anonymous> (file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/test-results/skills/snapshots/writing-ai-requirements-v25-red-v24-protocol.test.mjs:284:10)
+      at async Test.run (node:internal/test_runner/test:1125:7)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:358:3) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 84,
+    expected: 0,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at test-results/skills/snapshots/writing-ai-requirements-v25-red-v24-protocol.test.mjs:288:1
+✖ v25 RED: a product declaration cannot authorize an adjacent clause (592.2105ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  7 !== 0
+  
+      at TestContext.<anonymous> (file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/test-results/skills/snapshots/writing-ai-requirements-v25-red-v24-protocol.test.mjs:300:10)
+      at async Test.run (node:internal/test_runner/test:1125:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:787:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 7,
+    expected: 0,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at test-results/skills/snapshots/writing-ai-requirements-v25-red-v24-protocol.test.mjs:304:1
+✖ v25 RED: the successor verifier authorizes only v25 (1.434208ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+  + actual - expected
+  
+  + [
+  +   23,
+  +   24
+  + ]
+  - []
+  
+      at TestContext.<anonymous> (file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/test-results/skills/snapshots/writing-ai-requirements-v25-red-v24-protocol.test.mjs:312:10)
+      at async Test.run (node:internal/test_runner/test:1125:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:787:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: [ 23, 24 ],
+    expected: [],
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }
+
+test at test-results/skills/snapshots/writing-ai-requirements-v25-red-v24-protocol.test.mjs:316:1
+✖ v25 RED: declaration structure has one schema/runtime acceptance set (607.329375ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+  + actual - expected
+  
+  + [
+  +   {
+  +     case: 'nonexistent path is a harmless no-op',
+  +     runtimeAccepted: false,
+  +     schemaAccepted: true
+  +   },
+  +   {
+  +     case: 'exact duplicate is structurally rejected',
+  +     runtimeAccepted: false,
+  +     schemaAccepted: true
+  +   },
+  +   {
+  +     case: 'same path different refs is structurally rejected',
+  +     runtimeAccepted: false,
+  +     schemaAccepted: true
+  +   }
+  + ]
+  - []
+  
+      at TestContext.<anonymous> (file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/test-results/skills/snapshots/writing-ai-requirements-v25-red-v24-protocol.test.mjs:372:10)
+      at async Test.run (node:internal/test_runner/test:1125:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:787:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: [ { case: 'nonexistent path is a harmless no-op', runtimeAccepted: false, schemaAccepted: true }, { case: 'exact duplicate is structurally rejected', runtimeAccepted: false, schemaAccepted: true }, { case: 'same path different refs is structurally rejected', runtimeAccepted: false, schemaAccepted: true } ],
+    expected: [],
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }

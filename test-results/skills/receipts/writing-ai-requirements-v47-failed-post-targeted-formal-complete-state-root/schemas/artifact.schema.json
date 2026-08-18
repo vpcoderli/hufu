@@ -1,0 +1,100 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ai-sdlc.local/schemas/artifact.schema.json",
+  "$comment": "Artifact map keys must equal artifact_id, paths must be unique, and content_hash must match the registered file; these cross-record and filesystem semantics are enforced at runtime. Manifest status is authoritative mutable workflow state and can intentionally differ from source frontmatter status.",
+  "type": "object",
+  "required": [
+    "artifact_id",
+    "artifact_type",
+    "status",
+    "path",
+    "content_hash",
+    "depends_on",
+    "satisfies",
+    "verified_by",
+    "implemented_by",
+    "supersedes"
+  ],
+  "properties": {
+    "artifact_id": {
+      "type": "string",
+      "pattern": "^[A-Z]+-[A-Z0-9]+-[0-9]{3}$"
+    },
+    "artifact_type": {
+      "type": "string",
+      "enum": [
+        "project-profile",
+        "requirements",
+        "architecture",
+        "high-level-design",
+        "detailed-design",
+        "test-spec",
+        "execution-plan",
+        "task",
+        "delivery-report",
+        "delivery-evidence"
+      ]
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "draft",
+        "approval-required",
+        "approved",
+        "stale",
+        "ready",
+        "in-progress",
+        "implemented",
+        "completed",
+        "verified",
+        "delivered",
+        "blocked",
+        "superseded"
+      ]
+    },
+    "path": {
+      "type": "string",
+      "pattern": "^(?!/)(?!.*\\\\)(?!.*\\u0000)(?!\\.{1,2}(?:/|$))(?!.*[/]\\.{1,2}(?:/|$))(?!.*//)(?!.*[/]$).+$"
+    },
+    "content_hash": {
+      "type": "string",
+      "pattern": "^sha256:[a-f0-9]{64}$"
+    },
+    "depends_on": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[A-Z]+-[A-Z0-9]+-[0-9]{3}$"
+      }
+    },
+    "satisfies": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[A-Z]+-[A-Z0-9]+-[0-9]{3}$"
+      }
+    },
+    "verified_by": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[A-Z]+-[A-Z0-9]+-[0-9]{3}$"
+      }
+    },
+    "implemented_by": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[A-Z]+-[A-Z0-9]+-[0-9]{3}$"
+      }
+    },
+    "supersedes": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[A-Z]+-[A-Z0-9]+-[0-9]{3}$"
+      }
+    }
+  },
+  "additionalProperties": true
+}

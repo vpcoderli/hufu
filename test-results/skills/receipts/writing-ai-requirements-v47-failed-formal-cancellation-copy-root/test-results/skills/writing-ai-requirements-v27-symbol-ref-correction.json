@@ -1,0 +1,177 @@
+{
+  "correction_version": 28,
+  "corrects_evidence_version": 27,
+  "recorded_at": "2026-07-29T08:15:32.204Z",
+  "capture_status": "historical_observation_preserved",
+  "replay_status": "valid_exact_v27_capture_with_semantic_and_container_defects",
+  "historical_files_modified": 0,
+  "history_policy": "The v27 evidence, frozen runtime record, verifier, snapshots, invocation, raw result, result, request, and scenario remain immutable. This append-only correction changes only the interpretation of that exact capture; v28 replays the exact recorded v27 bytes through the verified data-URL authority.",
+  "v27_evidence": {
+    "path": "test-results/skills/writing-ai-requirements-v27.json",
+    "sha256": "sha256:a92cdc278eb5c71a3de1033d4c07b90274705ce60d751989e6760b59527aa7b2",
+    "byte_length": 5548,
+    "mtime_ms": 1785311649089.304,
+    "mtime": "2026-07-29T07:54:09.089Z"
+  },
+  "exact_v27_authority": {
+    "runtime_record": {
+      "path": "test-results/skills/writing-ai-requirements-v27-frozen-runtime.json",
+      "sha256": "sha256:c3375664522dec10b4b628cfc8135846605bceeaec6b713231c34c4f471f4155",
+      "byte_length": 3697,
+      "mtime_ms": 1785310020475.1597,
+      "mtime": "2026-07-29T07:27:00.475Z"
+    },
+    "verifier": {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v27-replay-verifier.mjs",
+      "sha256": "sha256:0ef140cb06a6c0d691d304e9d2ae27b4f75981f43ae98835afd0f2f06be957f3",
+      "byte_length": 20788,
+      "mtime_ms": 1785309633688.225,
+      "mtime": "2026-07-29T07:20:33.688Z"
+    },
+    "stable_loading": {
+      "nofollow_descriptor_read": true,
+      "hash_before_import": true,
+      "verified_buffer_data_url_import": true,
+      "exact_frozen_input_count": 10,
+      "exact_runtime_module_count": 8
+    }
+  },
+  "production_at_red": {
+    "production_version": 27,
+    "files_modified_before_red": 0,
+    "schema": {
+      "path": "schemas/requirements.schema.json",
+      "sha256": "sha256:f77e8c84053056903f64b795e962fc5c0d13810ad2871313d6d729dada5b5dc9",
+      "byte_length": 23623,
+      "mtime_ms": 1785308693712.7637,
+      "mtime": "2026-07-29T07:04:53.713Z"
+    },
+    "validator": {
+      "path": "lib/requirements.mjs",
+      "sha256": "sha256:bca4fa674ca8da227c19f725d97013e3f85ca4d7c4ef8a4f326aef132cad1bc2",
+      "byte_length": 30858,
+      "mtime_ms": 1785309130168.219,
+      "mtime": "2026-07-29T07:12:10.168Z"
+    },
+    "skill": {
+      "path": "skills/writing-ai-requirements/SKILL.md",
+      "sha256": "sha256:3d429487f07ad923c3220188a3a78eafad2ef3399126ca45b9b4a8a21b58332a",
+      "byte_length": 5331,
+      "mtime_ms": 1785309401051.1003,
+      "mtime": "2026-07-29T07:16:41.051Z"
+    },
+    "helper": {
+      "path": "tests/helpers/frozen-requirements-runtime.mjs",
+      "sha256": "sha256:0ef140cb06a6c0d691d304e9d2ae27b4f75981f43ae98835afd0f2f06be957f3",
+      "byte_length": 20788,
+      "mtime_ms": 1785309633688.225,
+      "mtime": "2026-07-29T07:20:33.688Z"
+    }
+  },
+  "formal_findings": [
+    {
+      "severity": "high",
+      "finding": "token_sequence_allows_machine_clause_assembly",
+      "observed": {
+        "formal_cases": [
+          "connector-token",
+          "token-array-clause-assembly"
+        ],
+        "schema_wrong_accepts": 2,
+        "captured_current_v27_wrong_accepts": 2,
+        "true_frozen_v27_wrong_accepts": 2
+      },
+      "correction": "A concept reference must be one closed object with exactly concept_kind and one lower_snake symbol. It must not contain a token sequence or require natural-language parsing."
+    },
+    {
+      "severity": "high",
+      "finding": "concept_kind_can_disguise_reserved_technology_and_quality_symbols",
+      "observed": {
+        "formal_cases": [
+          "known-postgresql-disguised-as-domain",
+          "goal-quality-attribute-role",
+          "quality-attribute-in-scope-qualifier"
+        ],
+        "schema_wrong_accepts": 3,
+        "captured_current_v27_wrong_accepts": 3,
+        "true_frozen_v27_wrong_accepts": 3
+      },
+      "correction": "Reserved connector, grammar, technology, architecture, and quality symbols are rejected independently of claimed kind. Quality attributes are allowed only in the single canonical quality-claim position."
+    },
+    {
+      "severity": "high",
+      "finding": "field_local_frame_roles_are_not_closed",
+      "observed": {
+        "formal_cases": [
+          "trigger-subject-role",
+          "outcome-object-actor-role",
+          "measurement-unit-subject-role",
+          "measurement-population-object-role"
+        ],
+        "schema_wrong_accepts": 4,
+        "captured_current_v27_wrong_accepts": 4,
+        "true_frozen_v27_wrong_accepts": 4
+      },
+      "correction": "Every one of the 21 machine-frame positions requires direct field-local Schema and runtime constraints for subject kind, object kind, predicate, classification, and source-state."
+    },
+    {
+      "severity": "high",
+      "finding": "quality_claim_cardinality_is_split_and_qualifiers_escape_recursive_review",
+      "observed": {
+        "formal_cases": [
+          "quality-attribute-in-scope-qualifier",
+          "multiple-quality-attributes-one-claim"
+        ],
+        "schema_accepts": 2,
+        "captured_current_v27_accepts": 1,
+        "true_frozen_v27_accepts": 1,
+        "schema_runtime_mismatches": 1
+      },
+      "correction": "A quality claim has exactly one canonical quality_attribute symbol, and recursive walkFrames review includes every qualifier frame. Schema and runtime must have one acceptance set for JSON structures."
+    },
+    {
+      "severity": "high",
+      "finding": "ordinary_javascript_container_shape_is_not_closed",
+      "observed": {
+        "formal_cases": [
+          "non-enumerable-text",
+          "getter-backed-object",
+          "prototype-inherited-display-text"
+        ],
+        "runtime_wrong_accepts_per_v27_runtime": 3
+      },
+      "correction": "Runtime objects and arrays require exact ordinary prototypes, exact Reflect.ownKeys, own enumerable writable configurable data descriptors, dense arrays, and no accessors, inherited fields, symbol keys, non-enumerable fields, or extras. These descriptor semantics are runtime-only because JSON Schema observes JSON values, not JavaScript descriptors."
+    },
+    {
+      "severity": "high",
+      "finding": "qualifier_reference_source_states_are_too_open",
+      "observed": {
+        "formal_cases": [
+          "condition-ref-to-question",
+          "temporal-ref-to-assumption"
+        ],
+        "schema_wrong_accepts": 2,
+        "captured_current_v27_wrong_accepts": 2,
+        "true_frozen_v27_wrong_accepts": 2
+      },
+      "correction": "condition_ref targets only REQ or ASM. temporal_ref targets only REQ."
+    }
+  ],
+  "v28_required_semantics": {
+    "machine_schema_version": "3.1",
+    "concept_reference": {
+      "required_keys": [
+        "concept_kind",
+        "symbol"
+      ],
+      "tokens": "forbidden",
+      "natural_language_parsing": "forbidden",
+      "registry": "forbidden"
+    },
+    "position_count": 21,
+    "quality_attributes_per_claim": 1,
+    "qualifier_walk": "recursive",
+    "descriptor_semantics": "runtime_only",
+    "historical_v27_execution": "exact immutable v27 verifier only"
+  }
+}

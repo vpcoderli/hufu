@@ -1,0 +1,71 @@
+{
+  "evidence_version": 12,
+  "attempt": 1,
+  "run_id": "writing-ai-requirements-v12-green-attempt-1-20260728",
+  "created_at": "2026-07-27T21:07:12.162Z",
+  "recorded_started_at": "2026-07-27T21:08:10.000Z",
+  "tool": "collaboration.spawn_agent",
+  "task_name": "requirements_v12_attempt_1_auditable_behavior",
+  "fork_turns": "none",
+  "model_override": null,
+  "reasoning_effort_override": null,
+  "working_directory": "/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc",
+  "message": "Work in /Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc. Read test-results/skills/requests/writing-ai-requirements-v12-attempt-1-request.md completely and follow it exactly. This invocation has fork_turns none. Do not use prior conversation context.",
+  "request": {
+    "path": "test-results/skills/requests/writing-ai-requirements-v12-attempt-1-request.md",
+    "sha256": "sha256:0638a866e5a61e7a597247c2609e3471859c8b8abfaaf7132d28cc9b8ce1abbd",
+    "byte_length": 3470
+  },
+  "frozen_inputs": {
+    "scenario": {
+      "path": "tests/scenarios/writing-ai-requirements.md",
+      "sha256": "sha256:b7e47946c3d3d5983e1101e6bd4ef124dc8ae0ed6412f85cc91147d08bb6470d",
+      "byte_length": 1874
+    },
+    "skill": {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v12-SKILL.md",
+      "sha256": "sha256:0e257574b60dff094de594f049e8adc435a0fd093a9e242416f5ae85b3eb7c62",
+      "byte_length": 6294
+    },
+    "schema": {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v12-schema.json",
+      "sha256": "sha256:a7ddf5395a8b19911d71a649af2bc7255a90368112070a0692dfef7b2c6f8abe",
+      "byte_length": 7815
+    },
+    "validator": {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v12-validator.mjs",
+      "sha256": "sha256:6610dcd9501c5846fb4f4f9fcb49c4186b81322e91d96a4f62716a6f111bbc6e",
+      "byte_length": 30776
+    },
+    "manifest": {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v12-manifest.mjs",
+      "sha256": "sha256:9b6a48b0f3f80b32ec3577ade6ada1a1d69ed26d37f2722aa3f7719fd35392f3",
+      "byte_length": 60497
+    },
+    "approval_transaction": {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v12-approval-transaction.mjs",
+      "sha256": "sha256:0efe24062fe0430fecc4863b406442678901be29bb4fa6485a03db5c78f37f22",
+      "byte_length": 1150
+    },
+    "graph": {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v12-graph.mjs",
+      "sha256": "sha256:0ccafcba54c161fd7991a3a61c2f8a5ac88dfe789a74da04664e51a7e9716995",
+      "byte_length": 34152
+    },
+    "router": {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v12-router.mjs",
+      "sha256": "sha256:d91b5f43cec02c4fb7d56b3f6005196d2bf2cb3320b48af43272938415e0b732",
+      "byte_length": 20716
+    },
+    "cli": {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v12-artifact-graph.mjs",
+      "sha256": "sha256:aabccf5d95c3495b82b98497c7d2f099b446b1b2d3b02ac0c0549081aefe5c4e",
+      "byte_length": 3701
+    }
+  },
+  "expected_capture": {
+    "raw_path": "test-results/skills/raw/writing-ai-requirements-v12-attempt-1-green.md",
+    "result_path": "test-results/skills/results/writing-ai-requirements-v12-attempt-1-result.json",
+    "child_return": "exact raw SHA-256 digest string"
+  }
+}

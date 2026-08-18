@@ -1,0 +1,262 @@
+TAP version 13
+# Subtest: schema 3.1 canonical concept refs are one two-key symbol object
+not ok 1 - schema 3.1 canonical concept refs are one two-key symbol object
+  ---
+  duration_ms: 2.575416
+  type: 'test'
+  location: '/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/contracts/writing-ai-requirements-v28-symbol-refs.test.mjs:165:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    schema rejected canonical 3.1
+    
+    false !== true
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/contracts/writing-ai-requirements-v28-symbol-refs.test.mjs:168:10)
+    Test.runInAsyncScope (node:async_hooks:228:14)
+    Test.run (node:internal/test_runner/test:1118:25)
+    Test.start (node:internal/test_runner/test:1015:17)
+    startSubtestAfterBootstrap (node:internal/test_runner/harness:358:17)
+  ...
+# Subtest: Schema and runtime reject all twelve JSON-structure formal cases
+ok 2 - Schema and runtime reject all twelve JSON-structure formal cases
+  ---
+  duration_ms: 6.19075
+  type: 'test'
+  ...
+# Subtest: runtime separately rejects all three non-JSON descriptor attacks
+ok 3 - runtime separately rejects all three non-JSON descriptor attacks
+  ---
+  duration_ms: 0.9125
+  type: 'test'
+  ...
+# Subtest: unseen symbol and reference holdouts fail without casing heuristics
+not ok 4 - unseen symbol and reference holdouts fail without casing heuristics
+  ---
+  duration_ms: 1.604959
+  type: 'test'
+  location: '/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/contracts/writing-ai-requirements-v28-symbol-refs.test.mjs:216:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    
+    false !== true
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/contracts/writing-ai-requirements-v28-symbol-refs.test.mjs:262:10)
+    Test.runInAsyncScope (node:async_hooks:228:14)
+    Test.run (node:internal/test_runner/test:1118:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:787:18)
+    Test.postRun (node:internal/test_runner/test:1247:19)
+    Test.run (node:internal/test_runner/test:1175:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:787:7)
+  ...
+# Subtest: every one of 21 positions closes classification and source state locally
+ok 5 - every one of 21 positions closes classification and source state locally
+  ---
+  duration_ms: 6.194166
+  type: 'test'
+  ...
+# Subtest: field-local role holdouts close subject, object, predicate, and polarity
+ok 6 - field-local role holdouts close subject, object, predicate, and polarity
+  ---
+  duration_ms: 1.900459
+  type: 'test'
+  ...
+# Subtest: quality claims name one canonical matching attribute
+not ok 7 - quality claims name one canonical matching attribute
+  ---
+  duration_ms: 0.141458
+  type: 'test'
+  location: '/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/contracts/writing-ai-requirements-v28-symbol-refs.test.mjs:337:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    
+    false !== true
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/contracts/writing-ai-requirements-v28-symbol-refs.test.mjs:339:10)
+    Test.runInAsyncScope (node:async_hooks:228:14)
+    Test.run (node:internal/test_runner/test:1118:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:787:18)
+    Test.postRun (node:internal/test_runner/test:1247:19)
+    Test.run (node:internal/test_runner/test:1175:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:787:7)
+  ...
+# Subtest: recursive qualifier walk rejects reserved quality and technology concepts
+ok 8 - recursive qualifier walk rejects reserved quality and technology concepts
+  ---
+  duration_ms: 0.315166
+  type: 'test'
+  ...
+# Subtest: runtime closes prototypes, descriptors, symbols, extras, and dense arrays
+ok 9 - runtime closes prototypes, descriptors, symbols, extras, and dense arrays
+  ---
+  duration_ms: 1.871334
+  type: 'test'
+  ...
+# Subtest: valid qualifier reference domains are condition REQ|ASM and temporal REQ
+not ok 10 - valid qualifier reference domains are condition REQ|ASM and temporal REQ
+  ---
+  duration_ms: 0.222917
+  type: 'test'
+  location: '/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/contracts/writing-ai-requirements-v28-symbol-refs.test.mjs:421:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    schema rejected valid reference domains
+    
+    false !== true
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/contracts/writing-ai-requirements-v28-symbol-refs.test.mjs:438:10)
+    Test.runInAsyncScope (node:async_hooks:228:14)
+    Test.run (node:internal/test_runner/test:1118:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:787:18)
+    Test.postRun (node:internal/test_runner/test:1247:19)
+    Test.run (node:internal/test_runner/test:1175:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:787:7)
+  ...
+# Subtest: a quality metric uses a non-quality symbol and remains directly typed
+not ok 11 - a quality metric uses a non-quality symbol and remains directly typed
+  ---
+  duration_ms: 0.393375
+  type: 'test'
+  location: '/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/contracts/writing-ai-requirements-v28-symbol-refs.test.mjs:442:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    
+    false !== true
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/contracts/writing-ai-requirements-v28-symbol-refs.test.mjs:446:10)
+    Test.runInAsyncScope (node:async_hooks:228:14)
+    Test.run (node:internal/test_runner/test:1118:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:787:18)
+    Test.postRun (node:internal/test_runner/test:1247:19)
+    Test.run (node:internal/test_runner/test:1175:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:787:7)
+  ...
+# Subtest: Draft 2020-12 Schema and runtime agree on schema 3.1 frames
+not ok 12 - Draft 2020-12 Schema and runtime agree on schema 3.1 frames
+  ---
+  duration_ms: 3.04125
+  type: 'test'
+  location: '/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/unit/requirements-schema-equivalence.test.mjs:34:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    schema:canonical
+    
+    false !== true
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/unit/requirements-schema-equivalence.test.mjs:103:12)
+    Test.runInAsyncScope (node:async_hooks:228:14)
+    Test.run (node:internal/test_runner/test:1118:25)
+    Test.start (node:internal/test_runner/test:1015:17)
+    startSubtestAfterBootstrap (node:internal/test_runner/harness:358:17)
+  ...
+# Subtest: Schema and runtime share field classification/concept/predicate rules
+ok 13 - Schema and runtime share field classification/concept/predicate rules
+  ---
+  duration_ms: 4.341792
+  type: 'test'
+  ...
+# Subtest: Schema and runtime share the closed quality attribute enum
+not ok 14 - Schema and runtime share the closed quality attribute enum
+  ---
+  duration_ms: 0.182833
+  type: 'test'
+  location: '/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/unit/requirements-schema-equivalence.test.mjs:154:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    schema:performance
+    
+    false !== true
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/unit/requirements-schema-equivalence.test.mjs:174:12)
+    Test.runInAsyncScope (node:async_hooks:228:14)
+    Test.run (node:internal/test_runner/test:1118:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:787:18)
+    Test.postRun (node:internal/test_runner/test:1247:19)
+    Test.run (node:internal/test_runner/test:1175:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:787:7)
+  ...
+# Subtest: runtime semantic closure rejects duplicate IDs and dangling links
+not ok 15 - runtime semantic closure rejects duplicate IDs and dangling links
+  ---
+  duration_ms: 0.194125
+  type: 'test'
+  location: '/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/unit/requirements-schema-equivalence.test.mjs:184:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    
+    false !== true
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/unit/requirements-schema-equivalence.test.mjs:187:10)
+    Test.runInAsyncScope (node:async_hooks:228:14)
+    Test.run (node:internal/test_runner/test:1118:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:787:18)
+    Test.postRun (node:internal/test_runner/test:1247:19)
+    Test.run (node:internal/test_runner/test:1175:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:787:7)
+  ...
+# Subtest: runtime fails closed for hostile arrays and accessors
+ok 16 - runtime fails closed for hostile arrays and accessors
+  ---
+  duration_ms: 0.2375
+  type: 'test'
+  ...
+1..16
+# tests 16
+# suites 0
+# pass 8
+# fail 8
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 93.18675

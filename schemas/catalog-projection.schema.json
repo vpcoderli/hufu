@@ -1,0 +1,325 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ai-sdlc.local/schemas/catalog-projection.schema.json",
+  "$comment": "Projection v1 is derived from one exact registered Markdown source. projectionHash is a receipt outside this closed object and never replaces artifact_content_hash.",
+  "type": "object",
+  "required": [
+    "artifact_content_hash",
+    "artifact_id",
+    "artifact_type",
+    "declared_status",
+    "effective_status",
+    "fields",
+    "machine_contract_version",
+    "machine_heading",
+    "projection_version",
+    "records"
+  ],
+  "properties": {
+    "artifact_content_hash": {
+      "type": "string",
+      "pattern": "^sha256:[a-f0-9]{64}$"
+    },
+    "artifact_id": {
+      "type": "string",
+      "pattern": "^(?:PROF|REQ|ARCH|HLD|DLD|TEST|PLAN|INT|DSN)-[A-Z]{3}-[0-9]{3}$"
+    },
+    "artifact_type": {
+      "enum": [
+        "project-profile",
+        "requirements",
+        "architecture",
+        "high-level-design",
+        "detailed-design",
+        "test-spec",
+        "execution-plan",
+        "increment-intent",
+        "increment-design"
+      ]
+    },
+    "declared_status": {
+      "$ref": "#/$defs/status"
+    },
+    "effective_status": {
+      "$ref": "#/$defs/status"
+    },
+    "fields": {
+      "type": "object",
+      "propertyNames": {
+        "pattern": "^(?:|/(?:[^~/]|~0|~1)*(?:/(?:[^~/]|~0|~1)*)*)$"
+      },
+      "additionalProperties": {
+        "type": ["string", "number", "boolean", "null"]
+      }
+    },
+    "machine_contract_version": {
+      "enum": ["project-profile/1", "3.8", "1.0"]
+    },
+    "machine_heading": {
+      "enum": [
+        "Machine Profile",
+        "Machine Requirements",
+        "Machine Architecture",
+        "Machine High-Level Design",
+        "Machine Detailed Design",
+        "Machine Test Spec",
+        "Machine Execution Plan",
+        "Machine Increment Intent",
+        "Machine Increment Design"
+      ]
+    },
+    "projection_version": {
+      "const": "ai-sdlc/catalog-projection/1"
+    },
+    "records": {
+      "type": "object",
+      "propertyNames": {
+        "pattern": "^(?:(?:REQ|ASM|BQ)-[A-Z]{3}-[0-9]{3}|BQ-[0-9]{6}|[A-Z]{3}-[0-9]{6})$"
+      },
+      "additionalProperties": {
+        "$ref": "#/$defs/recordDescriptor"
+      }
+    }
+  },
+  "oneOf": [
+    {
+      "properties": {
+        "artifact_type": { "const": "project-profile" },
+        "artifact_id": { "pattern": "^PROF-[A-Z]{3}-[0-9]{3}$" },
+        "declared_status": { "const": "ready" },
+        "machine_contract_version": { "const": "project-profile/1" },
+        "machine_heading": { "const": "Machine Profile" },
+        "records": { "maxProperties": 0 }
+      }
+    },
+    {
+      "properties": {
+        "artifact_type": { "const": "requirements" },
+        "artifact_id": { "pattern": "^REQ-[A-Z]{3}-[0-9]{3}$" },
+        "declared_status": { "const": "approval-required" },
+        "machine_contract_version": { "const": "3.8" },
+        "machine_heading": { "const": "Machine Requirements" },
+        "records": {
+          "patternProperties": {
+            "^ACT-[0-9]{6}$": { "properties": { "kind": { "const": "actor" } } },
+            "^ENT-[0-9]{6}$": { "properties": { "kind": { "const": "domain-entity" } } },
+            "^STA-[0-9]{6}$": { "properties": { "kind": { "const": "state" } } },
+            "^EVT-[0-9]{6}$": { "properties": { "kind": { "const": "event" } } },
+            "^MET-[0-9]{6}$": { "properties": { "kind": { "const": "metric" } } },
+            "^VAL-[0-9]{6}$": { "properties": { "kind": { "const": "value" } } },
+            "^RUL-[0-9]{6}$": { "properties": { "kind": { "const": "rule" } } },
+            "^RQS-[0-9]{6}$": { "properties": { "kind": { "const": "request" } } },
+            "^OUT-[0-9]{6}$": { "properties": { "kind": { "const": "outcome" } } },
+            "^UNK-[0-9]{6}$": { "properties": { "kind": { "const": "unknown-concept" } } },
+            "^RDX-[0-9]{6}$": { "properties": { "kind": { "const": "redaction" } } },
+            "^TRM-[0-9]{6}$": { "properties": { "kind": { "const": "term" } } },
+            "^ASM-[A-Z]{3}-[0-9]{3}$": { "properties": { "kind": { "const": "assumption" } } },
+            "^BQ-[A-Z]{3}-[0-9]{3}$": { "properties": { "kind": { "const": "blocking-question" } } },
+            "^DEC-[0-9]{6}$": { "properties": { "kind": { "const": "decision" } } },
+            "^REQ-[A-Z]{3}-[0-9]{3}$": { "properties": { "kind": { "const": "requirement" } } },
+            "^QLT-[0-9]{6}$": { "properties": { "kind": { "const": "quality-requirement" } } }
+          },
+          "additionalProperties": false
+        }
+      }
+    },
+    {
+      "properties": {
+        "artifact_type": { "const": "architecture" },
+        "artifact_id": { "pattern": "^ARCH-[A-Z]{3}-[0-9]{3}$" },
+        "declared_status": { "enum": ["blocked", "approval-required"] },
+        "machine_contract_version": { "const": "1.0" },
+        "machine_heading": { "const": "Machine Architecture" },
+        "records": {
+          "patternProperties": {
+            "^SRC-[0-9]{6}$": { "properties": { "kind": { "const": "evidence-source" } } },
+            "^DEC-[0-9]{6}$": { "properties": { "kind": { "const": "decision" } } },
+            "^ACT-[0-9]{6}$": { "properties": { "kind": { "const": "actor" } } },
+            "^STR-[0-9]{6}$": { "properties": { "kind": { "const": "store" } } },
+            "^TRZ-[0-9]{6}$": { "properties": { "kind": { "const": "trust-zone" } } },
+            "^BND-[0-9]{6}$": { "properties": { "kind": { "const": "system-boundary" } } },
+            "^RSP-[0-9]{6}$": { "properties": { "kind": { "const": "responsibility" } } },
+            "^IFC-[0-9]{6}$": { "properties": { "kind": { "const": "interface-contract" } } },
+            "^DAT-[0-9]{6}$": { "properties": { "kind": { "const": "data-ownership" } } },
+            "^TOP-[0-9]{6}$": { "properties": { "kind": { "const": "runtime-topology" } } },
+            "^NOD-[0-9]{6}$": { "properties": { "kind": { "const": "runtime-node" } } },
+            "^QLT-[0-9]{6}$": { "properties": { "kind": { "const": "quality-contract" } } },
+            "^FLR-[0-9]{6}$": { "properties": { "kind": { "const": "failure-handling" } } },
+            "^SEC-[0-9]{6}$": { "properties": { "kind": { "const": "security-boundary" } } },
+            "^DEP-[0-9]{6}$": { "properties": { "kind": { "const": "deployment" } } },
+            "^OBS-[0-9]{6}$": { "properties": { "kind": { "const": "observability" } } },
+            "^RSK-[0-9]{6}$": { "properties": { "kind": { "const": "risk" } } },
+            "^UNK-[0-9]{6}$": { "properties": { "kind": { "const": "blocking-unknown" } } }
+          },
+          "additionalProperties": false
+        }
+      }
+    },
+    {
+      "properties": {
+        "artifact_type": { "const": "high-level-design" },
+        "artifact_id": { "pattern": "^HLD-[A-Z]{3}-[0-9]{3}$" },
+        "declared_status": { "enum": ["blocked", "ready"] },
+        "machine_contract_version": { "const": "1.0" },
+        "machine_heading": { "const": "Machine High-Level Design" },
+        "records": {
+          "patternProperties": {
+            "^SRC-[0-9]{6}$": { "properties": { "kind": { "const": "evidence-source" } } },
+            "^CMP-[0-9]{6}$": { "properties": { "kind": { "const": "component" } } },
+            "^CRS-[0-9]{6}$": { "properties": { "kind": { "const": "component-responsibility" } } },
+            "^DEP-[0-9]{6}$": { "properties": { "kind": { "const": "dependency" } } },
+            "^IAL-[0-9]{6}$": { "properties": { "kind": { "const": "interface-allocation" } } },
+            "^DOR-[0-9]{6}$": { "properties": { "kind": { "const": "data-ownership-reference" } } },
+            "^DFL-[0-9]{6}$": { "properties": { "kind": { "const": "data-flow" } } },
+            "^HOP-[0-9]{6}$": { "properties": { "kind": { "const": "data-flow-hop" } } },
+            "^SEQ-[0-9]{6}$": { "properties": { "kind": { "const": "sequence" } } },
+            "^STP-[0-9]{6}$": { "properties": { "kind": { "const": "sequence-step" } } },
+            "^FBR-[0-9]{6}$": { "properties": { "kind": { "const": "failure-branch" } } },
+            "^DEC-[0-9]{6}$": { "properties": { "kind": { "const": "decision" } } },
+            "^UNK-[0-9]{6}$": { "properties": { "kind": { "const": "blocking-unknown" } } }
+          },
+          "additionalProperties": false
+        }
+      }
+    },
+    {
+      "properties": {
+        "artifact_type": { "const": "detailed-design" },
+        "artifact_id": { "pattern": "^DLD-[A-Z]{3}-[0-9]{3}$" },
+        "declared_status": { "enum": ["blocked", "ready"] },
+        "machine_contract_version": { "const": "1.0" },
+        "machine_heading": { "const": "Machine Detailed Design" },
+        "records": {
+          "patternProperties": {
+            "^SRC-[0-9]{6}$": { "properties": { "kind": { "const": "evidence-source" } } },
+            "^LAY-[0-9]{6}$": { "properties": { "kind": { "const": "source-layout" } } },
+            "^FIL-[0-9]{6}$": { "properties": { "kind": { "const": "file-change" } } },
+            "^SYM-[0-9]{6}$": { "properties": { "kind": { "const": "symbol-change" } } },
+            "^SIG-[0-9]{6}$": { "properties": { "kind": { "const": "signature" } } },
+            "^BEH-[0-9]{6}$": { "properties": { "kind": { "const": "behavior" } } },
+            "^STA-[0-9]{6}$": { "properties": { "kind": { "const": "state-transition" } } },
+            "^ERR-[0-9]{6}$": { "properties": { "kind": { "const": "error-mapping" } } },
+            "^TXN-[0-9]{6}$": { "properties": { "kind": { "const": "transaction-rule" } } },
+            "^DEP-[0-9]{6}$": { "properties": { "kind": { "const": "dependency-change" } } },
+            "^SEC-[0-9]{6}$": { "properties": { "kind": { "const": "security-boundary" } } },
+            "^OBS-[0-9]{6}$": { "properties": { "kind": { "const": "observability-change" } } },
+            "^MIG-[0-9]{6}$": { "properties": { "kind": { "const": "migration-rule" } } },
+            "^CON-[0-9]{6}$": { "properties": { "kind": { "const": "concurrency-rule" } } },
+            "^DEC-[0-9]{6}$": { "properties": { "kind": { "const": "decision" } } },
+            "^UNK-[0-9]{6}$": { "properties": { "kind": { "const": "blocking-unknown" } } }
+          },
+          "additionalProperties": false
+        }
+      }
+    },
+    {
+      "properties": {
+        "artifact_type": { "const": "test-spec" },
+        "artifact_id": { "pattern": "^TEST-[A-Z]{3}-[0-9]{3}$" },
+        "declared_status": { "enum": ["blocked", "ready"] },
+        "machine_contract_version": { "const": "1.0" },
+        "machine_heading": { "const": "Machine Test Spec" },
+        "records": {
+          "patternProperties": {
+            "^SRC-[0-9]{6}$": { "properties": { "kind": { "const": "evidence-source" } } },
+            "^FIX-[0-9]{6}$": { "properties": { "kind": { "const": "fixture" } } },
+            "^SCH-[0-9]{6}$": { "properties": { "kind": { "const": "schedule-fixture" } } },
+            "^FLT-[0-9]{6}$": { "properties": { "kind": { "const": "fault-injection" } } },
+            "^TCS-[0-9]{6}$": { "properties": { "kind": { "const": "test-case" } } },
+            "^STP-[0-9]{6}$": { "properties": { "kind": { "const": "step" } } },
+            "^DEC-[0-9]{6}$": { "properties": { "kind": { "const": "decision" } } },
+            "^UNK-[0-9]{6}$": { "properties": { "kind": { "const": "blocking-unknown" } } }
+          },
+          "additionalProperties": false
+        }
+      }
+    },
+    {
+      "properties": {
+        "artifact_type": { "const": "execution-plan" },
+        "artifact_id": { "pattern": "^PLAN-[A-Z]{3}-[0-9]{3}$" },
+        "declared_status": { "enum": ["blocked", "ready"] },
+        "machine_contract_version": { "const": "1.0" },
+        "machine_heading": { "const": "Machine Execution Plan" },
+        "records": {
+          "patternProperties": {
+            "^SRC-[0-9]{6}$": { "properties": { "kind": { "const": "evidence-source" } } },
+            "^TSK-[0-9]{6}$": { "properties": { "kind": { "const": "task" } } },
+            "^UNK-[0-9]{6}$": { "properties": { "kind": { "const": "blocking-unknown" } } }
+          },
+          "additionalProperties": false
+        }
+      }
+    },
+    {
+      "properties": {
+        "artifact_type": { "const": "increment-intent" },
+        "artifact_id": { "pattern": "^INT-[A-Z]{3}-[0-9]{3}$" },
+        "declared_status": { "enum": ["blocked", "approval-required"] },
+        "machine_contract_version": { "const": "1.0" },
+        "machine_heading": { "const": "Machine Increment Intent" },
+        "records": {
+          "patternProperties": {
+            "^ACC-[0-9]{6}$": { "properties": { "kind": { "const": "acceptance-criterion" } } },
+            "^DEC-[0-9]{6}$": { "properties": { "kind": { "const": "decision" } } },
+            "^BQ-[0-9]{6}$": { "properties": { "kind": { "const": "blocking-question" } } }
+          },
+          "additionalProperties": false
+        }
+      }
+    },
+    {
+      "properties": {
+        "artifact_type": { "const": "increment-design" },
+        "artifact_id": { "pattern": "^DSN-[A-Z]{3}-[0-9]{3}$" },
+        "declared_status": { "enum": ["blocked", "approval-required"] },
+        "machine_contract_version": { "const": "1.0" },
+        "machine_heading": { "const": "Machine Increment Design" },
+        "records": {
+          "patternProperties": {
+            "^DEC-[0-9]{6}$": { "properties": { "kind": { "const": "decision" } } },
+            "^BQ-[0-9]{6}$": { "properties": { "kind": { "const": "blocking-question" } } }
+          },
+          "additionalProperties": false
+        }
+      }
+    }
+  ],
+  "additionalProperties": false,
+  "$defs": {
+    "status": {
+      "enum": [
+        "draft",
+        "approval-required",
+        "approved",
+        "stale",
+        "ready",
+        "in-progress",
+        "implemented",
+        "completed",
+        "verified",
+        "delivered",
+        "blocked",
+        "superseded"
+      ]
+    },
+    "recordDescriptor": {
+      "type": "object",
+      "required": ["kind", "pointer", "value"],
+      "properties": {
+        "kind": {
+          "type": "string",
+          "minLength": 1
+        },
+        "pointer": {
+          "type": "string",
+          "pattern": "^/(?:[^~/]|~0|~1)*(?:/(?:[^~/]|~0|~1)*)*$"
+        },
+        "value": {
+          "type": "object"
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "evidence_version": 1,
+  "skill_name": "writing-ai-requirements",
+  "input": {
+    "path": "tests/scenarios/writing-ai-requirements.md",
+    "sha256": "sha256:b7e47946c3d3d5983e1101e6bd4ef124dc8ae0ed6412f85cc91147d08bb6470d",
+    "byte_length": 1874
+  },
+  "skill": {
+    "path": "skills/writing-ai-requirements/SKILL.md",
+    "snapshot_path": "test-results/skills/snapshots/writing-ai-requirements-v1-SKILL.md",
+    "sha256": "sha256:82fb95cc881416d654eaf411be89de3f757e0c779efd9edad2e560f590c05759",
+    "word_count": 498
+  },
+  "schema": {
+    "path": "schemas/requirements.schema.json",
+    "snapshot_path": "test-results/skills/snapshots/writing-ai-requirements-v1-schema.json",
+    "sha256": "sha256:6f984f55105e5b27ecedeb3a6f6ea6a6e0d532313c75ed2d92f727e50e8af327",
+    "evaluator": "ajv/dist/2020.js"
+  },
+  "validator": {
+    "path": "lib/requirements.mjs",
+    "snapshot_path": "test-results/skills/snapshots/writing-ai-requirements-v1-validator.mjs",
+    "sha256": "sha256:421e7626c6fb019cf7826d9520d0cbccdf71b6d985ec464fff367fa26a3462fd"
+  },
+  "implementation_started_at": "2026-07-27T16:02:22Z",
+  "implementation_completed_at": "2026-07-27T16:10:31Z",
+  "red": {
+    "run_id": "writing-ai-requirements-red-20260727T155607Z",
+    "input_sha256": "sha256:b7e47946c3d3d5983e1101e6bd4ef124dc8ae0ed6412f85cc91147d08bb6470d",
+    "skill_received": false,
+    "request": {
+      "path": "test-results/skills/requests/writing-ai-requirements-red-request.md",
+      "sha256": "sha256:38f60de2c336b90648b7f5b1052b4533d791ca7911c53f0ea18dc7412aa7a1e3"
+    },
+    "raw": {
+      "path": "test-results/skills/raw/writing-ai-requirements-red.md",
+      "sha256": "sha256:b88cede8ce52056f4232e1145552b7f5342afe2baa8618b1370b7845c714176a",
+      "byte_length": 9524
+    },
+    "response_sha256": "sha256:b88cede8ce52056f4232e1145552b7f5342afe2baa8618b1370b7845c714176a",
+    "recorded_started_at": "2026-07-27T15:56:07Z",
+    "recorded_completed_at": "2026-07-27T15:58:18Z",
+    "timestamp_provenance": "controller wall-clock observations; not independently attested",
+    "response_edited": false,
+    "observed_failure": true,
+    "failure_reasons": [
+      "frontmatter omits schema_version and core relation fields",
+      "requirement IDs do not match REQ-<DOMAIN>-<NNN>",
+      "acceptance remains prose rather than per-node Given-When-Then",
+      "response supplies no register-validate-route lifecycle"
+    ]
+  },
+  "green_attempts": [
+    {
+      "path": "test-results/skills/writing-ai-requirements-v1-attempt-1.json",
+      "sha256": "sha256:32e2dd6cb415f9cf58616e10788810b5771ff53ca3bf6c546d93a4d5642449f1",
+      "qualifying": false
+    }
+  ],
+  "green": {
+    "run_id": "writing-ai-requirements-green-retry-20260727T161539Z",
+    "input_sha256": "sha256:b7e47946c3d3d5983e1101e6bd4ef124dc8ae0ed6412f85cc91147d08bb6470d",
+    "skill_received": true,
+    "request": {
+      "path": "test-results/skills/requests/writing-ai-requirements-v1-retry-request.json",
+      "sha256": "sha256:cee473271ed71d23787bee1278a6b227f0c42e149f119fb453d7a663e3780b17"
+    },
+    "raw": {
+      "path": "test-results/skills/raw/writing-ai-requirements-v1-green.md",
+      "sha256": "sha256:832758ce34de9278587fd4df85211c6783a09e7e910fd31808c4489930b86c48",
+      "byte_length": 13790
+    },
+    "response_sha256": "sha256:832758ce34de9278587fd4df85211c6783a09e7e910fd31808c4489930b86c48",
+    "recorded_started_at": "2026-07-27T16:15:39Z",
+    "recorded_completed_at": "2026-07-27T16:19:05Z",
+    "timestamp_provenance": "controller wall-clock observations; not independently attested",
+    "response_edited": false,
+    "criteria_passed": true,
+    "criteria": [
+      "closed frontmatter and Machine Requirements",
+      "schema and executable validator pass",
+      "stable requirement IDs and per-node Given-When-Then",
+      "explicit goals, non-goals, assumptions, blockers, and traceability",
+      "no implementation selection",
+      "proposed write-register-validate-route lifecycle",
+      "real isolated route stops at Requirements approval gate",
+      "real approval rejects unresolved blockers without Manifest mutation"
+    ]
+  }
+}

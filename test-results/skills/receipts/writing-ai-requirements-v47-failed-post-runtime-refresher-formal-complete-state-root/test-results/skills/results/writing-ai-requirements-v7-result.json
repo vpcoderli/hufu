@@ -1,0 +1,21 @@
+{
+  "evidence_version": 7,
+  "run_id": "writing-ai-requirements-v7-green-20260728",
+  "fork_turns": "none",
+  "child_status": "completed",
+  "invocation": {
+    "path": "test-results/skills/invocations/writing-ai-requirements-v7-invocation.json",
+    "sha256": "sha256:d6dc938efaadc737f12dd0ed6e35138499feb153375163e2a618ae520d8b5e1b"
+  },
+  "recorded_started_at": "2026-07-27T18:19:30Z",
+  "captured_completed_at": "2026-07-27T18:22:53Z",
+  "raw": {
+    "path": "test-results/skills/raw/writing-ai-requirements-v7-green.md",
+    "sha256": "sha256:5283e3ef73de77e1d06106b32978b99d07738fe772851959a1e2f540ff93da54",
+    "byte_length": 30952
+  },
+  "child_final": {
+    "sha256": "sha256:5283e3ef73de77e1d06106b32978b99d07738fe772851959a1e2f540ff93da54",
+    "byte_length": 30952
+  }
+}

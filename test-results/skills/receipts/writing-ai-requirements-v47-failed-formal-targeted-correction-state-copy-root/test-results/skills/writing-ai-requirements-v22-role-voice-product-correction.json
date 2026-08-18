@@ -1,0 +1,163 @@
+{
+  "schema_version": 1,
+  "record_type": "historical_role_voice_product_contract_correction",
+  "subject_version": 22,
+  "capture_status": "valid",
+  "replay_status": "role_voice_product_contract_superseded",
+  "status": "role_voice_product_contract_superseded",
+  "reason_code": "technology_role_voice_and_product_grammar_gap",
+  "recorded_at": "2026-07-28T10:53:22.286Z",
+  "reason": "The v22 evaluator capture, canonical-marker contract, and every bound byte remain valid. Its architecture classifier contract is superseded because current and true frozen v22 validators accepted reviewed technology choices when the technology occupied an active subject, passive provider, or reverse role binding, while rejecting ordinary subject-led and determiner-led product selections.",
+  "defect_families": [
+    "technology_agent_false_acceptance",
+    "technology_passive_provider_false_acceptance",
+    "technology_reverse_role_false_acceptance",
+    "finite_product_selection_false_rejection",
+    "determiner_led_product_imperative_false_rejection"
+  ],
+  "reported_false_accepts": [
+    "Redpanda powers cancellation processing",
+    "Cancellation processing is powered by Firestore",
+    "Terraform provisions the infrastructure",
+    "Docker provides the runtime",
+    "Firestore is the platform",
+    "The platform requires Redpanda",
+    "The runtime is Docker",
+    "The data platform is Snowflake"
+  ],
+  "reported_false_accept_count": 56,
+  "reported_false_rejects": [
+    "The user uses saved preferences",
+    "The customer selects express delivery",
+    "The actor chooses email delivery",
+    "The requester includes supporting evidence",
+    "The user utilizes stored credit",
+    "The actor employs delegated authority",
+    "Use the shipping address",
+    "Choose a delivery window"
+  ],
+  "reported_false_reject_count": 56,
+  "corrected_semantics": {
+    "technology_role_voice": "Technology agents, passive by-providers, direct role predicates, reverse role bindings, and role requires predicates are affirmative architecture choices without relying on a closed technology-name vocabulary.",
+    "finite_product_predicate": "A finite selection predicate with an explicit grammatical subject and no technology-role target remains ordinary product behavior.",
+    "imperative_product_boundary": "A determiner-led imperative selection with no technology-role target remains ordinary product behavior.",
+    "role_boundary": "A finite or imperative target carrying runtime, platform, database, queue, service, framework, library, engine, broker, store, cluster, container, or infrastructure role language remains architecture.",
+    "negative_boundary": "Term-local negative technology-agent, passive-provider, and reverse-role predicates remain non-affirmative.",
+    "machine_text_fields": [
+      "goals.text",
+      "non_goals.text",
+      "global_constraints.text",
+      "terminology.definition",
+      "assumptions.statement",
+      "blocking_questions.question",
+      "requirements.statement"
+    ]
+  },
+  "bound_files": [
+    {
+      "path": "test-results/skills/writing-ai-requirements-v22.json",
+      "sha256": "sha256:6b7d26086b8a09e478a58712dd7e97088b4832b6d27dbf145ab2b3fbbfe6c037",
+      "byte_length": 14524
+    },
+    {
+      "path": "test-results/skills/invocations/writing-ai-requirements-v22-attempt-1-invocation.json",
+      "sha256": "sha256:246dbc4cac6a8d3aba1db60a14d9fc0cd99d4ccc2dbf18e3706eb990b4bc1332",
+      "byte_length": 12046
+    },
+    {
+      "path": "test-results/skills/requests/writing-ai-requirements-v22-attempt-1-request.md",
+      "sha256": "sha256:f2af64bedc108d1e0f1ddbcfed1f8a15e317b60e9e235a12ff189e41a1717c22",
+      "byte_length": 12769
+    },
+    {
+      "path": "test-results/skills/results/writing-ai-requirements-v22-attempt-1-result.json",
+      "sha256": "sha256:cb1dc4ad7b21421dea3121816abb94439089d4b72e1fc572f236955d4ca511a8",
+      "byte_length": 937
+    },
+    {
+      "path": "test-results/skills/raw/writing-ai-requirements-v22-attempt-1-green.md",
+      "sha256": "sha256:a2bd73b86aa57d5b59284b38ca2d69bada0ee6c34077836e7cbb75465009ecb5",
+      "byte_length": 22320
+    },
+    {
+      "path": "test-results/skills/scenarios/writing-ai-requirements-v22-attempt-1.md",
+      "sha256": "sha256:b7e47946c3d3d5983e1101e6bd4ef124dc8ae0ed6412f85cc91147d08bb6470d",
+      "byte_length": 1874
+    },
+    {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v22-SKILL.md",
+      "sha256": "sha256:987de2c1a4d12d153f3ca528680815c1048d4cf86e836e217fbae5e229f8df1c",
+      "byte_length": 6491
+    },
+    {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v22-schema.json",
+      "sha256": "sha256:a7ddf5395a8b19911d71a649af2bc7255a90368112070a0692dfef7b2c6f8abe",
+      "byte_length": 7815
+    },
+    {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v22-validator.mjs",
+      "sha256": "sha256:4bef5089d55ce1453fc4f217f218a1f85dc34882852c14a1747731e224aaab6a",
+      "byte_length": 44434
+    },
+    {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v22-manifest.mjs",
+      "sha256": "sha256:9b6a48b0f3f80b32ec3577ade6ada1a1d69ed26d37f2722aa3f7719fd35392f3",
+      "byte_length": 60497
+    },
+    {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v22-approval-transaction.mjs",
+      "sha256": "sha256:0efe24062fe0430fecc4863b406442678901be29bb4fa6485a03db5c78f37f22",
+      "byte_length": 1150
+    },
+    {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v22-graph.mjs",
+      "sha256": "sha256:0ccafcba54c161fd7991a3a61c2f8a5ac88dfe789a74da04664e51a7e9716995",
+      "byte_length": 34152
+    },
+    {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v22-router.mjs",
+      "sha256": "sha256:d91b5f43cec02c4fb7d56b3f6005196d2bf2cb3320b48af43272938415e0b732",
+      "byte_length": 20716
+    },
+    {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v22-frontmatter.mjs",
+      "sha256": "sha256:d719d2b081d17c05166bb573ada67dc225636f91e12b644111ba4464592cb2c0",
+      "byte_length": 7159
+    },
+    {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v22-project-profile.mjs",
+      "sha256": "sha256:73267963a6123760b16ba0381510386587c362500192ee0a4cb5f1b02af0d3e9",
+      "byte_length": 14398
+    },
+    {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v22-artifact-graph.mjs",
+      "sha256": "sha256:aabccf5d95c3495b82b98497c7d2f099b446b1b2d3b02ac0c0549081aefe5c4e",
+      "byte_length": 3701
+    },
+    {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v22-replay-verifier.mjs",
+      "sha256": "sha256:99ed7e35a991b6165fd13cb20c6a801dfdd3d5d4961be0ca044e3436bba91268",
+      "byte_length": 20787
+    },
+    {
+      "path": "test-results/skills/writing-ai-requirements-v21-canonical-marker-correction.json",
+      "sha256": "sha256:da8571b0880397c70b7a615f6fd4630fc8a72dda88c3c4793eae581f2abaed38",
+      "byte_length": 7148
+    }
+  ],
+  "successor_requirement": {
+    "version": 23,
+    "status": "required",
+    "requirements": [
+      "Exercise reported and unseen technology-agent, passive-provider, direct-role, reverse-role, and role-requires predicates across all seven machine text fields in current and true frozen validators.",
+      "Exercise reported and unseen finite subject-led and determiner-led product selections, plus exact negative technology-role boundaries, across all seven fields.",
+      "Keep all unseen holdout names absent from production source and classify through grammatical role, action voice, determiner, and technology-role cues.",
+      "Re-execute the complete conditional-and, open-technology, invocation-context, canonical-marker, secret, negative-phrasing, and CLI matrices.",
+      "Authorize only exact v23 snapshot identities and fail closed for every version from v2 through v22.",
+      "Bind this correction before the v23 recorded start and preserve every v21 and v22 byte.",
+      "Use stable one-read Buffer and data-URL verifier loading with O_NOFOLLOW, TOCTOU replacement, and a hostile mutable-helper decoy.",
+      "Require exactly five lifecycle artifacts, ten production snapshots plus the verifier, an eight-module closure, fork_turns none, one fresh evaluator, and an exact 71-byte evaluator digest."
+    ]
+  },
+  "history_policy": "All v21 and v22 evidence, invocations, requests, results, raw responses, scenarios, production snapshots, replay verifiers, and predecessor corrections remain immutable. Historical audits must report the v22 capture as valid and replayable while reporting only its role-voice-product semantic contract as superseded."
+}

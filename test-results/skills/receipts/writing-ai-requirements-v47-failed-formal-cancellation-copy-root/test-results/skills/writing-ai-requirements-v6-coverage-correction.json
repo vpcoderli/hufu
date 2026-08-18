@@ -1,0 +1,40 @@
+{
+  "correction_version": 1,
+  "evidence_version": 6,
+  "skill_name": "writing-ai-requirements",
+  "status": "coverage_claim_overstated_validator_superseded",
+  "created_at": "2026-07-27T18:17:16Z",
+  "evidence": {
+    "path": "test-results/skills/writing-ai-requirements-v6.json",
+    "sha256": "sha256:c81f0ad70fbd114989024ba1cc1c60a77f608cd1a6405007774ec427b7e8e3df"
+  },
+  "invocation": {
+    "path": "test-results/skills/invocations/writing-ai-requirements-v6-invocation.json",
+    "sha256": "sha256:f801c53a53b6278b61c857b845ccb0a10952d977e69d06e81f953ca3277a5df0"
+  },
+  "result": {
+    "path": "test-results/skills/results/writing-ai-requirements-v6-result.json",
+    "sha256": "sha256:508865a419628c23cd31ff09ead0f4626c1ce1d957f8d4a97632630b4e23391a"
+  },
+  "raw": {
+    "path": "test-results/skills/raw/writing-ai-requirements-v6-green.md",
+    "sha256": "sha256:6b55fcbd2be7e2542f07cbe92a0a03b89ba4e02f3ee6121d3e5cd43a6e9445e6"
+  },
+  "frozen_validator": {
+    "path": "test-results/skills/snapshots/writing-ai-requirements-v6-validator.mjs",
+    "sha256": "sha256:6aabc2835a895fb8ac67c8a80b0c1648d54fb609c40edfe2d2ab63e81ce09d24"
+  },
+  "superseding_validator": {
+    "path": "lib/requirements.mjs",
+    "sha256": "sha256:767a4cda5133a214ac636beb1757b73bb581d67dc3fc32786f674c85ef926d2d"
+  },
+  "route_selected_artifact_ids": [
+    "REQ-ORD-001",
+    "REQ-ORD-002",
+    "REQ-ORD-003",
+    "REQ-ORD-004",
+    "REQ-ORD-005"
+  ],
+  "coverage_requirements_count": 5,
+  "reason": "The immutable v6 lifecycle test proved that route selected all five artifact IDs and that coverage returned a requirements count of five. The coverage response did not name artifact IDs, so the evidence criterion claiming that route and coverage both named the same five IDs was overstated. Its frozen validator was also superseded by stricter implementation-choice, quality-claim, total-array, and property-ID validation. Preserve the v6 capture, but do not treat it as final green evidence."
+}

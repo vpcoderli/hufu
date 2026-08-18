@@ -1,0 +1,106 @@
+{
+  "evidence_version": 27,
+  "phase": "red",
+  "recorded_at": "2026-07-29T07:01:20Z",
+  "status": "replayable_failure",
+  "production_state": "unchanged_v26",
+  "evaluator_attempt_count": 0,
+  "command": "node --test --test-reporter=tap test-results/skills/snapshots/writing-ai-requirements-v27-red-v26-frame-gaps.test.mjs",
+  "exit_code": 1,
+  "tests": 8,
+  "passed": 1,
+  "failed": 7,
+  "cancelled": 0,
+  "skipped": 0,
+  "todo": 0,
+  "test": {
+    "path": "test-results/skills/snapshots/writing-ai-requirements-v27-red-v26-frame-gaps.test.mjs",
+    "sha256": "sha256:a5397d85a8f4ccf4181a5513969bbb8cd806fac20e930d8a285b42eb7bbc5319",
+    "byte_length": 16282,
+    "mtime_ms": 1785308288263.7285
+  },
+  "stdout": {
+    "path": "test-results/skills/raw/writing-ai-requirements-v27-red-v26-frame-gaps.tap",
+    "sha256": "sha256:a9ab6b2680a3321b59da019c54421f266cd1a5991134179405c3c9c206805678",
+    "byte_length": 8091,
+    "reporter": "tap"
+  },
+  "captured_preproduction_inputs": {
+    "helper": {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v27-red-v26-helper.mjs",
+      "sha256": "sha256:1bc63074152ffa4451583fbc3ff13142d12129ce0b3f729eb4d79b9ea215582a",
+      "byte_length": 20787,
+      "mtime_ms": 1785287570361.419
+    },
+    "semantic_test": {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v27-red-v26-atomic-protocol.test.mjs",
+      "sha256": "sha256:56565a72178d2e83bbad83df1a604cb6bb295d2f63398de45203bee36115f8ed",
+      "byte_length": 12919,
+      "mtime_ms": 1785291275332.2676
+    },
+    "verifier": {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v27-red-v26-replay-verifier.mjs",
+      "sha256": "sha256:17f86a5ec2364c09ae451e5ff4d31ce39313381e6ba34a48902e9d9bb7eaaf77",
+      "byte_length": 20788,
+      "mtime_ms": 1785292955586.4705
+    },
+    "exact_ten_snapshot_manifest": {
+      "path": "test-results/skills/invocations/writing-ai-requirements-v26-attempt-1-invocation.json",
+      "sha256": "sha256:f5bcc4b00a7aeef171f90534cf38086d0f364b91c3d3aaf6e9b3b2f3fe6aee3f",
+      "byte_length": 10473,
+      "mtime_ms": 1785292976199.8545,
+      "frozen_input_count": 10,
+      "runtime_module_count": 8
+    }
+  },
+  "issue_classes": {
+    "atomicity": {
+      "calls": 168,
+      "wrong_accepts": 126,
+      "atomic_calls": 168,
+      "wrong_rejects": 168
+    },
+    "role_became_remains": {
+      "calls": 84,
+      "wrong_accepts": 84
+    },
+    "casing_influence": {
+      "calls": 84,
+      "paired_comparisons": 42,
+      "mismatches": 42
+    },
+    "quality_prose_disguise": {
+      "calls": 21,
+      "wrong_accepts": 21
+    },
+    "marker_schema_runtime_parity": {
+      "calls": 42,
+      "schema_accepts": 0,
+      "runtime_accepts": 42
+    },
+    "current_helper": {
+      "v25": 25,
+      "v26": null,
+      "v27": null
+    },
+    "v26_replay_correction": {
+      "status": "pass",
+      "path": "test-results/skills/writing-ai-requirements-v26-red-replay-correction.json",
+      "sha256": "sha256:cf9f219fc4ca57cd17a7aa7c37c4db418f9e7c33f50ed7bdf9ba11998cd9f6c9",
+      "semantic_failures": 6,
+      "path_or_hash_failures": 0
+    },
+    "v27_security_provenance": {
+      "policy26": 26,
+      "policy27": null,
+      "hostile_mutable_helper_decoy": false,
+      "path_replacement": false,
+      "descriptor_time_mutation": false
+    }
+  },
+  "immutability": {
+    "production_files_modified_before_red": 0,
+    "historical_files_modified": 0,
+    "red_artifacts_are_append_only": true
+  }
+}

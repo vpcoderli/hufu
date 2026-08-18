@@ -1,0 +1,114 @@
+{
+  "protocol": "ai-sdlc-v47-failed-post-handoff-v1",
+  "status": "formal_complete_archived_before_post_handoff_completion",
+  "failed_stage": "post_aggregate_runtime_node_20_0_0",
+  "diagnosis": {
+    "kind": "synthetic_refresher_authority_was_incorrectly_derived_from_verifier_process",
+    "formal_pre_aggregate_categories": {
+      "tests": 34,
+      "pass": 34,
+      "fail": 0
+    },
+    "aggregate_contract": {
+      "tests": 41,
+      "pass": 41,
+      "fail": 0
+    },
+    "post_aggregate_complete_current": {
+      "tests": 162,
+      "pass": 162,
+      "fail": 0
+    },
+    "post_aggregate_complete_copy": {
+      "tests": 162,
+      "pass": 162,
+      "fail": 0
+    },
+    "post_aggregate_complete_targeted": {
+      "tests": 386,
+      "pass": 386,
+      "fail": 0
+    },
+    "post_aggregate_complete_full": {
+      "tests": 1174,
+      "pass": 1169,
+      "fail": 5,
+      "expected_downstream_failures": 5
+    },
+    "post_aggregate_runtime_node_20_0_0": {
+      "tests": 162,
+      "pass": 155,
+      "fail": 7,
+      "cancelled": 0,
+      "skipped": 0,
+      "todo": 0
+    },
+    "source_correction": {
+      "synthetic_authority_derived_from_all_null_runtime_receipts": true,
+      "split_and_forged_authority_rejected": true,
+      "formal_authority_still_derived_from_sealed_pipeline": true,
+      "verifier_process_authority_removed": true,
+      "exact_captured_runtime_matrix": 13,
+      "refresher_and_validator_paths_per_runtime": 2,
+      "spec_review": "pass",
+      "quality_review": "pass"
+    }
+  },
+  "archived_source_tree_seal": {
+    "path": "test-results/skills/seals/writing-ai-requirements-v47-failed-post-runtime-refresher-formal-complete-state-source-tree-seal.json",
+    "sha256": "sha256:d62df11587d26975ee74bb479d64578ea316cced3e922251dd3ab747ae1cfb68",
+    "byte_length": 262991,
+    "record_count": 1197
+  },
+  "archived_formal_root": {
+    "path": "test-results/skills/receipts/writing-ai-requirements-v47-failed-post-runtime-refresher-formal-complete-state-root",
+    "file_count": 1304,
+    "tree_digest": "sha256:1d7115c69147fc716b1153fe97b63e6740871837a49ba5d48cb40c7ccfbefd73",
+    "tree_digest_protocol": "sha256-canonical-file-records-v1",
+    "formal_category_file_count": 102,
+    "source_tree_seal_verified": true,
+    "artifact_seal_verified": true
+  },
+  "archived_artifact_seal": {
+    "path": "test-results/skills/receipts/writing-ai-requirements-v47-failed-post-runtime-refresher-formal-complete-state-root/test-results/skills/seals/writing-ai-requirements-v47-artifact-seal.json",
+    "sha256": "sha256:c17b54bd7b0383b87b9d1e6c0a6cb9a372247ce7bcd2491074efb4e53bc63cf7",
+    "byte_length": 287276,
+    "record_count": 1299
+  },
+  "archived_pipeline_request": {
+    "path": "test-results/skills/receipts/writing-ai-requirements-v47-failed-post-runtime-refresher-formal-complete-state-root/test-results/skills/receipts/writing-ai-requirements-v47-pipeline-request.json",
+    "sha256": "sha256:719af84aae6aa14a68e5f2cfce85b862416d66944074229e8bdd24af67540e78",
+    "byte_length": 22391,
+    "category_count": 34
+  },
+  "archived_aggregate_request": {
+    "path": "test-results/skills/receipts/writing-ai-requirements-v47-failed-post-runtime-refresher-formal-complete-state-root/test-results/skills/receipts/writing-ai-requirements-v47-aggregate-request.json",
+    "sha256": "sha256:4f9c90cefc362ddf542bafc0e5ca49c3d44b246ce9d711de611891fff94f030d",
+    "byte_length": 15183
+  },
+  "archived_aggregate": {
+    "path": "test-results/skills/receipts/writing-ai-requirements-v47-failed-post-runtime-refresher-formal-complete-state-root/test-results/skills/writing-ai-requirements-v47.json",
+    "sha256": "sha256:b010ff0a4c3854283be68ccd52abc15627e98f972c9b96e9f7fa964b94ce36f1",
+    "byte_length": 323466,
+    "validation_protocol": "ai-sdlc-v47-derived-aggregate-v1",
+    "category_count": 34,
+    "evidence_count": 34
+  },
+  "archived_caller_tmpdir": {
+    "path": "test-results/skills/receipts/writing-ai-requirements-v47-failed-post-runtime-refresher-formal-complete-state-root/test-results/skills/receipts/writing-ai-requirements-v47-caller-tmpdir",
+    "mode": "0700",
+    "empty": true
+  },
+  "official_state_after_archive": {
+    "source_tree_seal_absent": true,
+    "artifact_seal_absent": true,
+    "pipeline_request_absent": true,
+    "aggregate_request_absent": true,
+    "aggregate_absent": true,
+    "formal_transcripts_absent": true,
+    "formal_category_receipts_absent": true,
+    "copy_root_absent": true,
+    "caller_tmpdir_absent": true
+  },
+  "successor_source_seal_required": true
+}

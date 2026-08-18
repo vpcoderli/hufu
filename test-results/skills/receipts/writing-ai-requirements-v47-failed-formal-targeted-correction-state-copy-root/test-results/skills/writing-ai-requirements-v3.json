@@ -1,0 +1,46 @@
+{
+  "evidence_version": 3,
+  "skill_name": "writing-ai-requirements",
+  "status": "green",
+  "capture_status": "valid",
+  "run_id": "writing-ai-requirements-v3-green-20260728",
+  "invocation": {
+    "path": "test-results/skills/invocations/writing-ai-requirements-v3-invocation.json",
+    "sha256": "sha256:1232ee1e94bc84ed8966bbdf951606918cdbb5d9c2c0eef4bbb3002ac5068792",
+    "byte_length": 2119
+  },
+  "result": {
+    "path": "test-results/skills/results/writing-ai-requirements-v3-result.json",
+    "sha256": "sha256:00b3ae155335b6704e12edb501be8531023b70fd64237231388777feb21f1153",
+    "byte_length": 784
+  },
+  "raw": {
+    "path": "test-results/skills/raw/writing-ai-requirements-v3-green.md",
+    "sha256": "sha256:0464218efa7f67309290dc30295b06f4d2e9f82653d418a85444f32a55b5ca40",
+    "byte_length": 27180
+  },
+  "child_tool_final_payload": "sha256:0464218efa7f67309290dc30295b06f4d2e9f82653d418a85444f32a55b5ca40",
+  "recorded_started_at": "2026-07-27T17:07:20Z",
+  "captured_completed_at": "2026-07-27T17:11:45Z",
+  "artifact_count": 5,
+  "artifact_ids": [
+    "REQ-ORDERS-CANCEL-001",
+    "REQ-ORDERS-CANCEL-002",
+    "REQ-ORDERS-CANCEL-003",
+    "REQ-ORDERS-CANCEL-004",
+    "REQ-ORDERS-CANCEL-005"
+  ],
+  "v2_capture_correction": {
+    "path": "test-results/skills/writing-ai-requirements-v2-capture-invalid.json",
+    "sha256": "sha256:c20bf293e3013b1c63e5f48860ac5ce1ae0a0497d5b9e9b8c1b33c339d738c6c",
+    "status": "capture_invalid"
+  },
+  "criteria": [
+    "All request and instruction inputs were frozen before the recorded child start.",
+    "The fresh evaluator ran with fork_turns none and no inherited conversation context.",
+    "The recorded child final payload is the exact SHA-256 digest of the persisted raw response.",
+    "All five generated Requirement artifacts validate independently and enter the graph.",
+    "Approval is blocked atomically while unresolved nodes remain, then succeeds for every artifact after resolution.",
+    "The route advances only after every Requirement artifact is approved."
+  ]
+}

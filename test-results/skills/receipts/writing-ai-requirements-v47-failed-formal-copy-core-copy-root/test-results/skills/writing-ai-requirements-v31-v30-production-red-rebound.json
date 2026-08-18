@@ -1,0 +1,52 @@
+{
+  "evidence_version": 31,
+  "recorded_at": "2026-07-29T12:20:47.000Z",
+  "status": "immutable_exact_v29_authority_v30_red_rebound",
+  "command": "node --test --test-reporter=tap test-results/skills/snapshots/writing-ai-requirements-v31-v30-production-red-rebound.test.mjs",
+  "exit_code": 1,
+  "tests": 6,
+  "pass": 2,
+  "fail": 4,
+  "cancelled": 0,
+  "skipped": 0,
+  "todo": 0,
+  "rebound_test": {
+    "path": "test-results/skills/snapshots/writing-ai-requirements-v31-v30-production-red-rebound.test.mjs",
+    "sha256": "sha256:8bdd98294d14cf9e405e0045359cb58d6c718dded31e2d29b6beb49fafb532c0",
+    "byte_length": 9821,
+    "mtime_ms": 1785327600573.702,
+    "mtime": "2026-07-29T12:20:00.574Z"
+  },
+  "rebound_tap": {
+    "path": "test-results/skills/snapshots/writing-ai-requirements-v31-v30-production-red-rebound.tap",
+    "sha256": "sha256:ad3b330cb4157fa3111f88742635e8dfd72fb985dc3c982a8eeba4a2e306e9d4",
+    "byte_length": 4491,
+    "mtime_ms": 1785327640204.7803,
+    "mtime": "2026-07-29T12:20:40.205Z"
+  },
+  "stability_correction": {
+    "path": "test-results/skills/writing-ai-requirements-v30-production-red-stability-correction.json"
+  },
+  "saved_authority": {
+    "record": "sha256:7185d54d5330ce3fafbea926f538821e182f23ac5fe0cabe7ab82cabe5803010",
+    "skill": "sha256:dbdc098eec8b64d4689b358d5b9529ab65f80f648dfefa0c946c2e5a56187ddf",
+    "schema": "sha256:151c594d7fb4938dacac37ab567602c8a6d52aab70998dff7cc507f722c6680f",
+    "validator": "sha256:79140391eb2f509ae3b76160d75f7d528a42c99e8b93b5e079ae4da5cb60157b",
+    "helper": "sha256:7d59c391499b2edde2f1853f98fcf179e2cd454e473931326cee48ceacdeba16",
+    "catalog_contract": "sha256:31ba3b290af3fdf322bd4e77d1f644220fbcce3bdde953b3491b3ac530528419",
+    "examples_contract": "sha256:3a5b8b0c1c086ded425ab6b42f93d06fcd99a56a7fda0a17b354d84b1edbbb55",
+    "artifact_helper_contract": "sha256:fd5347a4ee48dbf8185c0ff7423a18e651372e531cb9d1fe67b2c787e535dc6b",
+    "design": "sha256:a4ff75a5293cec6cd9ac5ca6f3722ad1364dbe27ed55f6adddd4982a764b77dd",
+    "frozen_inputs": 10,
+    "runtime_modules": 8,
+    "mutable_production_imports": 0
+  },
+  "semantic_categories": {
+    "authority_and_identity": "pass",
+    "defect_class_inventory": "pass",
+    "catalog_identity": "fail_before_v30",
+    "label_and_source_safety": "fail_before_v30",
+    "graph_validation_layering": "fail_before_v30",
+    "quality_and_artifact_helper": "fail_before_v30"
+  }
+}

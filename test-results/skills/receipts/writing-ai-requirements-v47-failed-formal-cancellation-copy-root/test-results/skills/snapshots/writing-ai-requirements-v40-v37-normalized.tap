@@ -1,0 +1,498 @@
+TAP version 13
+# Subtest: the ordinary current policy remains a valid control
+ok 1 - the ordinary current policy remains a valid control
+  ---
+  duration_ms: <DURATION_MS>
+  type: 'test'
+  ...
+# Subtest: unknown non-enumerable map key is fixed and non-disclosing
+not ok 2 - unknown non-enumerable map key is fixed and non-disclosing
+  ---
+  duration_ms: <DURATION_MS>
+  type: 'test'
+  location: '/private<COPIED_TEMP_ROOT>/tests/contracts/writing-ai-requirements-v37-fixed-policy-errors.test.mjs:84:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    + actual - expected
+    
+    + 'verb_form_overrides has unknown or missing own keys; verb override has no reviewed base: SECRET_TOKEN\n' +
+    +   'FORGED_LOG_LINE'
+    - 'Policy structure error: verb_form_overrides keys must exactly match reviewed keys'
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 'Policy structure error: verb_form_overrides keys must exactly match reviewed keys'
+  actual: |-
+    verb_form_overrides has unknown or missing own keys; verb override has no reviewed base: SECRET_TOKEN
+    FORGED_LOG_LINE
+  operator: 'strictEqual'
+  stack: |-
+    thrownMessage (file:///private<COPIED_TEMP_ROOT>/tests/contracts/writing-ai-requirements-v37-fixed-policy-errors.test.mjs:71:10)
+    TestContext.<anonymous> (file:///private<COPIED_TEMP_ROOT>/tests/contracts/writing-ai-requirements-v37-fixed-policy-errors.test.mjs:94:3)
+    async Test.run (node:internal/test_runner/test:1125:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:787:7)
+  ...
+# Subtest: map symbol description is fixed and non-disclosing
+not ok 3 - map symbol description is fixed and non-disclosing
+  ---
+  duration_ms: <DURATION_MS>
+  type: 'test'
+  location: '/private<COPIED_TEMP_ROOT>/tests/contracts/writing-ai-requirements-v37-fixed-policy-errors.test.mjs:101:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    + actual - expected
+    
+    + 'verb_form_overrides has unknown or missing own keys (unknown or missing keys)'
+    - 'Policy structure error: verb_form_overrides keys must exactly match reviewed keys'
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 'Policy structure error: verb_form_overrides keys must exactly match reviewed keys'
+  actual: 'verb_form_overrides has unknown or missing own keys (unknown or missing keys)'
+  operator: 'strictEqual'
+  stack: |-
+    thrownMessage (file:///private<COPIED_TEMP_ROOT>/tests/contracts/writing-ai-requirements-v37-fixed-policy-errors.test.mjs:71:10)
+    TestContext.<anonymous> (file:///private<COPIED_TEMP_ROOT>/tests/contracts/writing-ai-requirements-v37-fixed-policy-errors.test.mjs:106:3)
+    async Test.run (node:internal/test_runner/test:1125:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:787:7)
+  ...
+# Subtest: override map null uses the fixed ordinary-object error
+not ok 4 - override map null uses the fixed ordinary-object error
+  ---
+  duration_ms: <DURATION_MS>
+  type: 'test'
+  location: '/private<COPIED_TEMP_ROOT>/tests/contracts/writing-ai-requirements-v37-fixed-policy-errors.test.mjs:122:3'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected "actual" to be reference-equal to "expected":
+    + actual - expected
+    
+    + [Function: TypeError]
+    - [Function: Error] {
+    -   stackTraceLimit: 0
+    - }
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  stack: |-
+    thrownMessage (file:///private<COPIED_TEMP_ROOT>/tests/contracts/writing-ai-requirements-v37-fixed-policy-errors.test.mjs:70:10)
+    TestContext.<anonymous> (file:///private<COPIED_TEMP_ROOT>/tests/contracts/writing-ai-requirements-v37-fixed-policy-errors.test.mjs:125:5)
+    async Test.run (node:internal/test_runner/test:1125:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:787:7)
+  ...
+# Subtest: override map array uses the fixed ordinary-object error
+not ok 5 - override map array uses the fixed ordinary-object error
+  ---
+  duration_ms: <DURATION_MS>
+  type: 'test'
+  location: '/private<COPIED_TEMP_ROOT>/tests/contracts/writing-ai-requirements-v37-fixed-policy-errors.test.mjs:122:3'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    + actual - expected
+    
+    + 'verb_form_overrides has unknown or missing own keys; verb override has no reviewed base: length'
+    - 'Policy structure error: verb_form_overrides must be an ordinary object'
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 'Policy structure error: verb_form_overrides must be an ordinary object'
+  actual: 'verb_form_overrides has unknown or missing own keys; verb override has no reviewed base: length'
+  operator: 'strictEqual'
+  stack: |-
+    thrownMessage (file:///private<COPIED_TEMP_ROOT>/tests/contracts/writing-ai-requirements-v37-fixed-policy-errors.test.mjs:71:10)
+    TestContext.<anonymous> (file:///private<COPIED_TEMP_ROOT>/tests/contracts/writing-ai-requirements-v37-fixed-policy-errors.test.mjs:125:5)
+    async Test.run (node:internal/test_runner/test:1125:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:787:7)
+  ...
+# Subtest: override map string primitive uses the fixed ordinary-object error
+not ok 6 - override map string primitive uses the fixed ordinary-object error
+  ---
+  duration_ms: <DURATION_MS>
+  type: 'test'
+  location: '/private<COPIED_TEMP_ROOT>/tests/contracts/writing-ai-requirements-v37-fixed-policy-errors.test.mjs:122:3'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected "actual" to be reference-equal to "expected":
+    + actual - expected
+    
+    + [Function: TypeError]
+    - [Function: Error] {
+    -   stackTraceLimit: 0
+    - }
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  stack: |-
+    thrownMessage (file:///private<COPIED_TEMP_ROOT>/tests/contracts/writing-ai-requirements-v37-fixed-policy-errors.test.mjs:70:10)
+    TestContext.<anonymous> (file:///private<COPIED_TEMP_ROOT>/tests/contracts/writing-ai-requirements-v37-fixed-policy-errors.test.mjs:125:5)
+    async Test.run (node:internal/test_runner/test:1125:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:787:7)
+  ...
+# Subtest: override map number primitive uses the fixed ordinary-object error
+not ok 7 - override map number primitive uses the fixed ordinary-object error
+  ---
+  duration_ms: <DURATION_MS>
+  type: 'test'
+  location: '/private<COPIED_TEMP_ROOT>/tests/contracts/writing-ai-requirements-v37-fixed-policy-errors.test.mjs:122:3'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected "actual" to be reference-equal to "expected":
+    + actual - expected
+    
+    + [Function: TypeError]
+    - [Function: Error] {
+    -   stackTraceLimit: 0
+    - }
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  stack: |-
+    thrownMessage (file:///private<COPIED_TEMP_ROOT>/tests/contracts/writing-ai-requirements-v37-fixed-policy-errors.test.mjs:70:10)
+    TestContext.<anonymous> (file:///private<COPIED_TEMP_ROOT>/tests/contracts/writing-ai-requirements-v37-fixed-policy-errors.test.mjs:125:5)
+    async Test.run (node:internal/test_runner/test:1125:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:787:7)
+  ...
+# Subtest: missing map key uses the fixed structural error
+not ok 8 - missing map key uses the fixed structural error
+  ---
+  duration_ms: <DURATION_MS>
+  type: 'test'
+  location: '/private<COPIED_TEMP_ROOT>/tests/contracts/writing-ai-requirements-v37-fixed-policy-errors.test.mjs:133:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    + actual - expected
+    
+    + 'allow requires a complete explicit override'
+    - 'Policy structure error: verb_form_overrides keys must exactly match reviewed keys'
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 'Policy structure error: verb_form_overrides keys must exactly match reviewed keys'
+  actual: 'allow requires a complete explicit override'
+  operator: 'strictEqual'
+  stack: |-
+    thrownMessage (file:///private<COPIED_TEMP_ROOT>/tests/contracts/writing-ai-requirements-v37-fixed-policy-errors.test.mjs:71:10)
+    TestContext.<anonymous> (file:///private<COPIED_TEMP_ROOT>/tests/contracts/writing-ai-requirements-v37-fixed-policy-errors.test.mjs:136:3)
+    async Test.run (node:internal/test_runner/test:1125:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:787:7)
+  ...
+# Subtest: extra hostile map key uses the fixed structural error
+not ok 9 - extra hostile map key uses the fixed structural error
+  ---
+  duration_ms: <DURATION_MS>
+  type: 'test'
+  location: '/private<COPIED_TEMP_ROOT>/tests/contracts/writing-ai-requirements-v37-fixed-policy-errors.test.mjs:143:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    + actual - expected
+    
+    + 'verb_form_overrides has unknown or missing own keys; verb override has no reviewed base: SECRET_TOKEN\n' +
+    +   'FORGED_EXTRA'
+    - 'Policy structure error: verb_form_overrides keys must exactly match reviewed keys'
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 'Policy structure error: verb_form_overrides keys must exactly match reviewed keys'
+  actual: |-
+    verb_form_overrides has unknown or missing own keys; verb override has no reviewed base: SECRET_TOKEN
+    FORGED_EXTRA
+  operator: 'strictEqual'
+  stack: |-
+    thrownMessage (file:///private<COPIED_TEMP_ROOT>/tests/contracts/writing-ai-requirements-v37-fixed-policy-errors.test.mjs:71:10)
+    TestContext.<anonymous> (file:///private<COPIED_TEMP_ROOT>/tests/contracts/writing-ai-requirements-v37-fixed-policy-errors.test.mjs:147:3)
+    async Test.run (node:internal/test_runner/test:1125:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:787:7)
+  ...
+# Subtest: override-map accessor fails without getter invocation
+not ok 10 - override-map accessor fails without getter invocation
+  ---
+  duration_ms: <DURATION_MS>
+  type: 'test'
+  location: '/private<COPIED_TEMP_ROOT>/tests/contracts/writing-ai-requirements-v37-fixed-policy-errors.test.mjs:154:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    + actual - expected
+    
+    + 'verb_form_overrides must use enumerable data properties'
+    - 'Policy structure error: verb_form_overrides fields must be enumerable data properties'
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 'Policy structure error: verb_form_overrides fields must be enumerable data properties'
+  actual: 'verb_form_overrides must use enumerable data properties'
+  operator: 'strictEqual'
+  stack: |-
+    thrownMessage (file:///private<COPIED_TEMP_ROOT>/tests/contracts/writing-ai-requirements-v37-fixed-policy-errors.test.mjs:71:10)
+    TestContext.<anonymous> (file:///private<COPIED_TEMP_ROOT>/tests/contracts/writing-ai-requirements-v37-fixed-policy-errors.test.mjs:174:3)
+    async Test.run (node:internal/test_runner/test:1125:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:787:7)
+  ...
+# Subtest: single override null uses a fixed base-free error
+not ok 11 - single override null uses a fixed base-free error
+  ---
+  duration_ms: <DURATION_MS>
+  type: 'test'
+  location: '/private<COPIED_TEMP_ROOT>/tests/contracts/writing-ai-requirements-v37-fixed-policy-errors.test.mjs:181:3'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    + actual - expected
+    
+    + 'override for allow must be an ordinary object'
+    - 'Policy structure error: verb override must be an ordinary object'
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 'Policy structure error: verb override must be an ordinary object'
+  actual: 'override for allow must be an ordinary object'
+  operator: 'strictEqual'
+  stack: |-
+    thrownMessage (file:///private<COPIED_TEMP_ROOT>/tests/contracts/writing-ai-requirements-v37-fixed-policy-errors.test.mjs:71:10)
+    TestContext.<anonymous> (file:///private<COPIED_TEMP_ROOT>/tests/contracts/writing-ai-requirements-v37-fixed-policy-errors.test.mjs:184:5)
+    async Test.run (node:internal/test_runner/test:1125:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:787:7)
+  ...
+# Subtest: single override array uses a fixed base-free error
+not ok 12 - single override array uses a fixed base-free error
+  ---
+  duration_ms: <DURATION_MS>
+  type: 'test'
+  location: '/private<COPIED_TEMP_ROOT>/tests/contracts/writing-ai-requirements-v37-fixed-policy-errors.test.mjs:181:3'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    + actual - expected
+    
+    + 'override for allow must be an ordinary object'
+    - 'Policy structure error: verb override must be an ordinary object'
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 'Policy structure error: verb override must be an ordinary object'
+  actual: 'override for allow must be an ordinary object'
+  operator: 'strictEqual'
+  stack: |-
+    thrownMessage (file:///private<COPIED_TEMP_ROOT>/tests/contracts/writing-ai-requirements-v37-fixed-policy-errors.test.mjs:71:10)
+    TestContext.<anonymous> (file:///private<COPIED_TEMP_ROOT>/tests/contracts/writing-ai-requirements-v37-fixed-policy-errors.test.mjs:184:5)
+    async Test.run (node:internal/test_runner/test:1125:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:787:7)
+  ...
+# Subtest: single override missing key uses the fixed structural error
+not ok 13 - single override missing key uses the fixed structural error
+  ---
+  duration_ms: <DURATION_MS>
+  type: 'test'
+  location: '/private<COPIED_TEMP_ROOT>/tests/contracts/writing-ai-requirements-v37-fixed-policy-errors.test.mjs:192:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    + actual - expected
+    
+    + 'override for allow has unknown or missing own keys (unknown or missing keys)'
+    - 'Policy structure error: verb override keys must exactly match reviewed keys'
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 'Policy structure error: verb override keys must exactly match reviewed keys'
+  actual: 'override for allow has unknown or missing own keys (unknown or missing keys)'
+  operator: 'strictEqual'
+  stack: |-
+    thrownMessage (file:///private<COPIED_TEMP_ROOT>/tests/contracts/writing-ai-requirements-v37-fixed-policy-errors.test.mjs:71:10)
+    TestContext.<anonymous> (file:///private<COPIED_TEMP_ROOT>/tests/contracts/writing-ai-requirements-v37-fixed-policy-errors.test.mjs:195:3)
+    async Test.run (node:internal/test_runner/test:1125:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:787:7)
+  ...
+# Subtest: single override extra hostile key uses the fixed structural error
+not ok 14 - single override extra hostile key uses the fixed structural error
+  ---
+  duration_ms: <DURATION_MS>
+  type: 'test'
+  location: '/private<COPIED_TEMP_ROOT>/tests/contracts/writing-ai-requirements-v37-fixed-policy-errors.test.mjs:202:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    + actual - expected
+    
+    + 'override for allow has unknown or missing own keys (unknown or missing keys)'
+    - 'Policy structure error: verb override keys must exactly match reviewed keys'
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 'Policy structure error: verb override keys must exactly match reviewed keys'
+  actual: 'override for allow has unknown or missing own keys (unknown or missing keys)'
+  operator: 'strictEqual'
+  stack: |-
+    thrownMessage (file:///private<COPIED_TEMP_ROOT>/tests/contracts/writing-ai-requirements-v37-fixed-policy-errors.test.mjs:71:10)
+    TestContext.<anonymous> (file:///private<COPIED_TEMP_ROOT>/tests/contracts/writing-ai-requirements-v37-fixed-policy-errors.test.mjs:205:3)
+    async Test.run (node:internal/test_runner/test:1125:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:787:7)
+  ...
+# Subtest: single-override accessor fails without getter invocation
+not ok 15 - single-override accessor fails without getter invocation
+  ---
+  duration_ms: <DURATION_MS>
+  type: 'test'
+  location: '/private<COPIED_TEMP_ROOT>/tests/contracts/writing-ai-requirements-v37-fixed-policy-errors.test.mjs:212:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    + actual - expected
+    
+    + 'override for allow must use enumerable data properties'
+    - 'Policy structure error: verb override fields must be enumerable data properties'
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 'Policy structure error: verb override fields must be enumerable data properties'
+  actual: 'override for allow must use enumerable data properties'
+  operator: 'strictEqual'
+  stack: |-
+    thrownMessage (file:///private<COPIED_TEMP_ROOT>/tests/contracts/writing-ai-requirements-v37-fixed-policy-errors.test.mjs:71:10)
+    TestContext.<anonymous> (file:///private<COPIED_TEMP_ROOT>/tests/contracts/writing-ai-requirements-v37-fixed-policy-errors.test.mjs:232:3)
+    async Test.run (node:internal/test_runner/test:1125:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:787:7)
+  ...
+# Subtest: root extra hostile key uses the fixed structural error
+not ok 16 - root extra hostile key uses the fixed structural error
+  ---
+  duration_ms: <DURATION_MS>
+  type: 'test'
+  location: '/private<COPIED_TEMP_ROOT>/tests/contracts/writing-ai-requirements-v37-fixed-policy-errors.test.mjs:235:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    + actual - expected
+    
+    + 'policy has unknown or missing own keys (unknown or missing keys)'
+    - 'Policy structure error: policy keys must exactly match reviewed keys'
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 'Policy structure error: policy keys must exactly match reviewed keys'
+  actual: 'policy has unknown or missing own keys (unknown or missing keys)'
+  operator: 'strictEqual'
+  stack: |-
+    thrownMessage (file:///private<COPIED_TEMP_ROOT>/tests/contracts/writing-ai-requirements-v37-fixed-policy-errors.test.mjs:71:10)
+    TestContext.<anonymous> (file:///private<COPIED_TEMP_ROOT>/tests/contracts/writing-ai-requirements-v37-fixed-policy-errors.test.mjs:238:3)
+    async Test.run (node:internal/test_runner/test:1125:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:787:7)
+  ...
+# Subtest: root missing key uses the fixed structural error
+not ok 17 - root missing key uses the fixed structural error
+  ---
+  duration_ms: <DURATION_MS>
+  type: 'test'
+  location: '/private<COPIED_TEMP_ROOT>/tests/contracts/writing-ai-requirements-v37-fixed-policy-errors.test.mjs:245:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    + actual - expected
+    
+    + 'policy has unknown or missing own keys (unknown or missing keys)'
+    - 'Policy structure error: policy keys must exactly match reviewed keys'
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 'Policy structure error: policy keys must exactly match reviewed keys'
+  actual: 'policy has unknown or missing own keys (unknown or missing keys)'
+  operator: 'strictEqual'
+  stack: |-
+    thrownMessage (file:///private<COPIED_TEMP_ROOT>/tests/contracts/writing-ai-requirements-v37-fixed-policy-errors.test.mjs:71:10)
+    TestContext.<anonymous> (file:///private<COPIED_TEMP_ROOT>/tests/contracts/writing-ai-requirements-v37-fixed-policy-errors.test.mjs:248:3)
+    async Test.run (node:internal/test_runner/test:1125:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:787:7)
+  ...
+# Subtest: root symbol description is fixed and non-disclosing
+not ok 18 - root symbol description is fixed and non-disclosing
+  ---
+  duration_ms: <DURATION_MS>
+  type: 'test'
+  location: '/private<COPIED_TEMP_ROOT>/tests/contracts/writing-ai-requirements-v37-fixed-policy-errors.test.mjs:255:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    + actual - expected
+    
+    + 'policy has unknown or missing own keys (unknown or missing keys)'
+    - 'Policy structure error: policy keys must exactly match reviewed keys'
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 'Policy structure error: policy keys must exactly match reviewed keys'
+  actual: 'policy has unknown or missing own keys (unknown or missing keys)'
+  operator: 'strictEqual'
+  stack: |-
+    thrownMessage (file:///private<COPIED_TEMP_ROOT>/tests/contracts/writing-ai-requirements-v37-fixed-policy-errors.test.mjs:71:10)
+    TestContext.<anonymous> (file:///private<COPIED_TEMP_ROOT>/tests/contracts/writing-ai-requirements-v37-fixed-policy-errors.test.mjs:258:3)
+    async Test.run (node:internal/test_runner/test:1125:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:787:7)
+  ...
+# Subtest: root accessor fails without getter invocation
+not ok 19 - root accessor fails without getter invocation
+  ---
+  duration_ms: <DURATION_MS>
+  type: 'test'
+  location: '/private<COPIED_TEMP_ROOT>/tests/contracts/writing-ai-requirements-v37-fixed-policy-errors.test.mjs:265:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    + actual - expected
+    
+    + 'policy must use enumerable data properties'
+    - 'Policy structure error: policy fields must be enumerable data properties'
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 'Policy structure error: policy fields must be enumerable data properties'
+  actual: 'policy must use enumerable data properties'
+  operator: 'strictEqual'
+  stack: |-
+    thrownMessage (file:///private<COPIED_TEMP_ROOT>/tests/contracts/writing-ai-requirements-v37-fixed-policy-errors.test.mjs:71:10)
+    TestContext.<anonymous> (file:///private<COPIED_TEMP_ROOT>/tests/contracts/writing-ai-requirements-v37-fixed-policy-errors.test.mjs:284:3)
+    async Test.run (node:internal/test_runner/test:1125:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:787:7)
+  ...
+# Subtest: null root uses the fixed ordinary-object error
+not ok 20 - null root uses the fixed ordinary-object error
+  ---
+  duration_ms: <DURATION_MS>
+  type: 'test'
+  location: '/private<COPIED_TEMP_ROOT>/tests/contracts/writing-ai-requirements-v37-fixed-policy-errors.test.mjs:287:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    + actual - expected
+    
+    + 'policy must be an ordinary object'
+    - 'Policy structure error: policy must be an ordinary object'
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 'Policy structure error: policy must be an ordinary object'
+  actual: 'policy must be an ordinary object'
+  operator: 'strictEqual'
+  stack: |-
+    thrownMessage (file:///private<COPIED_TEMP_ROOT>/tests/contracts/writing-ai-requirements-v37-fixed-policy-errors.test.mjs:71:10)
+    TestContext.<anonymous> (file:///private<COPIED_TEMP_ROOT>/tests/contracts/writing-ai-requirements-v37-fixed-policy-errors.test.mjs:288:3)
+    Test.runInAsyncScope (node:async_hooks:228:14)
+    Test.run (node:internal/test_runner/test:1118:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:787:18)
+    Test.postRun (node:internal/test_runner/test:1247:19)
+    Test.run (node:internal/test_runner/test:1175:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:787:7)
+  ...
+1..20
+# tests 20
+# suites 0
+# pass 1
+# fail 19
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms <DURATION_MS>

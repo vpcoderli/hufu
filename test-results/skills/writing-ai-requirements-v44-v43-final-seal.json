@@ -1,0 +1,116 @@
+{
+  "evidence_version": 44,
+  "recorded_at": "2026-07-31T04:38:37.000Z",
+  "status": "v43_final_seal_before_append_only_v44",
+  "predecessor_chain": {
+    "v42_final_seal_path": "test-results/skills/writing-ai-requirements-v43-v42-final-seal.json",
+    "v42_final_seal_sha256": "sha256:0c5dfdbd43667548616e2f58d0dbd412c808d65c733f4c748600751123ed7f02",
+    "v42_sealed_files": 21,
+    "v41_final_seal_sha256": "sha256:22d5f772b7d0f911172ff4e615151707d2276418c67bc86a7bfe4323ee41ee0a",
+    "v41_sealed_files": 11,
+    "v40_final_seal_sha256": "sha256:1f9e8234809314d5c010c428205120112327b645c07309c63bafe4b2a7cf0c0d",
+    "v40_sealed_files": 11,
+    "v39_final_seal_sha256": "sha256:2ff7e4f9077bcf494d298f7dd5f3c3c95d0fd1fdfefc8a4cae4df9b88f111aac",
+    "v39_sealed_files": 8,
+    "v38_final_seal_sha256": "sha256:8f9a7008ff4af50886f9bfe9d48cec7e354e5bb531534a3b5c030f8f2f17741b",
+    "v38_sealed_files": 8,
+    "v37_final_seal_sha256": "sha256:096c81ee1f2bdb10ce5fb542d28c6b86142b89ea322fc65abb5a0294375ee383",
+    "v37_sealed_files": 62
+  },
+  "selection": {
+    "all_regular_files_with_path_fragment_before_seal_creation": "writing-ai-requirements-v43",
+    "unique_files": 18
+  },
+  "files": [
+    {
+      "path": "docs/superpowers/plans/2026-07-31-writing-ai-requirements-v43.md",
+      "sha256": "sha256:77e0f19e4669526c3573482838bcb99b3e487a97f6c01dd015981beab2d71105",
+      "byte_length": 13464
+    },
+    {
+      "path": "docs/superpowers/specs/2026-07-31-writing-ai-requirements-v43-semantic-protocol-design.md",
+      "sha256": "sha256:ae9dc83f708d0fb8355bfd2cb10ed813311f6b1ca50682ffaa50c99e0993aa27",
+      "byte_length": 10779
+    },
+    {
+      "path": "test-results/skills/prototypes/writing-ai-requirements-v43-semantic-reporter-probe.mjs",
+      "sha256": "sha256:9143a365cb1cf6b8e2a207c0f550b46987b0e73079bdff2b4d3379ed14b8de32",
+      "byte_length": 2861
+    },
+    {
+      "path": "test-results/skills/red-contracts/writing-ai-requirements-v43-v42-boundary-red.test.mjs",
+      "sha256": "sha256:6c5e3643a24fba897b2e1ad45de99760ff9fc59a157684fd21e5c359ae82d43b",
+      "byte_length": 2391
+    },
+    {
+      "path": "test-results/skills/red-contracts/writing-ai-requirements-v43-v42-portability-red.test.mjs",
+      "sha256": "sha256:94f4b4ada5900a877628407e61390041905567dc4290305d7ac6057570ba5a51",
+      "byte_length": 1161
+    },
+    {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v43-boundary-red.tap",
+      "sha256": "sha256:ecbe42f927ae6053b9d1975440263908dbcda2009fd97505427ebb6fca37185e",
+      "byte_length": 4455
+    },
+    {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v43-node20.0-red.tap",
+      "sha256": "sha256:0a994c714f9ebdeb39dc5c964a0c86b9c943def6ba9baa395df7d2c3d4765e1a",
+      "byte_length": 4349
+    },
+    {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v43-node20.10-red.tap",
+      "sha256": "sha256:b4af14de5dc4d9f31adf807291b3750d73c3ddcd02a62a5fc534e1cd5cc2df74",
+      "byte_length": 4759
+    },
+    {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v43-node22.0-red.tap",
+      "sha256": "sha256:4fff560cf159693b289084f4d71cb8354c3d309766bc9b2c0223eff077c1046c",
+      "byte_length": 4749
+    },
+    {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v43-v35-semantic.jsonl",
+      "sha256": "sha256:7242e2067d5274c9c547fa81ee77d3088c1317980508df4e12bca5aefcd9af22",
+      "byte_length": 883
+    },
+    {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v43-v36-semantic.jsonl",
+      "sha256": "sha256:d749256e9c8d8ffbc210607efd20772bf5135e9ca8b60d24ddaf26b940ebf0da",
+      "byte_length": 1077
+    },
+    {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v43-v37-semantic.jsonl",
+      "sha256": "sha256:5762494d56e6126ada72434037d6506776583d449da95acd0c43b8553c6aa7ba",
+      "byte_length": 2216
+    },
+    {
+      "path": "test-results/skills/writing-ai-requirements-v43-red.json",
+      "sha256": "sha256:4c1f17f0e5d5178f70f22a6ddc0b3879c39f2cbe3089a75e1d3d0c39c1100fd4",
+      "byte_length": 4451
+    },
+    {
+      "path": "test-results/skills/writing-ai-requirements-v43-semantic-reporter-prototype.json",
+      "sha256": "sha256:c240dad2cd4e8dc9a31388b375adebbc2ff397349da3155e7ef300c2e36738ab",
+      "byte_length": 5039
+    },
+    {
+      "path": "test-results/skills/writing-ai-requirements-v43-v42-final-seal.json",
+      "sha256": "sha256:0c5dfdbd43667548616e2f58d0dbd412c808d65c733f4c748600751123ed7f02",
+      "byte_length": 5854
+    },
+    {
+      "path": "test-results/skills/writing-ai-requirements-v43.json",
+      "sha256": "sha256:303815c52bd21a6cd7c004c8e923aeccbf776baf1e332c80e56efe88334d3e61",
+      "byte_length": 18442
+    },
+    {
+      "path": "tests/contracts/writing-ai-requirements-v43-semantic-protocol.test.mjs",
+      "sha256": "sha256:171b803c72b3b8029444515dedc18307ed520c22b997c6836a339284b82e9eec",
+      "byte_length": 27995
+    },
+    {
+      "path": "tests/helpers/writing-ai-requirements-v43-semantic-protocol.mjs",
+      "sha256": "sha256:07320badeb0169016f2ea533ac93b9248630ebb9edc2a9ac493dc170d995b092",
+      "byte_length": 25896
+    }
+  ]
+}

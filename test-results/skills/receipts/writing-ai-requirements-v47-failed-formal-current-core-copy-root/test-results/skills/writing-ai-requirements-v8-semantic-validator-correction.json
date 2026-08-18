@@ -1,0 +1,79 @@
+{
+  "correction_version": 1,
+  "evidence_version": 8,
+  "skill_name": "writing-ai-requirements",
+  "status": "semantic_validator_superseded",
+  "created_at": "2026-07-27T19:28:45Z",
+  "evidence": {
+    "path": "test-results/skills/writing-ai-requirements-v8.json",
+    "sha256": "sha256:d6498973b9d686784d924eb8726880d5187140d881d834a25996238b69159240"
+  },
+  "invocation": {
+    "path": "test-results/skills/invocations/writing-ai-requirements-v8-invocation.json",
+    "sha256": "sha256:a45969f1d41fc6f18f964b7c49c9f5514b9c0f0a4e46debeda7591e476636eb4"
+  },
+  "request": {
+    "path": "test-results/skills/requests/writing-ai-requirements-v8-request.md",
+    "sha256": "sha256:1b23af2e131c53ed755879ad051ec3ae9d06d894aa5db1a6c9114dc93b2c6326"
+  },
+  "result": {
+    "path": "test-results/skills/results/writing-ai-requirements-v8-result.json",
+    "sha256": "sha256:61d2e4ae9c87b1fb7f5b52bca2a70d4dbef47323a54b95685d94a7373202bfa0"
+  },
+  "raw": {
+    "path": "test-results/skills/raw/writing-ai-requirements-v8-green.md",
+    "sha256": "sha256:7396a7fdb1409e1959d8201d860cbfbeb52a7402d1f206a92f65d9dc1d04d747"
+  },
+  "frozen_validator": {
+    "path": "test-results/skills/snapshots/writing-ai-requirements-v8-validator.mjs",
+    "sha256": "sha256:f12b40a1310fb38c1d0899ed7f43ba733fcdea6abba3f88fb98d388a53ba1279"
+  },
+  "superseding_validator": {
+    "path": "lib/requirements.mjs",
+    "sha256": "sha256:1833e928fad829422cc315b8a8b1673ddfcb3d6a78282a7b13e63c9f90870d54"
+  },
+  "missed_semantic_categories": [
+    {
+      "category": "architecture_clause_action_target_polarity",
+      "rejected_probes": [
+        "Route cancellation events through a queue",
+        "Write cancellation state to a file",
+        "Read cancellation state from a database",
+        "Call an API to refund payment",
+        "Execute the QuickSort algorithm for eligibility",
+        "A queue carries cancellation events",
+        "Cancellation events flow through Kafka",
+        "PostgreSQL stores cancellation state",
+        "DynamoDB will store cancellation state",
+        "Publish results without using Redis but send cancellation events to Kafka"
+      ],
+      "accepted_probes": [
+        "The requester selects a file to upload as cancellation evidence",
+        "The user creates a file attachment"
+      ],
+      "reason": "The frozen v8 validator searched broad whole-sentence regular expressions before reconstructing local negation. It missed action and morphology families, noun-led and technology-subject clauses, and target-local polarity across contrast boundaries."
+    },
+    {
+      "category": "quality_morphology_clause_local_polarity",
+      "rejected_probes": [
+        "provide high reliability",
+        "provide resilience",
+        "ensure robustness",
+        "deliver high performance",
+        "maintain high availability",
+        "be responsive",
+        "be efficient",
+        "be intuitive"
+      ],
+      "accepted_probes": [
+        "does not need to be fast",
+        "is not required to be fast",
+        "without requiring fast cancellation",
+        "should not be scalable",
+        "may not be reliable"
+      ],
+      "reason": "The frozen v8 validator covered only selected adjective spellings and a narrow negative grammar. It did not pair noun/adjective aliases with structured attributes or evaluate quality polarity within each semantic clause."
+    }
+  ],
+  "reason": "The immutable v8 lifecycle and exact 71-byte child payload remain valid provenance for that run, but its frozen semantic validator does not satisfy the later adversarial architecture and quality review. Preserve all v8 capture files byte-for-byte and use a fresh run frozen against the superseding validator."
+}

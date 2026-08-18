@@ -1,0 +1,68 @@
+{
+  "evidence_version": 45,
+  "recorded_at": "2026-07-31T06:39:05.000Z",
+  "status": "genuine_v44_quality_expectations_red_before_v45_authority",
+  "pre_green": true,
+  "runtime_version": "24.14.1",
+  "command": "node --test --test-reporter=tap test-results/skills/red-contracts/writing-ai-requirements-v45-v44-quality-red.test.mjs",
+  "aggregate_counts": {
+    "tests": 4,
+    "pass": 0,
+    "fail": 4,
+    "skipped": 0,
+    "todo": 0
+  },
+  "v44_final_seal": {
+    "path": "test-results/skills/writing-ai-requirements-v45-v44-final-seal.json",
+    "sha256": "sha256:733a47ac676cf4a66b72eb0c3533d44678e9fdb5865310182e20dbb13b8c2f0f",
+    "byte_length": 6365,
+    "sealed_files": 25
+  },
+  "red_contract": {
+    "path": "test-results/skills/red-contracts/writing-ai-requirements-v45-v44-quality-red.test.mjs",
+    "sha256": "sha256:79ad430fc37c2b81570b819f13bababf64bf3a853c09c5a92863a528deaf7262",
+    "byte_length": 5550
+  },
+  "complete_tap": {
+    "path": "test-results/skills/snapshots/writing-ai-requirements-v45-v44-quality-red.tap",
+    "sha256": "sha256:d152608df9da104948b92eef5d47da79a796394351fb771a6ee8e9527a5a840d",
+    "byte_length": 6696
+  },
+  "failures": [
+    {
+      "name": "v44 must not capture and delete unrelated temporary work",
+      "failure_type": "testCodeFailure",
+      "error_code": "ENOENT",
+      "root_cause": "v44 changed caller TMPDIR to its invocation parent, so unrelated work entered that parent and was removed by v44 finally"
+    },
+    {
+      "name": "v44 must preserve user diagnostics that resemble runner summaries",
+      "failure_type": "testCodeFailure",
+      "error_code": "ERR_ASSERTION",
+      "root_cause": "v44 filtered diagnostics globally by summary-shaped message text and emitted no user collision records"
+    },
+    {
+      "name": "v44 must execute through captured identity during live execPath drift",
+      "failure_type": "testCodeFailure",
+      "error_code": "ERR_TEST_FAILURE",
+      "root_cause": "v44 executed and attested nested authority in the caller process where live process.execPath was mutable"
+    },
+    {
+      "name": "v44 copied content must remain valid after mtime-only refresh",
+      "failure_type": "testCodeFailure",
+      "error_code": "ERR_ASSERTION",
+      "root_cause": "v44 aggregate contract compared recorded chronology with future live workspace mtimes despite byte-identical content"
+    }
+  ],
+  "green_authority_absent_at_red": [
+    "tests/helpers/writing-ai-requirements-v45-semantic-reporter.mjs",
+    "tests/helpers/writing-ai-requirements-v45-lane-controller.mjs",
+    "tests/helpers/writing-ai-requirements-v45-controller-isolation.mjs",
+    "tests/contracts/writing-ai-requirements-v45-controller-isolation.test.mjs",
+    "test-results/skills/writing-ai-requirements-v45-diagnostic-prototype.json",
+    "test-results/skills/snapshots/writing-ai-requirements-v45-v35-semantic.jsonl",
+    "test-results/skills/snapshots/writing-ai-requirements-v45-v36-semantic.jsonl",
+    "test-results/skills/snapshots/writing-ai-requirements-v45-v37-semantic.jsonl",
+    "test-results/skills/writing-ai-requirements-v45.json"
+  ]
+}

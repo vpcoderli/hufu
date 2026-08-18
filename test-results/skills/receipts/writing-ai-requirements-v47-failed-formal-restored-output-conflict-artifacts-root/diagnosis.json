@@ -1,0 +1,44 @@
+{
+  "protocol": "ai-sdlc-v47-restored-output-conflict-diagnosis-v1",
+  "status": "failed_formal_attempt_preserved_and_successfully_retried",
+  "failed_stage": "pre_aggregate_core_targeted",
+  "failure": {
+    "collector_error": "v47 evidence collector contract is invalid",
+    "isolated_test": "v47 pathless cancellation correction preserves the failed archive and runs the exact matrix in a closed environment",
+    "first_rejection": "current source-tree seal membership",
+    "second_rejection": "prepared copy source-tree seal membership"
+  },
+  "diagnosis": {
+    "kind": "filesystem_sync_restored_conflict_copies_with_preserved_old_mtimes",
+    "restored_artifact_count": 11,
+    "restored_formal_identity": {
+      "source_tree_seal_sha256": "sha256:d62df11587d26975ee74bb479d64578ea316cced3e922251dd3ab747ae1cfb68",
+      "pipeline_request_sha256": "sha256:719af84aae6aa14a68e5f2cfce85b862416d66944074229e8bdd24af67540e78",
+      "aggregate_request_sha256": "sha256:4f9c90cefc362ddf542bafc0e5ca49c3d44b246ce9d711de611891fff94f030d",
+      "pre_aggregate_core_current_receipt_sha256": "sha256:5f983a45bddc3878e44a320cd108aa5429e8f19d5d585e84c1df3ae9e614d13e",
+      "pre_aggregate_core_copy_receipt_sha256": "sha256:e3645771ee03848afbfb748d78d1b91cdb0f9e4c57aa781475d67e1d2dffca99"
+    },
+    "prepared_copy_conflicts": {
+      "package_json_sha256": "sha256:c9a52ace3e465290e9e6e9ddcddca928e0431105e7bdce94395fd3d8a50bd6ae",
+      "package_lock_json_sha256": "sha256:0b9b48b413d84d5ef2a326e0cb7163c5a8ba9dfa8c15d8ae1d5bbeb70270fd92"
+    },
+    "all_conflicts_relocated_outside_sealed_membership": true,
+    "current_and_copy_source_seals_verified_after_relocation": true
+  },
+  "successful_retry": {
+    "source_tree_seal_sha256": "sha256:249c8052d577eeb6990b91f9ea89350078f06246a69f346072a242bd2eb88d0d",
+    "source_tree_record_count": 1199,
+    "pipeline_request_sha256": "sha256:45c8c9a4e0b548d36555dd05044291976654ab41769f9390bdac0de1d14273a9",
+    "formal_category_count": 34,
+    "formal_test_count": 3289,
+    "formal_pass_count": 3284,
+    "formal_expected_failure_count": 5,
+    "artifact_seal_sha256": "sha256:609c82d9b1e82d4db329d67e0c94034ef28b923e58ee2e2c7419c86e8ae14b5b",
+    "artifact_record_count": 1301,
+    "aggregate_sha256": "sha256:02d5ba234d326246814b9cf7bc91640cc1609985cef9eb3f86a389d114e68f40",
+    "aggregate_byte_length": 324015,
+    "aggregate_validation_protocol": "ai-sdlc-v47-aggregate-validation-receipt-v1"
+  },
+  "source_tree_exclusion": "test-results/skills/receipts/",
+  "formal_artifacts_unchanged_by_this_diagnosis": true
+}

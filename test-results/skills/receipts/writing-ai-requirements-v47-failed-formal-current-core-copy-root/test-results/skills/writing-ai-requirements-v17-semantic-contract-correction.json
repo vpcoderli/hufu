@@ -1,0 +1,149 @@
+{
+  "schema_version": 1,
+  "record_type": "historical_semantic_contract_correction",
+  "subject_version": 17,
+  "capture_status": "valid",
+  "replay_status": "semantic_contract_superseded",
+  "status": "semantic_contract_superseded",
+  "reason_code": "cross_and_action_pairing",
+  "recorded_at": "2026-07-28T04:57:24.034Z",
+  "reason": "The v17 evaluator capture and every bound byte remain valid. Its semantic contract is superseded because architecture terms on the right side of an and-conjunction could be paired with a nearer action from the preceding predicate instead of their own local predicate.",
+  "reviewed_counterexample": {
+    "text": "Kafka cannot be used and PostgreSQL cannot store cancellation state",
+    "v17_outcome": "rejected",
+    "required_outcome": "accepted",
+    "affected_fields": [
+      "goals.text",
+      "non_goals.text",
+      "global_constraints.text",
+      "terminology.definition",
+      "assumptions.statement",
+      "blocking_questions.question",
+      "requirements.constraints.statement"
+    ]
+  },
+  "corrected_semantics": {
+    "predicate_bearing_rhs": "Split at and when the immediate right conjunct has its own compatible architecture action or independent modal or negation predicate.",
+    "shared_object_rhs": "Do not split a bare right-hand architecture object; the preceding positive or negative action governs all parallel objects.",
+    "examples": {
+      "accepted": [
+        "Kafka cannot be used and PostgreSQL cannot store cancellation state",
+        "Do not use Redis and Kafka",
+        "Do not use Redis and Kafka and PostgreSQL"
+      ],
+      "rejected": [
+        "Use Redis and Kafka",
+        "Do not use Redis and route through Kafka",
+        "Do not use Redis and Kafka and route through SQS"
+      ]
+    }
+  },
+  "bound_files": [
+    {
+      "path": "test-results/skills/writing-ai-requirements-v17.json",
+      "sha256": "sha256:428066094d7bdea855aee4f16cadde8db55445db2a03d4c14a9fb7d519c05cc1",
+      "byte_length": 14528
+    },
+    {
+      "path": "test-results/skills/invocations/writing-ai-requirements-v17-attempt-1-invocation.json",
+      "sha256": "sha256:658ae833a45007559f9328e73ee9089281b86f4bf628ebdc28a26f97d87c5a91",
+      "byte_length": 12134
+    },
+    {
+      "path": "test-results/skills/requests/writing-ai-requirements-v17-attempt-1-request.md",
+      "sha256": "sha256:7d4cddfc75f32000bd382ff71d3e97acd482f16e5e5067483af7aa038135bb6e",
+      "byte_length": 5332
+    },
+    {
+      "path": "test-results/skills/results/writing-ai-requirements-v17-attempt-1-result.json",
+      "sha256": "sha256:21ed2d7691cc0609c2873e1c9f7b5d85e3b4b06740178f51d04f24e17cf341c8",
+      "byte_length": 937
+    },
+    {
+      "path": "test-results/skills/raw/writing-ai-requirements-v17-attempt-1-green.md",
+      "sha256": "sha256:f773e3c4922c6d920b0762604010a789f2733e0a42102feae22f9f3448c168c3",
+      "byte_length": 18312
+    },
+    {
+      "path": "test-results/skills/scenarios/writing-ai-requirements-v17-attempt-1.md",
+      "sha256": "sha256:b7e47946c3d3d5983e1101e6bd4ef124dc8ae0ed6412f85cc91147d08bb6470d",
+      "byte_length": 1874
+    },
+    {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v17-SKILL.md",
+      "sha256": "sha256:6762eb031b29031b7c964e36e2b57911fd3ce87282fef1cf547a7a665041ae90",
+      "byte_length": 6292
+    },
+    {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v17-schema.json",
+      "sha256": "sha256:a7ddf5395a8b19911d71a649af2bc7255a90368112070a0692dfef7b2c6f8abe",
+      "byte_length": 7815
+    },
+    {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v17-validator.mjs",
+      "sha256": "sha256:268d61e0e32009d18bd719b5eb8b8e00b8b6d34f4598e90b260007d896c39e5a",
+      "byte_length": 32736
+    },
+    {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v17-manifest.mjs",
+      "sha256": "sha256:9b6a48b0f3f80b32ec3577ade6ada1a1d69ed26d37f2722aa3f7719fd35392f3",
+      "byte_length": 60497
+    },
+    {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v17-approval-transaction.mjs",
+      "sha256": "sha256:0efe24062fe0430fecc4863b406442678901be29bb4fa6485a03db5c78f37f22",
+      "byte_length": 1150
+    },
+    {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v17-graph.mjs",
+      "sha256": "sha256:0ccafcba54c161fd7991a3a61c2f8a5ac88dfe789a74da04664e51a7e9716995",
+      "byte_length": 34152
+    },
+    {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v17-router.mjs",
+      "sha256": "sha256:d91b5f43cec02c4fb7d56b3f6005196d2bf2cb3320b48af43272938415e0b732",
+      "byte_length": 20716
+    },
+    {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v17-frontmatter.mjs",
+      "sha256": "sha256:d719d2b081d17c05166bb573ada67dc225636f91e12b644111ba4464592cb2c0",
+      "byte_length": 7159
+    },
+    {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v17-project-profile.mjs",
+      "sha256": "sha256:5f3bd95bafbd81a3ad23d6334e06528d24d51497b32e7d1f722556dfa70517f0",
+      "byte_length": 13043
+    },
+    {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v17-artifact-graph.mjs",
+      "sha256": "sha256:aabccf5d95c3495b82b98497c7d2f099b446b1b2d3b02ac0c0549081aefe5c4e",
+      "byte_length": 3701
+    },
+    {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v17-replay-verifier.mjs",
+      "sha256": "sha256:c18c8bd12ef54f277af349aa55a922eb3fd4e77446f7ae6395ab6135be960e3e",
+      "byte_length": 20642
+    },
+    {
+      "path": "test-results/skills/writing-ai-requirements-v15-replay-contract-correction-v2.json",
+      "sha256": "sha256:14ce32302520fda6c7139562ba87e493855e4adbccfda280f2748bbc92d6146f",
+      "byte_length": 5450
+    },
+    {
+      "path": "test-results/skills/writing-ai-requirements-v16-temporal-contract-correction.json",
+      "sha256": "sha256:56fa5c100fb0bde849a6813e66a30dccf07743891667afbc9d50c95733dcf30b",
+      "byte_length": 5280
+    }
+  ],
+  "successor_requirement": {
+    "version": 18,
+    "status": "required",
+    "requirements": [
+      "Run the exact conditional-and matrix through all seven machine text fields in current and frozen validators.",
+      "Authorize only exact v18 snapshot identities.",
+      "Bind this correction before the v18 recorded start.",
+      "Use the stable Buffer and data-URL replay verifier contract with an isolated mutable-helper decoy."
+    ]
+  },
+  "history_policy": "All v17 evidence, invocation, request, result, raw response, scenario, snapshots, verifier, and predecessor corrections remain immutable. Historical audits must report capture valid and semantic contract superseded together."
+}

@@ -1,0 +1,58 @@
+TAP version 13
+# Subtest: true frozen v30 uses one exact 10/8 data-URL authority
+ok 1 - true frozen v30 uses one exact 10/8 data-URL authority
+  ---
+  duration_ms: 265.933125
+  type: 'test'
+  ...
+# Subtest: true frozen v30 accepts the canonical 3.3 catalog artifact
+ok 2 - true frozen v30 accepts the canonical 3.3 catalog artifact
+  ---
+  duration_ms: 4.266791
+  type: 'test'
+  ...
+# Subtest: true frozen v30 closes catalog, labels, sources, maps, and quality
+ok 3 - true frozen v30 closes catalog, labels, sources, maps, and quality
+  ---
+  duration_ms: 5.918375
+  type: 'test'
+  ...
+# Subtest: true frozen v30 preserves intentional Schema/runtime graph layering
+ok 4 - true frozen v30 preserves intentional Schema/runtime graph layering
+  ---
+  duration_ms: 1.8465
+  type: 'test'
+  ...
+# Subtest: true frozen v30 audits every frame family through catalog kinds
+ok 5 - true frozen v30 audits every frame family through catalog kinds
+  ---
+  duration_ms: 6.309209
+  type: 'test'
+  ...
+# Subtest: true frozen v30 audits ID-only qualifiers and quality roles
+ok 6 - true frozen v30 audits ID-only qualifiers and quality roles
+  ---
+  duration_ms: 2.571875
+  type: 'test'
+  ...
+# Subtest: true frozen v30 rejects hostile JavaScript containers independently
+ok 7 - true frozen v30 rejects hostile JavaScript containers independently
+  ---
+  duration_ms: 1.5135
+  type: 'test'
+  ...
+# Subtest: true frozen v30 artifact validator binds exact-ten frontmatter
+ok 8 - true frozen v30 artifact validator binds exact-ten frontmatter
+  ---
+  duration_ms: 0.685041
+  type: 'test'
+  ...
+1..8
+# tests 8
+# suites 0
+# pass 8
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 333.022916

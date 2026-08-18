@@ -1,0 +1,23 @@
+{
+  "protocol": "ai-sdlc-v51-portable-executable-receipt-v1",
+  "recorded_at": "2026-08-17T07:19:56.477Z",
+  "asserted": {
+    "lexical_path": "/usr/local/bin/npx",
+    "lexical_type": "symbolic_link",
+    "lexical_mode": "0755",
+    "lexical_byte_length": 38,
+    "readlink_target": "../lib/node_modules/npm/bin/npx-cli.js",
+    "realpath_target": "/usr/local/lib/node_modules/npm/bin/npx-cli.js",
+    "target_sha256": "sha256:237adf8f3747cad8b9b62fcfd0d9c8d509a64e550337707f55100afcb79e8900",
+    "target_byte_length": 2921
+  },
+  "context": {
+    "note": "recorded for history only and never asserted: device ids reshuffle across mounts and inodes do not survive a volume restore, so neither carries durable identity",
+    "lexical_device": "16777230",
+    "lexical_inode": "839304"
+  },
+  "supersedes": {
+    "path": "test-results/skills/receipts/writing-ai-requirements-v47-runtime_node_20_0_0.json",
+    "sha256": "sha256:f2812190650c7015d2336a7dac48fcd20b6abc543a4ca7dc11ef50f7a764c352"
+  }
+}

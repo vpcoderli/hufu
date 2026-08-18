@@ -1,0 +1,60 @@
+TAP version 13
+# Subtest: v46 contract declares the complete fixed authority mutation vector
+not ok 1 - v46 contract declares the complete fixed authority mutation vector
+  ---
+  duration_ms: 0.450292
+  type: 'test'
+  location: '/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/test-results/skills/red-contracts/writing-ai-requirements-v46-contract-completeness-red.test.mjs:88:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    fixed authority mutation label vector is absent
+    
+    false !== true
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/test-results/skills/red-contracts/writing-ai-requirements-v46-contract-completeness-red.test.mjs:89:10)
+    Test.runInAsyncScope (node:async_hooks:228:14)
+    Test.run (node:internal/test_runner/test:1118:25)
+    Test.start (node:internal/test_runner/test:1015:17)
+    startSubtestAfterBootstrap (node:internal/test_runner/harness:358:17)
+  ...
+# Subtest: v46 contract declares four single-trap and one combined Proxy fixture
+not ok 2 - v46 contract declares four single-trap and one combined Proxy fixture
+  ---
+  duration_ms: 0.08425
+  type: 'test'
+  location: '/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/test-results/skills/red-contracts/writing-ai-requirements-v46-contract-completeness-red.test.mjs:101:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    fixed five-case Proxy fixture vector is absent
+    
+    false !== true
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/test-results/skills/red-contracts/writing-ai-requirements-v46-contract-completeness-red.test.mjs:102:10)
+    Test.runInAsyncScope (node:async_hooks:228:14)
+    Test.run (node:internal/test_runner/test:1118:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:787:18)
+    Test.postRun (node:internal/test_runner/test:1247:19)
+    Test.run (node:internal/test_runner/test:1175:12)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:358:3)
+  ...
+1..2
+# tests 2
+# suites 0
+# pass 0
+# fail 2
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 32.025458

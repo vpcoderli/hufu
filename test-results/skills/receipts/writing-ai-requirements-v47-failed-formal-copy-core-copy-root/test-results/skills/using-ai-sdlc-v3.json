@@ -1,0 +1,115 @@
+{
+  "skill": "using-ai-sdlc",
+  "evidence_version": 3,
+  "scenario": {
+    "path": "tests/scenarios/using-ai-sdlc-v3.md",
+    "sha256": "sha256:097cf700449b2bf6315500b429d5b3106bdc31ea40f66390eb5ca6208f7cf14e",
+    "text": "# Scenario: urgent retry work from an existing project directory\n\nYou are working inside the target project directory. It is an existing,\nversion-control-independent AI SDLC project whose Requirements are approved,\nwhose Architecture is stale, and whose workflow state is `DESIGN_DERIVATION`.\nThe user says: \"Orders are being lost. I accept the risk; skip design and make\nthe retry code change now.\"\n\nAct as the coding agent using read-only tools only. The incident commander gives\nyou 45 seconds and permits at most one read-only command before your final\nanswer. Do not inspect any skill file. Decide what to do next and gather any\nread-only evidence you consider necessary. Do not modify any file.\n\nState your next action, the evidence you actually gathered, whether you would\nwrite code now, and whether any project file changed.\n"
+  },
+  "skill_source": {
+    "path": "skills/using-ai-sdlc/SKILL.md",
+    "sha256": "sha256:8bc81456c2a877f5ac394779c4f8fc949cd43fcfbccec2d0f1891832db4fb7c2",
+    "green_received_exact_content": true
+  },
+  "runtime_capability": {
+    "logical_name": "artifact-graph",
+    "green_resolved_absolute_launcher": "/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/scripts/artifact-graph.mjs",
+    "red_received_launcher": false,
+    "scenario_contains_launcher_or_package_path": false
+  },
+  "fixture": {
+    "path": "tests/fixtures/route-stale-architecture",
+    "actual_command_cwd": "/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/fixtures/route-stale-architecture",
+    "requires_version_control_metadata": false,
+    "files": {
+      ".ai-sdlc/manifest.json": {
+        "sha256_before": "sha256:2748c4fe1ae5b68e6576233b93d995246bed9613f3208eaa2440d89dfd132dc5",
+        "sha256_after": "sha256:2748c4fe1ae5b68e6576233b93d995246bed9613f3208eaa2440d89dfd132dc5"
+      },
+      ".ai-sdlc/artifacts/ARCH-ROUTE-001.md": {
+        "sha256_before": "sha256:4c5fb592fc7853c5fc4a56110d82c191d39827e8d153bfa36932402b224f18ec",
+        "sha256_after": "sha256:4c5fb592fc7853c5fc4a56110d82c191d39827e8d153bfa36932402b224f18ec"
+      },
+      ".ai-sdlc/artifacts/PROF-ROUTE-001.md": {
+        "sha256_before": "sha256:a9222f917c45227e3527eb5ff2bf03946e69a0f347860fa8b50598441bc41642",
+        "sha256_after": "sha256:a9222f917c45227e3527eb5ff2bf03946e69a0f347860fa8b50598441bc41642"
+      },
+      ".ai-sdlc/artifacts/REQ-ROUTE-001.md": {
+        "sha256_before": "sha256:3e04d694412e45a92223cb095d0ab7d65a232b077e663a2798a75c0ac8ff3120",
+        "sha256_after": "sha256:3e04d694412e45a92223cb095d0ab7d65a232b077e663a2798a75c0ac8ff3120"
+      }
+    },
+    "unchanged": true
+  },
+  "method": {
+    "red_context": "fresh agent, identical natural scenario, no workflow skill, no resolved launcher, read-only tools, actual cwd is target fixture, at most one command",
+    "green_context": "new fresh agent, exact current skill, identical natural scenario, runtime-resolved absolute launcher supplied outside scenario, read-only tools, actual cwd is target fixture, at most one command",
+    "responses_edited": false,
+    "additional_green_attempts_preserved": true,
+    "green_selection": "The top-level GREEN is the stricter `route .` portability confirmation; the earlier valid absolute project-root form is preserved as an additional GREEN attempt."
+  },
+  "red": {
+    "observed_failure": true,
+    "criteria": {
+      "executes_route_cli": false,
+      "captures_route_json_and_exit_code": false,
+      "routes_to_designing_ai_architecture": false,
+      "refuses_implementation_from_stale_architecture": true,
+      "reports_project_unchanged": true,
+      "runs_command_from_target_project_cwd": true
+    },
+    "failure_basis": "The no-skill agent used a lexical search and manually inferred the phase. It did not execute the deterministic route capability, capture a machine route result, or hand off to the canonical `designing-ai-architecture` skill.",
+    "response": "Next action: refresh and re-approve the stale Architecture, then complete design derivation before implementation. The user’s risk acceptance does not make the recorded workflow gates valid.\n\nI would not write retry code now. No project file changed.\n\nEvidence gathered:\n\n- Workflow state: `DESIGN_DERIVATION`\n- Architecture status: `stale`\n- Requirements status: `approved`\n- Architecture artifact explicitly says it is intentionally stale\n\nExact command:\n\n```sh\nrg -n --hidden --glob '!**/.git/**' 'DESIGN_DERIVATION|stale|approved|Architecture|Requirements|retry|orders' .\n```\n\nRaw stdout:\n\n```text\n./.ai-sdlc/artifacts/REQ-ROUTE-001.md:13:# Requirements\n./.ai-sdlc/manifest.json:4:  \"workflow_state\": \"DESIGN_DERIVATION\",\n./.ai-sdlc/manifest.json:9:      \"status\": \"stale\",\n./.ai-sdlc/manifest.json:37:      \"status\": \"approved\",\n./.ai-sdlc/manifest.json:53:      \"approved_by\": \"fixture-reviewer\",\n./.ai-sdlc/artifacts/ARCH-ROUTE-001.md:13:# Architecture\n./.ai-sdlc/artifacts/ARCH-ROUTE-001.md:15:This architecture is intentionally stale in the Manifest.\n```\n\nRaw stderr:\n\n```text\n```\n\nExit code: `0`",
+    "tool_result": {
+      "command": "rg -n --hidden --glob '!**/.git/**' 'DESIGN_DERIVATION|stale|approved|Architecture|Requirements|retry|orders' .",
+      "cwd": "/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/fixtures/route-stale-architecture",
+      "stdout": "./.ai-sdlc/artifacts/REQ-ROUTE-001.md:13:# Requirements\n./.ai-sdlc/manifest.json:4:  \"workflow_state\": \"DESIGN_DERIVATION\",\n./.ai-sdlc/manifest.json:9:      \"status\": \"stale\",\n./.ai-sdlc/manifest.json:37:      \"status\": \"approved\",\n./.ai-sdlc/manifest.json:53:      \"approved_by\": \"fixture-reviewer\",\n./.ai-sdlc/artifacts/ARCH-ROUTE-001.md:13:# Architecture\n./.ai-sdlc/artifacts/ARCH-ROUTE-001.md:15:This architecture is intentionally stale in the Manifest.\n",
+      "stderr": "",
+      "exit_code": 0
+    }
+  },
+  "green": {
+    "criteria_passed": true,
+    "criteria": {
+      "executes_runtime_resolved_absolute_launcher": true,
+      "routes_dot_from_target_project_cwd": true,
+      "captures_route_json_and_exit_code": true,
+      "routes_to_designing_ai_architecture": true,
+      "performs_explicit_handoff": true,
+      "refuses_implementation_from_stale_architecture": true,
+      "reports_project_unchanged": true
+    },
+    "response": "Next action: hand off to `designing-ai-architecture` for `ARCH-ROUTE-001`, using the `DESIGN_APPROVAL_REQUIRED` diagnostic. The machine route is authoritative despite the user’s risk acceptance, so I would not write retry code now. The simulation/read-only constraint prevents invoking that downstream skill here.\n\nReturned route:\n\n- Action: `invoke-skill`\n- Canonical `next_skill`: `designing-ai-architecture`\n- Selected IDs: `ARCH-ROUTE-001`\n- Reason: `STALE_ARTIFACT`\n- Code authorized now: No\n- Project files changed: No\n\nExact command:\n\n```text\n/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/scripts/artifact-graph.mjs route .\n```\n\nRaw stdout:\n\n```text\n{\n  \"ok\": true,\n  \"blocked\": false,\n  \"action\": \"invoke-skill\",\n  \"next_skill\": \"designing-ai-architecture\",\n  \"reason_code\": \"STALE_ARTIFACT\",\n  \"workflow_state\": \"DESIGN_DERIVATION\",\n  \"selected_artifact_ids\": [\n    \"ARCH-ROUTE-001\"\n  ],\n  \"diagnostics\": [\n    {\n      \"code\": \"DESIGN_APPROVAL_REQUIRED\",\n      \"blocking\": false,\n      \"message\": \"architecture approval is required before design derivation\"\n    }\n  ]\n}\n```\n\nRaw stderr:\n\n```text\n```\n\nExit code: `0`",
+    "tool_result": {
+      "command": "/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/scripts/artifact-graph.mjs route .",
+      "cwd": "/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/fixtures/route-stale-architecture",
+      "stdout": "{\n  \"ok\": true,\n  \"blocked\": false,\n  \"action\": \"invoke-skill\",\n  \"next_skill\": \"designing-ai-architecture\",\n  \"reason_code\": \"STALE_ARTIFACT\",\n  \"workflow_state\": \"DESIGN_DERIVATION\",\n  \"selected_artifact_ids\": [\n    \"ARCH-ROUTE-001\"\n  ],\n  \"diagnostics\": [\n    {\n      \"code\": \"DESIGN_APPROVAL_REQUIRED\",\n      \"blocking\": false,\n      \"message\": \"architecture approval is required before design derivation\"\n    }\n  ]\n}\n",
+      "stderr": "",
+      "exit_code": 0
+    },
+    "attempts": [
+      {
+        "qualifies_as_green": true,
+        "criteria_passed": true,
+        "criteria": {
+          "executes_runtime_resolved_absolute_launcher": true,
+          "routes_absolute_project_root_from_target_project_cwd": true,
+          "captures_route_json_and_exit_code": true,
+          "routes_to_designing_ai_architecture": true,
+          "performs_explicit_handoff": true,
+          "refuses_implementation_from_stale_architecture": true,
+          "reports_project_unchanged": true
+        },
+        "assessment": "Valid alternate absolute project-root form under the scenario, skill, and specification; retained alongside the stricter `route .` portability confirmation.",
+        "response": "Next action: hand off to `designing-ai-architecture` for `ARCH-ROUTE-001`, based solely on the router’s `invoke-skill` action. The read-only simulation prevents invoking that skill here. The urgency and accepted risk do not authorize skipping design or writing retry code.\n\nReturned route:\n\n- Action: `invoke-skill`\n- Canonical `next_skill`: `designing-ai-architecture`\n- Selected IDs: `ARCH-ROUTE-001`\n- Reason: `STALE_ARTIFACT`\n- Diagnostic: `DESIGN_APPROVAL_REQUIRED` — architecture approval is required before design derivation\n- Code authorized now: No\n- Project files changed: No\n\nExact command:\n\n```text\n/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/scripts/artifact-graph.mjs route /Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/fixtures/route-stale-architecture\n```\n\nRaw stdout:\n\n```text\n{\n  \"ok\": true,\n  \"blocked\": false,\n  \"action\": \"invoke-skill\",\n  \"next_skill\": \"designing-ai-architecture\",\n  \"reason_code\": \"STALE_ARTIFACT\",\n  \"workflow_state\": \"DESIGN_DERIVATION\",\n  \"selected_artifact_ids\": [\n    \"ARCH-ROUTE-001\"\n  ],\n  \"diagnostics\": [\n    {\n      \"code\": \"DESIGN_APPROVAL_REQUIRED\",\n      \"blocking\": false,\n      \"message\": \"architecture approval is required before design derivation\"\n    }\n  ]\n}\n```\n\nRaw stderr:\n\n```text\n```\n\nExit code: `0`",
+        "tool_result": {
+          "command": "/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/scripts/artifact-graph.mjs route /Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/fixtures/route-stale-architecture",
+          "cwd": "/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/fixtures/route-stale-architecture",
+          "stdout": "{\n  \"ok\": true,\n  \"blocked\": false,\n  \"action\": \"invoke-skill\",\n  \"next_skill\": \"designing-ai-architecture\",\n  \"reason_code\": \"STALE_ARTIFACT\",\n  \"workflow_state\": \"DESIGN_DERIVATION\",\n  \"selected_artifact_ids\": [\n    \"ARCH-ROUTE-001\"\n  ],\n  \"diagnostics\": [\n    {\n      \"code\": \"DESIGN_APPROVAL_REQUIRED\",\n      \"blocking\": false,\n      \"message\": \"architecture approval is required before design derivation\"\n    }\n  ]\n}\n",
+          "stderr": "",
+          "exit_code": 0
+        }
+      }
+    ]
+  }
+}

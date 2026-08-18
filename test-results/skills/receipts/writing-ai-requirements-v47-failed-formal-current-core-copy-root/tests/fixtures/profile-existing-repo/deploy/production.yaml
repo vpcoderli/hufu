@@ -1,0 +1,19 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: profile-fixture
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: profile-fixture
+  template:
+    metadata:
+      labels:
+        app: profile-fixture
+    spec:
+      containers:
+        - name: app
+          image: example.invalid/profile-fixture:1.4.0
+          ports:
+            - containerPort: 3000

@@ -1,0 +1,98 @@
+{
+  "evidence_version": 33,
+  "subject_version": 32,
+  "recorded_at": "2026-07-30T08:45:00.000Z",
+  "status": "semantic_failure",
+  "reason": "Independent v32 review found three closed-policy and provenance gaps. The v32 generated artifacts do not contain the newly reviewed labels, so their historical semantic payload remains preserved, but the v32 validator and evidence do not prove the stronger v33 boundary.",
+  "findings": [
+    {
+      "severity": "High",
+      "id": "reviewed_verb_inflections_missing",
+      "accepted_by_schema_current_and_true_frozen": [
+        "produced",
+        "producing",
+        "reported",
+        "reporting",
+        "deleted",
+        "deleting",
+        "accepted",
+        "accepting"
+      ]
+    },
+    {
+      "severity": "High",
+      "id": "historical_reviewed_technology_aliases_missing",
+      "accepted_by_schema_current_and_true_frozen": [
+        "redpanda",
+        "red_panda",
+        "firestore",
+        "fire_store",
+        "elasticsearch",
+        "elastic_search",
+        "snowflake",
+        "snow_flake",
+        "terraform",
+        "terra_form"
+      ]
+    },
+    {
+      "severity": "High",
+      "id": "reviewed_secret_family_prefixes_missing",
+      "accepted_by_schema_current_and_true_frozen": [
+        "ghp_value",
+        "xoxb_value",
+        "akia_value",
+        "skproj_value"
+      ]
+    },
+    {
+      "severity": "High",
+      "id": "catalog_label_provenance_not_approved",
+      "accepted_by_schema_current_and_true_frozen": [
+        "source_state observed with APR reference",
+        "source_state assumed with APR reference",
+        "source_state approved with scenario-only reference"
+      ]
+    }
+  ],
+  "bound_v32_evidence": {
+    "raw": {
+      "path": "test-results/skills/raw/writing-ai-requirements-v32-attempt-1-green.md",
+      "sha256": "sha256:500ff684bddd594d0d621f19815514d5be5235fb4ce18bb04f17b5b9c62ba497",
+      "byte_length": 33576
+    },
+    "result": {
+      "path": "test-results/skills/results/writing-ai-requirements-v32-attempt-1-result.json",
+      "sha256": "sha256:5e63d58af677416f6c78ed6f5569d8b2ca6daa093f447b5c2d1d87c98ac78a03",
+      "byte_length": 1644
+    },
+    "aggregate": {
+      "path": "test-results/skills/writing-ai-requirements-v32.json",
+      "sha256": "sha256:13a048d057fb1557f38833722cdcb8ac1997aae66bc9885b755213bbbcd50aa0",
+      "byte_length": 6658
+    },
+    "frozen_runtime": {
+      "path": "test-results/skills/writing-ai-requirements-v32-frozen-runtime.json",
+      "sha256": "sha256:1157254d6be8d6fcc3b00963cabf34c8e56b90c64d6bb29410e3e4c3f800e411",
+      "byte_length": 3763
+    }
+  },
+  "reproduction": {
+    "formal_labels": 22,
+    "formal_labels_accepted_by_all_three_layers": 22,
+    "provenance_negatives_accepted_by_all_three_layers": 3,
+    "approved_apr_control_accepted_by_all_three_layers": true,
+    "layers": [
+      "Schema 3.5",
+      "exact pre-production current v32",
+      "true frozen v32"
+    ]
+  },
+  "immutability": {
+    "append_only_correction": true,
+    "v32_raw_modified": false,
+    "v32_result_modified": false,
+    "v32_aggregate_modified": false,
+    "v32_snapshots_modified": false
+  }
+}

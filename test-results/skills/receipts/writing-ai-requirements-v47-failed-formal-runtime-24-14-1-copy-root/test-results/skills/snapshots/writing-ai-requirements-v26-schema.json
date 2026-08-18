@@ -1,0 +1,485 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ai-sdlc.local/schemas/requirements.schema.json",
+  "$comment": "Requirements machine schema 2.0 uses closed field-specific atomic semantic leaves. The executable validator additionally enforces ordinary dense arrays, semantic property uniqueness, resolvable IDs, architecture and secret safety, and measurable quality consistency.",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "artifact_type",
+    "goals",
+    "non_goals",
+    "global_constraints",
+    "terminology",
+    "assumptions",
+    "blocking_questions",
+    "requirements"
+  ],
+  "properties": {
+    "schema_version": {"const": "2.0"},
+    "artifact_type": {"const": "requirements"},
+    "goals": {
+      "type": "array",
+      "minItems": 1,
+      "items": {"$ref": "#/$defs/productText"}
+    },
+    "non_goals": {
+      "type": "array",
+      "minItems": 1,
+      "items": {"$ref": "#/$defs/nonGoalText"}
+    },
+    "global_constraints": {
+      "type": "array",
+      "minItems": 1,
+      "items": {"$ref": "#/$defs/globalConstraintText"}
+    },
+    "terminology": {
+      "type": "array",
+      "items": {"$ref": "#/$defs/term"}
+    },
+    "assumptions": {
+      "type": "array",
+      "items": {"$ref": "#/$defs/assumption"}
+    },
+    "blocking_questions": {
+      "type": "array",
+      "items": {"$ref": "#/$defs/question"}
+    },
+    "requirements": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 1,
+      "items": {"$ref": "#/$defs/requirement"}
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "nonempty": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "atomicText": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^(?![\\s\\S]*(?:[;；:：\\r\\n]|[.!?。！？]\\s+\\S|\\b(?:but|however|yet|whereas|although|though|while|subsequently|later|before|after|until|once|if|unless)\\b|\\band\\s+(?:(?:the|a|an|this|that|each|every)\\s+)?(?:[A-Za-z][\\w'-]*\\s+){0,3}(?:is|are|was|were|has|have|had|can|could|may|might|must|shall|should|will|would|[a-z][\\w'-]*s|ran|drove|held|bore|reported|requested|selected|stored|published|processed)\\b))[\\s\\S]*\\S[.!?。！？]?\\s*$"
+    },
+    "sourceState": {
+      "type": "string",
+      "enum": ["observed", "approved", "assumed", "unknown"]
+    },
+    "sourceRefs": {
+      "type": "array",
+      "minItems": 1,
+      "items": {"$ref": "#/$defs/nonempty"}
+    },
+    "semanticClassification": {
+      "type": "string",
+      "enum": [
+        "product_behavior",
+        "product_state",
+        "product_rule",
+        "quality_claim",
+        "definition",
+        "assumption",
+        "assumption_impact",
+        "question",
+        "question_impact",
+        "non_goal",
+        "actor",
+        "precondition",
+        "trigger",
+        "outcome",
+        "failure_behavior",
+        "measurement_unit",
+        "measurement_boundary",
+        "measurement_population"
+      ]
+    },
+    "semanticText": {
+      "type": "object",
+      "required": [
+        "text",
+        "semantic_classification",
+        "source_state",
+        "source_refs"
+      ],
+      "properties": {
+        "text": {"$ref": "#/$defs/atomicText"},
+        "semantic_classification": {
+          "$ref": "#/$defs/semanticClassification"
+        },
+        "source_state": {"$ref": "#/$defs/sourceState"},
+        "source_refs": {"$ref": "#/$defs/sourceRefs"}
+      },
+      "additionalProperties": false
+    },
+    "productText": {
+      "allOf": [
+        {"$ref": "#/$defs/semanticText"},
+        {
+          "properties": {
+            "semantic_classification": {
+              "enum": [
+                "product_behavior",
+                "product_state",
+                "product_rule"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "nonGoalText": {
+      "allOf": [
+        {"$ref": "#/$defs/semanticText"},
+        {
+          "properties": {
+            "semantic_classification": {"const": "non_goal"}
+          }
+        }
+      ]
+    },
+    "globalConstraintText": {
+      "allOf": [
+        {"$ref": "#/$defs/semanticText"},
+        {
+          "properties": {
+            "semantic_classification": {
+              "enum": ["product_rule", "quality_claim"]
+            }
+          }
+        }
+      ]
+    },
+    "definitionText": {
+      "allOf": [
+        {"$ref": "#/$defs/semanticText"},
+        {
+          "properties": {
+            "semantic_classification": {"const": "definition"}
+          }
+        }
+      ]
+    },
+    "assumptionText": {
+      "allOf": [
+        {"$ref": "#/$defs/semanticText"},
+        {
+          "properties": {
+            "semantic_classification": {"const": "assumption"},
+            "source_state": {"enum": ["assumed", "unknown"]}
+          }
+        }
+      ]
+    },
+    "assumptionImpactText": {
+      "allOf": [
+        {"$ref": "#/$defs/semanticText"},
+        {
+          "properties": {
+            "semantic_classification": {"const": "assumption_impact"},
+            "source_state": {"enum": ["assumed", "unknown"]}
+          }
+        }
+      ]
+    },
+    "questionText": {
+      "allOf": [
+        {"$ref": "#/$defs/semanticText"},
+        {
+          "properties": {
+            "semantic_classification": {"const": "question"},
+            "source_state": {"const": "unknown"}
+          }
+        }
+      ]
+    },
+    "questionImpactText": {
+      "allOf": [
+        {"$ref": "#/$defs/semanticText"},
+        {
+          "properties": {
+            "semantic_classification": {"const": "question_impact"},
+            "source_state": {"const": "unknown"}
+          }
+        }
+      ]
+    },
+    "actorText": {
+      "allOf": [
+        {"$ref": "#/$defs/semanticText"},
+        {
+          "properties": {
+            "semantic_classification": {"const": "actor"}
+          }
+        }
+      ]
+    },
+    "preconditionText": {
+      "allOf": [
+        {"$ref": "#/$defs/semanticText"},
+        {
+          "properties": {
+            "semantic_classification": {"const": "precondition"}
+          }
+        }
+      ]
+    },
+    "triggerText": {
+      "allOf": [
+        {"$ref": "#/$defs/semanticText"},
+        {
+          "properties": {
+            "semantic_classification": {"const": "trigger"}
+          }
+        }
+      ]
+    },
+    "outcomeText": {
+      "allOf": [
+        {"$ref": "#/$defs/semanticText"},
+        {
+          "properties": {
+            "semantic_classification": {"const": "outcome"}
+          }
+        }
+      ]
+    },
+    "failureBehaviorText": {
+      "allOf": [
+        {"$ref": "#/$defs/semanticText"},
+        {
+          "properties": {
+            "semantic_classification": {"const": "failure_behavior"}
+          }
+        }
+      ]
+    },
+    "productRuleText": {
+      "allOf": [
+        {"$ref": "#/$defs/semanticText"},
+        {
+          "properties": {
+            "semantic_classification": {"const": "product_rule"}
+          }
+        }
+      ]
+    },
+    "measurementUnitText": {
+      "allOf": [
+        {"$ref": "#/$defs/semanticText"},
+        {
+          "properties": {
+            "semantic_classification": {"const": "measurement_unit"}
+          }
+        }
+      ]
+    },
+    "measurementBoundaryText": {
+      "allOf": [
+        {"$ref": "#/$defs/semanticText"},
+        {
+          "properties": {
+            "semantic_classification": {"const": "measurement_boundary"}
+          }
+        }
+      ]
+    },
+    "measurementPopulationText": {
+      "allOf": [
+        {"$ref": "#/$defs/semanticText"},
+        {
+          "properties": {
+            "semantic_classification": {
+              "const": "measurement_population"
+            }
+          }
+        }
+      ]
+    },
+    "term": {
+      "type": "object",
+      "required": ["term", "definition"],
+      "properties": {
+        "term": {"$ref": "#/$defs/nonempty"},
+        "definition": {"$ref": "#/$defs/definitionText"}
+      },
+      "additionalProperties": false
+    },
+    "assumption": {
+      "type": "object",
+      "required": ["assumption_id", "statement", "impact", "blocking"],
+      "properties": {
+        "assumption_id": {
+          "type": "string",
+          "pattern": "^ASM-[A-Z0-9]+-[0-9]{3}$"
+        },
+        "statement": {"$ref": "#/$defs/assumptionText"},
+        "impact": {"$ref": "#/$defs/assumptionImpactText"},
+        "blocking": {"type": "boolean"}
+      },
+      "additionalProperties": false
+    },
+    "question": {
+      "type": "object",
+      "required": ["question_id", "question", "impact", "resolves"],
+      "properties": {
+        "question_id": {
+          "type": "string",
+          "pattern": "^BQ-[A-Z0-9]+-[0-9]{3}$"
+        },
+        "question": {"$ref": "#/$defs/questionText"},
+        "impact": {"$ref": "#/$defs/questionImpactText"},
+        "resolves": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "pattern": "^(?:REQ|ASM)-[A-Z0-9]+-[0-9]{3}$"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "acceptance": {
+      "type": "object",
+      "required": ["given", "when", "then"],
+      "properties": {
+        "given": {"$ref": "#/$defs/preconditionText"},
+        "when": {"$ref": "#/$defs/triggerText"},
+        "then": {"$ref": "#/$defs/outcomeText"}
+      },
+      "additionalProperties": false
+    },
+    "behavioralConstraint": {
+      "type": "object",
+      "required": ["kind", "statement"],
+      "properties": {
+        "kind": {"const": "behavioral"},
+        "statement": {"$ref": "#/$defs/productRuleText"}
+      },
+      "additionalProperties": false
+    },
+    "qualityConstraint": {
+      "type": "object",
+      "required": [
+        "kind",
+        "attribute",
+        "operator",
+        "threshold",
+        "unit",
+        "measurement_start",
+        "measurement_end",
+        "load_value",
+        "load_unit",
+        "population",
+        "percentile"
+      ],
+      "properties": {
+        "kind": {"const": "quality"},
+        "attribute": {
+          "type": "string",
+          "enum": [
+            "performance",
+            "latency",
+            "throughput",
+            "response_time",
+            "resilience",
+            "robustness",
+            "reliability",
+            "availability",
+            "scalability",
+            "efficiency",
+            "safety",
+            "security",
+            "usability",
+            "fault_tolerance"
+          ]
+        },
+        "operator": {
+          "type": "string",
+          "enum": ["<", "<=", "=", ">=", ">"]
+        },
+        "threshold": {"type": "number"},
+        "unit": {"$ref": "#/$defs/measurementUnitText"},
+        "measurement_start": {
+          "$ref": "#/$defs/measurementBoundaryText"
+        },
+        "measurement_end": {
+          "$ref": "#/$defs/measurementBoundaryText"
+        },
+        "load_value": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "load_unit": {"$ref": "#/$defs/measurementUnitText"},
+        "population": {
+          "$ref": "#/$defs/measurementPopulationText"
+        },
+        "percentile": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "maximum": 100
+        }
+      },
+      "additionalProperties": false
+    },
+    "constraint": {
+      "oneOf": [
+        {"$ref": "#/$defs/behavioralConstraint"},
+        {"$ref": "#/$defs/qualityConstraint"}
+      ]
+    },
+    "requirement": {
+      "type": "object",
+      "required": [
+        "requirement_id",
+        "statement",
+        "actor",
+        "preconditions",
+        "trigger",
+        "outcomes",
+        "failure_behavior",
+        "constraints",
+        "acceptance",
+        "blocking"
+      ],
+      "properties": {
+        "requirement_id": {
+          "type": "string",
+          "pattern": "^REQ-[A-Z0-9]+-[0-9]{3}$"
+        },
+        "statement": {"$ref": "#/$defs/productText"},
+        "actor": {"$ref": "#/$defs/actorText"},
+        "preconditions": {
+          "type": "array",
+          "minItems": 1,
+          "items": {"$ref": "#/$defs/preconditionText"}
+        },
+        "trigger": {"$ref": "#/$defs/triggerText"},
+        "outcomes": {
+          "type": "array",
+          "minItems": 1,
+          "items": {"$ref": "#/$defs/outcomeText"}
+        },
+        "failure_behavior": {
+          "type": "array",
+          "minItems": 1,
+          "items": {"$ref": "#/$defs/failureBehaviorText"}
+        },
+        "constraints": {
+          "type": "array",
+          "minItems": 1,
+          "items": {"$ref": "#/$defs/constraint"}
+        },
+        "acceptance": {
+          "type": "array",
+          "minItems": 1,
+          "items": {"$ref": "#/$defs/acceptance"}
+        },
+        "blocking": {"type": "boolean"}
+      },
+      "additionalProperties": false
+    }
+  }
+}

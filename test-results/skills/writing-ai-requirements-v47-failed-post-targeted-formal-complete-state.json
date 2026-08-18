@@ -1,0 +1,102 @@
+{
+  "protocol": "ai-sdlc-v47-failed-post-handoff-v1",
+  "status": "formal_complete_archived_before_post_handoff_completion",
+  "failed_stage": "post_aggregate_complete_targeted",
+  "diagnosis": {
+    "kind": "formal_state_gate_rejected_valid_formal_complete_state",
+    "formal_pre_aggregate_categories": {
+      "tests": 34,
+      "pass": 34,
+      "fail": 0
+    },
+    "aggregate_contract": {
+      "tests": 41,
+      "pass": 41,
+      "fail": 0
+    },
+    "post_aggregate_complete_current": {
+      "tests": 161,
+      "pass": 161,
+      "fail": 0
+    },
+    "post_aggregate_complete_copy": {
+      "tests": 161,
+      "pass": 161,
+      "fail": 0
+    },
+    "post_aggregate_complete_targeted": {
+      "sources": 36,
+      "tests": 383,
+      "pass": 382,
+      "fail": 1,
+      "failed_test": "v47 pathless cancellation correction preserves the failed archive and runs the exact matrix in a closed environment"
+    },
+    "exact_correction_reproduction": {
+      "tests": 3,
+      "pass": 2,
+      "fail": 1,
+      "failure_code": "ERR_ASSERTION",
+      "failure_message": "Missing expected exception.",
+      "failure_function": "assertFormalInProgressState",
+      "failed_assertion": "assertAbsent(aggregate output)"
+    },
+    "production_collector_semantics_failed": false,
+    "aggregate_derivation_or_validation_failed": false,
+    "source_correction_required": true
+  },
+  "archived_source_tree_seal": {
+    "path": "test-results/skills/seals/writing-ai-requirements-v47-failed-post-targeted-formal-complete-state-source-tree-seal.json",
+    "sha256": "sha256:eb27001f6be2a8e544972f3d3e94c6c35833fe1f8c3a4bcd885c8cccf93e6e4d",
+    "byte_length": 261696,
+    "record_count": 1192
+  },
+  "archived_formal_root": {
+    "path": "test-results/skills/receipts/writing-ai-requirements-v47-failed-post-targeted-formal-complete-state-root",
+    "file_count": 1299,
+    "formal_category_file_count": 102,
+    "source_tree_seal_verified": true,
+    "artifact_seal_verified": true
+  },
+  "archived_artifact_seal": {
+    "path": "test-results/skills/receipts/writing-ai-requirements-v47-failed-post-targeted-formal-complete-state-root/test-results/skills/seals/writing-ai-requirements-v47-artifact-seal.json",
+    "sha256": "sha256:9c4a5b270294400d65029e5c6ee48427bf5d054ffa066da4e01ea211206a72bc",
+    "byte_length": 285981,
+    "record_count": 1294
+  },
+  "archived_pipeline_request": {
+    "path": "test-results/skills/receipts/writing-ai-requirements-v47-failed-post-targeted-formal-complete-state-root/test-results/skills/receipts/writing-ai-requirements-v47-pipeline-request.json",
+    "sha256": "sha256:86701f90f9555e13f0dcab57c4f7865ce7c3531c57d41830b31c5e8e788f2fe5",
+    "byte_length": 22391,
+    "category_count": 34
+  },
+  "archived_aggregate_request": {
+    "path": "test-results/skills/receipts/writing-ai-requirements-v47-failed-post-targeted-formal-complete-state-root/test-results/skills/receipts/writing-ai-requirements-v47-aggregate-request.json",
+    "sha256": "sha256:4f9c90cefc362ddf542bafc0e5ca49c3d44b246ce9d711de611891fff94f030d",
+    "byte_length": 15183
+  },
+  "archived_aggregate": {
+    "path": "test-results/skills/receipts/writing-ai-requirements-v47-failed-post-targeted-formal-complete-state-root/test-results/skills/writing-ai-requirements-v47.json",
+    "sha256": "sha256:a96bd5ac98f96cd6498facaa21304f6d447df6369ceb5ad6feed249495ef9fe0",
+    "byte_length": 322121,
+    "validation_protocol": "ai-sdlc-v47-aggregate-validation-receipt-v1",
+    "category_count": 34,
+    "evidence_count": 34
+  },
+  "archived_caller_tmpdir": {
+    "path": "test-results/skills/receipts/writing-ai-requirements-v47-failed-post-targeted-formal-complete-state-root/test-results/skills/receipts/writing-ai-requirements-v47-caller-tmpdir",
+    "mode": "0700",
+    "empty": true
+  },
+  "official_state_after_archive": {
+    "source_tree_seal_absent": true,
+    "artifact_seal_absent": true,
+    "pipeline_request_absent": true,
+    "aggregate_request_absent": true,
+    "aggregate_absent": true,
+    "formal_transcripts_absent": true,
+    "formal_category_receipts_absent": true,
+    "copy_root_absent": true,
+    "caller_tmpdir_absent": true
+  },
+  "successor_source_seal_required": true
+}

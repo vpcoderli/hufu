@@ -1,0 +1,10 @@
+{"type":"test:pass","name":"the ordinary current policy remains a valid control","skip":false,"todo":false}
+{"type":"test:fail","name":"a non-enumerable unknown policy-root key is rejected","skip":false,"todo":false}
+{"type":"test:fail","name":"a symbol policy-root key is rejected","skip":false,"todo":false}
+{"type":"test:fail","name":"an accessor policy-root field is rejected without invocation","skip":false,"todo":false}
+{"type":"test:fail","name":"a non-enumerable unknown override-map key is rejected","skip":false,"todo":false}
+{"type":"test:fail","name":"a symbol override-map key is rejected","skip":false,"todo":false}
+{"type":"test:fail","name":"an accessor reviewed-base override is rejected without invocation","skip":false,"todo":false}
+{"type":"test:fail","name":"a non-enumerable unknown single-override key is rejected","skip":false,"todo":false}
+{"type":"test:fail","name":"a symbol single-override key is rejected","skip":false,"todo":false}
+{"type":"test:fail","name":"an accessor override field is rejected without invocation","skip":false,"todo":false}

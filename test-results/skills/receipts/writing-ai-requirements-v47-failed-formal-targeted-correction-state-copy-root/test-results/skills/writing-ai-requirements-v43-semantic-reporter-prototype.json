@@ -1,0 +1,179 @@
+{
+  "evidence_version": 43,
+  "recorded_at": "2026-07-31T03:55:50.000Z",
+  "status": "three_archives_semantically_stable_across_thirteen_node_boundaries",
+  "pre_green_prototype": true,
+  "probe": {
+    "path": "test-results/skills/prototypes/writing-ai-requirements-v43-semantic-reporter-probe.mjs",
+    "sha256": "sha256:9143a365cb1cf6b8e2a207c0f550b46987b0e73079bdff2b4d3379ed14b8de32",
+    "byte_length": 2861
+  },
+  "reporter": {
+    "source_sha256": "sha256:5715a47a608245877b90fc6de419b1699232fdbb469a4cccf9982837d7aca907",
+    "source_byte_length": 555,
+    "data_url_sha256": "sha256:a9d18156cba34cd93d57b065fad09f5479b386f875a075c801614ea0ae65d0b9",
+    "data_url_byte_length": 982,
+    "emitted_event_types": [
+      "test:pass",
+      "test:fail",
+      "test:stdout",
+      "test:stderr"
+    ],
+    "outcome_key_order": [
+      "type",
+      "name",
+      "skip",
+      "todo"
+    ],
+    "output_key_order": [
+      "type",
+      "message"
+    ],
+    "excluded_unstable_fields": [
+      "duration",
+      "location",
+      "stack",
+      "assertion_diff",
+      "node_internal_fields"
+    ]
+  },
+  "capture_protocol": {
+    "roots": [
+      {
+        "id": "default",
+        "tmpdir": "/var/folders/f8/b7htr3k12zj23bbyrr2jq1g40000gn/T",
+        "command_template": "npx --yes --package node@<version> node test-results/skills/prototypes/writing-ai-requirements-v43-semantic-reporter-probe.mjs"
+      },
+      {
+        "id": "private_tmp",
+        "tmpdir": "/private/tmp",
+        "command_template": "env TMPDIR=/private/tmp npx --yes --package node@<version> node test-results/skills/prototypes/writing-ai-requirements-v43-semantic-reporter-probe.mjs"
+      }
+    ],
+    "repetitions_per_root_per_archive": 2,
+    "archives_per_repetition": 3,
+    "captures_per_runtime": 12,
+    "captures_total": 156,
+    "all_temporary_roots_absent_after_replay": true
+  },
+  "runtime_matrix": [
+    {
+      "requested_version": "20.0.0",
+      "reported_version": "20.0.0",
+      "default_exit_status": 0,
+      "private_tmp_exit_status": 0
+    },
+    {
+      "requested_version": "20.10.0",
+      "reported_version": "20.10.0",
+      "default_exit_status": 0,
+      "private_tmp_exit_status": 0
+    },
+    {
+      "requested_version": "20.20.2",
+      "reported_version": "20.20.2",
+      "default_exit_status": 0,
+      "private_tmp_exit_status": 0
+    },
+    {
+      "requested_version": "21.0.0",
+      "reported_version": "21.0.0",
+      "default_exit_status": 0,
+      "private_tmp_exit_status": 0
+    },
+    {
+      "requested_version": "21.7.3",
+      "reported_version": "21.7.3",
+      "default_exit_status": 0,
+      "private_tmp_exit_status": 0
+    },
+    {
+      "requested_version": "22.0.0",
+      "reported_version": "22.0.0",
+      "default_exit_status": 0,
+      "private_tmp_exit_status": 0
+    },
+    {
+      "requested_version": "22.23.2",
+      "reported_version": "22.23.2",
+      "default_exit_status": 0,
+      "private_tmp_exit_status": 0
+    },
+    {
+      "requested_version": "23.0.0",
+      "reported_version": "23.0.0",
+      "default_exit_status": 0,
+      "private_tmp_exit_status": 0
+    },
+    {
+      "requested_version": "23.11.1",
+      "reported_version": "23.11.1",
+      "default_exit_status": 0,
+      "private_tmp_exit_status": 0
+    },
+    {
+      "requested_version": "24.0.0",
+      "reported_version": "24.0.0",
+      "default_exit_status": 0,
+      "private_tmp_exit_status": 0
+    },
+    {
+      "requested_version": "24.14.1",
+      "reported_version": "24.14.1",
+      "default_exit_status": 0,
+      "private_tmp_exit_status": 0
+    },
+    {
+      "requested_version": "25.0.0",
+      "reported_version": "25.0.0",
+      "default_exit_status": 0,
+      "private_tmp_exit_status": 0
+    },
+    {
+      "requested_version": "25.9.0",
+      "reported_version": "25.9.0",
+      "default_exit_status": 0,
+      "private_tmp_exit_status": 0
+    }
+  ],
+  "archives": [
+    {
+      "archive_id": "v35-production-red",
+      "tests": 8,
+      "pass": 5,
+      "fail": 3,
+      "skipped": 0,
+      "todo": 0,
+      "protocol_sha256": "sha256:7242e2067d5274c9c547fa81ee77d3088c1317980508df4e12bca5aefcd9af22",
+      "protocol_byte_length": 883,
+      "identical_captures": 52
+    },
+    {
+      "archive_id": "v36-own-key-red",
+      "tests": 10,
+      "pass": 1,
+      "fail": 9,
+      "skipped": 0,
+      "todo": 0,
+      "protocol_sha256": "sha256:d749256e9c8d8ffbc210607efd20772bf5135e9ca8b60d24ddaf26b940ebf0da",
+      "protocol_byte_length": 1077,
+      "identical_captures": 52
+    },
+    {
+      "archive_id": "v37-fixed-error-red",
+      "tests": 20,
+      "pass": 1,
+      "fail": 19,
+      "skipped": 0,
+      "todo": 0,
+      "protocol_sha256": "sha256:5762494d56e6126ada72434037d6506776583d449da95acd0c43b8553c6aa7ba",
+      "protocol_byte_length": 2216,
+      "identical_captures": 52
+    }
+  ],
+  "result": {
+    "all_protocol_bytes_identical_per_archive": true,
+    "version_table_or_fallback_required": false,
+    "green_authority_can_use_one_snapshot_per_archive": true
+  }
+}

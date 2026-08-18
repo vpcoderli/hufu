@@ -1,0 +1,76 @@
+{
+  "evidence_version": 37,
+  "recorded_at": "2026-07-30T13:08:16.000Z",
+  "status": "green_before_sole_evaluator",
+  "fixed_policy_errors": {
+    "container_layers": [
+      "policy_root",
+      "override_map",
+      "single_override"
+    ],
+    "fixed_single_line_messages": 9,
+    "property_keys_disclosed": 0,
+    "symbol_descriptions_disclosed": 0,
+    "values_disclosed": 0,
+    "native_type_errors": 0,
+    "hostile_getter_invocations": 0,
+    "value_reads_before_descriptor_validation": 0,
+    "active_tests": 20,
+    "active_pass": 20
+  },
+  "red_archive": {
+    "manifest_sha256": "sha256:117da9463ced35228cac2b2449a875725f31885f4b5a359af934444e452dd5af",
+    "red_record_sha256": "sha256:7fc1493eb93d98025d484ab71e4191223cd21a2c3b768872386cb73040956117",
+    "tests": 20,
+    "pass": 1,
+    "fail": 19,
+    "skipped": 0,
+    "todo": 0,
+    "self_contained": true
+  },
+  "authority": {
+    "current_version": 37,
+    "machine_schema_version": "3.7",
+    "frontmatter_schema_version": "1.0",
+    "frozen_inputs": 10,
+    "runtime_modules": 8,
+    "generation_sources": 2,
+    "frozen_runtime_record_sha256": "sha256:a998289a09e303cfd9cd2fa54d113466055662a49b091e6a07d712657be1f5de",
+    "replay_verifier_sha256": "sha256:9fd7636c094e5e9a3d9de3d4ce7cd23a7cd9d79d4097be278d53dc4c2728be0b",
+    "policy_sha256": "sha256:8923bc35e7d50bd9385d70134b5225f985a86eb0625791fc4b95344dbacb9f1b",
+    "generator_sha256": "sha256:791dcbc3c62140afcdcc519a30051fd680c6f886d599b6abba96f44b2b1d20fa",
+    "mutable_helper_historical_authorities": 0,
+    "mutable_helper_current_authority": 37,
+    "historical_v36_matrix_sources_from_archive": true
+  },
+  "verification": {
+    "focused_tests": 114,
+    "focused_pass": 114,
+    "fresh_full_before_prestart_tests": 909,
+    "fresh_full_before_prestart_pass": 904,
+    "fresh_full_before_prestart_fail": 5,
+    "expected_future_skill_enoent": 5,
+    "unexpected_full_failures": 0,
+    "skipped": 0,
+    "todo": 0,
+    "skill_words": 698
+  },
+  "history": {
+    "v31_successor_sha256": "sha256:ab741af625c51cba9be5cd234c7a75ef0c1d94f8949bf22f74ffc015fc4d44df",
+    "v32_successor_sha256": "sha256:c2e0a2cb69d607ad452ed581e666c03634bab7eb3a7505439578b1db4cf94bc8",
+    "v33_successor_sha256": "sha256:87a6d3bff397bab6bdba83189669cd98258da447f2e01a1a9e96301238b9a3bc",
+    "v34_successor_sha256": "sha256:7e1202dc314a763b02b52d0293590454a6e8e0b551c91b8dc41b9cb7ae41b3a9",
+    "v35_successor_sha256": "sha256:afbc9c158459053e9e0631ec535e467fc310e7ca0bc9c8110e0ef371c3b28985",
+    "v36_successor_sha256": "sha256:98e123d0bb71d03a6857a78d9636220690c7ff5ee29e3e6922fff946ab678d70",
+    "v36_raw_sha256": "sha256:d3c2cdaf19e3b422fe3a0954976e43eb8f898c58aeb235e9945515de5d2f5c93",
+    "v36_result_sha256": "sha256:10f43ef8b37a2d68a85efd9637572bea583066b226b66d11f422b1545232575d",
+    "v36_aggregate_sha256": "sha256:528f9843bef111d6f79d4a894100be875e595a6a7a6cc7bb7a762786b592f03d",
+    "v36_frozen_runtime_sha256": "sha256:59c9ef7516ac05ee85ebbb23c1f291784163c0a8ae1a35079ae4b803ee41318e",
+    "historical_evidence_or_archives_modified": 0
+  },
+  "evaluator": {
+    "attempts_started": 0,
+    "expected_attempts": 1,
+    "expected_artifacts": 5
+  }
+}

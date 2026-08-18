@@ -1,0 +1,43 @@
+{
+  "evidence_version": 32,
+  "recorded_at": "2026-07-30T08:33:00.000Z",
+  "status": "append_only_count_boundary_correction",
+  "reason": "The pre-evaluator green record measured the full suite before the v32 prestart audit was added. The immutable invocation then included that audit as one of its 26 verified prestart inputs. Test discovery therefore adds exactly one passing test; the five planned future-Skill ENOENT failures and all semantic classifications are unchanged.",
+  "invocation": {
+    "path": "test-results/skills/invocations/writing-ai-requirements-v32-attempt-1-invocation.json",
+    "sha256": "sha256:7bff714c74c2b8b48b381ad81aee23c162347807590595a320c68eaf150c319f",
+    "byte_length": 10442,
+    "mtime_ms": 1785400031687.1643,
+    "mtime": "2026-07-30T08:27:11.687Z",
+    "recorded_started_at": "2026-07-30T08:27:30.000Z"
+  },
+  "original_pre_evaluator_green": {
+    "path": "test-results/skills/writing-ai-requirements-v32-pre-evaluator-green.json",
+    "sha256": "sha256:721aa86097d96efc0fa7a23b61cf6d84146657dd6f13b728ad094103f0786920",
+    "byte_length": 2329,
+    "full_tests": 708,
+    "full_pass": 703,
+    "full_fail": 5
+  },
+  "added_prestart_test": {
+    "path": "tests/contracts/writing-ai-requirements-v32-prestart-audit.test.mjs",
+    "sha256": "sha256:4daab7ad24933cd5eba97f31dc4fad83724a76af022ed7c443651c776ada4774",
+    "byte_length": 6667,
+    "mtime_ms": 1785399975508.5637,
+    "mtime": "2026-07-30T08:26:15.509Z",
+    "tests": 1,
+    "pass": 1,
+    "fail": 0
+  },
+  "corrected_full": {
+    "tests": 709,
+    "pass": 704,
+    "fail": 5,
+    "expected_future_skill_enoent": 5,
+    "unexpected_failures": 0,
+    "skipped": 0,
+    "todo": 0
+  },
+  "evaluator_attempts_started": 1,
+  "replacement_attempts_started": 0
+}

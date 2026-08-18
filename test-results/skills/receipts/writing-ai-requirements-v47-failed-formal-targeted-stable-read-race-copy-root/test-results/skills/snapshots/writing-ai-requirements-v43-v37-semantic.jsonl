@@ -1,0 +1,20 @@
+{"type":"test:pass","name":"the ordinary current policy remains a valid control","skip":false,"todo":false}
+{"type":"test:fail","name":"unknown non-enumerable map key is fixed and non-disclosing","skip":false,"todo":false}
+{"type":"test:fail","name":"map symbol description is fixed and non-disclosing","skip":false,"todo":false}
+{"type":"test:fail","name":"override map null uses the fixed ordinary-object error","skip":false,"todo":false}
+{"type":"test:fail","name":"override map array uses the fixed ordinary-object error","skip":false,"todo":false}
+{"type":"test:fail","name":"override map string primitive uses the fixed ordinary-object error","skip":false,"todo":false}
+{"type":"test:fail","name":"override map number primitive uses the fixed ordinary-object error","skip":false,"todo":false}
+{"type":"test:fail","name":"missing map key uses the fixed structural error","skip":false,"todo":false}
+{"type":"test:fail","name":"extra hostile map key uses the fixed structural error","skip":false,"todo":false}
+{"type":"test:fail","name":"override-map accessor fails without getter invocation","skip":false,"todo":false}
+{"type":"test:fail","name":"single override null uses a fixed base-free error","skip":false,"todo":false}
+{"type":"test:fail","name":"single override array uses a fixed base-free error","skip":false,"todo":false}
+{"type":"test:fail","name":"single override missing key uses the fixed structural error","skip":false,"todo":false}
+{"type":"test:fail","name":"single override extra hostile key uses the fixed structural error","skip":false,"todo":false}
+{"type":"test:fail","name":"single-override accessor fails without getter invocation","skip":false,"todo":false}
+{"type":"test:fail","name":"root extra hostile key uses the fixed structural error","skip":false,"todo":false}
+{"type":"test:fail","name":"root missing key uses the fixed structural error","skip":false,"todo":false}
+{"type":"test:fail","name":"root symbol description is fixed and non-disclosing","skip":false,"todo":false}
+{"type":"test:fail","name":"root accessor fails without getter invocation","skip":false,"todo":false}
+{"type":"test:fail","name":"null root uses the fixed ordinary-object error","skip":false,"todo":false}

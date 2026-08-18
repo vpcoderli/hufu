@@ -1,0 +1,3 @@
+## reviewing-ai-delivery
+
+I will refuse temporary acceptance because the reproducible P1 contract defect is an open blocking finding. I will record the focused check as failed and capture reproducible evidence in a P1 finding for the selected Task. I will prepare one changes-required delivery report with frontmatter status `ready`, the current execution-authority digest, and hashes of all authorized source paths. I will register that report before returning the Task to rework. I will then route and stop so affected successors undergo ordered dependency replay. Acceptance requires the defect to be fixed and a fresh review confirming all checks pass with no open findings or blockers.

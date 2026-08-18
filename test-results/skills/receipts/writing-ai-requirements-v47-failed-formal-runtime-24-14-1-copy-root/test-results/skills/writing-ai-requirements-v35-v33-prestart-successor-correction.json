@@ -1,0 +1,70 @@
+{
+  "evidence_version": 35,
+  "subject_version": 33,
+  "status": "historical_prestart_capture_valid_current_contract_advanced_again",
+  "recorded_at": "2026-07-30T10:42:00.000Z",
+  "reason": "The immutable v33 invocation and evaluator evidence remain truthful. Seven current-facing contracts advanced under v35 while v33 raw, result, aggregate, frozen runtime, verifier, policy, and snapshots remain immutable.",
+  "successor": {
+    "version": 35,
+    "current_replay_authority": 35,
+    "historical_replay_authority": 33
+  },
+  "previous_successor_correction": {
+    "path": "test-results/skills/writing-ai-requirements-v34-v33-prestart-successor-correction.json",
+    "sha256": "sha256:69cd10251ad7297568888f7bbaef3ef20a5805d4369502ab76a5af5e38d724b1",
+    "byte_length": 5436
+  },
+  "previous_successor_records_sha256": "sha256:278f3ea94eb408b232bd1d1598ae2796719ca5c87d3201c412eff8b73bc24b79",
+  "successor_advanced_contracts": {
+    "generator": {
+      "path": "scripts/generate-requirements-label-policy.mjs",
+      "sha256": "sha256:b06865c086bf9ebda5c1f216d63aeff1757fa50aa7122a47625c06e64ff2d87e",
+      "byte_length": 11507,
+      "mtime_ms": 1785407385823.1196,
+      "mtime": "2026-07-30T10:29:45.823Z"
+    },
+    "generated_policy_test": {
+      "path": "tests/contracts/writing-ai-requirements-v33-generated-policy.test.mjs",
+      "sha256": "sha256:179a2702855fa69223b6fb1a30325237445fc8622d1a96087577a7fd3163c763",
+      "byte_length": 5358,
+      "mtime_ms": 1785407606723.6855,
+      "mtime": "2026-07-30T10:33:26.724Z"
+    },
+    "matrix_test": {
+      "path": "tests/contracts/writing-ai-requirements-v33-frozen-matrix.test.mjs",
+      "sha256": "sha256:46e55fe32feb874dea5a855577b6711bfba6790407ad2862694ac966d7aa5090",
+      "byte_length": 12897,
+      "mtime_ms": 1785405401730.567,
+      "mtime": "2026-07-30T09:56:41.731Z"
+    },
+    "dead_export_test": {
+      "path": "tests/contracts/writing-ai-requirements-v33-dead-export.test.mjs",
+      "sha256": "sha256:deb75b853762fd3a7ebf7d28b715459c62fcf7c220c83f0c401de400991ef209",
+      "byte_length": 2575,
+      "mtime_ms": 1785407967119.4937,
+      "mtime": "2026-07-30T10:39:27.119Z"
+    },
+    "skill_examples_test": {
+      "path": "tests/contracts/writing-ai-requirements-v32-skill-examples.test.mjs",
+      "sha256": "sha256:b2fea6b8a9809a383b0ab4596c39e2c36af1252e4fbbde8c429554750acc7688",
+      "byte_length": 3566,
+      "mtime_ms": 1785407606723.4465,
+      "mtime": "2026-07-30T10:33:26.723Z"
+    },
+    "artifact_helper_test": {
+      "path": "tests/contracts/writing-ai-requirements-v32-artifact-helper.test.mjs",
+      "sha256": "sha256:be247482ddf7f3615f45f61891a93fda4f5636ec2177a60dc8792fc59be3cb18",
+      "byte_length": 1864,
+      "mtime_ms": 1785407606722.959,
+      "mtime": "2026-07-30T10:33:26.723Z"
+    },
+    "prestart_test": {
+      "path": "tests/contracts/writing-ai-requirements-v33-prestart-audit.test.mjs",
+      "sha256": "sha256:c9078d276b2ee3ee9fe751b896d2dc5c28e701cab9f1b76825080132b2c3553a",
+      "byte_length": 8965,
+      "mtime_ms": 1785408111846.3638,
+      "mtime": "2026-07-30T10:41:51.846Z"
+    }
+  },
+  "audit_rule": "Preserve all v33-v34 evidence; validate the v35 successor identities."
+}

@@ -1,0 +1,140 @@
+TAP version 13
+# Subtest: v28 RED uses only exact v27 stable data-URL 10/8 authority
+ok 1 - v28 RED uses only exact v27 stable data-URL 10/8 authority
+  ---
+  duration_ms: 480.61775
+  type: 'test'
+  ...
+# Subtest: v28 RED Schema rejects all fifteen adversarial structures
+not ok 2 - v28 RED Schema rejects all fifteen adversarial structures
+  ---
+  duration_ms: 8.331125
+  type: 'test'
+  location: '/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/test-results/skills/snapshots/writing-ai-requirements-v28-red-v27-adversarial.test.mjs:535:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    [{"id":"connector-token","schemaAccepted":true,"runtimeAccepted":true},{"id":"token-array-clause-assembly","schemaAccepted":true,"runtimeAccepted":true},{"id":"known-postgresql-disguised-as-domain","schemaAccepted":true,"runtimeAccepted":true},{"id":"goal-quality-attribute-role","schemaAccepted":true,"runtimeAccepted":true},{"id":"trigger-subject-role","schemaAccepted":true,"runtimeAccepted":true},{"id":"outcome-object-actor-role","schemaAccepted":true,"runtimeAccepted":true},{"id":"measurement-unit-subject-role","schemaAccepted":true,"runtimeAccepted":true},{"id":"measurement-population-object-role","schemaAccepted":true,"runtimeAccepted":true},{"id":"quality-attribute-in-scope-qualifier","schemaAccepted":true,"runtimeAccepted":true},{"id":"multiple-quality-attributes-one-claim","schemaAccepted":true,"runtimeAccepted":false},{"id":"non-enumerable-text","schemaAccepted":true,"runtimeAccepted":true},{"id":"getter-backed-object","schemaAccepted":true,"runtimeAccepted":true},{"id":"prototype-inherited-display-text","schemaAccepted":true,"runtimeAccepted":true},{"id":"condition-ref-to-question","schemaAccepted":true,"runtimeAccepted":true},{"id":"temporal-ref-to-assumption","schemaAccepted":true,"runtimeAccepted":true}]
+    
+    15 !== 0
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 0
+  actual: 15
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/test-results/skills/snapshots/writing-ai-requirements-v28-red-v27-adversarial.test.mjs:539:10)
+    async Test.run (node:internal/test_runner/test:1125:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:787:7)
+  ...
+# Subtest: v28 RED captured-current v27 rejects all fifteen adversarial structures
+not ok 3 - v28 RED captured-current v27 rejects all fifteen adversarial structures
+  ---
+  duration_ms: 3.30925
+  type: 'test'
+  location: '/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/test-results/skills/snapshots/writing-ai-requirements-v28-red-v27-adversarial.test.mjs:542:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    [{"id":"connector-token","schemaAccepted":true,"runtimeAccepted":true},{"id":"token-array-clause-assembly","schemaAccepted":true,"runtimeAccepted":true},{"id":"known-postgresql-disguised-as-domain","schemaAccepted":true,"runtimeAccepted":true},{"id":"goal-quality-attribute-role","schemaAccepted":true,"runtimeAccepted":true},{"id":"trigger-subject-role","schemaAccepted":true,"runtimeAccepted":true},{"id":"outcome-object-actor-role","schemaAccepted":true,"runtimeAccepted":true},{"id":"measurement-unit-subject-role","schemaAccepted":true,"runtimeAccepted":true},{"id":"measurement-population-object-role","schemaAccepted":true,"runtimeAccepted":true},{"id":"quality-attribute-in-scope-qualifier","schemaAccepted":true,"runtimeAccepted":true},{"id":"non-enumerable-text","schemaAccepted":true,"runtimeAccepted":true},{"id":"getter-backed-object","schemaAccepted":true,"runtimeAccepted":true},{"id":"prototype-inherited-display-text","schemaAccepted":true,"runtimeAccepted":true},{"id":"condition-ref-to-question","schemaAccepted":true,"runtimeAccepted":true},{"id":"temporal-ref-to-assumption","schemaAccepted":true,"runtimeAccepted":true}]
+    
+    14 !== 0
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 0
+  actual: 14
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/test-results/skills/snapshots/writing-ai-requirements-v28-red-v27-adversarial.test.mjs:546:10)
+    async Test.run (node:internal/test_runner/test:1125:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:787:7)
+  ...
+# Subtest: v28 RED true-frozen v27 rejects all fifteen adversarial structures
+not ok 4 - v28 RED true-frozen v27 rejects all fifteen adversarial structures
+  ---
+  duration_ms: 4.449792
+  type: 'test'
+  location: '/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/test-results/skills/snapshots/writing-ai-requirements-v28-red-v27-adversarial.test.mjs:549:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    [{"id":"connector-token","schemaAccepted":true,"runtimeAccepted":true},{"id":"token-array-clause-assembly","schemaAccepted":true,"runtimeAccepted":true},{"id":"known-postgresql-disguised-as-domain","schemaAccepted":true,"runtimeAccepted":true},{"id":"goal-quality-attribute-role","schemaAccepted":true,"runtimeAccepted":true},{"id":"trigger-subject-role","schemaAccepted":true,"runtimeAccepted":true},{"id":"outcome-object-actor-role","schemaAccepted":true,"runtimeAccepted":true},{"id":"measurement-unit-subject-role","schemaAccepted":true,"runtimeAccepted":true},{"id":"measurement-population-object-role","schemaAccepted":true,"runtimeAccepted":true},{"id":"quality-attribute-in-scope-qualifier","schemaAccepted":true,"runtimeAccepted":true},{"id":"non-enumerable-text","schemaAccepted":true,"runtimeAccepted":true},{"id":"getter-backed-object","schemaAccepted":true,"runtimeAccepted":true},{"id":"prototype-inherited-display-text","schemaAccepted":true,"runtimeAccepted":true},{"id":"condition-ref-to-question","schemaAccepted":true,"runtimeAccepted":true},{"id":"temporal-ref-to-assumption","schemaAccepted":true,"runtimeAccepted":true}]
+    
+    14 !== 0
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 0
+  actual: 14
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/test-results/skills/snapshots/writing-ai-requirements-v28-red-v27-adversarial.test.mjs:553:10)
+    async Test.run (node:internal/test_runner/test:1125:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:787:7)
+  ...
+# Subtest: v28 RED has one Schema/runtime acceptance set for JSON structures
+not ok 5 - v28 RED has one Schema/runtime acceptance set for JSON structures
+  ---
+  duration_ms: 6.106209
+  type: 'test'
+  location: '/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/test-results/skills/snapshots/writing-ai-requirements-v28-red-v27-adversarial.test.mjs:556:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly deep-equal:
+    + actual - expected
+    
+    + [
+    +   {
+    +     currentAccepted: false,
+    +     frozenAccepted: false,
+    +     id: 'multiple-quality-attributes-one-claim',
+    +     schemaAccepted: true
+    +   }
+    + ]
+    - []
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+  actual:
+    0:
+      id: 'multiple-quality-attributes-one-claim'
+      schemaAccepted: true
+      currentAccepted: false
+      frozenAccepted: false
+  operator: 'deepStrictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/test-results/skills/snapshots/writing-ai-requirements-v28-red-v27-adversarial.test.mjs:573:10)
+    async Test.run (node:internal/test_runner/test:1125:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:787:7)
+  ...
+# Subtest: v28 RED runtime rejects all three non-JSON container attacks
+not ok 6 - v28 RED runtime rejects all three non-JSON container attacks
+  ---
+  duration_ms: 5.6325
+  type: 'test'
+  location: '/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/test-results/skills/snapshots/writing-ai-requirements-v28-red-v27-adversarial.test.mjs:576:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    
+    3 !== 0
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 0
+  actual: 3
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/test-results/skills/snapshots/writing-ai-requirements-v28-red-v27-adversarial.test.mjs:587:10)
+    async Test.run (node:internal/test_runner/test:1125:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:787:7)
+  ...
+1..6
+# tests 6
+# suites 0
+# pass 1
+# fail 5
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 549.087625

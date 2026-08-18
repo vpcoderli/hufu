@@ -1,0 +1,109 @@
+{
+  "evidence_version": 47,
+  "recorded_at": "2026-08-03T01:12:07.380Z",
+  "status": "v46_final_seal_before_append_only_v47",
+  "authority": "content_hash_and_length_only",
+  "source_aggregate": {
+    "path": "test-results/skills/writing-ai-requirements-v46.json",
+    "sha256": "sha256:f8f33ea4b161893a3c1047872139710b4a9d12e2d8be73fc74b5a9fb197adce2",
+    "byte_length": 20622,
+    "declared_files": 17
+  },
+  "selection": {
+    "aggregate_declared_files": 17,
+    "includes_v46_aggregate": true,
+    "unique_files": 18
+  },
+  "files": [
+    {
+      "path": "docs/superpowers/plans/2026-07-31-writing-ai-requirements-v46.md",
+      "sha256": "sha256:abbe1eca399e0669a26bcc08ae517990efb1d28e41dafd0a1e94a0df92086eaf",
+      "byte_length": 20089
+    },
+    {
+      "path": "docs/superpowers/specs/2026-07-31-writing-ai-requirements-v46-quality-corrections-design.md",
+      "sha256": "sha256:c322cb254d81f1e9b3a75b902fe5ac74b51091261ef33871a85afdaf3a958a78",
+      "byte_length": 11295
+    },
+    {
+      "path": "test-results/skills/prototypes/writing-ai-requirements-v46-cancellation-probe.mjs",
+      "sha256": "sha256:0df6d3927827ec29b2d4f461b3d271909ad1a05af1d6b63b319ceb414409d0a4",
+      "byte_length": 6915
+    },
+    {
+      "path": "test-results/skills/prototypes/writing-ai-requirements-v46-cancellation.test.mjs",
+      "sha256": "sha256:2181e6635e1aac83666971526ee33d5bbfac20e418216ac493f9de074178aff4",
+      "byte_length": 482
+    },
+    {
+      "path": "test-results/skills/red-contracts/writing-ai-requirements-v46-contract-completeness-red.test.mjs",
+      "sha256": "sha256:0b7f7e91dbe867f6b273764df8da98ac11096038f626b84f5ca700f89dbf1afc",
+      "byte_length": 3889
+    },
+    {
+      "path": "test-results/skills/red-contracts/writing-ai-requirements-v46-v45-quality-red.test.mjs",
+      "sha256": "sha256:ccc524e7b1b4ca0b6217db154990661161749426b3527516ebaf181f776f43b9",
+      "byte_length": 3154
+    },
+    {
+      "path": "test-results/skills/refreshers/writing-ai-requirements-v46-aggregate-refresh.mjs",
+      "sha256": "sha256:af890f5c393c854ae9411808a626f8f526136804e31b67059965eb4e32fe0032",
+      "byte_length": 10811
+    },
+    {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v46-contract-completeness-red.tap",
+      "sha256": "sha256:6826f5241131ca9db2d2d0ceb130d8dcfc0a7f3d876926beec8441ba235d6008",
+      "byte_length": 2497
+    },
+    {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v46-v45-quality-red.tap",
+      "sha256": "sha256:eae0482ba2bb02f1331cb62d2a9b1acfa1598daccc3e3e3370985fe52beb545e",
+      "byte_length": 5389
+    },
+    {
+      "path": "test-results/skills/writing-ai-requirements-v46-cancellation-prototype.json",
+      "sha256": "sha256:47f4be05b9747d7310a43b1eaf793748daa49706892828fea231689213899265",
+      "byte_length": 115857
+    },
+    {
+      "path": "test-results/skills/writing-ai-requirements-v46-contract-completeness-red.json",
+      "sha256": "sha256:4362873b691cfc8b339d057963ee458a1033c020991d699bb5d645f671e0abfa",
+      "byte_length": 4794
+    },
+    {
+      "path": "test-results/skills/writing-ai-requirements-v46-red.json",
+      "sha256": "sha256:8a2268667616b0418edfae2cc0bf46ec6dac7ee05693b30f18ad934f1cfa80ed",
+      "byte_length": 2646
+    },
+    {
+      "path": "test-results/skills/writing-ai-requirements-v46-v45-final-seal.json",
+      "sha256": "sha256:5806c164e64f0b196eef1a9a978320e1a9cd5cfd4fffaf3bad8592d52edc664e",
+      "byte_length": 4486
+    },
+    {
+      "path": "test-results/skills/writing-ai-requirements-v46.json",
+      "sha256": "sha256:f8f33ea4b161893a3c1047872139710b4a9d12e2d8be73fc74b5a9fb197adce2",
+      "byte_length": 20622
+    },
+    {
+      "path": "tests/contracts/writing-ai-requirements-v46-quality-corrections.test.mjs",
+      "sha256": "sha256:b7d1e8cf324dbe701d5a6e7ccd949c86bca4070584e1b1130ed49459b9638336",
+      "byte_length": 47759
+    },
+    {
+      "path": "tests/helpers/writing-ai-requirements-v46-lane-controller.mjs",
+      "sha256": "sha256:71cc29583be46af55c61e5bcc95bfb886b89c0977606e73cbb0ef5fe3feb579e",
+      "byte_length": 27555
+    },
+    {
+      "path": "tests/helpers/writing-ai-requirements-v46-private-authority.mjs",
+      "sha256": "sha256:1f3f3a1f766a7f886aa36001e1e57ca315ca87e4f19396821630f94274793ae0",
+      "byte_length": 44319
+    },
+    {
+      "path": "tests/helpers/writing-ai-requirements-v46-semantic-reporter.mjs",
+      "sha256": "sha256:d0d4456139902ad294415565998c43d211d4c1e8bc542962488e40955b592817",
+      "byte_length": 4031
+    }
+  ]
+}

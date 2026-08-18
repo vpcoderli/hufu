@@ -1,0 +1,610 @@
+TAP version 13
+# Subtest: v47 graph builder exposes the public graph API
+ok 1 - v47 graph builder exposes the public graph API
+  ---
+  duration_ms: 4.227458
+  ...
+# Subtest: v47 graph builder fixes the seven-module DAG and source identities
+ok 2 - v47 graph builder fixes the seven-module DAG and source identities
+  ---
+  duration_ms: 1.872625
+  ...
+# Subtest: v47 graph builder emits canonical bottom-up in-memory module records
+ok 3 - v47 graph builder emits canonical bottom-up in-memory module records
+  ---
+  duration_ms: 86.011
+  ...
+# Subtest: v47 graph builder uses only canonical padded RFC4648 data URLs
+ok 4 - v47 graph builder uses only canonical padded RFC4648 data URLs
+  ---
+  duration_ms: 0.104208
+  ...
+# Subtest: v47 graph builder receipt binds roots and contains no module modes or buffers
+ok 5 - v47 graph builder receipt binds roots and contains no module modes or buffers
+  ---
+  duration_ms: 96.554833
+  ...
+# Subtest: v47 graph builder rejects missing duplicate reordered unknown and cyclic modules
+ok 6 - v47 graph builder rejects missing duplicate reordered unknown and cyclic modules
+  ---
+  duration_ms: 62.86425
+  ...
+# Subtest: v47 graph builder rejects missing duplicate reordered and unknown import specifiers
+ok 7 - v47 graph builder rejects missing duplicate reordered and unknown import specifiers
+  ---
+  duration_ms: 73.910417
+  ...
+# Subtest: v47 graph builder rejects nonliteral dynamic imports and invalid UTF8
+ok 8 - v47 graph builder rejects nonliteral dynamic imports and invalid UTF8
+  ---
+  duration_ms: 53.499667
+  ...
+# Subtest: v47 graph builder contract scanner distinguishes grammar from string and regex contents
+ok 9 - v47 graph builder contract scanner distinguishes grammar from string and regex contents
+  ---
+  duration_ms: 0.395542
+  ...
+# Subtest: v47 graph builder contract scanner directly rejects dependency and encoding mutations
+ok 10 - v47 graph builder contract scanner directly rejects dependency and encoding mutations
+  ---
+  duration_ms: 0.24175
+  ...
+# Subtest: v47 graph builder rejects hostile property descriptors without invoking getters
+ok 11 - v47 graph builder rejects hostile property descriptors without invoking getters
+  ---
+  duration_ms: 79.157541
+  ...
+# Subtest: v47 graph builder verification returns detached deeply frozen canonical data
+ok 12 - v47 graph builder verification returns detached deeply frozen canonical data
+  ---
+  duration_ms: 89.344084
+  ...
+# Subtest: v47 graph builder contract DAG validator directly rejects a real cycle
+ok 13 - v47 graph builder contract DAG validator directly rejects a real cycle
+  ---
+  duration_ms: 0.228875
+  ...
+# Subtest: v47 graph builder rejects every base64 hash and length identity mutation
+ok 14 - v47 graph builder rejects every base64 hash and length identity mutation
+  ---
+  duration_ms: 114.21
+  ...
+# Subtest: v47 lane controller accepts one canonical stdin request
+ok 15 - v47 lane controller accepts one canonical stdin request
+  ---
+  duration_ms: 305.983916
+  ...
+# Subtest: v47 lane controller bounds canonical stdin and never transports graph bytes in argv or env
+ok 16 - v47 lane controller bounds canonical stdin and never transports graph bytes in argv or env
+  ---
+  duration_ms: 202.228625
+  ...
+# Subtest: v47 lane controller rejects noncanonical reporter data URLs and mismatched source identities
+ok 17 - v47 lane controller rejects noncanonical reporter data URLs and mismatched source identities
+  ---
+  duration_ms: 781.317334
+  ...
+# Subtest: v47 lane controller derives the exact maximum canonical request byte length
+ok 18 - v47 lane controller derives the exact maximum canonical request byte length
+  ---
+  duration_ms: 370.534542
+  ...
+# Subtest: v47 lane controller rejects duplicate noncanonical missing extra and reordered request JSON
+ok 19 - v47 lane controller rejects duplicate noncanonical missing extra and reordered request JSON
+  ---
+  duration_ms: 571.34125
+  ...
+# Subtest: v47 lane controller rejects all graph identity transformation root and topology mutations before import
+ok 20 - v47 lane controller rejects all graph identity transformation root and topology mutations before import
+  ---
+  duration_ms: 1796.901375
+  ...
+# Subtest: v47 lane controller response validator rejects root receipt and actual entrypoint mutations
+ok 21 - v47 lane controller response validator rejects root receipt and actual entrypoint mutations
+  ---
+  duration_ms: 484.390125
+  ...
+# Subtest: v47 lane controller source has no filesystem module loader authority
+ok 22 - v47 lane controller source has no filesystem module loader authority
+  ---
+  duration_ms: 1.495083
+  ...
+# Subtest: v47 memory authority exposes the strict two-lane replay API
+ok 23 - v47 memory authority exposes the strict two-lane replay API
+  ---
+  duration_ms: 0.980125
+  ...
+# Subtest: v47 memory authority async controller transport is bounded closed and residue-free
+ok 24 - v47 memory authority async controller transport is bounded closed and residue-free
+  ---
+  duration_ms: 28.41375
+  ...
+# Subtest: v47 memory authority rejects controller close before stdin finish
+ok 25 - v47 memory authority rejects controller close before stdin finish
+  ---
+  duration_ms: 0.407333
+  ...
+# Subtest: v47 memory authority terminates live children before rejecting malformed stdio
+ok 26 - v47 memory authority terminates live children before rejecting malformed stdio
+  ---
+  duration_ms: 0.492208
+  ...
+# Subtest: v47 memory authority hard-bounds rejection when a child never closes
+ok 27 - v47 memory authority hard-bounds rejection when a child never closes
+  ---
+  duration_ms: 2027.821375
+  ...
+# Subtest: v47 memory authority enforces strict A cleanup observer then B lifecycle
+ok 28 - v47 memory authority enforces strict A cleanup observer then B lifecycle
+  ---
+  duration_ms: 999.434291
+  ...
+# Subtest: v47 memory authority cleans the invocation root on controller failure
+ok 29 - v47 memory authority cleans the invocation root on controller failure
+  ---
+  duration_ms: 325.029833
+  ...
+# Subtest: v47 memory authority executes captured bytes after live and legacy decoys change
+ok 30 - v47 memory authority executes captured bytes after live and legacy decoys change
+  ---
+  duration_ms: 4081.557916
+  ...
+# Subtest: v47 memory authority rejects hostile hook containers without observation
+ok 31 - v47 memory authority rejects hostile hook containers without observation
+  ---
+  duration_ms: 0.456667
+  ...
+# Subtest: v47 memory authority revalidates invocation root identity after capture hooks
+ok 32 - v47 memory authority revalidates invocation root identity after capture hooks
+  ---
+  duration_ms: 85.338292
+  ...
+# Subtest: v47 memory authority replay validator binds exact archive semantics and root
+ok 33 - v47 memory authority replay validator binds exact archive semantics and root
+  ---
+  duration_ms: 500.431834
+  ...
+# Subtest: v47 memory authority returns a detached deeply frozen public receipt
+ok 34 - v47 memory authority returns a detached deeply frozen public receipt
+  ---
+  duration_ms: 961.427458
+  ...
+# Subtest: v47 memory authority removes hostile hook causes from the public error
+ok 35 - v47 memory authority removes hostile hook causes from the public error
+  ---
+  duration_ms: 41.875167
+  ...
+# Subtest: v47 memory authority preserves exact v36 and v37 archived RED lane counts
+ok 36 - v47 memory authority preserves exact v36 and v37 archived RED lane counts
+  ---
+  duration_ms: 1929.0675
+  ...
+# Subtest: v47 inherited gates rehash sealed evidence and expose only current semantics
+ok 37 - v47 inherited gates rehash sealed evidence and expose only current semantics
+  ---
+  duration_ms: 11.6055
+  ...
+# Subtest: v47 inherited gates reject mutated missing and reordered evidence data
+ok 38 - v47 inherited gates reject mutated missing and reordered evidence data
+  ---
+  duration_ms: 16.162875
+  ...
+# Subtest: v47 inherited gates reject every broader retained v46 semantic family
+ok 39 - v47 inherited gates reject every broader retained v46 semantic family
+  ---
+  duration_ms: 19.6275
+  ...
+# Subtest: v47 inherited gates freeze the complete exact memory mutation label set
+ok 40 - v47 inherited gates freeze the complete exact memory mutation label set
+  ---
+  duration_ms: 0.232875
+  ...
+# Subtest: v47 inherited gates execute exact rejecting mutation families against real verifiers
+ok 41 - v47 inherited gates execute exact rejecting mutation families against real verifiers
+  ---
+  duration_ms: 9789.53225
+  ...
+# Subtest: v47 inherited gates reject a fabricated decoy proof provider
+ok 42 - v47 inherited gates reject a fabricated decoy proof provider
+  ---
+  duration_ms: 0.120041
+  ...
+# Subtest: v47 inherited gates bind decoy labels to successful real authority proof
+ok 43 - v47 inherited gates bind decoy labels to successful real authority proof
+  ---
+  duration_ms: 0.223625
+  ...
+# Subtest: v47 quality decoy cleanup proves copied parent absence without swallowed removal errors
+ok 44 - v47 quality decoy cleanup proves copied parent absence without swallowed removal errors
+  ---
+  duration_ms: 0.525916
+  ...
+# Subtest: v47 quality decoy labels bind isolated deterministic semantic experiments
+ok 45 - v47 quality decoy labels bind isolated deterministic semantic experiments
+  ---
+  duration_ms: 0.253833
+  ...
+# Subtest: v47 quality module position mutations use seven byte-distinct candidates
+ok 46 - v47 quality module position mutations use seven byte-distinct candidates
+  ---
+  duration_ms: 0.054458
+  ...
+# Subtest: v47 quality inherited documents and observed path closure reject unknown fields
+ok 47 - v47 quality inherited documents and observed path closure reject unknown fields
+  ---
+  duration_ms: 17.690583
+  ...
+# Subtest: v47 quality mutation label verifier rejects root and nested Proxy with zero traps
+ok 48 - v47 quality mutation label verifier rejects root and nested Proxy with zero traps
+  ---
+  duration_ms: 0.123375
+  ...
+# Subtest: v47 inherited preflight rejects root Proxy with zero traps
+ok 49 - v47 inherited preflight rejects root Proxy with zero traps
+  ---
+  duration_ms: 7.535542
+  ...
+# Subtest: v47 inherited preflight rejects nested continuity Proxy with zero traps
+ok 50 - v47 inherited preflight rejects nested continuity Proxy with zero traps
+  ---
+  duration_ms: 6.781084
+  ...
+# Subtest: v47 inherited preflight rejects nested array Proxy with zero traps
+ok 51 - v47 inherited preflight rejects nested array Proxy with zero traps
+  ---
+  duration_ms: 7.804
+  ...
+# Subtest: v47 inherited preflight rejects nested record Proxy with zero traps
+ok 52 - v47 inherited preflight rejects nested record Proxy with zero traps
+  ---
+  duration_ms: 6.769042
+  ...
+# Subtest: v47 inherited preflight rejects top-level continuity accessor without invoking it
+ok 53 - v47 inherited preflight rejects top-level continuity accessor without invoking it
+  ---
+  duration_ms: 8.200333
+  ...
+# Subtest: v47 inherited preflight rejects nested accessor without invoking it
+ok 54 - v47 inherited preflight rejects nested accessor without invoking it
+  ---
+  duration_ms: 6.4085
+  ...
+# Subtest: v47 collector CHRONOLOGY makes artifact-seal verification uniquely last
+ok 55 - v47 collector CHRONOLOGY makes artifact-seal verification uniquely last
+  ---
+  duration_ms: 1.903375
+  ...
+# Subtest: v47 collector CHRONOLOGY owns the real-time first33 seal last pipeline
+ok 56 - v47 collector CHRONOLOGY owns the real-time first33 seal last pipeline
+  ---
+  duration_ms: 3997.244333
+  ...
+# Subtest: v47 collector CHRONOLOGY exposes a closed guarded default pipeline dispatch
+ok 57 - v47 collector CHRONOLOGY exposes a closed guarded default pipeline dispatch
+  ---
+  duration_ms: 0.473958
+  ...
+# Subtest: v47 collector ORIGIN rejects coherent evidence replacement before artifact sealing
+ok 58 - v47 collector ORIGIN rejects coherent evidence replacement before artifact sealing
+  ---
+  duration_ms: 3038.187208
+  ...
+# Subtest: v47 collector EXECUTABLE rejects fake current runtime and lexical target swap pre-payload
+ok 59 - v47 collector EXECUTABLE rejects fake current runtime and lexical target swap pre-payload
+  ---
+  duration_ms: 1.205834
+  ...
+# Subtest: v47 collector EXECUTABLE resolves matrix runtime through trusted current Node and npx-cli
+ok 60 - v47 collector EXECUTABLE resolves matrix runtime through trusted current Node and npx-cli
+  ---
+  duration_ms: 294.806958
+  ...
+# Subtest: v47 collector EXECUTABLE rejects matrix target drift before and after payload
+ok 61 - v47 collector EXECUTABLE rejects matrix target drift before and after payload
+  ---
+  duration_ms: 166.048583
+  ...
+# Subtest: v47 collector TOCTOU never unlinks a foreign replacement or opens through a swapped ancestor
+ok 62 - v47 collector TOCTOU never unlinks a foreign replacement or opens through a swapped ancestor
+  ---
+  duration_ms: 29.7895
+  ...
+# Subtest: v47 collector CHRONOLOGY rolls back a linked output without deleting a foreign replacement
+ok 63 - v47 collector CHRONOLOGY rolls back a linked output without deleting a foreign replacement
+  ---
+  duration_ms: 19.808709
+  ...
+# Subtest: v47 collector CHRONOLOGY documents the canonical guarded pipeline request
+ok 64 - v47 collector CHRONOLOGY documents the canonical guarded pipeline request
+  ---
+  duration_ms: 0.43125
+  ...
+# Subtest: v47 collector fixture exposes the exact immutable production category table
+ok 65 - v47 collector fixture exposes the exact immutable production category table
+  ---
+  duration_ms: 0.407708
+  ...
+# Subtest: v47 multi-file descriptors serialize shared legacy copy and stable-read ownership
+ok 66 - v47 multi-file descriptors serialize shared legacy copy and stable-read ownership
+  ---
+  duration_ms: 0.075792
+  ...
+# Subtest: v47 collector fixture closes exact pre-aggregate and syntax source lists
+ok 67 - v47 collector fixture closes exact pre-aggregate and syntax source lists
+  ---
+  duration_ms: 0.229208
+  ...
+# Subtest: v47 collector fixture exports exact immutable post-aggregate command descriptors
+ok 68 - v47 collector fixture exports exact immutable post-aggregate command descriptors
+  ---
+  duration_ms: 1.934625
+  ...
+# Subtest: v47 collector fixture binds the pathless cancellation correction only into exact targeted closures
+ok 69 - v47 collector fixture binds the pathless cancellation correction only into exact targeted closures
+  ---
+  duration_ms: 0.401125
+  ...
+# Subtest: v47 collector fixture uses exact spawnSync argv and binary options
+ok 70 - v47 collector fixture uses exact spawnSync argv and binary options
+  ---
+  duration_ms: 206.793333
+  ...
+# Subtest: v47 collector fixture derives reported runtime from the captured executable
+ok 71 - v47 collector fixture derives reported runtime from the captured executable
+  ---
+  duration_ms: 246.684042
+  ...
+# Subtest: v47 collector fixture rejects raw output at or above its bound
+ok 72 - v47 collector fixture rejects raw output at or above its bound
+  ---
+  duration_ms: 411.957
+  ...
+# Subtest: v47 collector fixture independently parses unambiguous TAP and exact ordered failures
+ok 73 - v47 collector fixture independently parses unambiguous TAP and exact ordered failures
+  ---
+  duration_ms: 288.167125
+  ...
+# Subtest: v47 collector TAP parser counts nested node:test results outside the top-level plan
+ok 74 - v47 collector TAP parser counts nested node:test results outside the top-level plan
+  ---
+  duration_ms: 164.444709
+  ...
+# Subtest: v47 collector TAP parser rejects ambiguous nested scope structures
+ok 75 - v47 collector TAP parser rejects ambiguous nested scope structures
+  ---
+  duration_ms: 866.477041
+  ...
+# Subtest: v47 collector TAP parser accepts fenced YAML diagnostics as opaque content
+ok 76 - v47 collector TAP parser accepts fenced YAML diagnostics as opaque content
+  ---
+  duration_ms: 165.010167
+  ...
+# Subtest: v47 collector TAP parser rejects unsafe numeric and phase pollution
+ok 77 - v47 collector TAP parser rejects unsafe numeric and phase pollution
+  ---
+  duration_ms: 2952.874541
+  ...
+# Subtest: v47 collector TAP parser rejects invalid YAML diagnostic fences
+ok 78 - v47 collector TAP parser rejects invalid YAML diagnostic fences
+  ---
+  duration_ms: 373.55075
+  ...
+# Subtest: v47 collector positive TAP categories fail closed on non-passing semantic summaries
+ok 79 - v47 collector positive TAP categories fail closed on non-passing semantic summaries
+  ---
+  duration_ms: 742.0315
+  ...
+# Subtest: v47 collector fixture rejects receipt and execution metadata mutations
+ok 80 - v47 collector fixture rejects receipt and execution metadata mutations
+  ---
+  duration_ms: 251.175334
+  ...
+# Subtest: v47 collector fixture rejects category table missing extra duplicate and reorder
+ok 81 - v47 collector fixture rejects category table missing extra duplicate and reorder
+  ---
+  duration_ms: 0.465917
+  ...
+# Subtest: v47 collector fixture rejects hostile Proxy and accessor graphs without observation
+ok 82 - v47 collector fixture rejects hostile Proxy and accessor graphs without observation
+  ---
+  duration_ms: 164.729417
+  ...
+# Subtest: v47 collector fixture returns detached deeply frozen data and writes no formal artifacts
+ok 83 - v47 collector fixture returns detached deeply frozen data and writes no formal artifacts
+  ---
+  duration_ms: 165.6555
+  ...
+# Subtest: v47 collector SPEC binds the exact thirteen-runtime cancellation matrix
+ok 84 - v47 collector SPEC binds the exact thirteen-runtime cancellation matrix
+  ---
+  duration_ms: 3218.733542
+  ...
+# Subtest: v47 collector cancellation authority rejects every structural and semantic mutation
+ok 85 - v47 collector cancellation authority rejects every structural and semantic mutation
+  ---
+  duration_ms: 7331.484375
+  ...
+# Subtest: v47 collector SPEC accepts only the exact five ordered future-Skill ENOENT failures
+ok 86 - v47 collector SPEC accepts only the exact five ordered future-Skill ENOENT failures
+  ---
+  duration_ms: 656.343167
+  ...
+# Subtest: v47 collector SPEC CLI dispatches real structured seal TMPDIR and residue probes
+ok 87 - v47 collector SPEC CLI dispatches real structured seal TMPDIR and residue probes
+  ---
+  duration_ms: 170.586292
+  ...
+# Subtest: v47 collector SPEC validates exact predecessor-seal structured evidence
+ok 88 - v47 collector SPEC validates exact predecessor-seal structured evidence
+  ---
+  duration_ms: 1008.271375
+  ...
+# Subtest: v47 collector SPEC validates exact source-tree-seal structured evidence
+ok 89 - v47 collector SPEC validates exact source-tree-seal structured evidence
+  ---
+  duration_ms: 928.37475
+  ...
+# Subtest: v47 collector SPEC validates exact artifact-seal structured evidence
+ok 90 - v47 collector SPEC validates exact artifact-seal structured evidence
+  ---
+  duration_ms: 919.524667
+  ...
+# Subtest: v47 collector SPEC validates exact caller-TMPDIR structured evidence
+ok 91 - v47 collector SPEC validates exact caller-TMPDIR structured evidence
+  ---
+  duration_ms: 789.789375
+  ...
+# Subtest: v47 collector SPEC validates exact zero-residue structured evidence
+ok 92 - v47 collector SPEC validates exact zero-residue structured evidence
+  ---
+  duration_ms: 663.095958
+  ...
+# Subtest: v47 collector QUALITY rejects an intermediate sealed-record symlink escape
+ok 93 - v47 collector QUALITY rejects an intermediate sealed-record symlink escape
+  ---
+  duration_ms: 34.880917
+  ...
+# Subtest: v47 collector QUALITY rejects a chained intermediate symlink around the seal file
+ok 94 - v47 collector QUALITY rejects a chained intermediate symlink around the seal file
+  ---
+  duration_ms: 33.49875
+  ...
+# Subtest: v47 collector QUALITY rejects a sealed-record ancestor replaced by a symlink
+ok 95 - v47 collector QUALITY rejects a sealed-record ancestor replaced by a symlink
+  ---
+  duration_ms: 34.757042
+  ...
+# Subtest: v47 collector QUALITY enforces a closed child environment without observing hostile graphs
+ok 96 - v47 collector QUALITY enforces a closed child environment without observing hostile graphs
+  ---
+  duration_ms: 0.3185
+  ...
+# Subtest: v47 collector QUALITY binds the exact closed environment without exposing values
+ok 97 - v47 collector QUALITY binds the exact closed environment without exposing values
+  ---
+  duration_ms: 337.3895
+  ...
+# Subtest: v47 collector FIXTURE injects deterministic executable and launcher authority
+ok 98 - v47 collector FIXTURE injects deterministic executable and launcher authority
+  ---
+  duration_ms: 289.105625
+  ...
+# Subtest: v47 collector cancellation payload keeps the closed child environment without launcher authority
+ok 99 - v47 collector cancellation payload keeps the closed child environment without launcher authority
+  ---
+  duration_ms: 171.180125
+  ...
+# Subtest: v47 collector PATH authority derives and receipt-binds the exact child PATH
+ok 100 - v47 collector PATH authority derives and receipt-binds the exact child PATH
+  ---
+  duration_ms: 165.446375
+  ...
+# Subtest: v47 collector cancellation receipt rejects fabricated launcher authority
+ok 101 - v47 collector cancellation receipt rejects fabricated launcher authority
+  ---
+  duration_ms: 173.211333
+  ...
+# Subtest: v47 collector EXECUTABLE authority rejects a lexical alias of the current executable
+ok 102 - v47 collector EXECUTABLE authority rejects a lexical alias of the current executable
+  ---
+  duration_ms: 0.499916
+  ...
+# Subtest: v47 collector TREE authority rejects a sealed contract changed immediately before the real command
+ok 103 - v47 collector TREE authority rejects a sealed contract changed immediately before the real command
+  ---
+  duration_ms: 177.119125
+  ...
+# Subtest: v47 collector TREE authority binds pre and post snapshots and rebuilds current disk
+ok 104 - v47 collector TREE authority binds pre and post snapshots and rebuilds current disk
+  ---
+  duration_ms: 235.194417
+  ...
+# Subtest: v47 collector SPEC observes source-tree and copied-root authority independently
+ok 105 - v47 collector SPEC observes source-tree and copied-root authority independently
+  ---
+  duration_ms: 164.748167
+  ...
+# Subtest: v47 collector SPEC exposes an independent literal targeted source vector
+ok 106 - v47 collector SPEC exposes an independent literal targeted source vector
+  ---
+  duration_ms: 0.416084
+  ...
+# Subtest: v47 source-tree seal builder exports the guarded pure contract surface
+ok 107 - v47 source-tree seal builder exports the guarded pure contract surface
+  ---
+  duration_ms: 0.053333
+  ...
+# Subtest: v47 source-tree seal independently closes the complete existing file universe
+ok 108 - v47 source-tree seal independently closes the complete existing file universe
+  ---
+  duration_ms: 134.290292
+  ...
+# Subtest: v47 source-tree seal rejects included symlinks and enumeration root or ancestor swaps
+ok 109 - v47 source-tree seal rejects included symlinks and enumeration root or ancestor swaps
+  ---
+  duration_ms: 5.119
+  ...
+# Subtest: v47 source-tree seal rejects an included FIFO without opening or hanging on it
+ok 110 - v47 source-tree seal rejects an included FIFO without opening or hanging on it
+  ---
+  duration_ms: 39.583542
+  ...
+# Subtest: v47 source-tree seal rejects a file inserted after the last enumerated snapshot
+ok 111 - v47 source-tree seal rejects a file inserted after the last enumerated snapshot
+  ---
+  duration_ms: 19.914208
+  ...
+# Subtest: v47 source-tree seal writer revalidates every input after linking its output
+ok 112 - v47 source-tree seal writer revalidates every input after linking its output
+  ---
+  duration_ms: 57.291959
+  ...
+# Subtest: v47 source-tree seal guarded writer is atomic no-overwrite and preserves foreign output
+ok 113 - v47 source-tree seal guarded writer is atomic no-overwrite and preserves foreign output
+  ---
+  duration_ms: 111.136417
+  ...
+# Subtest: v47 source-tree seal CLI emits one compact receipt and remains guarded
+ok 114 - v47 source-tree seal CLI emits one compact receipt and remains guarded
+  ---
+  duration_ms: 155.545208
+  ...
+# Subtest: v47 pipeline preparation CLI dispatch is canonical cwd-bound and passes no injections
+ok 115 - v47 pipeline preparation CLI dispatch is canonical cwd-bound and passes no injections
+  ---
+  duration_ms: 192.863625
+  ...
+# Subtest: v47 pipeline preparation binds copy cwd TMPDIR tree and exact runtime executables
+ok 116 - v47 pipeline preparation binds copy cwd TMPDIR tree and exact runtime executables
+  ---
+  duration_ms: 1820.861583
+  ...
+# Subtest: v47 pipeline preparation fails closed on output source copy and request mutations
+ok 117 - v47 pipeline preparation fails closed on output source copy and request mutations
+  ---
+  duration_ms: 1227.8825
+  ...
+# Subtest: v47 pipeline preparation revalidates sealed source and copied bytes after callbacks
+ok 118 - v47 pipeline preparation revalidates sealed source and copied bytes after callbacks
+  ---
+  duration_ms: 1139.518583
+  ...
+# Subtest: v47 pipeline preparation preserves and rejects hostile caller TMPDIR mutations
+ok 119 - v47 pipeline preparation preserves and rejects hostile caller TMPDIR mutations
+  ---
+  duration_ms: 1276.82225
+  ...
+# Subtest: v47 production pipeline execution binds the live caller TMPDIR to preparation identity
+ok 120 - v47 production pipeline execution binds the live caller TMPDIR to preparation identity
+  ---
+  duration_ms: 479.029375
+  ...
+1..120
+# tests 120
+# suites 0
+# pass 120
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 64826.489667

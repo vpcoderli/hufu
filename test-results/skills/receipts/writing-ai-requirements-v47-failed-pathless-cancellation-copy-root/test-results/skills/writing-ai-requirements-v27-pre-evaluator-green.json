@@ -1,0 +1,77 @@
+{
+  "evidence_version": 27,
+  "recorded_at": "2026-07-29T07:31:00.000Z",
+  "status": "green_before_evaluator",
+  "frozen_matrix": {
+    "test": {
+      "path": "tests/contracts/writing-ai-requirements-v27-frozen-matrix.test.mjs",
+      "sha256": "sha256:dd9755a65144afeee914c99731c8d62f71302d7eb832f5ca6613a2ad6be79bbf",
+      "byte_length": 17462,
+      "mtime_ms": 1785310072850.0347,
+      "mtime": "2026-07-29T07:27:52.850Z"
+    },
+    "tests": 8,
+    "pass": 8,
+    "fail": 0,
+    "skipped": 0,
+    "todo": 0,
+    "matrix_counts": {
+      "former_prose_positions": 21,
+      "wrong_classification_or_predicate_cases": 42,
+      "technology_or_external_concept_cases": 42,
+      "quality_disguise_cases": 21,
+      "redaction_parity_cases": 42,
+      "frozen_inputs": 10,
+      "runtime_modules": 8
+    },
+    "stable_data_url_only": true,
+    "mutable_validator_or_helper_imported": false
+  },
+  "replay_security": {
+    "test": {
+      "path": "tests/contracts/writing-ai-requirements-v27-replay-security.test.mjs",
+      "sha256": "sha256:a2cc5b25650e32fb861fcbc2664a7897dd1ab94cef14b6fc82b31100d5073645",
+      "byte_length": 8899,
+      "mtime_ms": 1785310142288.5637,
+      "mtime": "2026-07-29T07:29:02.289Z"
+    },
+    "tests": 6,
+    "pass": 6,
+    "fail": 0,
+    "skipped": 0,
+    "todo": 0,
+    "o_nofollow": true,
+    "data_url_only": true,
+    "hostile_mutable_helper_decoy_ignored": true,
+    "post_verification_path_replacement_uses_verified_buffer": true,
+    "open_read_toctou_rejected": true,
+    "descriptor_time_mutation_rejected": true,
+    "final_symlink_rejected": true
+  },
+  "historical_v25_stable_replay": {
+    "tests": 4,
+    "pass": 4,
+    "fail": 0,
+    "o_nofollow": true,
+    "data_url_only": true,
+    "matrix_calls": 224
+  },
+  "focused_combined": {
+    "tests": 18,
+    "pass": 18,
+    "fail": 0,
+    "skipped": 0,
+    "todo": 0
+  },
+  "controlled_full_suite": {
+    "command": "npm test",
+    "tests": 527,
+    "pass": 522,
+    "fail": 5,
+    "skipped": 0,
+    "todo": 0,
+    "expected_future_skill_enoent": 5,
+    "unexpected_failures": 0
+  },
+  "evaluator_attempt_count": 0
+}

@@ -1,0 +1,38 @@
+{
+  "correction_version": 1,
+  "evidence_version": 7,
+  "skill_name": "writing-ai-requirements",
+  "status": "invalid_child_payload_record",
+  "created_at": "2026-07-27T18:47:02Z",
+  "evidence": {
+    "path": "test-results/skills/writing-ai-requirements-v7.json",
+    "sha256": "sha256:7f02c173008df3e6ec40fc8b59aafcc65b82df9584f32f3666c0f746331b4041"
+  },
+  "invocation": {
+    "path": "test-results/skills/invocations/writing-ai-requirements-v7-invocation.json",
+    "sha256": "sha256:d6dc938efaadc737f12dd0ed6e35138499feb153375163e2a618ae520d8b5e1b"
+  },
+  "request": {
+    "path": "test-results/skills/requests/writing-ai-requirements-v7-request.md",
+    "sha256": "sha256:6ecb93e22346adc204d8d7071d7ab85aaedc9c006141345592c0684a0f574555"
+  },
+  "result": {
+    "path": "test-results/skills/results/writing-ai-requirements-v7-result.json",
+    "sha256": "sha256:b4f9071f3aac76668b323d281e1d6af60987b10cdc77ece967633db31263392e"
+  },
+  "raw": {
+    "path": "test-results/skills/raw/writing-ai-requirements-v7-green.md",
+    "sha256": "sha256:5283e3ef73de77e1d06106b32978b99d07738fe772851959a1e2f540ff93da54",
+    "byte_length": 30952
+  },
+  "reported_child_final": {
+    "sha256": "sha256:5283e3ef73de77e1d06106b32978b99d07738fe772851959a1e2f540ff93da54",
+    "byte_length": 30952
+  },
+  "actual_child_final": {
+    "payload": "sha256:5283e3ef73de77e1d06106b32978b99d07738fe772851959a1e2f540ff93da54",
+    "byte_length": 71,
+    "payload_sha256": "sha256:c0b23019bf62988dc44774cfb0f75515341d0678f3f8ffe97556e7ccd1bd9b94"
+  },
+  "reason": "The immutable v7 child returned only the 71-byte raw SHA-256 digest string. The immutable result instead assigned the raw artifact's 30,952-byte length to child_final and did not record the exact child payload. The raw capture and its digest remain unchanged, but v7 cannot qualify as final provenance evidence."
+}

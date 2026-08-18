@@ -1,0 +1,33 @@
+{
+  "correction_version": 1,
+  "evidence_version": 9,
+  "attempt": 1,
+  "skill_name": "writing-ai-requirements",
+  "status": "invalid_capture_lifecycle_order",
+  "created_at": "2026-07-27T19:37:12Z",
+  "request": {
+    "path": "test-results/skills/requests/writing-ai-requirements-v9-request.md",
+    "sha256": "sha256:e5a6b7e2d66e3bf54d63c42a85c1939925ff9c9e9c3faf76fdb7ae4617798722"
+  },
+  "invocation": {
+    "path": "test-results/skills/invocations/writing-ai-requirements-v9-invocation.json",
+    "sha256": "sha256:bc48c9817d69a11746862e363501251c21a4f20735b37a8145822de3541e141b"
+  },
+  "raw": {
+    "path": "test-results/skills/raw/writing-ai-requirements-v9-green.md",
+    "sha256": "sha256:839468ddbf96d82f200ccb1f2ac426676b2ea78d968aa4443ea84c6f7ceab694",
+    "byte_length": 29879,
+    "persisted_at_from_mtime": "2026-07-27T19:35:53.540Z"
+  },
+  "result": {
+    "path": "test-results/skills/results/writing-ai-requirements-v9-result.json",
+    "sha256": "sha256:43e227b6be5363577afe07e6bd9a21a7f70cc92525bc8d62af19d74aaf29c47c"
+  },
+  "reported_capture": {
+    "captured_completed_at": "2026-07-27T19:36:23.026Z",
+    "child_final_payload": "sha256:839468ddbf96d82f200ccb1f2ac426676b2ea78d968aa4443ea84c6f7ceab694",
+    "child_final_byte_length": 71,
+    "child_final_payload_sha256": "sha256:517a8e398754372b981eb554b64922ba17295f08cc0d7b732afa086499a4cab9"
+  },
+  "reason": "The raw and child payload hashes are internally consistent, but the raw file was persisted before captured_completed_at was recorded. This reverses the required capture lifecycle and prevents attempt 1 from serving as final green evidence. Preserve its request, invocation, raw, and result bytes and run a fresh attempt."
+}

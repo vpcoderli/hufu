@@ -1,0 +1,36 @@
+{
+  "evidence_version": 29,
+  "status": "immutable_stale_teaching_red",
+  "command": "node --test --test-reporter=tap tests/contracts/writing-ai-requirements-semantic.test.mjs",
+  "exit_code": 1,
+  "tests": 7,
+  "pass": 1,
+  "fail": 6,
+  "cancelled": 0,
+  "skipped": 0,
+  "todo": 0,
+  "contract": {
+    "path": "tests/contracts/writing-ai-requirements-semantic.test.mjs",
+    "sha256": "sha256:e909b825423f0789281a3140e918370b2c8c606a21c79e51a589bce370a4ee01",
+    "byte_length": 6370
+  },
+  "tap": {
+    "path": "test-results/skills/snapshots/writing-ai-requirements-v29-skill-red.tap",
+    "sha256": "sha256:3765774a6ada9e0c81d9fa5074a3136f9ac2735efbce945c83e157a2dce84b14",
+    "byte_length": 21818
+  },
+  "unchanged_stale_skill": {
+    "path": "skills/writing-ai-requirements/SKILL.md",
+    "sha256": "sha256:c284907d52da23aa892300fe9cfd7654f0ef0bb4f7e7459dd8106c4d834694cd",
+    "byte_length": 6140,
+    "version": 28
+  },
+  "missing_teaching": [
+    "strict exact-width artifact IDs",
+    "Machine schema 3.2 and human explanations outside Machine",
+    "opaque concept IDs and closed source objects",
+    "structurally safe identifier strings",
+    "removal of quality_attribute and quality_claim",
+    "local quality node and embedded condition/temporal operands"
+  ]
+}

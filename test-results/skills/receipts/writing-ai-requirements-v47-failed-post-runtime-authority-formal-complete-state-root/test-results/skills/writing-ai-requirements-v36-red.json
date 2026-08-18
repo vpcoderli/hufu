@@ -1,0 +1,95 @@
+{
+  "evidence_version": 36,
+  "recorded_at": "2026-07-30T11:18:00.000Z",
+  "status": "red_before_production",
+  "design": {
+    "path": "docs/superpowers/specs/2026-07-30-writing-ai-requirements-v36-archived-red-own-key-design.md",
+    "sha256": "sha256:92c7cc6b912482df912c16692ef23080cb0c543bd5861d294062f1b07ddcad59",
+    "byte_length": 6189,
+    "machine_schema_version": "3.7",
+    "policy_successor_version": 36,
+    "morphology_inference": false,
+    "own_key_api": "Reflect.ownKeys",
+    "descriptor_api": "Object.getOwnPropertyDescriptors"
+  },
+  "v35_archived_red_repair": {
+    "successor_correction": {
+      "path": "test-results/skills/writing-ai-requirements-v36-v35-red-archive-successor-correction.json",
+      "sha256": "sha256:ba2dec5855a96c84cf57417e9e41b304df7b41dcd78b9e3755b47e42022cbbb3",
+      "byte_length": 2789
+    },
+    "closure_manifest": {
+      "path": "test-results/skills/writing-ai-requirements-v36-v35-red-replay-manifest.json",
+      "sha256": "sha256:6cef9d0e1698d9cde9d7f655c6d7fd9f393dfb59334933f8bbb18b1eb8ab6b70",
+      "byte_length": 5501,
+      "closure_files": 21
+    },
+    "passing_replay_contract": {
+      "path": "tests/contracts/writing-ai-requirements-v36-v35-archived-red-replay.test.mjs",
+      "sha256": "sha256:0118721a9733340de18eb60aa76c14b3eb6edf2884ab2211d824260767f22b18",
+      "byte_length": 11418,
+      "tests": 6,
+      "pass": 6,
+      "fail": 0
+    },
+    "replay": {
+      "tests": 8,
+      "pass": 5,
+      "fail": 3,
+      "skipped": 0,
+      "todo": 0,
+      "failing_boundaries": [
+        "stop without a complete explicit override",
+        "run without a complete explicit override",
+        "plan without a complete explicit override"
+      ],
+      "module_resolution_failures": 0,
+      "current_production_inputs": 0
+    }
+  },
+  "immutable_own_key_red": {
+    "active_test": {
+      "path": "tests/contracts/writing-ai-requirements-v36-own-key-policy.test.mjs",
+      "sha256": "sha256:735fa5c4cf98f0e3ef45b9150b19c1bdc2a80c592a50d1858be86038c39e6a82",
+      "byte_length": 4746
+    },
+    "archive_manifest": {
+      "path": "test-results/skills/writing-ai-requirements-v36-production-red-replay-manifest.json",
+      "sha256": "sha256:25a8f66ce22ce45af1afcc24d30b1b2ebb81ac8aff0e664b0fbb357f6f6a6fb1",
+      "byte_length": 2578,
+      "closure_files": 6
+    },
+    "tap": {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v36-production-red.tap",
+      "sha256": "sha256:ccd8687a7ffe834303b0e6e1eb9e06bc35b45ccc6c609032f7fe2f7dd1fd827d",
+      "byte_length": 9433
+    },
+    "tests": 10,
+    "pass": 1,
+    "fail": 9,
+    "skipped": 0,
+    "todo": 0,
+    "passing_controls": [
+      "ordinary current policy"
+    ],
+    "failing_boundaries": [
+      "non-enumerable unknown policy-root key",
+      "symbol policy-root key",
+      "accessor policy-root field without invocation",
+      "non-enumerable unknown override-map key",
+      "symbol override-map key",
+      "accessor reviewed-base override without invocation",
+      "non-enumerable unknown single-override key",
+      "symbol single-override key",
+      "accessor override field without invocation"
+    ]
+  },
+  "immutable_v35_identity": {
+    "raw_sha256": "sha256:1897512aec42dbdb9dc6c8e242ee7142896a5ecd16c5eff85f150020ca80f1b3",
+    "result_sha256": "sha256:2a924876b30426ea1df4d5c5a3f8c467592776d647659a89004b543ebaa9f308",
+    "aggregate_sha256": "sha256:4d2d480737b80cca2be0682d2fde4d8b24bd6d3ca6979154c1898708127eee0e",
+    "frozen_runtime_sha256": "sha256:0e64a026630ca76a6e39ac6af4b55bbd34190f85d43ff75caf07b07043fc044d",
+    "raw_result_aggregate_and_snapshots_modified": false
+  },
+  "production_policy_generator_runtime_schema_or_skill_modified_before_red": false
+}

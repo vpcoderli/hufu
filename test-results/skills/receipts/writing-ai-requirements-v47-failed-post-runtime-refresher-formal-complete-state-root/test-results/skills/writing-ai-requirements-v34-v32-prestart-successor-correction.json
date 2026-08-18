@@ -1,0 +1,92 @@
+{
+  "evidence_version": 34,
+  "subject_version": 32,
+  "status": "historical_prestart_capture_valid_current_contract_advanced_again",
+  "recorded_at": "2026-07-30T10:00:00.000Z",
+  "reason": "The immutable v32 invocation remains truthful. Its five current-facing contracts advanced again under v34 for Machine schema 3.7 and current v34 authority.",
+  "successor": {
+    "version": 34,
+    "current_replay_authority": 34,
+    "historical_replay_authority": 32
+  },
+  "previous_successor_correction": {
+    "path": "test-results/skills/writing-ai-requirements-v33-v32-prestart-successor-correction.json",
+    "sha256": "sha256:f17e2afbb3da6d7cdcef2310eff26b0a0d84965d093bea1c4cd12f931a7221ab",
+    "byte_length": 4085
+  },
+  "previous_successor_records": {
+    "canonical_label_test": {
+      "path": "tests/contracts/writing-ai-requirements-v32-canonical-label.test.mjs",
+      "sha256": "sha256:b1ffd1b8529e975c06d3205e81753d9c2c91bab3b27aa46cbccdeb7456ce6917",
+      "byte_length": 3970,
+      "mtime_ms": 1785401807209.095,
+      "mtime": "2026-07-30T08:56:47.209Z"
+    },
+    "skill_examples_test": {
+      "path": "tests/contracts/writing-ai-requirements-v32-skill-examples.test.mjs",
+      "sha256": "sha256:d967668d86a8219424b90692c811112e1c1756b83a0b60a0e29cea4d7e109aa3",
+      "byte_length": 3566,
+      "mtime_ms": 1785401974590.227,
+      "mtime": "2026-07-30T08:59:34.590Z"
+    },
+    "artifact_helper_test": {
+      "path": "tests/contracts/writing-ai-requirements-v32-artifact-helper.test.mjs",
+      "sha256": "sha256:e76321a85aefec77c664741a2fb7bc67850435cc7881ed633f4fa1f4dabd71d5",
+      "byte_length": 1864,
+      "mtime_ms": 1785401802203.9949,
+      "mtime": "2026-07-30T08:56:42.204Z"
+    },
+    "dead_export_test": {
+      "path": "tests/contracts/writing-ai-requirements-v32-dead-export.test.mjs",
+      "sha256": "sha256:ff3848a0ab7545d2d4af7de99ee77377cf3c484d2a21a203f1d01b0feee9ffb5",
+      "byte_length": 3763,
+      "mtime_ms": 1785402237258.2988,
+      "mtime": "2026-07-30T09:03:57.258Z"
+    },
+    "prestart_test": {
+      "path": "tests/contracts/writing-ai-requirements-v32-prestart-audit.test.mjs",
+      "sha256": "sha256:8ea70067c9e1b12476a96786b3980787b5bee5b286beb3b7a2e072ffaf6c4f87",
+      "byte_length": 7831,
+      "mtime_ms": 1785402321585.7776,
+      "mtime": "2026-07-30T09:05:21.586Z"
+    }
+  },
+  "successor_advanced_contracts": {
+    "canonical_label_test": {
+      "path": "tests/contracts/writing-ai-requirements-v32-canonical-label.test.mjs",
+      "sha256": "sha256:481f849489aa07eea4ec7da12d62060b971f3dd5c86fe1edf2eda40891dcdc15",
+      "byte_length": 3970,
+      "mtime_ms": 1785405204772.5347,
+      "mtime": "2026-07-30T09:53:24.773Z"
+    },
+    "skill_examples_test": {
+      "path": "tests/contracts/writing-ai-requirements-v32-skill-examples.test.mjs",
+      "sha256": "sha256:3d0d36d328a20952fb1f2338a0e63ee60998c0aed565ffa5cbb41b7ab82ea92f",
+      "byte_length": 3566,
+      "mtime_ms": 1785405204772.757,
+      "mtime": "2026-07-30T09:53:24.773Z"
+    },
+    "artifact_helper_test": {
+      "path": "tests/contracts/writing-ai-requirements-v32-artifact-helper.test.mjs",
+      "sha256": "sha256:7f46ff0c5c33bf63c70a925af4dc29c2210761fa87f4b261ee302f03d0dd58e7",
+      "byte_length": 1864,
+      "mtime_ms": 1785405204772.2737,
+      "mtime": "2026-07-30T09:53:24.772Z"
+    },
+    "dead_export_test": {
+      "path": "tests/contracts/writing-ai-requirements-v32-dead-export.test.mjs",
+      "sha256": "sha256:3b6e3f7052116a81eea25939c0574e895751c00db211d98ab5bac6c481efcaa5",
+      "byte_length": 3763,
+      "mtime_ms": 1785405729503.1497,
+      "mtime": "2026-07-30T10:02:09.503Z"
+    },
+    "prestart_test": {
+      "path": "tests/contracts/writing-ai-requirements-v32-prestart-audit.test.mjs",
+      "sha256": "sha256:083fde07b75c9db611a77df8270b178bcf208fa258af515fd949bf175b866e67",
+      "byte_length": 8812,
+      "mtime_ms": 1785405390940.2222,
+      "mtime": "2026-07-30T09:56:30.940Z"
+    }
+  },
+  "audit_rule": "Preserve v32 and v33 evidence; validate the v34 successor identities."
+}

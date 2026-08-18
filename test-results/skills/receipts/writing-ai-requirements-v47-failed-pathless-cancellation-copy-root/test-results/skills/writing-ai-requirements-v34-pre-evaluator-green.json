@@ -1,0 +1,77 @@
+{
+  "evidence_version": 34,
+  "recorded_at": "2026-07-30T10:04:00.000Z",
+  "status": "green_before_sole_evaluator",
+  "quality_repairs": {
+    "bounded_machine_json": {
+      "max_utf8_bytes": 1048576,
+      "max_depth": 64,
+      "max_nodes": 50000,
+      "max_container_entries": 10000,
+      "sparse_array_100m_32mib_child_nonfatal": true
+    },
+    "resolves_closure": {
+      "allowed_targets": [
+        "current_requirement",
+        "existing_assumption"
+      ],
+      "duplicates_rejected": true,
+      "dangling_rejected": true
+    },
+    "strict_generation_source": {
+      "decoded_duplicates_rejected": true,
+      "closed_root": true,
+      "closed_override_entries": true,
+      "core_arrays_nonempty": true,
+      "unknown_override_bases_rejected": true,
+      "audited_morphology_required": true,
+      "selected_policy_path_supported": true,
+      "check_inherits_strict_validation": true
+    }
+  },
+  "authority": {
+    "current_version": 34,
+    "machine_schema_version": "3.7",
+    "frontmatter_schema_version": "1.0",
+    "frozen_inputs": 10,
+    "runtime_modules": 8,
+    "generation_sources": 2,
+    "frozen_runtime_record_sha256": "sha256:7ee1088d2711fd98fa564977c5d3ef1bbb7a58986c7cd88e8885a36479b48563",
+    "replay_verifier_sha256": "sha256:11076b4d851a979551daef08e6762a407f89fb2521f44c56bf54d432334045c2",
+    "mutable_helper_historical_authorities": 0
+  },
+  "verification": {
+    "quality_focused_tests": 18,
+    "quality_focused_pass": 18,
+    "frozen_matrix_tests": 10,
+    "frozen_matrix_pass": 10,
+    "replay_security_tests": 6,
+    "replay_security_pass": 6,
+    "fresh_full_before_prestart_tests": 783,
+    "fresh_full_before_prestart_pass": 778,
+    "fresh_full_before_prestart_fail": 5,
+    "expected_future_skill_enoent": 5,
+    "unexpected_full_failures": 0,
+    "skipped": 0,
+    "todo": 0,
+    "skill_words": 700
+  },
+  "history": {
+    "v33_quality_correction_sha256": "sha256:a8176f6618fd4a3d41045f4db069819d1815140de88efa2e4b1ae6c5351d224a",
+    "v34_red_sha256": "sha256:000f170b0c5eab44a30374a4eab5d8cd36e0ba8abfc9c5aa275033baec51d756",
+    "v31_successor_sha256": "sha256:4aae8a39d6702b382a80b7f65b2213fffd0b6d27879fe678c93e911d42c8625b",
+    "v32_successor_sha256": "sha256:f65531a94150760b616bea31d17646e23e10c5947b14c4720128893ff7f2424b",
+    "v33_successor_sha256": "sha256:69cd10251ad7297568888f7bbaef3ef20a5805d4369502ab76a5af5e38d724b1",
+    "immutable_v34_production_red": {
+      "tests": 18,
+      "pass": 5,
+      "fail": 13
+    },
+    "v33_immutable_raw_result_aggregate_snapshots_modified": 0
+  },
+  "evaluator": {
+    "attempts_started": 0,
+    "expected_attempts": 1,
+    "expected_artifacts": 5
+  }
+}

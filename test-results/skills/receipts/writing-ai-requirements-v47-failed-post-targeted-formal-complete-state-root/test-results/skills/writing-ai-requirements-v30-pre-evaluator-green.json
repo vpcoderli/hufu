@@ -1,0 +1,73 @@
+{
+  "evidence_version": 30,
+  "recorded_at": "2026-07-29T11:33:42.000Z",
+  "status": "green_before_evaluator",
+  "frozen_matrix": {
+    "path": "tests/contracts/writing-ai-requirements-v30-frozen-matrix.test.mjs",
+    "tests": 8,
+    "pass": 8,
+    "fail": 0,
+    "skipped": 0,
+    "todo": 0,
+    "matrix_counts": {
+      "local_structural_mutations": 12,
+      "runtime_graph_cases": 4,
+      "frame_family_wrong_kind_cases": 18,
+      "qualifier_or_quality_role_cases": 5,
+      "runtime_descriptor_attacks": 5,
+      "frozen_inputs": 10,
+      "runtime_modules": 8
+    },
+    "stable_data_url_only": true,
+    "mutable_validator_or_helper_imported": false
+  },
+  "replay_security": {
+    "path": "tests/contracts/writing-ai-requirements-v30-replay-security.test.mjs",
+    "tests": 6,
+    "pass": 6,
+    "fail": 0,
+    "skipped": 0,
+    "todo": 0,
+    "o_nofollow": true,
+    "data_url_only": true,
+    "hostile_mutable_helper_decoy_ignored": true,
+    "post_verification_path_replacement_uses_verified_buffer": true,
+    "open_read_toctou_rejected": true,
+    "descriptor_time_mutation_rejected": true,
+    "final_symlink_rejected": true
+  },
+  "dead_export_and_history": {
+    "path": "tests/contracts/writing-ai-requirements-v30-dead-export.test.mjs",
+    "tests": 4,
+    "pass": 4,
+    "fail": 0,
+    "skipped": 0,
+    "todo": 0,
+    "current_policy_version": 30,
+    "historical_authorities": [25, 26, 27, 28, 29]
+  },
+  "focused_combined": {
+    "command": "node --test tests/contracts/writing-ai-requirements-v30-concept-catalog.test.mjs tests/contracts/writing-ai-requirements-v30-skill-examples.test.mjs tests/contracts/writing-ai-requirements-v30-artifact-helper.test.mjs tests/contracts/writing-ai-requirements-v30-frozen-matrix.test.mjs tests/contracts/writing-ai-requirements-v30-replay-security.test.mjs tests/contracts/writing-ai-requirements-v30-dead-export.test.mjs tests/contracts/writing-ai-requirements-semantic.test.mjs tests/unit/requirements.test.mjs tests/unit/requirements-schema-equivalence.test.mjs tests/unit/frozen-requirements-runtime.test.mjs",
+    "tests": 177,
+    "pass": 177,
+    "fail": 0,
+    "skipped": 0,
+    "todo": 0
+  },
+  "controlled_full_suite": {
+    "command": "node scripts/run-tests.mjs",
+    "tests": 628,
+    "pass": 623,
+    "fail": 5,
+    "skipped": 0,
+    "todo": 0,
+    "expected_future_skill_enoent": 5,
+    "unexpected_failures": 0
+  },
+  "v29_successor_history": {
+    "path": "test-results/skills/writing-ai-requirements-v30-v29-prestart-successor-correction.json",
+    "historical_capture_valid": true,
+    "current_contract_advanced": true
+  },
+  "evaluator_attempt_count": 0
+}

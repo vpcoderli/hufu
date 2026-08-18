@@ -1,0 +1,66 @@
+{
+  "evidence_version": 35,
+  "recorded_at": "2026-07-30T11:40:00.000Z",
+  "status": "red_before_production",
+  "design": {
+    "path": "docs/superpowers/specs/2026-07-30-writing-ai-requirements-v35-explicit-morphology-design.md",
+    "sha256": "sha256:d57590c936bd35030df66043e5c566f08179a9643dce49ed659f632b7e4fba37",
+    "byte_length": 2888,
+    "machine_schema_version": "3.7",
+    "policy_version": 35,
+    "explicit_override_for_every_reviewed_base": true,
+    "automatic_regular_morphology_fallback": false,
+    "runtime_closure_modules": 8,
+    "frozen_inputs": 10,
+    "generation_sources": 2
+  },
+  "immutable_v34_identity": {
+    "raw_sha256": "sha256:818f32f5f2bda07ab93be4bfe33f45ec3cb9f367f541b6c371aa024fb24c7e7b",
+    "result_sha256": "sha256:edc39611356965deb84bb59fdf5b2091e314df2d22212ff7e75eb6d706c3c97c",
+    "aggregate_sha256": "sha256:5a44d363c385723e36412af3917844037f248e63ee9a22b80e6ce4cdeb41314e",
+    "frozen_runtime_sha256": "sha256:7ee1088d2711fd98fa564977c5d3ef1bbb7a58986c7cd88e8885a36479b48563",
+    "raw_result_aggregate_and_snapshots_modified": false
+  },
+  "preproduction_v34_generation_sources": {
+    "policy": {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v35-preproduction-v34-policy.json",
+      "sha256": "sha256:561ea6c3a2f49013ffcb3c358a418355b76002ca5cb7f7d29c84823aa26656a5",
+      "byte_length": 2969
+    },
+    "generator": {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v35-preproduction-v34-generator.mjs",
+      "sha256": "sha256:20c91257357b16515125807eff5479916b504bc8574ccafa268715342b42403b",
+      "byte_length": 13387
+    }
+  },
+  "immutable_red": {
+    "test": {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v35-production-red.test.mjs",
+      "sha256": "sha256:dcc1765a62883924a3270a8e4d950e2f9c6a43e4a693b1c12bf96d1e443a1a69",
+      "byte_length": 4975
+    },
+    "tap": {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v35-production-red.tap",
+      "sha256": "sha256:e0cb8af6d3f1d32494ac6f16ae745996ff650ded07e1d3bf3622fea8917d8599",
+      "byte_length": 3604
+    },
+    "tests": 8,
+    "pass": 5,
+    "fail": 3,
+    "skipped": 0,
+    "todo": 0,
+    "passing_controls": [
+      "v34 evaluator and exact-ten frozen identity",
+      "unmodified current reviewed policy",
+      "stop with complete audited override",
+      "run with complete audited override",
+      "plan with complete audited override"
+    ],
+    "failing_boundaries": [
+      "stop without complete explicit override",
+      "run without complete explicit override",
+      "plan without complete explicit override"
+    ]
+  },
+  "production_policy_generator_runtime_schema_or_skill_modified_before_red": false
+}

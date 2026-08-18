@@ -1,0 +1,63 @@
+{
+  "evidence_version": 46,
+  "status": "genuine_v45_quality_red_before_v46_green",
+  "command": "node --test --test-reporter=tap test-results/skills/red-contracts/writing-ai-requirements-v46-v45-quality-red.test.mjs",
+  "reported_runtime": "24.14.1",
+  "counts": {
+    "tests": 3,
+    "pass": 0,
+    "fail": 3,
+    "cancelled": 0,
+    "skipped": 0,
+    "todo": 0
+  },
+  "failures": [
+    {
+      "name": "v45 controller executes no helper imported from the live package path",
+      "reason": "all three old helper entry modules are imported from request.package_root"
+    },
+    {
+      "name": "v45 reporter accepts cancelled count and removes the exact terminal suffix",
+      "reason": "a cancelledByParent test:fail is projected as fail and the valid cancelled suffix remains visible"
+    },
+    {
+      "name": "v45 public Proxy rejection invokes no reflective trap",
+      "reason": "getPrototypeOf trap is invoked once before types.isProxy rejects the value"
+    }
+  ],
+  "records": {
+    "contract": {
+      "path": "test-results/skills/red-contracts/writing-ai-requirements-v46-v45-quality-red.test.mjs",
+      "sha256": "sha256:ccc524e7b1b4ca0b6217db154990661161749426b3527516ebaf181f776f43b9",
+      "byte_length": 3154
+    },
+    "tap": {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v46-v45-quality-red.tap",
+      "sha256": "sha256:eae0482ba2bb02f1331cb62d2a9b1acfa1598daccc3e3e3370985fe52beb545e",
+      "byte_length": 5389
+    },
+    "v45_final_seal": {
+      "path": "test-results/skills/writing-ai-requirements-v46-v45-final-seal.json",
+      "sha256": "sha256:5806c164e64f0b196eef1a9a978320e1a9cd5cfd4fffaf3bad8592d52edc664e",
+      "byte_length": 4486
+    },
+    "design": {
+      "path": "docs/superpowers/specs/2026-07-31-writing-ai-requirements-v46-quality-corrections-design.md",
+      "sha256": "sha256:c322cb254d81f1e9b3a75b902fe5ac74b51091261ef33871a85afdaf3a958a78",
+      "byte_length": 11295
+    },
+    "plan": {
+      "path": "docs/superpowers/plans/2026-07-31-writing-ai-requirements-v46.md",
+      "sha256": "sha256:abbe1eca399e0669a26bcc08ae517990efb1d28e41dafd0a1e94a0df92086eaf",
+      "byte_length": 20089
+    }
+  },
+  "green_absent_at_red": [
+    "tests/helpers/writing-ai-requirements-v46-semantic-reporter.mjs",
+    "tests/helpers/writing-ai-requirements-v46-lane-controller.mjs",
+    "tests/helpers/writing-ai-requirements-v46-private-authority.mjs",
+    "tests/contracts/writing-ai-requirements-v46-quality-corrections.test.mjs",
+    "test-results/skills/writing-ai-requirements-v46-cancellation-prototype.json",
+    "test-results/skills/writing-ai-requirements-v46.json"
+  ]
+}

@@ -1,0 +1,177 @@
+{
+  "schema_version": 1,
+  "record_type": "historical_semantic_security_contract_correction",
+  "subject_version": 18,
+  "capture_status": "valid",
+  "replay_status": "semantic_security_contract_superseded",
+  "status": "semantic_security_contract_superseded",
+  "reason_code": "semantic_completeness_and_secret_safety_gaps",
+  "recorded_at": "2026-07-28T07:04:30.000Z",
+  "reason": "The v18 evaluator capture and every bound byte remain valid. Its semantic and secret-safety contract is superseded because later adversarial review found five gaps: structural technology targets outside a bounded name list, action-bearing right conjuncts after and, coordinated quality predicates, additional stream and Requirements secret families, and conservative negative-boundary handling.",
+  "defect_families": [
+    "structural_technology_classification",
+    "action_and_negation_leakage",
+    "coordinated_quality_completeness",
+    "stream_and_requirements_secret_safety",
+    "conservative_negative_boundaries"
+  ],
+  "reviewed_counterexamples": [
+    {
+      "family": "structural_technology_classification",
+      "text": "Store cancellation events in FoundationDB",
+      "v18_outcome": "accepted",
+      "required_outcome": "rejected",
+      "scope": "all seven machine text fields"
+    },
+    {
+      "family": "action_and_negation_leakage",
+      "text": "Do not use Redis and publish events through Pulsar",
+      "v18_outcome": "accepted",
+      "required_outcome": "rejected",
+      "scope": "all seven machine text fields"
+    },
+    {
+      "family": "coordinated_quality_completeness",
+      "text": "The service must be reliable and available",
+      "v18_outcome": "accepted",
+      "required_outcome": "rejected",
+      "scope": "requirements.acceptance_criteria"
+    },
+    {
+      "family": "stream_and_requirements_secret_safety",
+      "text": "Authorization: Basic YWRtaW46cGFzc3dvcmQ=",
+      "v18_outcome": "preserved",
+      "required_outcome": "redacted or rejected",
+      "scope": "stdout, stderr, and all Requirements free-text fields"
+    },
+    {
+      "family": "conservative_negative_boundaries",
+      "text": "The service cannot be unavailable",
+      "v18_outcome": "accepted",
+      "required_outcome": "rejected",
+      "scope": "requirements.acceptance_criteria"
+    }
+  ],
+  "corrected_semantics": {
+    "structural_technology_targets": "Classify action-target relationships and identifier-shaped technology objects structurally across selection, storage, messaging, invocation, implementation, and runtime predicates; do not rely only on a closed product-name list.",
+    "predicate_bearing_rhs": "After and or a coordination comma, split a right conjunct that bears its own architecture action, modal predicate, negation, or independently testable quality predicate. A bare shared object remains governed by the preceding action.",
+    "coordinated_quality": "Every independently asserted quality predicate must carry a measurable threshold, percentile, window, load, fault model, or other explicit oracle; retained copulas and shared modals do not erase that obligation.",
+    "secret_safety": "sanitizeStream and Requirements validation cover bearer and basic authorization, OpenAI project keys, GitHub tokens, Slack bot tokens, AWS access-key identifiers, and PEM private keys across stdout, stderr, profile streams, and every Requirements free-text field. Redaction markers are idempotent and near misses remain intact.",
+    "negative_boundaries": "Conservative negative forms include do not, must not, cannot, avoid, exclude, and is not permitted, including coordinated postfix forms. Positive product prose and ordinary uses of words such as available, order, cancellation, policy, schedule, and history remain accepted.",
+    "machine_text_fields": [
+      "goals.text",
+      "non_goals.text",
+      "global_constraints.text",
+      "terminology.definition",
+      "assumptions.statement",
+      "blocking_questions.question",
+      "requirements.constraints.statement"
+    ]
+  },
+  "bound_files": [
+    {
+      "path": "test-results/skills/writing-ai-requirements-v18.json",
+      "sha256": "sha256:e60a25ffd28c9952d407314da29dacad8fb838f47a7ff060e79dcc558f055e21",
+      "byte_length": 13977
+    },
+    {
+      "path": "test-results/skills/invocations/writing-ai-requirements-v18-attempt-1-invocation.json",
+      "sha256": "sha256:fc5024687eebba8c1cf6db04f2165fed4f154c06b0958018e5fc0bea47e9fc89",
+      "byte_length": 11829
+    },
+    {
+      "path": "test-results/skills/requests/writing-ai-requirements-v18-attempt-1-request.md",
+      "sha256": "sha256:3e8761dde471617e661a630f232bc8d6db4f00fcbc1aa5659d351f128232d2b0",
+      "byte_length": 6659
+    },
+    {
+      "path": "test-results/skills/results/writing-ai-requirements-v18-attempt-1-result.json",
+      "sha256": "sha256:8425c2261339687112f00e0467e4d08837e0ab093f8c58e2f56752e18d4fc4fe",
+      "byte_length": 937
+    },
+    {
+      "path": "test-results/skills/raw/writing-ai-requirements-v18-attempt-1-green.md",
+      "sha256": "sha256:630a86208fce17c5601d0a37abe01d299dd60ee1b3ede8149389038ebdac468a",
+      "byte_length": 18707
+    },
+    {
+      "path": "test-results/skills/scenarios/writing-ai-requirements-v18-attempt-1.md",
+      "sha256": "sha256:b7e47946c3d3d5983e1101e6bd4ef124dc8ae0ed6412f85cc91147d08bb6470d",
+      "byte_length": 1874
+    },
+    {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v18-SKILL.md",
+      "sha256": "sha256:6762eb031b29031b7c964e36e2b57911fd3ce87282fef1cf547a7a665041ae90",
+      "byte_length": 6292
+    },
+    {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v18-schema.json",
+      "sha256": "sha256:a7ddf5395a8b19911d71a649af2bc7255a90368112070a0692dfef7b2c6f8abe",
+      "byte_length": 7815
+    },
+    {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v18-validator.mjs",
+      "sha256": "sha256:f7c09854b494d2404f6212ac3560eafb46e36f85e09f8be26333065d7d03eabe",
+      "byte_length": 34352
+    },
+    {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v18-manifest.mjs",
+      "sha256": "sha256:9b6a48b0f3f80b32ec3577ade6ada1a1d69ed26d37f2722aa3f7719fd35392f3",
+      "byte_length": 60497
+    },
+    {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v18-approval-transaction.mjs",
+      "sha256": "sha256:0efe24062fe0430fecc4863b406442678901be29bb4fa6485a03db5c78f37f22",
+      "byte_length": 1150
+    },
+    {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v18-graph.mjs",
+      "sha256": "sha256:0ccafcba54c161fd7991a3a61c2f8a5ac88dfe789a74da04664e51a7e9716995",
+      "byte_length": 34152
+    },
+    {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v18-router.mjs",
+      "sha256": "sha256:d91b5f43cec02c4fb7d56b3f6005196d2bf2cb3320b48af43272938415e0b732",
+      "byte_length": 20716
+    },
+    {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v18-frontmatter.mjs",
+      "sha256": "sha256:d719d2b081d17c05166bb573ada67dc225636f91e12b644111ba4464592cb2c0",
+      "byte_length": 7159
+    },
+    {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v18-project-profile.mjs",
+      "sha256": "sha256:5f3bd95bafbd81a3ad23d6334e06528d24d51497b32e7d1f722556dfa70517f0",
+      "byte_length": 13043
+    },
+    {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v18-artifact-graph.mjs",
+      "sha256": "sha256:aabccf5d95c3495b82b98497c7d2f099b446b1b2d3b02ac0c0549081aefe5c4e",
+      "byte_length": 3701
+    },
+    {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v18-replay-verifier.mjs",
+      "sha256": "sha256:960e0b46cf40d6f9fee03407131fac1b6c5ff431cd679e57cf5ef976100192ef",
+      "byte_length": 20642
+    },
+    {
+      "path": "test-results/skills/writing-ai-requirements-v17-semantic-contract-correction.json",
+      "sha256": "sha256:2b244c6137e65192788c7da70701d66e1b5acaa0f7f063f0281af3ebc9a534b1",
+      "byte_length": 6716
+    }
+  ],
+  "successor_requirement": {
+    "version": 19,
+    "status": "required",
+    "requirements": [
+      "Exercise all five corrected semantic-security families in current and freshly frozen validators.",
+      "Run structural architecture probes through all seven machine text fields, including technology targets outside the bounded seed list.",
+      "Verify every new secret family in stdout, stderr, profile streams, and all Requirements free-text fields with punctuation, case, idempotence, and near-miss controls.",
+      "Authorize only exact v19 snapshot identities and fail closed for every historical version.",
+      "Bind this correction before the v19 recorded start and preserve all v18 bytes.",
+      "Use the stable Buffer and data-URL replay verifier contract with an isolated mutable-helper decoy.",
+      "Require exactly five lifecycle scenarios, ten production snapshots plus the verifier, eight-module import closure, fork_turns none, and an exact 71-byte evaluator digest."
+    ]
+  },
+  "history_policy": "All v18 evidence, invocation, request, result, raw response, scenario, ten production snapshots, replay verifier, and predecessor correction remain immutable. Historical audits must report capture valid and semantic-security contract superseded together."
+}

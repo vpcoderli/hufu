@@ -1,0 +1,109 @@
+{
+  "status": "runtime_dependency_closure_incomplete",
+  "capture_status": "invalid",
+  "recorded_at": "2026-07-27T21:31:31.160Z",
+  "reason": "The v11 invocation did not pre-freeze or hash lib/frontmatter.mjs and lib/project-profile.mjs even though the frozen validator and Manifest import them. Historical runtime replay therefore is not closed and must fail without consulting current production.",
+  "supersedes_correction": {
+    "path": "test-results/skills/writing-ai-requirements-v11-semantic-contract-correction.json",
+    "sha256": "sha256:04e5e0b1fe9f50c2e87bc01eb44c9857b7c7db13237357cc6931e122cf662e5b",
+    "byte_length": 4904,
+    "status": "semantic_contract_superseded"
+  },
+  "missing_runtime_dependencies": [
+    {
+      "runtime_path": "lib/frontmatter.mjs",
+      "imported_by": [
+        "lib/manifest.mjs",
+        "lib/requirements.mjs"
+      ],
+      "pre_frozen_snapshot": false,
+      "prestart_hash": false
+    },
+    {
+      "runtime_path": "lib/project-profile.mjs",
+      "imported_by": [
+        "lib/manifest.mjs",
+        "lib/requirements.mjs"
+      ],
+      "pre_frozen_snapshot": false,
+      "prestart_hash": false
+    }
+  ],
+  "bound_files": [
+    {
+      "path": "test-results/skills/writing-ai-requirements-v11.json",
+      "sha256": "sha256:44e6132e5f107ef30523cf7922b10a9eba1b374e335f61445ceb015df97978f8",
+      "byte_length": 6416
+    },
+    {
+      "path": "test-results/skills/invocations/writing-ai-requirements-v11-attempt-1-invocation.json",
+      "sha256": "sha256:5e3de1fc9a884770384146a65da643ae2e1cf83601940d5b88431bbc77c02fbe",
+      "byte_length": 3389
+    },
+    {
+      "path": "test-results/skills/requests/writing-ai-requirements-v11-attempt-1-request.md",
+      "sha256": "sha256:fa084a8f4d78ab4ebe4788399b088dc6634d530eb9240eadf6129087393041ac",
+      "byte_length": 3133
+    },
+    {
+      "path": "test-results/skills/results/writing-ai-requirements-v11-attempt-1-result.json",
+      "sha256": "sha256:7fb9fcbd6d828e1b842f9c6bb3d259db88909058d68e42320bcac1ed46a82252",
+      "byte_length": 939
+    },
+    {
+      "path": "test-results/skills/raw/writing-ai-requirements-v11-attempt-1-green.md",
+      "sha256": "sha256:024b92be719973b2d3897457e0d0aa20f448c6fec27edc1635ff91e9fd172ea0",
+      "byte_length": 26062
+    },
+    {
+      "path": "tests/scenarios/writing-ai-requirements.md",
+      "sha256": "sha256:b7e47946c3d3d5983e1101e6bd4ef124dc8ae0ed6412f85cc91147d08bb6470d",
+      "byte_length": 1874
+    },
+    {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v11-SKILL.md",
+      "sha256": "sha256:56982ee4567cc3ddacb0cf4a35bd93fec1a1e251f1c9f230daab99ac5b14115c",
+      "byte_length": 6060
+    },
+    {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v11-schema.json",
+      "sha256": "sha256:a6b6c2b7531703fc34ab57090e29b01ce6fc095d0b37f4d029c2d4e5bdcbd538",
+      "byte_length": 7398
+    },
+    {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v11-validator.mjs",
+      "sha256": "sha256:92657a97876690038629ace3cc3321baeab156da702b4541f9874519c732234d",
+      "byte_length": 28449
+    },
+    {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v11-manifest.mjs",
+      "sha256": "sha256:9b6a48b0f3f80b32ec3577ade6ada1a1d69ed26d37f2722aa3f7719fd35392f3",
+      "byte_length": 60497
+    },
+    {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v11-approval-transaction.mjs",
+      "sha256": "sha256:0efe24062fe0430fecc4863b406442678901be29bb4fa6485a03db5c78f37f22",
+      "byte_length": 1150
+    },
+    {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v11-graph.mjs",
+      "sha256": "sha256:0ccafcba54c161fd7991a3a61c2f8a5ac88dfe789a74da04664e51a7e9716995",
+      "byte_length": 34152
+    },
+    {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v11-router.mjs",
+      "sha256": "sha256:d91b5f43cec02c4fb7d56b3f6005196d2bf2cb3320b48af43272938415e0b732",
+      "byte_length": 20716
+    },
+    {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v11-artifact-graph.mjs",
+      "sha256": "sha256:aabccf5d95c3495b82b98497c7d2f099b446b1b2d3b02ac0c0549081aefe5c4e",
+      "byte_length": 3701
+    }
+  ],
+  "invalidated_claims": [
+    "The historical runtime can be reconstructed solely from the v11 invocation frozen inputs.",
+    "The complete v11 lifecycle can be replayed without consulting post-start production bytes."
+  ],
+  "history_policy": "Preserve every v11 byte. Verify only bound byte and provenance claims. Any executable historical replay must fail closed."
+}

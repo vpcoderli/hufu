@@ -1,0 +1,63 @@
+{
+  "evidence_version": 34,
+  "subject_version": 33,
+  "recorded_at": "2026-07-30T09:40:00.000Z",
+  "status": "quality_failure",
+  "reason": "Independent v33 quality review found one availability vulnerability and two fail-closed graph/generator gaps. The v33 evaluator capture remains valid under its frozen contract, but v34 must harden hostile containers, raw Machine JSON resource use, blocker resolution, and future policy evolution.",
+  "findings": [
+    {
+      "severity": "High",
+      "id": "sparse_array_length_oom",
+      "reproduction": "A 32 MiB heap child validates goals = new Array(100000000) and terminates with a fatal heap-limit error because ordinaryArraySnapshot allocates an attacker-length expectedKeys array."
+    },
+    {
+      "severity": "Medium",
+      "id": "blocking_question_resolves_dangling_or_duplicate",
+      "reproduction": "The runtime accepts REQ-ORD-999 and duplicate resolvable IDs because it checks syntax but does not close resolves over the current Requirement ID and assumption map."
+    },
+    {
+      "severity": "Medium",
+      "id": "policy_generator_future_extension_not_fail_closed",
+      "reproduction": "The generator uses last-key-wins JSON.parse, permits unknown root/override keys and empty core arrays, and silently generates admited/admiting when admit is added without an audited override."
+    }
+  ],
+  "bound_v33_evidence": {
+    "raw": {
+      "path": "test-results/skills/raw/writing-ai-requirements-v33-attempt-1-green.md",
+      "sha256": "sha256:75ba34ada0ed52f61c0ed535bd71486975032691b0985b70fb4c749d34f905af",
+      "byte_length": 42076
+    },
+    "result": {
+      "path": "test-results/skills/results/writing-ai-requirements-v33-attempt-1-result.json",
+      "sha256": "sha256:b45f0240861e43b54a6f2c41676559ddf734b234f699cfc5a140b0a3f37edf22",
+      "byte_length": 937
+    },
+    "aggregate": {
+      "path": "test-results/skills/writing-ai-requirements-v33.json",
+      "sha256": "sha256:f02a6e685d262e0d9ecfc30ab2e1bb2e29edb6a1186cd7d9379553f87a4c922d",
+      "byte_length": 7199
+    },
+    "frozen_runtime": {
+      "path": "test-results/skills/writing-ai-requirements-v33-frozen-runtime.json",
+      "sha256": "sha256:f822a84124fdfaccded856ed17c412fdfc3ee2d31850e91985cb90e1d960a249",
+      "byte_length": 4395
+    },
+    "policy": {
+      "path": "policies/requirements-label-policy-v33.json",
+      "sha256": "sha256:c672d37111548ef1e0516d002d7ad4e004909854ff12c6cb471153074ae82f1b",
+      "byte_length": 2969
+    },
+    "generator": {
+      "path": "scripts/generate-requirements-label-policy.mjs",
+      "sha256": "sha256:0960ce0b6fff29dd8e78c68059b5f5d148c218acae8647bd336297d5fb7f372b",
+      "byte_length": 8975
+    }
+  },
+  "immutability": {
+    "append_only_correction": true,
+    "v33_raw_modified": false,
+    "v33_result_modified": false,
+    "v33_aggregate_modified": false,
+    "v33_snapshots_modified": false
+  }
+}

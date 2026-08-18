@@ -1,0 +1,46 @@
+TAP version 13
+# Subtest: v30 exact verifier is O_NOFOLLOW stable-read and data-URL imported
+ok 1 - v30 exact verifier is O_NOFOLLOW stable-read and data-URL imported
+  ---
+  duration_ms: 3.697334
+  type: 'test'
+  ...
+# Subtest: v30 imports verified exact Buffer after verifier path replacement
+ok 2 - v30 imports verified exact Buffer after verifier path replacement
+  ---
+  duration_ms: 2.720875
+  type: 'test'
+  ...
+# Subtest: v30 rejects verifier path replacement between open and descriptor read
+ok 3 - v30 rejects verifier path replacement between open and descriptor read
+  ---
+  duration_ms: 1.883959
+  type: 'test'
+  ...
+# Subtest: v30 rejects descriptor-time verifier mutation after read
+ok 4 - v30 rejects descriptor-time verifier mutation after read
+  ---
+  duration_ms: 1.9655
+  type: 'test'
+  ...
+# Subtest: v30 O_NOFOLLOW loader rejects a final verifier symlink
+ok 5 - v30 O_NOFOLLOW loader rejects a final verifier symlink
+  ---
+  duration_ms: 1.481209
+  type: 'test'
+  ...
+# Subtest: v30 exact verifier ignores a hostile mutable-helper decoy
+ok 6 - v30 exact verifier ignores a hostile mutable-helper decoy
+  ---
+  duration_ms: 247.015917
+  type: 'test'
+  ...
+1..6
+# tests 6
+# suites 0
+# pass 6
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 289.17925

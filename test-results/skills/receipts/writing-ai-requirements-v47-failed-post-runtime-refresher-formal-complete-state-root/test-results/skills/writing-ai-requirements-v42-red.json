@@ -1,0 +1,82 @@
+{
+  "evidence_version": 42,
+  "recorded_at": "2026-07-31T03:14:02.000Z",
+  "status": "genuine_node20_node21_family_red_before_v42_helper",
+  "contract_path": "tests/contracts/writing-ai-requirements-v42-node-family.test.mjs",
+  "archives_per_root": [
+    "v35-production-red",
+    "v36-own-key-red",
+    "v37-fixed-error-red"
+  ],
+  "roots": [
+    "default TMPDIR",
+    "/private/tmp"
+  ],
+  "runs": [
+    {
+      "command": "npx --yes --package node@20.20.2 node --test --test-reporter=tap tests/contracts/writing-ai-requirements-v42-node-family.test.mjs",
+      "requested_version": "20.20.2",
+      "reported_version": "20.20.2",
+      "counts": {
+        "tests": 2,
+        "pass": 0,
+        "fail": 2,
+        "skipped": 0,
+        "todo": 0
+      },
+      "archive_rejections": 6,
+      "failure": "portable transcript byte length mismatch",
+      "tap": {
+        "path": "test-results/skills/snapshots/writing-ai-requirements-v42-node20-red.tap",
+        "sha256": "sha256:2c3c370dd3b359bd07e71441a656850bc11cd5010bf54f2bb0fd8c5e8e3b46df",
+        "byte_length": 4881
+      }
+    },
+    {
+      "command": "npx --yes --package node@21.7.3 node --test --test-reporter=tap tests/contracts/writing-ai-requirements-v42-node-family.test.mjs",
+      "requested_version": "21.7.3",
+      "reported_version": "21.7.3",
+      "counts": {
+        "tests": 2,
+        "pass": 0,
+        "fail": 2,
+        "skipped": 0,
+        "todo": 0
+      },
+      "archive_rejections": 6,
+      "failure": "portable transcript path-occurrences mismatch",
+      "tap": {
+        "path": "test-results/skills/snapshots/writing-ai-requirements-v42-node21-red.tap",
+        "sha256": "sha256:c8b0d04993c2bad11e9ed4cddd46736b9034df2dab5bf0041014c005a282658c",
+        "byte_length": 4854
+      }
+    }
+  ],
+  "source_identities": [
+    {
+      "path": "docs/superpowers/specs/2026-07-31-writing-ai-requirements-v42-node-transcript-family-design.md",
+      "sha256": "sha256:8003416bfaf1221ad13ee9bdf61921bcc4f59cf03bd1aefcde086a47e12237e8",
+      "byte_length": 7103
+    },
+    {
+      "path": "docs/superpowers/plans/2026-07-31-writing-ai-requirements-v42.md",
+      "sha256": "sha256:3c6e196599362d17a8e2e3ff059fdf72520144f45d979c2592d8512dea86360e",
+      "byte_length": 4887
+    },
+    {
+      "path": "tests/contracts/writing-ai-requirements-v42-node-family.test.mjs",
+      "sha256": "sha256:ab506198d5dc2c690064942e66d6e83f0e06d9c29985cd1c8e9e3c88b753b483",
+      "byte_length": 1556
+    },
+    {
+      "path": "test-results/skills/writing-ai-requirements-v42-v41-final-seal.json",
+      "sha256": "sha256:22d5f772b7d0f911172ff4e615151707d2276418c67bc86a7bfe4323ee41ee0a",
+      "byte_length": 3320
+    },
+    {
+      "path": "tests/helpers/writing-ai-requirements-v41-portable-transcript.mjs",
+      "sha256": "sha256:42683d8fe4fc2de72b1beaa7d6e1418be13378bcea93b307ebfb292f776ee1c8",
+      "byte_length": 12702
+    }
+  ]
+}

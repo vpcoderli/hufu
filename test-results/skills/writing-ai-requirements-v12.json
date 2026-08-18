@@ -1,0 +1,65 @@
+{
+  "evidence_version": 12,
+  "attempt": 1,
+  "skill_name": "writing-ai-requirements",
+  "status": "green",
+  "capture_status": "valid",
+  "run_id": "writing-ai-requirements-v12-green-attempt-1-20260728",
+  "invocation": {
+    "path": "test-results/skills/invocations/writing-ai-requirements-v12-attempt-1-invocation.json",
+    "sha256": "sha256:448c8796c356d2c908ba53b03e85e91651032d5bb32b69d7597c292b91c1886d",
+    "byte_length": 3397
+  },
+  "result": {
+    "path": "test-results/skills/results/writing-ai-requirements-v12-attempt-1-result.json",
+    "sha256": "sha256:fdbb513982eda6a625ea387b84cc1d171c967dd4bdd5960faaf1c15cd052e242",
+    "byte_length": 937
+  },
+  "raw": {
+    "path": "test-results/skills/raw/writing-ai-requirements-v12-attempt-1-green.md",
+    "sha256": "sha256:cb5c5ca18a010405b501a77e0450caff12dfc3815181293f3c6871e197bde916",
+    "byte_length": 19036
+  },
+  "child_tool_final_payload": "sha256:cb5c5ca18a010405b501a77e0450caff12dfc3815181293f3c6871e197bde916",
+  "child_final": {
+    "payload": "sha256:cb5c5ca18a010405b501a77e0450caff12dfc3815181293f3c6871e197bde916",
+    "byte_length": 71,
+    "payload_sha256": "sha256:0cdc8c205ee9ede6d1ac06bdcf9f146427c7dea903045d08164de0fc5fae5219"
+  },
+  "recorded_started_at": "2026-07-27T21:08:10.000Z",
+  "response_completed_at": "2026-07-27T21:12:08.076Z",
+  "child_final_observed_at": "2026-07-27T21:15:28.202Z",
+  "supersedes_evidence_index": {
+    "path": "test-results/skills/writing-ai-requirements-v11.json",
+    "sha256": "sha256:44e6132e5f107ef30523cf7922b10a9eba1b374e335f61445ceb015df97978f8",
+    "status": "semantic_contract_superseded"
+  },
+  "semantic_contract_correction": {
+    "path": "test-results/skills/writing-ai-requirements-v11-semantic-contract-correction.json",
+    "sha256": "sha256:04e5e0b1fe9f50c2e87bc01eb44c9857b7c7db13237357cc6931e122cf662e5b",
+    "byte_length": 4904,
+    "status": "semantic_contract_superseded"
+  },
+  "artifact_count": 5,
+  "artifact_ids": [
+    "REQ-ORD-001",
+    "REQ-ORD-002",
+    "REQ-ORD-003",
+    "REQ-ORD-004",
+    "REQ-ORD-005"
+  ],
+  "criteria": [
+    "The complete request, scenario, and eight production inputs were frozen and hashed before the recorded child start.",
+    "The fresh evaluator ran with fork_turns none and no inherited conversation context.",
+    "The child final payload is the exact raw SHA-256 digest and is exactly 71 UTF-8 bytes.",
+    "The response completion timestamp precedes raw persistence, result persistence, and controller observation.",
+    "The raw response contains exactly five independently valid one-node Requirement artifacts.",
+    "Every raw artifact passes both the frozen Draft 2020-12 schema and frozen executable validator.",
+    "The artifact IDs parsed from raw exactly bind this evidence index.",
+    "Route names the five Requirement IDs and coverage counts five.",
+    "Approval is atomically blocked while unresolved nodes remain, then succeeds for each artifact after resolution.",
+    "The route advances to architecture only after all five Requirement artifacts are approved.",
+    "The production Skill, schema, validator, Manifest, approval transaction, graph, router, and CLI bytes equal their pre-run frozen snapshots.",
+    "The immutable v11 evidence bytes remain unchanged and its semantic-contract correction is explicitly indexed."
+  ]
+}

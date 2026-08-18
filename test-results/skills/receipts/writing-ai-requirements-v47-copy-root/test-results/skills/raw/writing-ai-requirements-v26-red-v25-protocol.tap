@@ -1,0 +1,243 @@
+✖ v26 RED: all 24 unknown-technology probes fail closed (808.954125ms)
+✖ v26 RED: every adjacent proposition requires its own atomic leaf (139.329375ms)
+✖ v26 RED: old declaration side tables fail closed in Schema and runtime (36.351ms)
+✖ v26 RED: embedded classification, atomicity, and normalization have one acceptance set (25.812958ms)
+✖ v26 RED: marker inspection normalizes NFKC before canonical mapping (19.444ms)
+✖ v26 RED: the frozen semantic matrix loads the stable verifier, not the mutable helper (0.881291ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 0
+ℹ fail 6
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1078.9315
+
+✖ failing tests:
+
+test at test-results/skills/snapshots/writing-ai-requirements-v26-red-v25-protocol.test.mjs:327:1
+✖ v26 RED: all 24 unknown-technology probes fail closed (808.954125ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  280 !== 0
+  
+      at TestContext.<anonymous> (file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/test-results/skills/snapshots/writing-ai-requirements-v26-red-v25-protocol.test.mjs:353:10)
+      at async Test.run (node:internal/test_runner/test:1125:7)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:358:3) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 280,
+    expected: 0,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at test-results/skills/snapshots/writing-ai-requirements-v26-red-v25-protocol.test.mjs:362:1
+✖ v26 RED: every adjacent proposition requires its own atomic leaf (139.329375ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  112 !== 0
+  
+      at TestContext.<anonymous> (file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/test-results/skills/snapshots/writing-ai-requirements-v26-red-v25-protocol.test.mjs:376:10)
+      at async Test.run (node:internal/test_runner/test:1125:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:787:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 112,
+    expected: 0,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at test-results/skills/snapshots/writing-ai-requirements-v26-red-v25-protocol.test.mjs:382:1
+✖ v26 RED: old declaration side tables fail closed in Schema and runtime (36.351ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+  + actual - expected
+  
+    [
+      {
+  +     currentAccepted: true,
+  +     frozenAccepted: true,
+  -     currentAccepted: false,
+  -     frozenAccepted: false,
+        schemaAccepted: false
+      },
+      {
+  +     currentAccepted: true,
+  +     frozenAccepted: true,
+  -     currentAccepted: false,
+  -     frozenAccepted: false,
+        schemaAccepted: false
+      },
+      {
+  +     currentAccepted: true,
+  +     frozenAccepted: true,
+  -     currentAccepted: false,
+  -     frozenAccepted: false,
+        schemaAccepted: false
+      },
+      {
+  +     currentAccepted: true,
+  +     frozenAccepted: true,
+  -     currentAccepted: false,
+  -     frozenAccepted: false,
+        schemaAccepted: false
+      },
+      {
+  +     currentAccepted: true,
+  +     frozenAccepted: true,
+  -     currentAccepted: false,
+  -     frozenAccepted: false,
+        schemaAccepted: false
+      },
+      {
+  +     currentAccepted: true,
+  +     frozenAccepted: true,
+  -     currentAccepted: false,
+  -     frozenAccepted: false,
+        schemaAccepted: false
+      },
+      {
+  +     currentAccepted: true,
+  +     frozenAccepted: true,
+  -     currentAccepted: false,
+  -     frozenAccepted: false,
+        schemaAccepted: false
+      }
+    ]
+  
+      at TestContext.<anonymous> (file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/test-results/skills/snapshots/writing-ai-requirements-v26-red-v25-protocol.test.mjs:407:10)
+      at async Test.run (node:internal/test_runner/test:1125:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:787:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: [ { schemaAccepted: false, currentAccepted: true, frozenAccepted: true }, { schemaAccepted: false, currentAccepted: true, frozenAccepted: true }, { schemaAccepted: false, currentAccepted: true, frozenAccepted: true }, { schemaAccepted: false, currentAccepted: true, frozenAccepted: true }, { schemaAccepted: false, currentAccepted: true, frozenAccepted: true }, { schemaAccepted: false, currentAccepted: true, frozenAccepted: true }, { schemaAccepted: false, currentAccepted: true, frozenAccepted: true } ],
+    expected: [ { schemaAccepted: false, currentAccepted: false, frozenAccepted: false }, { schemaAccepted: false, currentAccepted: false, frozenAccepted: false }, { schemaAccepted: false, currentAccepted: false, frozenAccepted: false }, { schemaAccepted: false, currentAccepted: false, frozenAccepted: false }, { schemaAccepted: false, currentAccepted: false, frozenAccepted: false }, { schemaAccepted: false, currentAccepted: false, frozenAccepted: false }, { schemaAccepted: false, currentAccepted: false, frozenAccepted: false } ],
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }
+
+test at test-results/skills/snapshots/writing-ai-requirements-v26-red-v25-protocol.test.mjs:414:1
+✖ v26 RED: embedded classification, atomicity, and normalization have one acceptance set (25.812958ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+  + actual - expected
+  
+    {
+      duplicateNfkc: {
+        currentAccepted: false,
+        frozenAccepted: false,
+  +     schemaAccepted: true
+  -     schemaAccepted: false
+      },
+      duplicateWhitespace: {
+        currentAccepted: false,
+        frozenAccepted: false,
+  +     schemaAccepted: true
+  -     schemaAccepted: false
+      },
+      missingClassification: {
+  +     currentAccepted: true,
+  +     frozenAccepted: true,
+  +     schemaAccepted: true
+  -     currentAccepted: false,
+  -     frozenAccepted: false,
+  -     schemaAccepted: false
+      },
+      multiClause: {
+  +     currentAccepted: true,
+  +     frozenAccepted: true,
+  +     schemaAccepted: true
+  -     currentAccepted: false,
+  -     frozenAccepted: false,
+  -     schemaAccepted: false
+      }
+    }
+  
+      at TestContext.<anonymous> (file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/test-results/skills/snapshots/writing-ai-requirements-v26-red-v25-protocol.test.mjs:513:10)
+      at async Test.run (node:internal/test_runner/test:1125:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:787:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: { missingClassification: { schemaAccepted: true, currentAccepted: true, frozenAccepted: true }, multiClause: { schemaAccepted: true, currentAccepted: true, frozenAccepted: true }, duplicateWhitespace: { schemaAccepted: true, currentAccepted: false, frozenAccepted: false }, duplicateNfkc: { schemaAccepted: true, currentAccepted: false, frozenAccepted: false } },
+    expected: { missingClassification: { schemaAccepted: false, currentAccepted: false, frozenAccepted: false }, multiClause: { schemaAccepted: false, currentAccepted: false, frozenAccepted: false }, duplicateWhitespace: { schemaAccepted: false, currentAccepted: false, frozenAccepted: false }, duplicateNfkc: { schemaAccepted: false, currentAccepted: false, frozenAccepted: false } },
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }
+
+test at test-results/skills/snapshots/writing-ai-requirements-v26-red-v25-protocol.test.mjs:537:1
+✖ v26 RED: marker inspection normalizes NFKC before canonical mapping (19.444ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+  + actual - expected
+  
+    [
+      {
+  +     currentAccepted: false,
+  +     frozenAccepted: false
+  -     currentAccepted: true,
+  -     frozenAccepted: true
+      },
+      {
+  +     currentAccepted: false,
+  +     frozenAccepted: false
+  -     currentAccepted: true,
+  -     frozenAccepted: true
+      },
+      {
+  +     currentAccepted: false,
+  +     frozenAccepted: false
+  -     currentAccepted: true,
+  -     frozenAccepted: true
+      },
+      {
+  +     currentAccepted: false,
+  +     frozenAccepted: false
+  -     currentAccepted: true,
+  -     frozenAccepted: true
+      },
+      {
+  +     currentAccepted: false,
+  +     frozenAccepted: false
+  -     currentAccepted: true,
+  -     frozenAccepted: true
+      },
+      {
+  +     currentAccepted: false,
+  +     frozenAccepted: false
+  -     currentAccepted: true,
+  -     frozenAccepted: true
+      },
+      {
+  +     currentAccepted: false,
+  +     frozenAccepted: false
+  -     currentAccepted: true,
+  -     frozenAccepted: true
+      }
+    ]
+  
+      at TestContext.<anonymous> (file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/test-results/skills/snapshots/writing-ai-requirements-v26-red-v25-protocol.test.mjs:563:10)
+      at async Test.run (node:internal/test_runner/test:1125:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:787:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: [ { currentAccepted: false, frozenAccepted: false }, { currentAccepted: false, frozenAccepted: false }, { currentAccepted: false, frozenAccepted: false }, { currentAccepted: false, frozenAccepted: false }, { currentAccepted: false, frozenAccepted: false }, { currentAccepted: false, frozenAccepted: false }, { currentAccepted: false, frozenAccepted: false } ],
+    expected: [ { currentAccepted: true, frozenAccepted: true }, { currentAccepted: true, frozenAccepted: true }, { currentAccepted: true, frozenAccepted: true }, { currentAccepted: true, frozenAccepted: true }, { currentAccepted: true, frozenAccepted: true }, { currentAccepted: true, frozenAccepted: true }, { currentAccepted: true, frozenAccepted: true } ],
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }
+
+test at test-results/skills/snapshots/writing-ai-requirements-v26-red-v25-protocol.test.mjs:569:1
+✖ v26 RED: the frozen semantic matrix loads the stable verifier, not the mutable helper (0.881291ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  true !== false
+  
+      at TestContext.<anonymous> (file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/test-results/skills/snapshots/writing-ai-requirements-v26-red-v25-protocol.test.mjs:588:10)
+      at async Test.run (node:internal/test_runner/test:1125:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:787:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: true,
+    expected: false,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }

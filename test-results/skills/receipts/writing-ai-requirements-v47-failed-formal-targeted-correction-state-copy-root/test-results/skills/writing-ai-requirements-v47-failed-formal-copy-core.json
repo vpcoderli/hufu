@@ -1,0 +1,53 @@
+{
+  "protocol": "ai-sdlc-v47-failed-formal-run-v1",
+  "status": "rolled_back_before_artifact_seal",
+  "failed_stage": "pre_aggregate_core_copy",
+  "diagnosis": {
+    "kind": "copy_root_test_fixture_depended_on_excluded_failed_archive",
+    "collector_child_environment": {
+      "LANG": "C",
+      "LC_ALL": "C",
+      "TZ": "UTC"
+    },
+    "current_root_category_completed_before_rollback": true,
+    "exact_copy_reproduction_status": 1,
+    "tests": 119,
+    "pass": 118,
+    "fail": 1,
+    "failed_test": "v47 collector SPEC binds the exact thirteen-runtime cancellation matrix",
+    "failure_code": "ENOENT",
+    "missing_copy_relative_path": "test-results/skills/receipts/writing-ai-requirements-v47-failed-pathless-cancellation-pipeline-request.json",
+    "production_fail_closed_semantics_failed": false
+  },
+  "archived_source_tree_seal": {
+    "path": "test-results/skills/seals/writing-ai-requirements-v47-failed-formal-copy-core-source-tree-seal.json",
+    "sha256": "sha256:0fda811f1f565f963374b93397b7eb170cfa83191b9370dc814bb5058fcbcd6d",
+    "byte_length": 258752,
+    "record_count": 1180
+  },
+  "archived_pipeline_request": {
+    "path": "test-results/skills/receipts/writing-ai-requirements-v47-failed-formal-copy-core-pipeline-request.json",
+    "sha256": "sha256:fa0ade291d1d493ef75c1c55389c8a03aa40b8446fafb712a97e78c42c56835f",
+    "byte_length": 22391,
+    "category_count": 34
+  },
+  "archived_copy_root": {
+    "path": "test-results/skills/receipts/writing-ai-requirements-v47-failed-formal-copy-core-copy-root",
+    "file_count": 1181,
+    "source_tree_seal_verified": true,
+    "verified_seal_sha256": "sha256:0fda811f1f565f963374b93397b7eb170cfa83191b9370dc814bb5058fcbcd6d"
+  },
+  "archived_caller_tmpdir": {
+    "path": "test-results/skills/receipts/writing-ai-requirements-v47-failed-formal-copy-core-caller-tmpdir",
+    "mode": "0700",
+    "empty": true
+  },
+  "rollback_state": {
+    "aggregate_request_absent": true,
+    "artifact_seal_absent": true,
+    "aggregate_absent": true,
+    "formal_transcripts_absent": true,
+    "formal_category_receipts_absent": true
+  },
+  "successor_source_seal_required": true
+}

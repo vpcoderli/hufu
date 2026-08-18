@@ -1,0 +1,136 @@
+{
+  "status": "semantic_contract_superseded",
+  "capture_status": "valid",
+  "recorded_at": "2026-07-27T23:29:36.100Z",
+  "reason": "The v13 response remains evidence for its frozen contract, but the evaluator contract and historical replay verifier did not fail closed for the reviewed architecture, quality, dynamic-code, module-loading, symlink, and diagnostic-disclosure counterexamples. New evaluations must use the corrected contract and verifier captured by v14.",
+  "bound_files": [
+    {
+      "path": "test-results/skills/writing-ai-requirements-v13.json",
+      "sha256": "sha256:e08d1d00b9e419bbb9d3032ebdba32b87643870537d0a7bb35d5cc724d83924b",
+      "byte_length": 7753
+    },
+    {
+      "path": "test-results/skills/invocations/writing-ai-requirements-v13-attempt-1-invocation.json",
+      "sha256": "sha256:7311ff9efd6860080a1fef713a4b39ecdd02d7312f1ec9b70c33c4dee0555b88",
+      "byte_length": 5109
+    },
+    {
+      "path": "test-results/skills/requests/writing-ai-requirements-v13-attempt-1-request.md",
+      "sha256": "sha256:72421d3d660ab8a7969281d3c73417cea6f5550cc3044dc77b4af6fe03c66c39",
+      "byte_length": 3675
+    },
+    {
+      "path": "test-results/skills/results/writing-ai-requirements-v13-attempt-1-result.json",
+      "sha256": "sha256:7774c70a2b191ca6dc5318a1c1ed513d26beb12387c18da37a857a8517bd8467",
+      "byte_length": 937
+    },
+    {
+      "path": "test-results/skills/raw/writing-ai-requirements-v13-attempt-1-green.md",
+      "sha256": "sha256:ed733596a84840b5647295b4213a78cb8448c2ad40a980898a236a044e18cac8",
+      "byte_length": 22135
+    },
+    {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v13-SKILL.md",
+      "sha256": "sha256:0e257574b60dff094de594f049e8adc435a0fd093a9e242416f5ae85b3eb7c62",
+      "byte_length": 6294
+    },
+    {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v13-schema.json",
+      "sha256": "sha256:a7ddf5395a8b19911d71a649af2bc7255a90368112070a0692dfef7b2c6f8abe",
+      "byte_length": 7815
+    },
+    {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v13-validator.mjs",
+      "sha256": "sha256:6610dcd9501c5846fb4f4f9fcb49c4186b81322e91d96a4f62716a6f111bbc6e",
+      "byte_length": 30776
+    },
+    {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v13-manifest.mjs",
+      "sha256": "sha256:9b6a48b0f3f80b32ec3577ade6ada1a1d69ed26d37f2722aa3f7719fd35392f3",
+      "byte_length": 60497
+    },
+    {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v13-approval-transaction.mjs",
+      "sha256": "sha256:0efe24062fe0430fecc4863b406442678901be29bb4fa6485a03db5c78f37f22",
+      "byte_length": 1150
+    },
+    {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v13-graph.mjs",
+      "sha256": "sha256:0ccafcba54c161fd7991a3a61c2f8a5ac88dfe789a74da04664e51a7e9716995",
+      "byte_length": 34152
+    },
+    {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v13-router.mjs",
+      "sha256": "sha256:d91b5f43cec02c4fb7d56b3f6005196d2bf2cb3320b48af43272938415e0b732",
+      "byte_length": 20716
+    },
+    {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v13-frontmatter.mjs",
+      "sha256": "sha256:d719d2b081d17c05166bb573ada67dc225636f91e12b644111ba4464592cb2c0",
+      "byte_length": 7159
+    },
+    {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v13-project-profile.mjs",
+      "sha256": "sha256:5f3bd95bafbd81a3ad23d6334e06528d24d51497b32e7d1f722556dfa70517f0",
+      "byte_length": 13043
+    },
+    {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v13-artifact-graph.mjs",
+      "sha256": "sha256:aabccf5d95c3495b82b98497c7d2f099b446b1b2d3b02ac0c0549081aefe5c4e",
+      "byte_length": 3701
+    }
+  ],
+  "prior_runtime_corrections": [
+    {
+      "path": "test-results/skills/writing-ai-requirements-v11-runtime-dependency-closure-correction.json",
+      "sha256": "sha256:fd84072df0f3e3f75b45ddea665eb5d75216e626d3867450afaa1cbbfc2ce18a",
+      "byte_length": 4606
+    },
+    {
+      "path": "test-results/skills/writing-ai-requirements-v12-runtime-dependency-closure-correction.json",
+      "sha256": "sha256:043b69609cf69b45ff197c27c67331aeb9d1e91b366659436fe4fe91b338a2ad",
+      "byte_length": 4316
+    }
+  ],
+  "semantic_counterexamples": [
+    "Enqueue cancellation events in Kafka",
+    "Query PostgreSQL for cancellation state",
+    "The CancellationCoordinator service processes cancellation requests",
+    "Cancellation state is backed by PostgreSQL",
+    "Cancellation must be highly available",
+    "Kafka shall not be used",
+    "Kafka will not be used",
+    "Kafka should not be used",
+    "Using Kafka should not be required",
+    "Reliability should be unnecessary"
+  ],
+  "runtime_verifier_findings": [
+    "dynamic code loading through direct or indirect eval and Function",
+    "module loading through process, createRequire, require, import.meta, and unaudited Node builtins",
+    "final snapshot symlink following and unstable path-based reads",
+    "absolute path and underlying module error disclosure"
+  ],
+  "successor_contract": {
+    "skill": {
+      "path": "skills/writing-ai-requirements/SKILL.md",
+      "sha256": "sha256:b04d8b8725781408d7dfe75353557dc668cf3d43ebff8d7d682528c0591ff41b",
+      "byte_length": 6280
+    },
+    "schema": {
+      "path": "schemas/requirements.schema.json",
+      "sha256": "sha256:a7ddf5395a8b19911d71a649af2bc7255a90368112070a0692dfef7b2c6f8abe",
+      "byte_length": 7815
+    },
+    "validator": {
+      "path": "lib/requirements.mjs",
+      "sha256": "sha256:d95cd60268eb46fdadcd3dd04ffb6309dfd4ded33594ac8d492bed26e5c17cae",
+      "byte_length": 31050
+    },
+    "replay_verifier": {
+      "path": "tests/helpers/frozen-requirements-runtime.mjs",
+      "sha256": "sha256:5f39093885f7cffe815f05d3a3fcf36a69502ab76578a463d3f0dcae47c1c427",
+      "byte_length": 15335
+    }
+  },
+  "history_policy": "All v13 evidence, invocation, request, result, raw, snapshot, and prior correction bytes remain immutable. Replay v13 only with its frozen contract; use v14 for the corrected semantic contract and verifier."
+}

@@ -1,0 +1,50 @@
+{
+  "evidence_version": 41,
+  "recorded_at": "2026-07-31T02:43:33.000Z",
+  "status": "genuine_runtime_portability_red_before_v41_helper",
+  "command": "node --test --test-reporter=tap tests/contracts/writing-ai-requirements-v41-portable-transcript.test.mjs",
+  "observed": {
+    "tests": 2,
+    "pass": 0,
+    "fail": 2,
+    "skipped": 0,
+    "todo": 0,
+    "v40_rejected_correct_cases": [
+      "genuine v35 replay with actual TMPDIR=/private/tmp",
+      "genuine v35 replay with one Node internal line/column-only change"
+    ],
+    "failure": "normalized transcript byte length mismatch"
+  },
+  "source_identities": [
+    {
+      "path": "docs/superpowers/specs/2026-07-31-writing-ai-requirements-v41-portable-transcript-design.md",
+      "sha256": "sha256:c2f6e17268a62a9991f318f7453255e911113373e0df4546b1a3007d6e9d4f49",
+      "byte_length": 6728
+    },
+    {
+      "path": "docs/superpowers/plans/2026-07-31-writing-ai-requirements-v41.md",
+      "sha256": "sha256:b15a770915f12c693b370780f36178d3bab1a4e439992e288d90e41510869f36",
+      "byte_length": 4585
+    },
+    {
+      "path": "tests/contracts/writing-ai-requirements-v41-portable-transcript.test.mjs",
+      "sha256": "sha256:c0dcecfcb11bb11ab35e8cdf67143dc8f0c0d6d8a73fc4b0bf810ef8a9349225",
+      "byte_length": 1831
+    },
+    {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v41-portability-red.tap",
+      "sha256": "sha256:fde5b0d7d7b06edea8b45863ad75c8e02f30423932af64c6f1fa5cc6cee36506",
+      "byte_length": 4208
+    },
+    {
+      "path": "test-results/skills/writing-ai-requirements-v41-v40-final-seal.json",
+      "sha256": "sha256:1f9e8234809314d5c010c428205120112327b645c07309c63bafe4b2a7cf0c0d",
+      "byte_length": 3190
+    },
+    {
+      "path": "tests/helpers/writing-ai-requirements-v40-transcript-integrity.mjs",
+      "sha256": "sha256:132391eadf002052f3877a4785ff5d251fb74993e555ff6fe6f2ce6ef1017834",
+      "byte_length": 10209
+    }
+  ]
+}

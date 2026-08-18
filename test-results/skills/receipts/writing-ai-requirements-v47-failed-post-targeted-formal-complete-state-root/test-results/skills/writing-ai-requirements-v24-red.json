@@ -1,0 +1,53 @@
+{
+  "evidence_version": 24,
+  "phase": "red",
+  "recorded_at": "2026-07-28T11:51:34Z",
+  "command": "node --test tests/contracts/writing-ai-requirements-v24-open-structural.test.mjs",
+  "exit_code": 1,
+  "tests": 2,
+  "passed": 1,
+  "failed": 1,
+  "matrix": {
+    "semantic_fields": 7,
+    "cases_per_field": 42,
+    "expected_calls_per_runtime": 294,
+    "current_calls_observed": 294,
+    "frozen_v24_calls_observed": 294,
+    "total_validator_calls_observed": 588,
+    "current_mismatches": 196,
+    "frozen_v24_mismatches": 196,
+    "total_mismatches": 392
+  },
+  "failure_classes_per_runtime": {
+    "reported_or_unseen_choices_accepted": 105,
+    "negative_boundary_rejected": 7,
+    "structured_product_declaration_not_supported": 84
+  },
+  "data_url_frozen_execution": {
+    "helper_loaded_from_data_url": true,
+    "frozen_runtime_materialized": true,
+    "complete_matrix_executed": true,
+    "counter_assertion_passed_before_semantic_assertion": true
+  },
+  "bindings": {
+    "test": {
+      "path": "tests/contracts/writing-ai-requirements-v24-open-structural.test.mjs",
+      "sha256": "sha256:ac8e851b603931765d0b09edd0e0554667b025e71f46ed62e196c75bc10824d3",
+      "byte_length": 10744
+    },
+    "provisional_replay_helper": {
+      "path": "tests/helpers/frozen-requirements-runtime.mjs",
+      "sha256": "sha256:e7acaf60409b49827d824a70eac42cd62be2bb843d2761155de19282baa858a9",
+      "byte_length": 23662
+    },
+    "provisional_frozen_validator": {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v24-validator.mjs",
+      "sha256": "sha256:646c235a1f336265b8b7958ec543e26b660f519604f2e25bdff7fce5be984f50",
+      "byte_length": 45761
+    }
+  },
+  "immutability": {
+    "status": "provisional_v24_only",
+    "historical_v21_v22_v23_files_modified": 0
+  }
+}

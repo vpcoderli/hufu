@@ -1,0 +1,215 @@
+TAP version 13
+# Subtest: v27 RED 1: prose atomicity leaks 126/168 and false-rejects 168/168
+not ok 1 - v27 RED 1: prose atomicity leaks 126/168 and false-rejects 168/168
+  ---
+  duration_ms: 453.094
+  type: 'test'
+  location: '/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/test-results/skills/snapshots/writing-ai-requirements-v27-red-v26-frame-gaps.test.mjs:326:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly deep-equal:
+    + actual - expected
+    
+      {
+    +   falseRejects: 168,
+    +   leaks: 126
+    -   falseRejects: 0,
+    -   leaks: 0
+      }
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+    leaks: 0
+    falseRejects: 0
+  actual:
+    leaks: 126
+    falseRejects: 168
+  operator: 'deepStrictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/test-results/skills/snapshots/writing-ai-requirements-v27-red-v26-frame-gaps.test.mjs:353:10)
+    async Test.run (node:internal/test_runner/test:1125:7)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:358:3)
+  ...
+# Subtest: v27 RED 2: became/remains role assertions are not authorized prose
+not ok 2 - v27 RED 2: became/remains role assertions are not authorized prose
+  ---
+  duration_ms: 41.296292
+  type: 'test'
+  location: '/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/test-results/skills/snapshots/writing-ai-requirements-v27-red-v26-frame-gaps.test.mjs:359:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    
+    84 !== 0
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 0
+  actual: 84
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/test-results/skills/snapshots/writing-ai-requirements-v27-red-v26-frame-gaps.test.mjs:368:10)
+    async Test.run (node:internal/test_runner/test:1125:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:787:7)
+  ...
+# Subtest: v27 RED 3: casing cannot change an explicit semantic classification
+not ok 3 - v27 RED 3: casing cannot change an explicit semantic classification
+  ---
+  duration_ms: 44.029334
+  type: 'test'
+  location: '/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/test-results/skills/snapshots/writing-ai-requirements-v27-red-v26-frame-gaps.test.mjs:371:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    
+    42 !== 0
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 0
+  actual: 42
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/test-results/skills/snapshots/writing-ai-requirements-v27-red-v26-frame-gaps.test.mjs:396:10)
+    async Test.run (node:internal/test_runner/test:1125:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:787:7)
+  ...
+# Subtest: v27 RED 4: quality prose cannot hide behind a matching constraint
+not ok 4 - v27 RED 4: quality prose cannot hide behind a matching constraint
+  ---
+  duration_ms: 12.67875
+  type: 'test'
+  location: '/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/test-results/skills/snapshots/writing-ai-requirements-v27-red-v26-frame-gaps.test.mjs:399:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    
+    21 !== 0
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 0
+  actual: 21
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/test-results/skills/snapshots/writing-ai-requirements-v27-red-v26-frame-gaps.test.mjs:407:10)
+    async Test.run (node:internal/test_runner/test:1125:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:787:7)
+  ...
+# Subtest: v27 RED 5: redaction representation has Schema/runtime parity
+not ok 5 - v27 RED 5: redaction representation has Schema/runtime parity
+  ---
+  duration_ms: 25.382042
+  type: 'test'
+  location: '/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/test-results/skills/snapshots/writing-ai-requirements-v27-red-v26-frame-gaps.test.mjs:410:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    
+    0 !== 42
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 42
+  actual: 0
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/test-results/skills/snapshots/writing-ai-requirements-v27-red-v26-frame-gaps.test.mjs:434:10)
+    async Test.run (node:internal/test_runner/test:1125:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:787:7)
+  ...
+# Subtest: v27 RED 6: mutable helper authorizes only current v27
+not ok 6 - v27 RED 6: mutable helper authorizes only current v27
+  ---
+  duration_ms: 4.170042
+  type: 'test'
+  location: '/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/test-results/skills/snapshots/writing-ai-requirements-v27-red-v26-frame-gaps.test.mjs:437:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly deep-equal:
+    + actual - expected
+    
+      {
+    +   v25: 25,
+    -   v25: null,
+        v26: null,
+    +   v27: null
+    -   v27: 27
+      }
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+    v25: ~
+    v26: ~
+    v27: 27
+  actual:
+    v25: 25
+    v26: ~
+    v27: ~
+  operator: 'deepStrictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/test-results/skills/snapshots/writing-ai-requirements-v27-red-v26-frame-gaps.test.mjs:446:10)
+    async Test.run (node:internal/test_runner/test:1125:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:787:7)
+  ...
+# Subtest: v27 RED 7: v26 path-drift claim has an append-only original-cause replay
+ok 7 - v27 RED 7: v26 path-drift claim has an append-only original-cause replay
+  ---
+  duration_ms: 0.620583
+  type: 'test'
+  ...
+# Subtest: v27 RED 8: a v27 verifier and hostile-decoy provenance exist
+not ok 8 - v27 RED 8: a v27 verifier and hostile-decoy provenance exist
+  ---
+  duration_ms: 0.175084
+  type: 'test'
+  location: '/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/test-results/skills/snapshots/writing-ai-requirements-v27-red-v26-frame-gaps.test.mjs:472:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly deep-equal:
+    + actual - expected
+    
+      {
+    +   policy26: 26,
+    +   policy27: null,
+    +   v27DescriptorMutation: false,
+    +   v27HostileDecoy: false,
+    +   v27PathReplacement: false
+    -   policy26: null,
+    -   policy27: 27,
+    -   v27DescriptorMutation: true,
+    -   v27HostileDecoy: true,
+    -   v27PathReplacement: true
+      }
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+    policy26: ~
+    policy27: 27
+    v27HostileDecoy: true
+    v27PathReplacement: true
+    v27DescriptorMutation: true
+  actual:
+    policy26: 26
+    policy27: ~
+    v27HostileDecoy: false
+    v27PathReplacement: false
+    v27DescriptorMutation: false
+  operator: 'deepStrictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/test-results/skills/snapshots/writing-ai-requirements-v27-red-v26-frame-gaps.test.mjs:491:10)
+    async Test.run (node:internal/test_runner/test:1125:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:787:7)
+  ...
+1..8
+# tests 8
+# suites 0
+# pass 1
+# fail 7
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 624.385959

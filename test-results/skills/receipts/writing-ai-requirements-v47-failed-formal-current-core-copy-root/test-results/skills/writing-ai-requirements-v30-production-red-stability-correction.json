@@ -1,0 +1,52 @@
+{
+  "correction_version": 1,
+  "recorded_at": "2026-07-29T12:20:47.000Z",
+  "status": "append_only_historical_correction",
+  "supersedes_replay_claim_only": {
+    "path": "test-results/skills/writing-ai-requirements-v30-red.json",
+    "sha256": "sha256:09f4ee9161b17195be59eb9131a520651652006b3541dd3ad8ef6a5e0f390a55",
+    "byte_length": 3631,
+    "preserved": true
+  },
+  "immutable_original": {
+    "test": {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v30-production-red.test.mjs",
+      "sha256": "sha256:ae19cd5cd10d625487b07420a0f348de34b0e3062d1bcd9d8f7eb60b487d92ec",
+      "byte_length": 9476
+    },
+    "tap": {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v30-production-red.tap",
+      "sha256": "sha256:8401d20aed82458c2386bf50be0baf8af5ffe7d789b7b23e904fc0f1c5617cb8",
+      "byte_length": 4394
+    }
+  },
+  "finding": {
+    "original_observation": {
+      "tests": 6,
+      "pass": 2,
+      "fail": 4
+    },
+    "unstable_identity_paths": [
+      "skills/writing-ai-requirements/SKILL.md",
+      "schemas/requirements.schema.json",
+      "lib/requirements.mjs"
+    ],
+    "corrected_claim": "The saved v30 TAP is an immutable historical observation, but the test is not replay-stable after the v30 production paths advance.",
+    "post_successor_observation": {
+      "reported_tests_including_failed_hook": 7,
+      "pass": 1,
+      "fail": 6,
+      "first_failure": "live Skill identity mismatch",
+      "hook_noise": true
+    }
+  },
+  "remediation": {
+    "successor_version": 31,
+    "rebound_test": "test-results/skills/snapshots/writing-ai-requirements-v31-v30-production-red-rebound.test.mjs",
+    "requires_mutable_production_path": false,
+    "expected_semantic_tests": 6,
+    "expected_pass": 2,
+    "expected_fail": 4
+  },
+  "history_policy": "The original v30 RED test, TAP, record, and all v30 evaluator/frozen evidence remain immutable. This correction changes only replay interpretation."
+}

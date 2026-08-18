@@ -1,0 +1,908 @@
+{
+  "evidence_version": 45,
+  "recorded_at": "2026-07-31T07:59:47.753Z",
+  "status": "controller_isolation_verified",
+  "authority": "content_hash_and_length_only",
+  "predecessor_seal": {
+    "path": "test-results/skills/writing-ai-requirements-v45-v44-final-seal.json",
+    "sha256": "sha256:733a47ac676cf4a66b72eb0c3533d44678e9fdb5865310182e20dbb13b8c2f0f",
+    "byte_length": 6365,
+    "sealed_files": 25
+  },
+  "quality_red": {
+    "path": "test-results/skills/writing-ai-requirements-v45-red.json",
+    "tests": 4,
+    "pass": 0,
+    "fail": 4,
+    "pre_green": true
+  },
+  "implementation_red": {
+    "path": "test-results/skills/snapshots/writing-ai-requirements-v45-implementation-red.tap",
+    "tests": 18,
+    "pass": 0,
+    "fail": 18,
+    "cause": "missing_v45_authority"
+  },
+  "diagnostic_probe": {
+    "path": "test-results/skills/writing-ai-requirements-v45-diagnostic-prototype.json",
+    "runtime_versions": 13,
+    "archive_traces": 39,
+    "collision_traces": 13,
+    "unique_roots": 39,
+    "all_roots_absent": true,
+    "presentation_suffix_events": 8,
+    "user_collision_visible": true,
+    "raw_trailing_event_vector": {
+      "20.0.0": [],
+      "20.10.0": [],
+      "20.20.2": [],
+      "21.0.0": [],
+      "21.7.3": [],
+      "22.0.0": [],
+      "22.23.2": [
+        "test:summary"
+      ],
+      "23.0.0": [
+        "test:summary"
+      ],
+      "23.11.1": [
+        "test:summary"
+      ],
+      "24.0.0": [
+        "test:summary"
+      ],
+      "24.14.1": [
+        "test:summary"
+      ],
+      "25.0.0": [
+        "test:summary"
+      ],
+      "25.9.0": [
+        "test:summary"
+      ]
+    }
+  },
+  "controller_protocol": {
+    "request_protocol": "ai-sdlc-v45-controller-request-v1",
+    "request_max_bytes": 65536,
+    "response_protocol": "ai-sdlc-v45-controller-response-v1",
+    "response_max_bytes": 131072,
+    "controller_environment_keys": [
+      "PATH",
+      "LANG",
+      "LC_ALL",
+      "TZ",
+      "PWD",
+      "TMPDIR"
+    ],
+    "nested_environment_keys": [
+      "PATH",
+      "LANG",
+      "LC_ALL",
+      "TZ",
+      "PWD"
+    ],
+    "main_global_environment_mutation": false,
+    "module_global_coordination": false,
+    "source_execution": "verified_buffer_as_eval_text",
+    "fixed_failure_classification": "exact_marker_observed_calls_sequence_tree_and_semantic_state"
+  },
+  "runtime_matrix": [
+    "20.0.0",
+    "20.10.0",
+    "20.20.2",
+    "21.0.0",
+    "21.7.3",
+    "22.0.0",
+    "22.23.2",
+    "23.0.0",
+    "23.11.1",
+    "24.0.0",
+    "24.14.1",
+    "25.0.0",
+    "25.9.0"
+  ],
+  "fixed_failure_points": [
+    "lane_a_tap",
+    "lane_b_semantic",
+    "lane_b_tap"
+  ],
+  "semantic_snapshots": [
+    {
+      "archive_id": "v35-production-red",
+      "sha256": "sha256:26a90cc5bd62bad2b9649ce17b5e660607e8541995a2b02b5efecae09ac8b8ea",
+      "byte_length": 1439
+    },
+    {
+      "archive_id": "v36-own-key-red",
+      "sha256": "sha256:6a8f6f16645e80ea4460142b451e70d0ae86e02433ab11989ad40209d2d35ead",
+      "byte_length": 1961
+    },
+    {
+      "archive_id": "v37-fixed-error-red",
+      "sha256": "sha256:40ac6dbcf4a1085484a31e6e1b0b21641f7a66682100043f62004d1caacb39d7",
+      "byte_length": 4020
+    }
+  ],
+  "verification": {
+    "current_contract": {
+      "tests": 18,
+      "pass": 18,
+      "fail": 0,
+      "skipped": 0,
+      "todo": 0
+    },
+    "copied_content_contract": {
+      "tests": 18,
+      "pass": 18,
+      "fail": 0,
+      "skipped": 0,
+      "todo": 0
+    },
+    "exact_runtime_matrix": {
+      "versions": 13,
+      "tests_per_version": 18,
+      "fail": 0
+    },
+    "targeted": {
+      "tests": 215,
+      "pass": 215,
+      "fail": 0
+    },
+    "full": {
+      "tests": 1010,
+      "pass": 1005,
+      "expected_future_skill_enoent": 5,
+      "unexpected_failures": 0
+    }
+  },
+  "evaluator": {
+    "required": false,
+    "attempts": 0,
+    "artifacts_created": 0
+  },
+  "next_skill_started": false,
+  "files": [
+    {
+      "path": "docs/superpowers/plans/2026-07-31-writing-ai-requirements-v45.md",
+      "sha256": "sha256:d99deb838aef4c0336cac5df6d15d17a0026e9a70bd995dc8aabb87a0303a757",
+      "byte_length": 23760
+    },
+    {
+      "path": "docs/superpowers/specs/2026-07-31-writing-ai-requirements-v45-controller-isolation-design.md",
+      "sha256": "sha256:ff3941cf290c2035d3fa8bce9b72d6f0004ea48067692ff6dfc7354262b96577",
+      "byte_length": 18996
+    },
+    {
+      "path": "test-results/skills/prototypes/writing-ai-requirements-v45-diagnostic-collision.test.mjs",
+      "sha256": "sha256:70b26acceabdac28a1e51ed1ec3f4fb18c5f2ad54abf8f2b187cb0578f1466a0",
+      "byte_length": 174
+    },
+    {
+      "path": "test-results/skills/prototypes/writing-ai-requirements-v45-diagnostic-probe.mjs",
+      "sha256": "sha256:200bb2e74b965aa30db87196db1f11d64510bd521b93d959886cbff9c7b4c242",
+      "byte_length": 13581
+    },
+    {
+      "path": "test-results/skills/red-contracts/writing-ai-requirements-v45-v44-quality-red.test.mjs",
+      "sha256": "sha256:79ad430fc37c2b81570b819f13bababf64bf3a853c09c5a92863a528deaf7262",
+      "byte_length": 5550
+    },
+    {
+      "path": "test-results/skills/refreshers/writing-ai-requirements-v45-aggregate-refresh.mjs",
+      "sha256": "sha256:b07759b56151e8314cc76100a6a3975c07db8c13ecacdd7de06cd3d3f0ddeaed",
+      "byte_length": 6434
+    },
+    {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v45-implementation-red.tap",
+      "sha256": "sha256:c2c503246ea6210f9b647f0d13cdf82912decac3660b97e7aaaa41fadc50a2ce",
+      "byte_length": 27211
+    },
+    {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v45-v35-semantic.jsonl",
+      "sha256": "sha256:26a90cc5bd62bad2b9649ce17b5e660607e8541995a2b02b5efecae09ac8b8ea",
+      "byte_length": 1439
+    },
+    {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v45-v36-semantic.jsonl",
+      "sha256": "sha256:6a8f6f16645e80ea4460142b451e70d0ae86e02433ab11989ad40209d2d35ead",
+      "byte_length": 1961
+    },
+    {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v45-v37-semantic.jsonl",
+      "sha256": "sha256:40ac6dbcf4a1085484a31e6e1b0b21641f7a66682100043f62004d1caacb39d7",
+      "byte_length": 4020
+    },
+    {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v45-v44-quality-red.tap",
+      "sha256": "sha256:d152608df9da104948b92eef5d47da79a796394351fb771a6ee8e9527a5a840d",
+      "byte_length": 6696
+    },
+    {
+      "path": "test-results/skills/writing-ai-requirements-v45-diagnostic-prototype.json",
+      "sha256": "sha256:1bd4f976e04648a57acb149b59c823d35c0a64b2d46953be31c788c0f8a196fe",
+      "byte_length": 1336433
+    },
+    {
+      "path": "test-results/skills/writing-ai-requirements-v45-red.json",
+      "sha256": "sha256:51ad7e601ac59ddde49882f4b0ecee62bfe9486cd1ceb3e433f38ce5f1d38ecd",
+      "byte_length": 3126
+    },
+    {
+      "path": "test-results/skills/writing-ai-requirements-v45-v44-final-seal.json",
+      "sha256": "sha256:733a47ac676cf4a66b72eb0c3533d44678e9fdb5865310182e20dbb13b8c2f0f",
+      "byte_length": 6365
+    },
+    {
+      "path": "tests/contracts/writing-ai-requirements-v45-controller-isolation.test.mjs",
+      "sha256": "sha256:66136d1e5a4c3c046c3c9edb906c04b8189c35e4dd9e168d479c3418345be003",
+      "byte_length": 54826
+    },
+    {
+      "path": "tests/helpers/writing-ai-requirements-v45-controller-isolation.mjs",
+      "sha256": "sha256:680079a47895657311ddd6c12587e6daf5e4b942813f03ca86625daacaa9bf16",
+      "byte_length": 28213
+    },
+    {
+      "path": "tests/helpers/writing-ai-requirements-v45-lane-controller.mjs",
+      "sha256": "sha256:05fd8802cc817165ce4280272de32e578c86375ae7837d27c8c20bc51390b96a",
+      "byte_length": 19901
+    },
+    {
+      "path": "tests/helpers/writing-ai-requirements-v45-semantic-reporter.mjs",
+      "sha256": "sha256:92ad736db1c82f5cca5540b9e00bddec17734c6d7ab07b33d5d5c10961cd9238",
+      "byte_length": 3135
+    }
+  ],
+  "fixed_failure_cleanup": {
+    "collector": {
+      "path": "test-results/skills/refreshers/writing-ai-requirements-v45-aggregate-refresh.mjs",
+      "sha256": "sha256:b07759b56151e8314cc76100a6a3975c07db8c13ecacdd7de06cd3d3f0ddeaed",
+      "byte_length": 6434
+    },
+    "collected_at": "2026-07-31T07:59:47.754Z",
+    "receipts": [
+      {
+        "failure_point": "lane_a_tap",
+        "error_marker": "AI_SDLC_V45_FIXED_LANE_A_TAP",
+        "error_message": "AI_SDLC_V45_FIXED_LANE_A_TAP:selected lane A TAP child failure",
+        "controller_response": {
+          "protocol": "ai-sdlc-v45-controller-response-v1",
+          "lane": "lane_a",
+          "archive_id": "v35-production-red",
+          "outcome": "fixed_failure",
+          "runtime_version": "24.14.1",
+          "runtime_exec_path": "/usr/local/bin/node",
+          "temporary_root": "/private/var/folders/f8/b7htr3k12zj23bbyrr2jq1g40000gn/T/ai-sdlc-v45-invocation-v35-production-red-fgCgI2/ai-sdlc-v39-v35-production-red-8uWNqs",
+          "root_absent_after_return": true,
+          "real_child_returned": true,
+          "child_calls": {
+            "tap": 1,
+            "semantic": 0,
+            "extra_tap": 0
+          },
+          "sequence": [
+            "lane_a_controller_started",
+            "lane_a_tap_returned",
+            "lane_a_root_absent"
+          ],
+          "tap": null,
+          "semantic_protocol": null,
+          "tree_verifications": [],
+          "error_message": "AI_SDLC_V45_FIXED_LANE_A_TAP:selected lane A TAP child failure"
+        },
+        "invocation_parent": {
+          "temporary_root": "/private/var/folders/f8/b7htr3k12zj23bbyrr2jq1g40000gn/T/ai-sdlc-v45-invocation-v35-production-red-fgCgI2",
+          "root_absent_after_return": true
+        },
+        "caller_tmpdir": {
+          "before": {
+            "present": true,
+            "value": "/var/folders/f8/b7htr3k12zj23bbyrr2jq1g40000gn/T/",
+            "writable": true,
+            "enumerable": true,
+            "configurable": true
+          },
+          "after": {
+            "present": true,
+            "value": "/var/folders/f8/b7htr3k12zj23bbyrr2jq1g40000gn/T/",
+            "writable": true,
+            "enumerable": true,
+            "configurable": true
+          },
+          "unchanged": true
+        },
+        "queued_success": {
+          "queued": true,
+          "outcome": "success",
+          "runtime_version": "24.14.1",
+          "runtime_exec_path": "/usr/local/bin/node",
+          "sequence": [
+            "invocation_parent_created",
+            "lane_a_started",
+            "lane_a_returned",
+            "lane_a_root_absent",
+            "lane_b_started",
+            "lane_b_returned",
+            "lane_b_root_absent",
+            "invocation_parent_absent"
+          ],
+          "lane_a": {
+            "protocol": "ai-sdlc-v45-controller-response-v1",
+            "lane": "lane_a",
+            "archive_id": "v35-production-red",
+            "outcome": "success",
+            "runtime_version": "24.14.1",
+            "runtime_exec_path": "/usr/local/bin/node",
+            "temporary_root": "/private/var/folders/f8/b7htr3k12zj23bbyrr2jq1g40000gn/T/ai-sdlc-v45-invocation-v35-production-red-7Wn9Fr/ai-sdlc-v39-v35-production-red-4Un75Q",
+            "root_absent_after_return": true,
+            "real_child_returned": true,
+            "child_calls": {
+              "tap": 1,
+              "semantic": 0,
+              "extra_tap": 0
+            },
+            "sequence": [
+              "lane_a_controller_started",
+              "lane_a_tap_returned",
+              "lane_a_root_absent"
+            ],
+            "tap": {
+              "actual_exec_path": "/usr/local/bin/node",
+              "counts": {
+                "tests": 8,
+                "pass": 5,
+                "fail": 3,
+                "skipped": 0,
+                "todo": 0
+              },
+              "passing_subtests": [
+                "v34 evaluator evidence and all ten frozen inputs remain byte-bound",
+                "the unmodified current reviewed policy is a valid control",
+                "stop with audited explicit forms generates safely",
+                "run with audited explicit forms generates safely",
+                "plan with audited explicit forms generates safely"
+              ],
+              "failing_subtests": [
+                "stop without a complete explicit override is rejected",
+                "run without a complete explicit override is rejected",
+                "plan without a complete explicit override is rejected"
+              ]
+            },
+            "semantic_protocol": null,
+            "tree_verifications": [],
+            "error_message": null
+          },
+          "lane_b": {
+            "protocol": "ai-sdlc-v45-controller-response-v1",
+            "lane": "lane_b",
+            "archive_id": "v35-production-red",
+            "outcome": "success",
+            "runtime_version": "24.14.1",
+            "runtime_exec_path": "/usr/local/bin/node",
+            "temporary_root": "/private/var/folders/f8/b7htr3k12zj23bbyrr2jq1g40000gn/T/ai-sdlc-v45-invocation-v35-production-red-7Wn9Fr/ai-sdlc-v39-v35-production-red-t1gfjM",
+            "root_absent_after_return": true,
+            "real_child_returned": true,
+            "child_calls": {
+              "tap": 0,
+              "semantic": 1,
+              "extra_tap": 1
+            },
+            "sequence": [
+              "lane_b_controller_started",
+              "tree_before_semantic",
+              "semantic_returned",
+              "tree_after_semantic",
+              "extra_tap_returned",
+              "tree_after_extra_tap",
+              "lane_b_root_absent"
+            ],
+            "tap": {
+              "actual_exec_path": "/usr/local/bin/node",
+              "counts": {
+                "tests": 8,
+                "pass": 5,
+                "fail": 3,
+                "skipped": 0,
+                "todo": 0
+              },
+              "passing_subtests": [
+                "v34 evaluator evidence and all ten frozen inputs remain byte-bound",
+                "the unmodified current reviewed policy is a valid control",
+                "stop with audited explicit forms generates safely",
+                "run with audited explicit forms generates safely",
+                "plan with audited explicit forms generates safely"
+              ],
+              "failing_subtests": [
+                "stop without a complete explicit override is rejected",
+                "run without a complete explicit override is rejected",
+                "plan without a complete explicit override is rejected"
+              ]
+            },
+            "semantic_protocol": {
+              "actual_exec_path": "/usr/local/bin/node",
+              "tests": 8,
+              "pass": 5,
+              "fail": 3,
+              "skipped": 0,
+              "todo": 0,
+              "stdout_events": 0,
+              "stderr_events": 0,
+              "user_diagnostic_events": 0,
+              "unsupported_events": 0,
+              "byte_length": 1439,
+              "sha256": "sha256:26a90cc5bd62bad2b9649ce17b5e660607e8541995a2b02b5efecae09ac8b8ea"
+            },
+            "tree_verifications": [
+              {
+                "phase": "before_semantic_child",
+                "manifest_sha256": "sha256:6cef9d0e1698d9cde9d7f655c6d7fd9f393dfb59334933f8bbb18b1eb8ab6b70",
+                "manifest_byte_length": 5501,
+                "file_count": 21
+              },
+              {
+                "phase": "after_semantic_child",
+                "manifest_sha256": "sha256:6cef9d0e1698d9cde9d7f655c6d7fd9f393dfb59334933f8bbb18b1eb8ab6b70",
+                "manifest_byte_length": 5501,
+                "file_count": 21
+              },
+              {
+                "phase": "after_extra_tap_child",
+                "manifest_sha256": "sha256:6cef9d0e1698d9cde9d7f655c6d7fd9f393dfb59334933f8bbb18b1eb8ab6b70",
+                "manifest_byte_length": 5501,
+                "file_count": 21
+              }
+            ],
+            "error_message": null
+          },
+          "invocation_parent": {
+            "temporary_root": "/private/var/folders/f8/b7htr3k12zj23bbyrr2jq1g40000gn/T/ai-sdlc-v45-invocation-v35-production-red-7Wn9Fr",
+            "root_absent_after_return": true
+          }
+        }
+      },
+      {
+        "failure_point": "lane_b_semantic",
+        "error_marker": "AI_SDLC_V45_FIXED_LANE_B_SEMANTIC",
+        "error_message": "AI_SDLC_V45_FIXED_LANE_B_SEMANTIC:selected lane B semantic child failure",
+        "controller_response": {
+          "protocol": "ai-sdlc-v45-controller-response-v1",
+          "lane": "lane_b",
+          "archive_id": "v35-production-red",
+          "outcome": "fixed_failure",
+          "runtime_version": "24.14.1",
+          "runtime_exec_path": "/usr/local/bin/node",
+          "temporary_root": "/private/var/folders/f8/b7htr3k12zj23bbyrr2jq1g40000gn/T/ai-sdlc-v45-invocation-v35-production-red-PhCOa0/ai-sdlc-v39-v35-production-red-OjtuFD",
+          "root_absent_after_return": true,
+          "real_child_returned": true,
+          "child_calls": {
+            "tap": 0,
+            "semantic": 1,
+            "extra_tap": 0
+          },
+          "sequence": [
+            "lane_b_controller_started",
+            "tree_before_semantic",
+            "semantic_returned",
+            "lane_b_root_absent"
+          ],
+          "tap": null,
+          "semantic_protocol": null,
+          "tree_verifications": [
+            {
+              "phase": "before_semantic_child",
+              "manifest_sha256": "sha256:6cef9d0e1698d9cde9d7f655c6d7fd9f393dfb59334933f8bbb18b1eb8ab6b70",
+              "manifest_byte_length": 5501,
+              "file_count": 21
+            }
+          ],
+          "error_message": "AI_SDLC_V45_FIXED_LANE_B_SEMANTIC:selected lane B semantic child failure"
+        },
+        "invocation_parent": {
+          "temporary_root": "/private/var/folders/f8/b7htr3k12zj23bbyrr2jq1g40000gn/T/ai-sdlc-v45-invocation-v35-production-red-PhCOa0",
+          "root_absent_after_return": true
+        },
+        "caller_tmpdir": {
+          "before": {
+            "present": true,
+            "value": "/var/folders/f8/b7htr3k12zj23bbyrr2jq1g40000gn/T/",
+            "writable": true,
+            "enumerable": true,
+            "configurable": true
+          },
+          "after": {
+            "present": true,
+            "value": "/var/folders/f8/b7htr3k12zj23bbyrr2jq1g40000gn/T/",
+            "writable": true,
+            "enumerable": true,
+            "configurable": true
+          },
+          "unchanged": true
+        },
+        "queued_success": {
+          "queued": true,
+          "outcome": "success",
+          "runtime_version": "24.14.1",
+          "runtime_exec_path": "/usr/local/bin/node",
+          "sequence": [
+            "invocation_parent_created",
+            "lane_a_started",
+            "lane_a_returned",
+            "lane_a_root_absent",
+            "lane_b_started",
+            "lane_b_returned",
+            "lane_b_root_absent",
+            "invocation_parent_absent"
+          ],
+          "lane_a": {
+            "protocol": "ai-sdlc-v45-controller-response-v1",
+            "lane": "lane_a",
+            "archive_id": "v35-production-red",
+            "outcome": "success",
+            "runtime_version": "24.14.1",
+            "runtime_exec_path": "/usr/local/bin/node",
+            "temporary_root": "/private/var/folders/f8/b7htr3k12zj23bbyrr2jq1g40000gn/T/ai-sdlc-v45-invocation-v35-production-red-s6CFY5/ai-sdlc-v39-v35-production-red-eqzOpW",
+            "root_absent_after_return": true,
+            "real_child_returned": true,
+            "child_calls": {
+              "tap": 1,
+              "semantic": 0,
+              "extra_tap": 0
+            },
+            "sequence": [
+              "lane_a_controller_started",
+              "lane_a_tap_returned",
+              "lane_a_root_absent"
+            ],
+            "tap": {
+              "actual_exec_path": "/usr/local/bin/node",
+              "counts": {
+                "tests": 8,
+                "pass": 5,
+                "fail": 3,
+                "skipped": 0,
+                "todo": 0
+              },
+              "passing_subtests": [
+                "v34 evaluator evidence and all ten frozen inputs remain byte-bound",
+                "the unmodified current reviewed policy is a valid control",
+                "stop with audited explicit forms generates safely",
+                "run with audited explicit forms generates safely",
+                "plan with audited explicit forms generates safely"
+              ],
+              "failing_subtests": [
+                "stop without a complete explicit override is rejected",
+                "run without a complete explicit override is rejected",
+                "plan without a complete explicit override is rejected"
+              ]
+            },
+            "semantic_protocol": null,
+            "tree_verifications": [],
+            "error_message": null
+          },
+          "lane_b": {
+            "protocol": "ai-sdlc-v45-controller-response-v1",
+            "lane": "lane_b",
+            "archive_id": "v35-production-red",
+            "outcome": "success",
+            "runtime_version": "24.14.1",
+            "runtime_exec_path": "/usr/local/bin/node",
+            "temporary_root": "/private/var/folders/f8/b7htr3k12zj23bbyrr2jq1g40000gn/T/ai-sdlc-v45-invocation-v35-production-red-s6CFY5/ai-sdlc-v39-v35-production-red-ghAeOu",
+            "root_absent_after_return": true,
+            "real_child_returned": true,
+            "child_calls": {
+              "tap": 0,
+              "semantic": 1,
+              "extra_tap": 1
+            },
+            "sequence": [
+              "lane_b_controller_started",
+              "tree_before_semantic",
+              "semantic_returned",
+              "tree_after_semantic",
+              "extra_tap_returned",
+              "tree_after_extra_tap",
+              "lane_b_root_absent"
+            ],
+            "tap": {
+              "actual_exec_path": "/usr/local/bin/node",
+              "counts": {
+                "tests": 8,
+                "pass": 5,
+                "fail": 3,
+                "skipped": 0,
+                "todo": 0
+              },
+              "passing_subtests": [
+                "v34 evaluator evidence and all ten frozen inputs remain byte-bound",
+                "the unmodified current reviewed policy is a valid control",
+                "stop with audited explicit forms generates safely",
+                "run with audited explicit forms generates safely",
+                "plan with audited explicit forms generates safely"
+              ],
+              "failing_subtests": [
+                "stop without a complete explicit override is rejected",
+                "run without a complete explicit override is rejected",
+                "plan without a complete explicit override is rejected"
+              ]
+            },
+            "semantic_protocol": {
+              "actual_exec_path": "/usr/local/bin/node",
+              "tests": 8,
+              "pass": 5,
+              "fail": 3,
+              "skipped": 0,
+              "todo": 0,
+              "stdout_events": 0,
+              "stderr_events": 0,
+              "user_diagnostic_events": 0,
+              "unsupported_events": 0,
+              "byte_length": 1439,
+              "sha256": "sha256:26a90cc5bd62bad2b9649ce17b5e660607e8541995a2b02b5efecae09ac8b8ea"
+            },
+            "tree_verifications": [
+              {
+                "phase": "before_semantic_child",
+                "manifest_sha256": "sha256:6cef9d0e1698d9cde9d7f655c6d7fd9f393dfb59334933f8bbb18b1eb8ab6b70",
+                "manifest_byte_length": 5501,
+                "file_count": 21
+              },
+              {
+                "phase": "after_semantic_child",
+                "manifest_sha256": "sha256:6cef9d0e1698d9cde9d7f655c6d7fd9f393dfb59334933f8bbb18b1eb8ab6b70",
+                "manifest_byte_length": 5501,
+                "file_count": 21
+              },
+              {
+                "phase": "after_extra_tap_child",
+                "manifest_sha256": "sha256:6cef9d0e1698d9cde9d7f655c6d7fd9f393dfb59334933f8bbb18b1eb8ab6b70",
+                "manifest_byte_length": 5501,
+                "file_count": 21
+              }
+            ],
+            "error_message": null
+          },
+          "invocation_parent": {
+            "temporary_root": "/private/var/folders/f8/b7htr3k12zj23bbyrr2jq1g40000gn/T/ai-sdlc-v45-invocation-v35-production-red-s6CFY5",
+            "root_absent_after_return": true
+          }
+        }
+      },
+      {
+        "failure_point": "lane_b_tap",
+        "error_marker": "AI_SDLC_V45_FIXED_LANE_B_TAP",
+        "error_message": "AI_SDLC_V45_FIXED_LANE_B_TAP:selected lane B TAP child failure",
+        "controller_response": {
+          "protocol": "ai-sdlc-v45-controller-response-v1",
+          "lane": "lane_b",
+          "archive_id": "v35-production-red",
+          "outcome": "fixed_failure",
+          "runtime_version": "24.14.1",
+          "runtime_exec_path": "/usr/local/bin/node",
+          "temporary_root": "/private/var/folders/f8/b7htr3k12zj23bbyrr2jq1g40000gn/T/ai-sdlc-v45-invocation-v35-production-red-LZjMHd/ai-sdlc-v39-v35-production-red-B3nUf9",
+          "root_absent_after_return": true,
+          "real_child_returned": true,
+          "child_calls": {
+            "tap": 0,
+            "semantic": 1,
+            "extra_tap": 1
+          },
+          "sequence": [
+            "lane_b_controller_started",
+            "tree_before_semantic",
+            "semantic_returned",
+            "tree_after_semantic",
+            "extra_tap_returned",
+            "tree_after_extra_tap",
+            "lane_b_root_absent"
+          ],
+          "tap": null,
+          "semantic_protocol": {
+            "actual_exec_path": "/usr/local/bin/node",
+            "tests": 8,
+            "pass": 5,
+            "fail": 3,
+            "skipped": 0,
+            "todo": 0,
+            "stdout_events": 0,
+            "stderr_events": 0,
+            "user_diagnostic_events": 0,
+            "unsupported_events": 0,
+            "byte_length": 1439,
+            "sha256": "sha256:26a90cc5bd62bad2b9649ce17b5e660607e8541995a2b02b5efecae09ac8b8ea"
+          },
+          "tree_verifications": [
+            {
+              "phase": "before_semantic_child",
+              "manifest_sha256": "sha256:6cef9d0e1698d9cde9d7f655c6d7fd9f393dfb59334933f8bbb18b1eb8ab6b70",
+              "manifest_byte_length": 5501,
+              "file_count": 21
+            },
+            {
+              "phase": "after_semantic_child",
+              "manifest_sha256": "sha256:6cef9d0e1698d9cde9d7f655c6d7fd9f393dfb59334933f8bbb18b1eb8ab6b70",
+              "manifest_byte_length": 5501,
+              "file_count": 21
+            },
+            {
+              "phase": "after_extra_tap_child",
+              "manifest_sha256": "sha256:6cef9d0e1698d9cde9d7f655c6d7fd9f393dfb59334933f8bbb18b1eb8ab6b70",
+              "manifest_byte_length": 5501,
+              "file_count": 21
+            }
+          ],
+          "error_message": "AI_SDLC_V45_FIXED_LANE_B_TAP:selected lane B TAP child failure"
+        },
+        "invocation_parent": {
+          "temporary_root": "/private/var/folders/f8/b7htr3k12zj23bbyrr2jq1g40000gn/T/ai-sdlc-v45-invocation-v35-production-red-LZjMHd",
+          "root_absent_after_return": true
+        },
+        "caller_tmpdir": {
+          "before": {
+            "present": true,
+            "value": "/var/folders/f8/b7htr3k12zj23bbyrr2jq1g40000gn/T/",
+            "writable": true,
+            "enumerable": true,
+            "configurable": true
+          },
+          "after": {
+            "present": true,
+            "value": "/var/folders/f8/b7htr3k12zj23bbyrr2jq1g40000gn/T/",
+            "writable": true,
+            "enumerable": true,
+            "configurable": true
+          },
+          "unchanged": true
+        },
+        "queued_success": {
+          "queued": true,
+          "outcome": "success",
+          "runtime_version": "24.14.1",
+          "runtime_exec_path": "/usr/local/bin/node",
+          "sequence": [
+            "invocation_parent_created",
+            "lane_a_started",
+            "lane_a_returned",
+            "lane_a_root_absent",
+            "lane_b_started",
+            "lane_b_returned",
+            "lane_b_root_absent",
+            "invocation_parent_absent"
+          ],
+          "lane_a": {
+            "protocol": "ai-sdlc-v45-controller-response-v1",
+            "lane": "lane_a",
+            "archive_id": "v35-production-red",
+            "outcome": "success",
+            "runtime_version": "24.14.1",
+            "runtime_exec_path": "/usr/local/bin/node",
+            "temporary_root": "/private/var/folders/f8/b7htr3k12zj23bbyrr2jq1g40000gn/T/ai-sdlc-v45-invocation-v35-production-red-rFhUQ9/ai-sdlc-v39-v35-production-red-htlpcY",
+            "root_absent_after_return": true,
+            "real_child_returned": true,
+            "child_calls": {
+              "tap": 1,
+              "semantic": 0,
+              "extra_tap": 0
+            },
+            "sequence": [
+              "lane_a_controller_started",
+              "lane_a_tap_returned",
+              "lane_a_root_absent"
+            ],
+            "tap": {
+              "actual_exec_path": "/usr/local/bin/node",
+              "counts": {
+                "tests": 8,
+                "pass": 5,
+                "fail": 3,
+                "skipped": 0,
+                "todo": 0
+              },
+              "passing_subtests": [
+                "v34 evaluator evidence and all ten frozen inputs remain byte-bound",
+                "the unmodified current reviewed policy is a valid control",
+                "stop with audited explicit forms generates safely",
+                "run with audited explicit forms generates safely",
+                "plan with audited explicit forms generates safely"
+              ],
+              "failing_subtests": [
+                "stop without a complete explicit override is rejected",
+                "run without a complete explicit override is rejected",
+                "plan without a complete explicit override is rejected"
+              ]
+            },
+            "semantic_protocol": null,
+            "tree_verifications": [],
+            "error_message": null
+          },
+          "lane_b": {
+            "protocol": "ai-sdlc-v45-controller-response-v1",
+            "lane": "lane_b",
+            "archive_id": "v35-production-red",
+            "outcome": "success",
+            "runtime_version": "24.14.1",
+            "runtime_exec_path": "/usr/local/bin/node",
+            "temporary_root": "/private/var/folders/f8/b7htr3k12zj23bbyrr2jq1g40000gn/T/ai-sdlc-v45-invocation-v35-production-red-rFhUQ9/ai-sdlc-v39-v35-production-red-hFKoFS",
+            "root_absent_after_return": true,
+            "real_child_returned": true,
+            "child_calls": {
+              "tap": 0,
+              "semantic": 1,
+              "extra_tap": 1
+            },
+            "sequence": [
+              "lane_b_controller_started",
+              "tree_before_semantic",
+              "semantic_returned",
+              "tree_after_semantic",
+              "extra_tap_returned",
+              "tree_after_extra_tap",
+              "lane_b_root_absent"
+            ],
+            "tap": {
+              "actual_exec_path": "/usr/local/bin/node",
+              "counts": {
+                "tests": 8,
+                "pass": 5,
+                "fail": 3,
+                "skipped": 0,
+                "todo": 0
+              },
+              "passing_subtests": [
+                "v34 evaluator evidence and all ten frozen inputs remain byte-bound",
+                "the unmodified current reviewed policy is a valid control",
+                "stop with audited explicit forms generates safely",
+                "run with audited explicit forms generates safely",
+                "plan with audited explicit forms generates safely"
+              ],
+              "failing_subtests": [
+                "stop without a complete explicit override is rejected",
+                "run without a complete explicit override is rejected",
+                "plan without a complete explicit override is rejected"
+              ]
+            },
+            "semantic_protocol": {
+              "actual_exec_path": "/usr/local/bin/node",
+              "tests": 8,
+              "pass": 5,
+              "fail": 3,
+              "skipped": 0,
+              "todo": 0,
+              "stdout_events": 0,
+              "stderr_events": 0,
+              "user_diagnostic_events": 0,
+              "unsupported_events": 0,
+              "byte_length": 1439,
+              "sha256": "sha256:26a90cc5bd62bad2b9649ce17b5e660607e8541995a2b02b5efecae09ac8b8ea"
+            },
+            "tree_verifications": [
+              {
+                "phase": "before_semantic_child",
+                "manifest_sha256": "sha256:6cef9d0e1698d9cde9d7f655c6d7fd9f393dfb59334933f8bbb18b1eb8ab6b70",
+                "manifest_byte_length": 5501,
+                "file_count": 21
+              },
+              {
+                "phase": "after_semantic_child",
+                "manifest_sha256": "sha256:6cef9d0e1698d9cde9d7f655c6d7fd9f393dfb59334933f8bbb18b1eb8ab6b70",
+                "manifest_byte_length": 5501,
+                "file_count": 21
+              },
+              {
+                "phase": "after_extra_tap_child",
+                "manifest_sha256": "sha256:6cef9d0e1698d9cde9d7f655c6d7fd9f393dfb59334933f8bbb18b1eb8ab6b70",
+                "manifest_byte_length": 5501,
+                "file_count": 21
+              }
+            ],
+            "error_message": null
+          },
+          "invocation_parent": {
+            "temporary_root": "/private/var/folders/f8/b7htr3k12zj23bbyrr2jq1g40000gn/T/ai-sdlc-v45-invocation-v35-production-red-rFhUQ9",
+            "root_absent_after_return": true
+          }
+        }
+      }
+    ]
+  }
+}

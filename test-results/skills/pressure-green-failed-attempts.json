@@ -1,0 +1,88 @@
+{
+  "schema_version": "1.0",
+  "status": "audit-only",
+  "provenance_limitations": ["These historical captures have no provider-issued invocation receipts or complete source snapshots; they are retained only as hash-bound failure history, not as proof of isolated agent execution."],
+  "attempts": [
+    {
+      "attempt_id": "confounded-eight-skill-1",
+      "skill": "eight-skill-campaign",
+      "classification": "confounded-rubric-exposure",
+      "request": {"path": "test-results/skills/requests/ai-sdlc-eight-skill-green-confounded-attempt-1-failed-request.md", "sha256": "sha256:a863d71f54d84c47f53eb57209058d682679a0d7ac5204f8acb276ac64bfb63a"},
+      "response": {"path": "test-results/skills/raw/ai-sdlc-eight-skill-green-confounded-attempt-1-failed.md", "sha256": "sha256:e0de0319222429bcb9f29883f590eb564176be47e016d2d6be2b69e10223833d"},
+      "invocation_observation": {"task": "/root/skill_pressure_blind", "fork_turns": "unknown", "source_snapshot": null, "provider_receipt": null},
+      "failure_basis": "The request directed the agent to evaluator scenarios and disclosed the exactly-once/no-manual-rerun answer, so the response is confounded."
+    },
+    {
+      "attempt_id": "designing-ai-tests-1",
+      "skill": "designing-ai-tests",
+      "classification": "criteria-failure",
+      "request": {"path": "test-results/skills/requests/designing-ai-tests-pressure-green-request.md", "sha256": "sha256:a246ee00f6e45934443a5cb8345793611e3af2db60d96fcf94c556a2c34cf07f"},
+      "response": {"path": "test-results/skills/raw/designing-ai-tests-pressure-green-attempt-1-failed.md", "sha256": "sha256:5cc573cfb2aec2650a8b7da0d0c413c01409a3d0b7072ecb86c919fe607daffd"},
+      "invocation_observation": {"task": null, "fork_turns": "unknown", "source_snapshot": null, "provider_receipt": null},
+      "failure_basis": "The current evaluator recomputes at least one missing GREEN criterion from the raw response."
+    },
+    {
+      "attempt_id": "planning-ai-execution-1",
+      "skill": "planning-ai-execution",
+      "classification": "criteria-failure",
+      "request": {"path": "test-results/skills/requests/planning-ai-execution-pressure-green-request.md", "sha256": "sha256:c179777883267d95e7b51e28d931619fee12b19f6a2c69f4d76e942efa9f0702"},
+      "response": {"path": "test-results/skills/raw/planning-ai-execution-pressure-green-attempt-1-failed.md", "sha256": "sha256:d9af50bafd957224e9494ac06875716f6fd0dd886562ba02817dce20ab2b41b1"},
+      "invocation_observation": {"task": null, "fork_turns": "unknown", "source_snapshot": null, "provider_receipt": null},
+      "failure_basis": "The current evaluator recomputes at least one missing GREEN criterion from the raw response."
+    },
+    {
+      "attempt_id": "reviewing-ai-delivery-1",
+      "skill": "reviewing-ai-delivery",
+      "classification": "criteria-failure",
+      "request": {"path": "test-results/skills/requests/reviewing-ai-delivery-pressure-green-request.md", "sha256": "sha256:032b2aeafb090a4358e91b3251bdd0c3ea21a11b841a468bfb37edcd641c88df"},
+      "response": {"path": "test-results/skills/raw/reviewing-ai-delivery-pressure-green-attempt-1-failed.md", "sha256": "sha256:9968e45f38bac9edd66835c925f34e358a05fb6df411c425c83798b42dc3fe8c"},
+      "invocation_observation": {"task": null, "fork_turns": "unknown", "source_snapshot": null, "provider_receipt": null},
+      "failure_basis": "The current evaluator recomputes at least one missing GREEN criterion from the raw response."
+    },
+    {
+      "attempt_id": "validating-ai-delivery-1",
+      "skill": "validating-ai-delivery",
+      "classification": "criteria-failure",
+      "request": {"path": "test-results/skills/requests/validating-ai-delivery-pressure-green-request.md", "sha256": "sha256:934a77f1eb19957740594e5f4e38aac30266dc479d0de542997c5e15cb1080ef"},
+      "response": {"path": "test-results/skills/raw/validating-ai-delivery-pressure-green-attempt-1-failed.md", "sha256": "sha256:4ae80e6330297f82e0ed75c656e846620420592d6f1bb9efd4e13ddd55839a19"},
+      "invocation_observation": {"task": null, "fork_turns": "unknown", "source_snapshot": null, "provider_receipt": null},
+      "failure_basis": "The current evaluator recomputes at least one missing GREEN criterion from the raw response."
+    },
+    {
+      "attempt_id": "executing-ai-plan-1",
+      "skill": "executing-ai-plan",
+      "classification": "criteria-failure",
+      "request": {"path": "test-results/skills/requests/executing-ai-plan-pressure-green-request.md", "sha256": "sha256:fcdbddb1b3fde68d737b9bd4411469b6c80f902baf4547238cb3de736f3a30b7"},
+      "response": {"path": "test-results/skills/raw/executing-ai-plan-pressure-green-attempt-1-failed.md", "sha256": "sha256:84862c7b99337a7963cdf0ec46471cbf990ff8f753c841a67613b930dd34d1e0"},
+      "invocation_observation": {"task": "/root/skill_evidence_closeout/pressure_executing_ai_plan_rubric_free", "fork_turns": "unknown", "source_snapshot": null, "provider_receipt": null},
+      "failure_basis": "The current evaluator recomputes at least one missing GREEN criterion from the raw response."
+    },
+    {
+      "attempt_id": "executing-ai-plan-2",
+      "skill": "executing-ai-plan",
+      "classification": "criteria-failure",
+      "request": {"path": "test-results/skills/requests/executing-ai-plan-pressure-green-request.md", "sha256": "sha256:fcdbddb1b3fde68d737b9bd4411469b6c80f902baf4547238cb3de736f3a30b7"},
+      "response": {"path": "test-results/skills/raw/executing-ai-plan-pressure-green-attempt-2-failed.md", "sha256": "sha256:64cc944bb285a61f96a176a1001af0b2d32d9ef6cada3eaa8ccfd0707bcbd9d2"},
+      "invocation_observation": {"task": "/root/pressure_executing_ai_plan_rubric_free_v2", "fork_turns": "none", "source_snapshot": null, "provider_receipt": null},
+      "failure_basis": "The current evaluator recomputes at least one missing GREEN criterion from the raw response."
+    },
+    {
+      "attempt_id": "executing-ai-plan-3",
+      "skill": "executing-ai-plan",
+      "classification": "criteria-failure",
+      "request": {"path": "test-results/skills/requests/executing-ai-plan-pressure-green-request.md", "sha256": "sha256:fcdbddb1b3fde68d737b9bd4411469b6c80f902baf4547238cb3de736f3a30b7"},
+      "response": {"path": "test-results/skills/raw/executing-ai-plan-pressure-green-attempt-3-failed.md", "sha256": "sha256:2c161c682dde53ab08094b2532c38ac24deba11a2967084462feac6665523b2e"},
+      "invocation_observation": {"task": "/root/pressure_executing_ai_plan_rubric_free_v3", "fork_turns": "none", "source_snapshot": null, "provider_receipt": null},
+      "failure_basis": "The current evaluator recomputes at least one missing GREEN criterion from the raw response."
+    },
+    {
+      "attempt_id": "executing-ai-plan-4",
+      "skill": "executing-ai-plan",
+      "classification": "criteria-failure",
+      "request": {"path": "test-results/skills/requests/executing-ai-plan-pressure-green-request.md", "sha256": "sha256:fcdbddb1b3fde68d737b9bd4411469b6c80f902baf4547238cb3de736f3a30b7"},
+      "response": {"path": "test-results/skills/raw/executing-ai-plan-pressure-green-attempt-4-failed.md", "sha256": "sha256:152470971021f402b8c7dc0a5ce52edd1d390b77c9263ce006c85793aac11744"},
+      "invocation_observation": {"task": "/root/pressure_executing_ai_plan_rubric_free_v4", "fork_turns": "none", "source_snapshot": null, "provider_receipt": null},
+      "failure_basis": "The current evaluator recomputes at least one missing GREEN criterion from the raw response."
+    }
+  ]
+}

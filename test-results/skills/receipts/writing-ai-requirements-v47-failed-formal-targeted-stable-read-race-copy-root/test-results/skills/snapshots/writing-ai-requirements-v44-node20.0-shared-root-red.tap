@@ -1,0 +1,16 @@
+TAP version 13
+# V44_SHARED_ROOT_RED {"runtime_version":"20.0.0","archive_id":"v35-production-red","calls":["tap","semantic"],"mutation":"\\n// v44 genuine RED: changed after TAP authority\\n","before_sha256":"sha256:dcc1765a62883924a3270a8e4d950e2f9c6a43e4a693b1c12bf96d1e443a1a69","after_sha256":"sha256:66119e1fb386d47423ad05cd2493b1b0bfc712b929256c425615012da3369b74","accepted_protocol_sha256":"sha256:7242e2067d5274c9c547fa81ee77d3088c1317980508df4e12bca5aefcd9af22","copied_root_absent_after_replay":true}
+# Subtest: v43 accepts an entrypoint changed after TAP authority
+ok 1 - v43 accepts an entrypoint changed after TAP authority
+  ---
+  duration_ms: 183.706417
+  ...
+1..1
+# tests 1
+# suites 0
+# pass 1
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 223.161084

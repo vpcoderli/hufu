@@ -1,0 +1,75 @@
+{
+  "evidence_version": 41,
+  "recorded_at": "2026-07-31T02:39:01.000Z",
+  "status": "v40_final_seal_before_append_only_v41",
+  "predecessor_chain": {
+    "v39_final_seal_path": "test-results/skills/writing-ai-requirements-v40-v39-final-seal.json",
+    "v39_final_seal_sha256": "sha256:2ff7e4f9077bcf494d298f7dd5f3c3c95d0fd1fdfefc8a4cae4df9b88f111aac",
+    "v39_sealed_files": 8,
+    "v38_final_seal_sha256": "sha256:8f9a7008ff4af50886f9bfe9d48cec7e354e5bb531534a3b5c030f8f2f17741b",
+    "v38_sealed_files": 8,
+    "v37_final_seal_sha256": "sha256:096c81ee1f2bdb10ce5fb542d28c6b86142b89ea322fc65abb5a0294375ee383",
+    "v37_sealed_files": 62
+  },
+  "selection": {
+    "all_regular_files_with_path_fragment": "writing-ai-requirements-v40",
+    "unique_files": 11
+  },
+  "files": [
+    {
+      "path": "docs/superpowers/plans/2026-07-31-writing-ai-requirements-v40.md",
+      "sha256": "sha256:87b21946321ab9abd296c16a4d6fde21a48359cc2dda23e8fa1d19822e782775",
+      "byte_length": 4205
+    },
+    {
+      "path": "docs/superpowers/specs/2026-07-31-writing-ai-requirements-v40-transcript-integrity-design.md",
+      "sha256": "sha256:27bebeaf029b5a4878e72cc1ec4437a2071ba687736fed5c05dedb4c813d8670",
+      "byte_length": 5014
+    },
+    {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v40-transcript-red.tap",
+      "sha256": "sha256:a9d107925109cdd8f0ae48da045805df43b8fa9c255c50bcf0efd8ea534ffcb6",
+      "byte_length": 4317
+    },
+    {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v40-v35-normalized.tap",
+      "sha256": "sha256:bac672998781142671ee4599a58b012e2171d79021f21ae8031102c645cc4fec",
+      "byte_length": 3264
+    },
+    {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v40-v36-normalized.tap",
+      "sha256": "sha256:b4bc25318349505369b5278100ccd256e1fd87cd72cee8e67273444fee27209a",
+      "byte_length": 6930
+    },
+    {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v40-v37-normalized.tap",
+      "sha256": "sha256:8228be03368175c6e8a552f3510751603bb9c584c1f46ff7f83532a1cef0465d",
+      "byte_length": 23660
+    },
+    {
+      "path": "test-results/skills/writing-ai-requirements-v40-red.json",
+      "sha256": "sha256:dd3b89e8c49ae4c0cf5418a5d0ccc49842deff85da3a95fd6b7616ec095bc70c",
+      "byte_length": 1890
+    },
+    {
+      "path": "test-results/skills/writing-ai-requirements-v40-v39-final-seal.json",
+      "sha256": "sha256:2ff7e4f9077bcf494d298f7dd5f3c3c95d0fd1fdfefc8a4cae4df9b88f111aac",
+      "byte_length": 2496
+    },
+    {
+      "path": "test-results/skills/writing-ai-requirements-v40.json",
+      "sha256": "sha256:b85d4aae7f4c139dd768af7ab7f1c02ec1fede24f704680521c44a2cb616f976",
+      "byte_length": 5637
+    },
+    {
+      "path": "tests/contracts/writing-ai-requirements-v40-transcript-integrity.test.mjs",
+      "sha256": "sha256:9a2490ff552b141dd014eaa67c41f92d7f7035d74d0ac786a9b0c7c3a3292834",
+      "byte_length": 10819
+    },
+    {
+      "path": "tests/helpers/writing-ai-requirements-v40-transcript-integrity.mjs",
+      "sha256": "sha256:132391eadf002052f3877a4785ff5d251fb74993e555ff6fe6f2ce6ef1017834",
+      "byte_length": 10209
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+TAP version 13
+# Subtest: v30 rebound binds exact saved current-v28 and true-frozen 10/8
+ok 1 - v30 rebound binds exact saved current-v28 and true-frozen 10/8
+  ---
+  duration_ms: 263.760709
+  type: 'test'
+  ...
+# Subtest: v30 rebound executes the original exact 27 cases
+ok 2 - v30 rebound executes the original exact 27 cases
+  ---
+  duration_ms: 0.483958
+  type: 'test'
+  ...
+# Subtest: v30 rebound reproduces twelve v28 phrase and alias acceptances
+not ok 3 - v30 rebound reproduces twelve v28 phrase and alias acceptances
+  ---
+  duration_ms: 8.004666
+  type: 'test'
+  location: '/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/test-results/skills/snapshots/writing-ai-requirements-v30-v29-red-rebound.test.mjs:323:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    
+    12 !== 0
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 0
+  actual: 12
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/test-results/skills/snapshots/writing-ai-requirements-v30-v29-red-rebound.test.mjs:329:10)
+    async Test.run (node:internal/test_runner/test:1125:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:787:7)
+  ...
+# Subtest: v30 rebound reproduces seven v28 Schema/runtime secret splits
+not ok 4 - v30 rebound reproduces seven v28 Schema/runtime secret splits
+  ---
+  duration_ms: 2.8055
+  type: 'test'
+  location: '/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/test-results/skills/snapshots/writing-ai-requirements-v30-v29-red-rebound.test.mjs:333:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    
+    7 !== 0
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 0
+  actual: 7
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/test-results/skills/snapshots/writing-ai-requirements-v30-v29-red-rebound.test.mjs:339:10)
+    async Test.run (node:internal/test_runner/test:1125:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:787:7)
+  ...
+# Subtest: v30 rebound reproduces six v28 quality/reference splits
+not ok 5 - v30 rebound reproduces six v28 quality/reference splits
+  ---
+  duration_ms: 2.327959
+  type: 'test'
+  location: '/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/test-results/skills/snapshots/writing-ai-requirements-v30-v29-red-rebound.test.mjs:343:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    
+    6 !== 0
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 0
+  actual: 6
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/test-results/skills/snapshots/writing-ai-requirements-v30-v29-red-rebound.test.mjs:353:10)
+    async Test.run (node:internal/test_runner/test:1125:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:787:7)
+  ...
+# Subtest: v30 rebound reproduces the two v28 definition design errors
+not ok 6 - v30 rebound reproduces the two v28 definition design errors
+  ---
+  duration_ms: 0.990667
+  type: 'test'
+  location: '/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/test-results/skills/snapshots/writing-ai-requirements-v30-v29-red-rebound.test.mjs:357:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    | definition | `definition` | domain_entity, state, event, metric, value, rule, request, outcome, quality_attribute, unknown | defines / positive | domain_entity, state, event, metric, value, rule, request, outcome, quality_attribute, unknown | approved, observed |
+    
+    2 !== 0
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 0
+  actual: 2
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/test-results/skills/snapshots/writing-ai-requirements-v30-v29-red-rebound.test.mjs:368:10)
+    async Test.run (node:internal/test_runner/test:1125:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:787:7)
+  ...
+1..6
+# tests 6
+# suites 0
+# pass 2
+# fail 4
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 321.475333

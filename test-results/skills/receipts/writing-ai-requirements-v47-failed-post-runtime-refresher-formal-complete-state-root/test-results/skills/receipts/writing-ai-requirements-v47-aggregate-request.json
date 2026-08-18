@@ -1,0 +1,225 @@
+{
+  "package_root": "/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc",
+  "pipeline_request_path": "test-results/skills/receipts/writing-ai-requirements-v47-pipeline-request.json",
+  "source_tree_seal_path": "test-results/skills/seals/writing-ai-requirements-v47-source-tree-seal.json",
+  "artifact_seal_path": "test-results/skills/seals/writing-ai-requirements-v47-artifact-seal.json",
+  "refresher_path": "test-results/skills/refreshers/writing-ai-requirements-v47-aggregate-refresh.mjs",
+  "artifact_seal_exclusions": {
+    "artifact_seal_path": "test-results/skills/seals/writing-ai-requirements-v47-artifact-seal.json",
+    "aggregate_output_path": "test-results/skills/writing-ai-requirements-v47.json",
+    "chronological_category": "artifact_seal_verification",
+    "chronological_paths": [
+      "test-results/skills/transcripts/writing-ai-requirements-v47-artifact_seal_verification.stdout",
+      "test-results/skills/transcripts/writing-ai-requirements-v47-artifact_seal_verification.stderr",
+      "test-results/skills/receipts/writing-ai-requirements-v47-artifact_seal_verification.json"
+    ]
+  },
+  "expected_current_runtime": "24.14.1",
+  "expected_output_path": "test-results/skills/writing-ai-requirements-v47.json",
+  "entries": [
+    {
+      "category": "pre_aggregate_core_current",
+      "stdout_path": "test-results/skills/transcripts/writing-ai-requirements-v47-pre_aggregate_core_current.stdout",
+      "stderr_path": "test-results/skills/transcripts/writing-ai-requirements-v47-pre_aggregate_core_current.stderr",
+      "receipt_path": "test-results/skills/receipts/writing-ai-requirements-v47-pre_aggregate_core_current.json"
+    },
+    {
+      "category": "pre_aggregate_core_copy",
+      "stdout_path": "test-results/skills/transcripts/writing-ai-requirements-v47-pre_aggregate_core_copy.stdout",
+      "stderr_path": "test-results/skills/transcripts/writing-ai-requirements-v47-pre_aggregate_core_copy.stderr",
+      "receipt_path": "test-results/skills/receipts/writing-ai-requirements-v47-pre_aggregate_core_copy.json"
+    },
+    {
+      "category": "runtime_node_20_0_0",
+      "stdout_path": "test-results/skills/transcripts/writing-ai-requirements-v47-runtime_node_20_0_0.stdout",
+      "stderr_path": "test-results/skills/transcripts/writing-ai-requirements-v47-runtime_node_20_0_0.stderr",
+      "receipt_path": "test-results/skills/receipts/writing-ai-requirements-v47-runtime_node_20_0_0.json"
+    },
+    {
+      "category": "runtime_node_20_10_0",
+      "stdout_path": "test-results/skills/transcripts/writing-ai-requirements-v47-runtime_node_20_10_0.stdout",
+      "stderr_path": "test-results/skills/transcripts/writing-ai-requirements-v47-runtime_node_20_10_0.stderr",
+      "receipt_path": "test-results/skills/receipts/writing-ai-requirements-v47-runtime_node_20_10_0.json"
+    },
+    {
+      "category": "runtime_node_20_20_2",
+      "stdout_path": "test-results/skills/transcripts/writing-ai-requirements-v47-runtime_node_20_20_2.stdout",
+      "stderr_path": "test-results/skills/transcripts/writing-ai-requirements-v47-runtime_node_20_20_2.stderr",
+      "receipt_path": "test-results/skills/receipts/writing-ai-requirements-v47-runtime_node_20_20_2.json"
+    },
+    {
+      "category": "runtime_node_21_0_0",
+      "stdout_path": "test-results/skills/transcripts/writing-ai-requirements-v47-runtime_node_21_0_0.stdout",
+      "stderr_path": "test-results/skills/transcripts/writing-ai-requirements-v47-runtime_node_21_0_0.stderr",
+      "receipt_path": "test-results/skills/receipts/writing-ai-requirements-v47-runtime_node_21_0_0.json"
+    },
+    {
+      "category": "runtime_node_21_7_3",
+      "stdout_path": "test-results/skills/transcripts/writing-ai-requirements-v47-runtime_node_21_7_3.stdout",
+      "stderr_path": "test-results/skills/transcripts/writing-ai-requirements-v47-runtime_node_21_7_3.stderr",
+      "receipt_path": "test-results/skills/receipts/writing-ai-requirements-v47-runtime_node_21_7_3.json"
+    },
+    {
+      "category": "runtime_node_22_0_0",
+      "stdout_path": "test-results/skills/transcripts/writing-ai-requirements-v47-runtime_node_22_0_0.stdout",
+      "stderr_path": "test-results/skills/transcripts/writing-ai-requirements-v47-runtime_node_22_0_0.stderr",
+      "receipt_path": "test-results/skills/receipts/writing-ai-requirements-v47-runtime_node_22_0_0.json"
+    },
+    {
+      "category": "runtime_node_22_23_2",
+      "stdout_path": "test-results/skills/transcripts/writing-ai-requirements-v47-runtime_node_22_23_2.stdout",
+      "stderr_path": "test-results/skills/transcripts/writing-ai-requirements-v47-runtime_node_22_23_2.stderr",
+      "receipt_path": "test-results/skills/receipts/writing-ai-requirements-v47-runtime_node_22_23_2.json"
+    },
+    {
+      "category": "runtime_node_23_0_0",
+      "stdout_path": "test-results/skills/transcripts/writing-ai-requirements-v47-runtime_node_23_0_0.stdout",
+      "stderr_path": "test-results/skills/transcripts/writing-ai-requirements-v47-runtime_node_23_0_0.stderr",
+      "receipt_path": "test-results/skills/receipts/writing-ai-requirements-v47-runtime_node_23_0_0.json"
+    },
+    {
+      "category": "runtime_node_23_11_1",
+      "stdout_path": "test-results/skills/transcripts/writing-ai-requirements-v47-runtime_node_23_11_1.stdout",
+      "stderr_path": "test-results/skills/transcripts/writing-ai-requirements-v47-runtime_node_23_11_1.stderr",
+      "receipt_path": "test-results/skills/receipts/writing-ai-requirements-v47-runtime_node_23_11_1.json"
+    },
+    {
+      "category": "runtime_node_24_0_0",
+      "stdout_path": "test-results/skills/transcripts/writing-ai-requirements-v47-runtime_node_24_0_0.stdout",
+      "stderr_path": "test-results/skills/transcripts/writing-ai-requirements-v47-runtime_node_24_0_0.stderr",
+      "receipt_path": "test-results/skills/receipts/writing-ai-requirements-v47-runtime_node_24_0_0.json"
+    },
+    {
+      "category": "runtime_node_24_14_1",
+      "stdout_path": "test-results/skills/transcripts/writing-ai-requirements-v47-runtime_node_24_14_1.stdout",
+      "stderr_path": "test-results/skills/transcripts/writing-ai-requirements-v47-runtime_node_24_14_1.stderr",
+      "receipt_path": "test-results/skills/receipts/writing-ai-requirements-v47-runtime_node_24_14_1.json"
+    },
+    {
+      "category": "runtime_node_25_0_0",
+      "stdout_path": "test-results/skills/transcripts/writing-ai-requirements-v47-runtime_node_25_0_0.stdout",
+      "stderr_path": "test-results/skills/transcripts/writing-ai-requirements-v47-runtime_node_25_0_0.stderr",
+      "receipt_path": "test-results/skills/receipts/writing-ai-requirements-v47-runtime_node_25_0_0.json"
+    },
+    {
+      "category": "runtime_node_25_9_0",
+      "stdout_path": "test-results/skills/transcripts/writing-ai-requirements-v47-runtime_node_25_9_0.stdout",
+      "stderr_path": "test-results/skills/transcripts/writing-ai-requirements-v47-runtime_node_25_9_0.stderr",
+      "receipt_path": "test-results/skills/receipts/writing-ai-requirements-v47-runtime_node_25_9_0.json"
+    },
+    {
+      "category": "cancellation_probe",
+      "stdout_path": "test-results/skills/transcripts/writing-ai-requirements-v47-cancellation_probe.stdout",
+      "stderr_path": "test-results/skills/transcripts/writing-ai-requirements-v47-cancellation_probe.stderr",
+      "receipt_path": "test-results/skills/receipts/writing-ai-requirements-v47-cancellation_probe.json"
+    },
+    {
+      "category": "pre_aggregate_core_targeted",
+      "stdout_path": "test-results/skills/transcripts/writing-ai-requirements-v47-pre_aggregate_core_targeted.stdout",
+      "stderr_path": "test-results/skills/transcripts/writing-ai-requirements-v47-pre_aggregate_core_targeted.stderr",
+      "receipt_path": "test-results/skills/receipts/writing-ai-requirements-v47-pre_aggregate_core_targeted.json"
+    },
+    {
+      "category": "pre_aggregate_core_full",
+      "stdout_path": "test-results/skills/transcripts/writing-ai-requirements-v47-pre_aggregate_core_full.stdout",
+      "stderr_path": "test-results/skills/transcripts/writing-ai-requirements-v47-pre_aggregate_core_full.stderr",
+      "receipt_path": "test-results/skills/receipts/writing-ai-requirements-v47-pre_aggregate_core_full.json"
+    },
+    {
+      "category": "requirements_label_generator",
+      "stdout_path": "test-results/skills/transcripts/writing-ai-requirements-v47-requirements_label_generator.stdout",
+      "stderr_path": "test-results/skills/transcripts/writing-ai-requirements-v47-requirements_label_generator.stderr",
+      "receipt_path": "test-results/skills/receipts/writing-ai-requirements-v47-requirements_label_generator.json"
+    },
+    {
+      "category": "syntax_check_v47_quality_red",
+      "stdout_path": "test-results/skills/transcripts/writing-ai-requirements-v47-syntax_check_v47_quality_red.stdout",
+      "stderr_path": "test-results/skills/transcripts/writing-ai-requirements-v47-syntax_check_v47_quality_red.stderr",
+      "receipt_path": "test-results/skills/receipts/writing-ai-requirements-v47-syntax_check_v47_quality_red.json"
+    },
+    {
+      "category": "syntax_check_v47_memory_module_graph",
+      "stdout_path": "test-results/skills/transcripts/writing-ai-requirements-v47-syntax_check_v47_memory_module_graph.stdout",
+      "stderr_path": "test-results/skills/transcripts/writing-ai-requirements-v47-syntax_check_v47_memory_module_graph.stderr",
+      "receipt_path": "test-results/skills/receipts/writing-ai-requirements-v47-syntax_check_v47_memory_module_graph.json"
+    },
+    {
+      "category": "syntax_check_v47_lane_controller",
+      "stdout_path": "test-results/skills/transcripts/writing-ai-requirements-v47-syntax_check_v47_lane_controller.stdout",
+      "stderr_path": "test-results/skills/transcripts/writing-ai-requirements-v47-syntax_check_v47_lane_controller.stderr",
+      "receipt_path": "test-results/skills/receipts/writing-ai-requirements-v47-syntax_check_v47_lane_controller.json"
+    },
+    {
+      "category": "syntax_check_v47_memory_authority",
+      "stdout_path": "test-results/skills/transcripts/writing-ai-requirements-v47-syntax_check_v47_memory_authority.stdout",
+      "stderr_path": "test-results/skills/transcripts/writing-ai-requirements-v47-syntax_check_v47_memory_authority.stderr",
+      "receipt_path": "test-results/skills/receipts/writing-ai-requirements-v47-syntax_check_v47_memory_authority.json"
+    },
+    {
+      "category": "syntax_check_v47_inherited_gates",
+      "stdout_path": "test-results/skills/transcripts/writing-ai-requirements-v47-syntax_check_v47_inherited_gates.stdout",
+      "stderr_path": "test-results/skills/transcripts/writing-ai-requirements-v47-syntax_check_v47_inherited_gates.stderr",
+      "receipt_path": "test-results/skills/receipts/writing-ai-requirements-v47-syntax_check_v47_inherited_gates.json"
+    },
+    {
+      "category": "syntax_check_v47_memory_evidence_contract",
+      "stdout_path": "test-results/skills/transcripts/writing-ai-requirements-v47-syntax_check_v47_memory_evidence_contract.stdout",
+      "stderr_path": "test-results/skills/transcripts/writing-ai-requirements-v47-syntax_check_v47_memory_evidence_contract.stderr",
+      "receipt_path": "test-results/skills/receipts/writing-ai-requirements-v47-syntax_check_v47_memory_evidence_contract.json"
+    },
+    {
+      "category": "syntax_check_v47_aggregate_evidence_contract",
+      "stdout_path": "test-results/skills/transcripts/writing-ai-requirements-v47-syntax_check_v47_aggregate_evidence_contract.stdout",
+      "stderr_path": "test-results/skills/transcripts/writing-ai-requirements-v47-syntax_check_v47_aggregate_evidence_contract.stderr",
+      "receipt_path": "test-results/skills/receipts/writing-ai-requirements-v47-syntax_check_v47_aggregate_evidence_contract.json"
+    },
+    {
+      "category": "syntax_check_v47_evidence_collector",
+      "stdout_path": "test-results/skills/transcripts/writing-ai-requirements-v47-syntax_check_v47_evidence_collector.stdout",
+      "stderr_path": "test-results/skills/transcripts/writing-ai-requirements-v47-syntax_check_v47_evidence_collector.stderr",
+      "receipt_path": "test-results/skills/receipts/writing-ai-requirements-v47-syntax_check_v47_evidence_collector.json"
+    },
+    {
+      "category": "syntax_check_v47_aggregate_refresher",
+      "stdout_path": "test-results/skills/transcripts/writing-ai-requirements-v47-syntax_check_v47_aggregate_refresher.stdout",
+      "stderr_path": "test-results/skills/transcripts/writing-ai-requirements-v47-syntax_check_v47_aggregate_refresher.stderr",
+      "receipt_path": "test-results/skills/receipts/writing-ai-requirements-v47-syntax_check_v47_aggregate_refresher.json"
+    },
+    {
+      "category": "syntax_check_v47_aggregate_validator",
+      "stdout_path": "test-results/skills/transcripts/writing-ai-requirements-v47-syntax_check_v47_aggregate_validator.stdout",
+      "stderr_path": "test-results/skills/transcripts/writing-ai-requirements-v47-syntax_check_v47_aggregate_validator.stderr",
+      "receipt_path": "test-results/skills/receipts/writing-ai-requirements-v47-syntax_check_v47_aggregate_validator.json"
+    },
+    {
+      "category": "predecessor_seal_verification",
+      "stdout_path": "test-results/skills/transcripts/writing-ai-requirements-v47-predecessor_seal_verification.stdout",
+      "stderr_path": "test-results/skills/transcripts/writing-ai-requirements-v47-predecessor_seal_verification.stderr",
+      "receipt_path": "test-results/skills/receipts/writing-ai-requirements-v47-predecessor_seal_verification.json"
+    },
+    {
+      "category": "source_tree_seal_verification",
+      "stdout_path": "test-results/skills/transcripts/writing-ai-requirements-v47-source_tree_seal_verification.stdout",
+      "stderr_path": "test-results/skills/transcripts/writing-ai-requirements-v47-source_tree_seal_verification.stderr",
+      "receipt_path": "test-results/skills/receipts/writing-ai-requirements-v47-source_tree_seal_verification.json"
+    },
+    {
+      "category": "caller_tmpdir_descriptor",
+      "stdout_path": "test-results/skills/transcripts/writing-ai-requirements-v47-caller_tmpdir_descriptor.stdout",
+      "stderr_path": "test-results/skills/transcripts/writing-ai-requirements-v47-caller_tmpdir_descriptor.stderr",
+      "receipt_path": "test-results/skills/receipts/writing-ai-requirements-v47-caller_tmpdir_descriptor.json"
+    },
+    {
+      "category": "residue_check",
+      "stdout_path": "test-results/skills/transcripts/writing-ai-requirements-v47-residue_check.stdout",
+      "stderr_path": "test-results/skills/transcripts/writing-ai-requirements-v47-residue_check.stderr",
+      "receipt_path": "test-results/skills/receipts/writing-ai-requirements-v47-residue_check.json"
+    },
+    {
+      "category": "artifact_seal_verification",
+      "stdout_path": "test-results/skills/transcripts/writing-ai-requirements-v47-artifact_seal_verification.stdout",
+      "stderr_path": "test-results/skills/transcripts/writing-ai-requirements-v47-artifact_seal_verification.stderr",
+      "receipt_path": "test-results/skills/receipts/writing-ai-requirements-v47-artifact_seal_verification.json"
+    }
+  ]
+}

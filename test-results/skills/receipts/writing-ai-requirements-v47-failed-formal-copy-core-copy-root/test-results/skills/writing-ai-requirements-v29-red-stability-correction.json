@@ -1,0 +1,54 @@
+{
+  "correction_version": 1,
+  "recorded_at": "2026-07-29T10:53:02.000Z",
+  "status": "append_only_historical_correction",
+  "supersedes_claim_only": {
+    "path": "test-results/skills/writing-ai-requirements-v29-red.json",
+    "sha256": "sha256:69a8252508d2194a4704dd35654ee117caab0199b3bdb1b3669cbdb8b2acaccc",
+    "byte_length": 3723,
+    "preserved": true
+  },
+  "immutable_test": {
+    "path": "test-results/skills/snapshots/writing-ai-requirements-v29-red-v28-adversarial.test.mjs",
+    "sha256": "sha256:a7f69fd04c92b5939aa50e1e27af9691c9043506f4bcfbb77630129cbc9dc7d8",
+    "byte_length": 11709,
+    "preserved": true
+  },
+  "finding": {
+    "unstable_import": "../../../lib/requirements.mjs",
+    "imported_binding": "validateRequirements as currentValidateRequirements",
+    "original_claim": "stable current-v28 branch",
+    "corrected_claim": "the saved original TAP is an immutable observation, but the current-v28 branch of the test is not replay-stable after production successors",
+    "exact_v28_frozen_branch_replayable": true,
+    "saved_current_v28_validator_available": true,
+    "saved_current_v28_validator_path": "test-results/skills/snapshots/writing-ai-requirements-v28-validator.mjs",
+    "saved_current_v28_validator_sha256": "sha256:24f5ef7d01654278ef28d968b179cbc285cfd1eb29e27f20af304ae06250c412"
+  },
+  "observed_successor_replay": {
+    "command": "node --test --test-reporter=tap test-results/skills/snapshots/writing-ai-requirements-v29-red-v28-adversarial.test.mjs",
+    "production_version": 29,
+    "exit_code": 1,
+    "tests": 6,
+    "pass": 1,
+    "fail": 5,
+    "cancelled": 0,
+    "skipped": 0,
+    "todo": 0,
+    "tap_sha256": "sha256:64a361e79f007fa04bdeebbc7fb947131bb9df47bead016dbdf64f7bb8c030c0",
+    "tap_byte_length": 12504,
+    "different_from_original_2_pass_4_fail": true
+  },
+  "remediation": {
+    "successor_version": 30,
+    "rebound_test": "test-results/skills/snapshots/writing-ai-requirements-v30-v29-red-rebound.test.mjs",
+    "requires_mutable_current_import": false,
+    "required_saved_authority": [
+      "exact v28 10-input/8-module record",
+      "exact v28 replay verifier",
+      "exact v28 Schema and validator",
+      "exact v28 field matrix",
+      "exact v28 fixture",
+      "exact v28 design"
+    ]
+  }
+}

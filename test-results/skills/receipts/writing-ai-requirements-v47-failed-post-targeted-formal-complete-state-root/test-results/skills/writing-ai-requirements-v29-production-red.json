@@ -1,0 +1,59 @@
+{
+  "evidence_version": 29,
+  "recorded_at": "2026-07-29T09:41:05Z",
+  "status": "immutable_production_red",
+  "command": "node --test --test-reporter=tap tests/contracts/writing-ai-requirements-v29-opaque-ids.test.mjs",
+  "exit_code": 1,
+  "tests": 9,
+  "pass": 6,
+  "fail": 3,
+  "cancelled": 0,
+  "skipped": 0,
+  "todo": 0,
+  "failures": [
+    "schema 3.2 canonical documents accept null or one local quality node",
+    "source refs are nonempty closed safe-ID objects",
+    "condition and temporal qualifiers own complete local operands"
+  ],
+  "immutable_inputs": {
+    "helper": {
+      "path": "tests/helpers/requirements-v29.mjs",
+      "sha256": "sha256:2641354d394594a7e2a999c232cc72aa421a2d2a496a1dc5b1155d4b8ded9b07",
+      "byte_length": 6927,
+      "mtime_ms": 1785317916000
+    },
+    "contract": {
+      "path": "tests/contracts/writing-ai-requirements-v29-opaque-ids.test.mjs",
+      "sha256": "sha256:697f34b17db4f2e8d1fd5f4a3a9a2b8c77e4287383a2aa2d85b7bd246175d665",
+      "byte_length": 8644,
+      "mtime_ms": 1785317973000
+    },
+    "tap": {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v29-production-red.tap",
+      "sha256": "sha256:5251c9702512df8445001a19e3e532db54157d2ddfaf2e423083e7b19f02d906",
+      "byte_length": 263153,
+      "mtime_ms": 1785317978000
+    }
+  },
+  "unchanged_production": {
+    "schema": {
+      "path": "schemas/requirements.schema.json",
+      "sha256": "sha256:7e07e1a51b2af447f0b61c5e5b077c36d8fa5034873829871f58a79e37a687bf",
+      "byte_length": 33209
+    },
+    "validator": {
+      "path": "lib/requirements.mjs",
+      "sha256": "sha256:24f5ef7d01654278ef28d968b179cbc285cfd1eb29e27f20af304ae06250c412",
+      "byte_length": 36784
+    }
+  },
+  "contract_scope": {
+    "serialized_json_tests": 8,
+    "runtime_container_hardening_tests": 1,
+    "opaque_concept_shape": "{concept_kind,concept_id}",
+    "machine_schema": "3.2",
+    "quality_union": "null|one locally complete quality node",
+    "source_refs": "nonempty closed safe-ID objects",
+    "qualifiers": "embedded condition and temporal operands"
+  }
+}

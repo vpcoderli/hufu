@@ -1,0 +1,388 @@
+TAP version 13
+# Subtest: v45 seals every v44 authority and evidence file
+not ok 1 - v45 seals every v44 authority and evidence file
+  ---
+  duration_ms: 0.927625
+  type: 'test'
+  location: '/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/contracts/writing-ai-requirements-v45-controller-isolation.test.mjs:25:3'
+  failureType: 'testCodeFailure'
+  error: "Cannot find module '/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/helpers/writing-ai-requirements-v45-controller-isolation.mjs' imported from /Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/contracts/writing-ai-requirements-v45-controller-isolation.test.mjs"
+  code: 'ERR_MODULE_NOT_FOUND'
+  stack: |-
+    finalizeResolution (node:internal/modules/esm/resolve:275:11)
+    moduleResolve (node:internal/modules/esm/resolve:865:10)
+    defaultResolve (node:internal/modules/esm/resolve:991:11)
+    #cachedDefaultResolve (node:internal/modules/esm/loader:719:20)
+    #resolveAndMaybeBlockOnLoaderThread (node:internal/modules/esm/loader:736:38)
+    ModuleLoader.resolveSync (node:internal/modules/esm/loader:765:52)
+    #resolve (node:internal/modules/esm/loader:701:17)
+    ModuleLoader.getOrCreateModuleJob (node:internal/modules/esm/loader:621:35)
+    onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:650:32)
+    TracingChannel.tracePromise (node:diagnostics_channel:350:14)
+  ...
+# Subtest: v45 binds genuine quality RED and thirteen-version raw probe
+not ok 2 - v45 binds genuine quality RED and thirteen-version raw probe
+  ---
+  duration_ms: 0.175666
+  type: 'test'
+  location: '/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/contracts/writing-ai-requirements-v45-controller-isolation.test.mjs:25:3'
+  failureType: 'testCodeFailure'
+  error: "Cannot find module '/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/helpers/writing-ai-requirements-v45-controller-isolation.mjs' imported from /Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/contracts/writing-ai-requirements-v45-controller-isolation.test.mjs"
+  code: 'ERR_MODULE_NOT_FOUND'
+  stack: |-
+    finalizeResolution (node:internal/modules/esm/resolve:275:11)
+    moduleResolve (node:internal/modules/esm/resolve:865:10)
+    defaultResolve (node:internal/modules/esm/resolve:991:11)
+    #cachedDefaultResolve (node:internal/modules/esm/loader:719:20)
+    #resolveAndMaybeBlockOnLoaderThread (node:internal/modules/esm/loader:736:38)
+    ModuleLoader.resolveSync (node:internal/modules/esm/loader:765:52)
+    #resolve (node:internal/modules/esm/loader:701:17)
+    ModuleLoader.getOrCreateModuleJob (node:internal/modules/esm/loader:621:35)
+    onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:650:32)
+    TracingChannel.tracePromise (node:diagnostics_channel:350:14)
+  ...
+# Subtest: v45 reporter removes only the complete terminal runner suffix
+not ok 3 - v45 reporter removes only the complete terminal runner suffix
+  ---
+  duration_ms: 0.112584
+  type: 'test'
+  location: '/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/contracts/writing-ai-requirements-v45-controller-isolation.test.mjs:25:3'
+  failureType: 'testCodeFailure'
+  error: "Cannot find module '/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/helpers/writing-ai-requirements-v45-controller-isolation.mjs' imported from /Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/contracts/writing-ai-requirements-v45-controller-isolation.test.mjs"
+  code: 'ERR_MODULE_NOT_FOUND'
+  stack: |-
+    finalizeResolution (node:internal/modules/esm/resolve:275:11)
+    moduleResolve (node:internal/modules/esm/resolve:865:10)
+    defaultResolve (node:internal/modules/esm/resolve:991:11)
+    #cachedDefaultResolve (node:internal/modules/esm/loader:719:20)
+    #resolveAndMaybeBlockOnLoaderThread (node:internal/modules/esm/loader:736:38)
+    ModuleLoader.resolveSync (node:internal/modules/esm/loader:765:52)
+    #resolve (node:internal/modules/esm/loader:701:17)
+    ModuleLoader.getOrCreateModuleJob (node:internal/modules/esm/loader:621:35)
+    onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:650:32)
+    TracingChannel.tracePromise (node:diagnostics_channel:350:14)
+  ...
+# Subtest: v45 stable-loads controller reporter and snapshots by content
+not ok 4 - v45 stable-loads controller reporter and snapshots by content
+  ---
+  duration_ms: 0.108125
+  type: 'test'
+  location: '/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/contracts/writing-ai-requirements-v45-controller-isolation.test.mjs:25:3'
+  failureType: 'testCodeFailure'
+  error: "Cannot find module '/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/helpers/writing-ai-requirements-v45-controller-isolation.mjs' imported from /Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/contracts/writing-ai-requirements-v45-controller-isolation.test.mjs"
+  code: 'ERR_MODULE_NOT_FOUND'
+  stack: |-
+    finalizeResolution (node:internal/modules/esm/resolve:275:11)
+    moduleResolve (node:internal/modules/esm/resolve:865:10)
+    defaultResolve (node:internal/modules/esm/resolve:991:11)
+    #cachedDefaultResolve (node:internal/modules/esm/loader:719:20)
+    #resolveAndMaybeBlockOnLoaderThread (node:internal/modules/esm/loader:736:38)
+    ModuleLoader.resolveSync (node:internal/modules/esm/loader:765:52)
+    #resolve (node:internal/modules/esm/loader:701:17)
+    ModuleLoader.getOrCreateModuleJob (node:internal/modules/esm/loader:621:35)
+    onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:650:32)
+    TracingChannel.tracePromise (node:diagnostics_channel:350:14)
+  ...
+# Subtest: v45 controller request protocol is exact and bounded
+not ok 5 - v45 controller request protocol is exact and bounded
+  ---
+  duration_ms: 0.093542
+  type: 'test'
+  location: '/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/contracts/writing-ai-requirements-v45-controller-isolation.test.mjs:25:3'
+  failureType: 'testCodeFailure'
+  error: "Cannot find module '/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/helpers/writing-ai-requirements-v45-controller-isolation.mjs' imported from /Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/contracts/writing-ai-requirements-v45-controller-isolation.test.mjs"
+  code: 'ERR_MODULE_NOT_FOUND'
+  stack: |-
+    finalizeResolution (node:internal/modules/esm/resolve:275:11)
+    moduleResolve (node:internal/modules/esm/resolve:865:10)
+    defaultResolve (node:internal/modules/esm/resolve:991:11)
+    #cachedDefaultResolve (node:internal/modules/esm/loader:719:20)
+    #resolveAndMaybeBlockOnLoaderThread (node:internal/modules/esm/loader:736:38)
+    ModuleLoader.resolveSync (node:internal/modules/esm/loader:765:52)
+    #resolve (node:internal/modules/esm/loader:701:17)
+    ModuleLoader.getOrCreateModuleJob (node:internal/modules/esm/loader:621:35)
+    onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:650:32)
+    TracingChannel.tracePromise (node:diagnostics_channel:350:14)
+  ...
+# Subtest: v45 controller response protocol is exact and bounded
+not ok 6 - v45 controller response protocol is exact and bounded
+  ---
+  duration_ms: 0.091
+  type: 'test'
+  location: '/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/contracts/writing-ai-requirements-v45-controller-isolation.test.mjs:25:3'
+  failureType: 'testCodeFailure'
+  error: "Cannot find module '/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/helpers/writing-ai-requirements-v45-controller-isolation.mjs' imported from /Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/contracts/writing-ai-requirements-v45-controller-isolation.test.mjs"
+  code: 'ERR_MODULE_NOT_FOUND'
+  stack: |-
+    finalizeResolution (node:internal/modules/esm/resolve:275:11)
+    moduleResolve (node:internal/modules/esm/resolve:865:10)
+    defaultResolve (node:internal/modules/esm/resolve:991:11)
+    #cachedDefaultResolve (node:internal/modules/esm/loader:719:20)
+    #resolveAndMaybeBlockOnLoaderThread (node:internal/modules/esm/loader:736:38)
+    ModuleLoader.resolveSync (node:internal/modules/esm/loader:765:52)
+    #resolve (node:internal/modules/esm/loader:701:17)
+    ModuleLoader.getOrCreateModuleJob (node:internal/modules/esm/loader:621:35)
+    onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:650:32)
+    TracingChannel.tracePromise (node:diagnostics_channel:350:14)
+  ...
+# Subtest: v45 public options are closed data and parent TMPDIR never changes
+not ok 7 - v45 public options are closed data and parent TMPDIR never changes
+  ---
+  duration_ms: 0.078583
+  type: 'test'
+  location: '/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/contracts/writing-ai-requirements-v45-controller-isolation.test.mjs:25:3'
+  failureType: 'testCodeFailure'
+  error: "Cannot find module '/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/helpers/writing-ai-requirements-v45-controller-isolation.mjs' imported from /Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/contracts/writing-ai-requirements-v45-controller-isolation.test.mjs"
+  code: 'ERR_MODULE_NOT_FOUND'
+  stack: |-
+    finalizeResolution (node:internal/modules/esm/resolve:275:11)
+    moduleResolve (node:internal/modules/esm/resolve:865:10)
+    defaultResolve (node:internal/modules/esm/resolve:991:11)
+    #cachedDefaultResolve (node:internal/modules/esm/loader:719:20)
+    #resolveAndMaybeBlockOnLoaderThread (node:internal/modules/esm/loader:736:38)
+    ModuleLoader.resolveSync (node:internal/modules/esm/loader:765:52)
+    #resolve (node:internal/modules/esm/loader:701:17)
+    ModuleLoader.getOrCreateModuleJob (node:internal/modules/esm/loader:621:35)
+    onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:650:32)
+    TracingChannel.tracePromise (node:diagnostics_channel:350:14)
+  ...
+# Subtest: v45 lane A always uses a captured-exec controller wrapper
+not ok 8 - v45 lane A always uses a captured-exec controller wrapper
+  ---
+  duration_ms: 0.082417
+  type: 'test'
+  location: '/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/contracts/writing-ai-requirements-v45-controller-isolation.test.mjs:25:3'
+  failureType: 'testCodeFailure'
+  error: "Cannot find module '/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/helpers/writing-ai-requirements-v45-controller-isolation.mjs' imported from /Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/contracts/writing-ai-requirements-v45-controller-isolation.test.mjs"
+  code: 'ERR_MODULE_NOT_FOUND'
+  stack: |-
+    finalizeResolution (node:internal/modules/esm/resolve:275:11)
+    moduleResolve (node:internal/modules/esm/resolve:865:10)
+    defaultResolve (node:internal/modules/esm/resolve:991:11)
+    #cachedDefaultResolve (node:internal/modules/esm/loader:719:20)
+    #resolveAndMaybeBlockOnLoaderThread (node:internal/modules/esm/loader:736:38)
+    ModuleLoader.resolveSync (node:internal/modules/esm/loader:765:52)
+    #resolve (node:internal/modules/esm/loader:701:17)
+    ModuleLoader.getOrCreateModuleJob (node:internal/modules/esm/loader:621:35)
+    onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:650:32)
+    TracingChannel.tracePromise (node:diagnostics_channel:350:14)
+  ...
+# Subtest: v45 lane B owns semantic TAP and three tree verifications
+not ok 9 - v45 lane B owns semantic TAP and three tree verifications
+  ---
+  duration_ms: 0.087125
+  type: 'test'
+  location: '/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/contracts/writing-ai-requirements-v45-controller-isolation.test.mjs:25:3'
+  failureType: 'testCodeFailure'
+  error: "Cannot find module '/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/helpers/writing-ai-requirements-v45-controller-isolation.mjs' imported from /Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/contracts/writing-ai-requirements-v45-controller-isolation.test.mjs"
+  code: 'ERR_MODULE_NOT_FOUND'
+  stack: |-
+    finalizeResolution (node:internal/modules/esm/resolve:275:11)
+    moduleResolve (node:internal/modules/esm/resolve:865:10)
+    defaultResolve (node:internal/modules/esm/resolve:991:11)
+    #cachedDefaultResolve (node:internal/modules/esm/loader:719:20)
+    #resolveAndMaybeBlockOnLoaderThread (node:internal/modules/esm/loader:736:38)
+    ModuleLoader.resolveSync (node:internal/modules/esm/loader:765:52)
+    #resolve (node:internal/modules/esm/loader:701:17)
+    ModuleLoader.getOrCreateModuleJob (node:internal/modules/esm/loader:621:35)
+    onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:650:32)
+    TracingChannel.tracePromise (node:diagnostics_channel:350:14)
+  ...
+# Subtest: v45 starts lane B only after lane A returned and was absent
+not ok 10 - v45 starts lane B only after lane A returned and was absent
+  ---
+  duration_ms: 0.114667
+  type: 'test'
+  location: '/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/contracts/writing-ai-requirements-v45-controller-isolation.test.mjs:25:3'
+  failureType: 'testCodeFailure'
+  error: "Cannot find module '/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/helpers/writing-ai-requirements-v45-controller-isolation.mjs' imported from /Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/contracts/writing-ai-requirements-v45-controller-isolation.test.mjs"
+  code: 'ERR_MODULE_NOT_FOUND'
+  stack: |-
+    finalizeResolution (node:internal/modules/esm/resolve:275:11)
+    moduleResolve (node:internal/modules/esm/resolve:865:10)
+    defaultResolve (node:internal/modules/esm/resolve:991:11)
+    #cachedDefaultResolve (node:internal/modules/esm/loader:719:20)
+    #resolveAndMaybeBlockOnLoaderThread (node:internal/modules/esm/loader:736:38)
+    ModuleLoader.resolveSync (node:internal/modules/esm/loader:765:52)
+    #resolve (node:internal/modules/esm/loader:701:17)
+    ModuleLoader.getOrCreateModuleJob (node:internal/modules/esm/loader:621:35)
+    onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:650:32)
+    TracingChannel.tracePromise (node:diagnostics_channel:350:14)
+  ...
+# Subtest: v45 concurrent calls and unrelated temp data remain independent
+not ok 11 - v45 concurrent calls and unrelated temp data remain independent
+  ---
+  duration_ms: 0.079334
+  type: 'test'
+  location: '/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/contracts/writing-ai-requirements-v45-controller-isolation.test.mjs:25:3'
+  failureType: 'testCodeFailure'
+  error: "Cannot find module '/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/helpers/writing-ai-requirements-v45-controller-isolation.mjs' imported from /Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/contracts/writing-ai-requirements-v45-controller-isolation.test.mjs"
+  code: 'ERR_MODULE_NOT_FOUND'
+  stack: |-
+    finalizeResolution (node:internal/modules/esm/resolve:275:11)
+    moduleResolve (node:internal/modules/esm/resolve:865:10)
+    defaultResolve (node:internal/modules/esm/resolve:991:11)
+    #cachedDefaultResolve (node:internal/modules/esm/loader:719:20)
+    #resolveAndMaybeBlockOnLoaderThread (node:internal/modules/esm/loader:736:38)
+    ModuleLoader.resolveSync (node:internal/modules/esm/loader:765:52)
+    #resolve (node:internal/modules/esm/loader:701:17)
+    ModuleLoader.getOrCreateModuleJob (node:internal/modules/esm/loader:621:35)
+    onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:650:32)
+    TracingChannel.tracePromise (node:diagnostics_channel:350:14)
+  ...
+# Subtest: v45 live parent execPath drift cannot affect controllers or children
+not ok 12 - v45 live parent execPath drift cannot affect controllers or children
+  ---
+  duration_ms: 0.426791
+  type: 'test'
+  location: '/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/contracts/writing-ai-requirements-v45-controller-isolation.test.mjs:25:3'
+  failureType: 'testCodeFailure'
+  error: "Cannot find module '/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/helpers/writing-ai-requirements-v45-controller-isolation.mjs' imported from /Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/contracts/writing-ai-requirements-v45-controller-isolation.test.mjs"
+  code: 'ERR_MODULE_NOT_FOUND'
+  stack: |-
+    finalizeResolution (node:internal/modules/esm/resolve:275:11)
+    moduleResolve (node:internal/modules/esm/resolve:865:10)
+    defaultResolve (node:internal/modules/esm/resolve:991:11)
+    #cachedDefaultResolve (node:internal/modules/esm/loader:719:20)
+    #resolveAndMaybeBlockOnLoaderThread (node:internal/modules/esm/loader:736:38)
+    ModuleLoader.resolveSync (node:internal/modules/esm/loader:765:52)
+    #resolve (node:internal/modules/esm/loader:701:17)
+    ModuleLoader.getOrCreateModuleJob (node:internal/modules/esm/loader:621:35)
+    onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:650:32)
+    TracingChannel.tracePromise (node:diagnostics_channel:350:14)
+  ...
+# Subtest: v45 fixed controller failures clean roots and allow later success
+not ok 13 - v45 fixed controller failures clean roots and allow later success
+  ---
+  duration_ms: 0.120208
+  type: 'test'
+  location: '/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/contracts/writing-ai-requirements-v45-controller-isolation.test.mjs:25:3'
+  failureType: 'testCodeFailure'
+  error: "Cannot find module '/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/helpers/writing-ai-requirements-v45-controller-isolation.mjs' imported from /Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/contracts/writing-ai-requirements-v45-controller-isolation.test.mjs"
+  code: 'ERR_MODULE_NOT_FOUND'
+  stack: |-
+    finalizeResolution (node:internal/modules/esm/resolve:275:11)
+    moduleResolve (node:internal/modules/esm/resolve:865:10)
+    defaultResolve (node:internal/modules/esm/resolve:991:11)
+    #cachedDefaultResolve (node:internal/modules/esm/loader:719:20)
+    #resolveAndMaybeBlockOnLoaderThread (node:internal/modules/esm/loader:736:38)
+    ModuleLoader.resolveSync (node:internal/modules/esm/loader:765:52)
+    #resolve (node:internal/modules/esm/loader:701:17)
+    ModuleLoader.getOrCreateModuleJob (node:internal/modules/esm/loader:621:35)
+    onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:650:32)
+    TracingChannel.tracePromise (node:diagnostics_channel:350:14)
+  ...
+# Subtest: v45 rejects controller request response and environment mutations
+not ok 14 - v45 rejects controller request response and environment mutations
+  ---
+  duration_ms: 0.073875
+  type: 'test'
+  location: '/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/contracts/writing-ai-requirements-v45-controller-isolation.test.mjs:25:3'
+  failureType: 'testCodeFailure'
+  error: "Cannot find module '/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/helpers/writing-ai-requirements-v45-controller-isolation.mjs' imported from /Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/contracts/writing-ai-requirements-v45-controller-isolation.test.mjs"
+  code: 'ERR_MODULE_NOT_FOUND'
+  stack: |-
+    finalizeResolution (node:internal/modules/esm/resolve:275:11)
+    moduleResolve (node:internal/modules/esm/resolve:865:10)
+    defaultResolve (node:internal/modules/esm/resolve:991:11)
+    #cachedDefaultResolve (node:internal/modules/esm/loader:719:20)
+    #resolveAndMaybeBlockOnLoaderThread (node:internal/modules/esm/loader:736:38)
+    ModuleLoader.resolveSync (node:internal/modules/esm/loader:765:52)
+    #resolve (node:internal/modules/esm/loader:701:17)
+    ModuleLoader.getOrCreateModuleJob (node:internal/modules/esm/loader:621:35)
+    onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:650:32)
+    TracingChannel.tracePromise (node:diagnostics_channel:350:14)
+  ...
+# Subtest: v45 rejects controller source path type and content mutations
+not ok 15 - v45 rejects controller source path type and content mutations
+  ---
+  duration_ms: 0.063208
+  type: 'test'
+  location: '/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/contracts/writing-ai-requirements-v45-controller-isolation.test.mjs:25:3'
+  failureType: 'testCodeFailure'
+  error: "Cannot find module '/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/helpers/writing-ai-requirements-v45-controller-isolation.mjs' imported from /Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/contracts/writing-ai-requirements-v45-controller-isolation.test.mjs"
+  code: 'ERR_MODULE_NOT_FOUND'
+  stack: |-
+    finalizeResolution (node:internal/modules/esm/resolve:275:11)
+    moduleResolve (node:internal/modules/esm/resolve:865:10)
+    defaultResolve (node:internal/modules/esm/resolve:991:11)
+    #cachedDefaultResolve (node:internal/modules/esm/loader:719:20)
+    #resolveAndMaybeBlockOnLoaderThread (node:internal/modules/esm/loader:736:38)
+    ModuleLoader.resolveSync (node:internal/modules/esm/loader:765:52)
+    #resolve (node:internal/modules/esm/loader:701:17)
+    ModuleLoader.getOrCreateModuleJob (node:internal/modules/esm/loader:621:35)
+    onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:650:32)
+    TracingChannel.tracePromise (node:diagnostics_channel:350:14)
+  ...
+# Subtest: v45 rejects semantic protocol snapshot and suffix mutations
+not ok 16 - v45 rejects semantic protocol snapshot and suffix mutations
+  ---
+  duration_ms: 0.051375
+  type: 'test'
+  location: '/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/contracts/writing-ai-requirements-v45-controller-isolation.test.mjs:25:3'
+  failureType: 'testCodeFailure'
+  error: "Cannot find module '/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/helpers/writing-ai-requirements-v45-controller-isolation.mjs' imported from /Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/contracts/writing-ai-requirements-v45-controller-isolation.test.mjs"
+  code: 'ERR_MODULE_NOT_FOUND'
+  stack: |-
+    finalizeResolution (node:internal/modules/esm/resolve:275:11)
+    moduleResolve (node:internal/modules/esm/resolve:865:10)
+    defaultResolve (node:internal/modules/esm/resolve:991:11)
+    #cachedDefaultResolve (node:internal/modules/esm/loader:719:20)
+    #resolveAndMaybeBlockOnLoaderThread (node:internal/modules/esm/loader:736:38)
+    ModuleLoader.resolveSync (node:internal/modules/esm/loader:765:52)
+    #resolve (node:internal/modules/esm/loader:701:17)
+    ModuleLoader.getOrCreateModuleJob (node:internal/modules/esm/loader:621:35)
+    onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:650:32)
+    TracingChannel.tracePromise (node:diagnostics_channel:350:14)
+  ...
+# Subtest: v45 copied package with refreshed mtimes remains eighteen of eighteen
+not ok 17 - v45 copied package with refreshed mtimes remains eighteen of eighteen
+  ---
+  duration_ms: 0.044833
+  type: 'test'
+  location: '/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/contracts/writing-ai-requirements-v45-controller-isolation.test.mjs:25:3'
+  failureType: 'testCodeFailure'
+  error: "Cannot find module '/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/helpers/writing-ai-requirements-v45-controller-isolation.mjs' imported from /Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/contracts/writing-ai-requirements-v45-controller-isolation.test.mjs"
+  code: 'ERR_MODULE_NOT_FOUND'
+  stack: |-
+    finalizeResolution (node:internal/modules/esm/resolve:275:11)
+    moduleResolve (node:internal/modules/esm/resolve:865:10)
+    defaultResolve (node:internal/modules/esm/resolve:991:11)
+    #cachedDefaultResolve (node:internal/modules/esm/loader:719:20)
+    #resolveAndMaybeBlockOnLoaderThread (node:internal/modules/esm/loader:736:38)
+    ModuleLoader.resolveSync (node:internal/modules/esm/loader:765:52)
+    #resolve (node:internal/modules/esm/loader:701:17)
+    ModuleLoader.getOrCreateModuleJob (node:internal/modules/esm/loader:621:35)
+    onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:650:32)
+    TracingChannel.tracePromise (node:diagnostics_channel:350:14)
+  ...
+# Subtest: v45 aggregate binds final evidence without live mtime authority
+not ok 18 - v45 aggregate binds final evidence without live mtime authority
+  ---
+  duration_ms: 0.042791
+  type: 'test'
+  location: '/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/contracts/writing-ai-requirements-v45-controller-isolation.test.mjs:25:3'
+  failureType: 'testCodeFailure'
+  error: "Cannot find module '/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/helpers/writing-ai-requirements-v45-controller-isolation.mjs' imported from /Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/contracts/writing-ai-requirements-v45-controller-isolation.test.mjs"
+  code: 'ERR_MODULE_NOT_FOUND'
+  stack: |-
+    finalizeResolution (node:internal/modules/esm/resolve:275:11)
+    moduleResolve (node:internal/modules/esm/resolve:865:10)
+    defaultResolve (node:internal/modules/esm/resolve:991:11)
+    #cachedDefaultResolve (node:internal/modules/esm/loader:719:20)
+    #resolveAndMaybeBlockOnLoaderThread (node:internal/modules/esm/loader:736:38)
+    ModuleLoader.resolveSync (node:internal/modules/esm/loader:765:52)
+    #resolve (node:internal/modules/esm/loader:701:17)
+    ModuleLoader.getOrCreateModuleJob (node:internal/modules/esm/loader:621:35)
+    onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:650:32)
+    TracingChannel.tracePromise (node:diagnostics_channel:350:14)
+  ...
+1..18
+# tests 18
+# suites 0
+# pass 0
+# fail 18
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 37.910291

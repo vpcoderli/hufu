@@ -1,0 +1,56 @@
+{
+  "evidence_version": 39,
+  "recorded_at": "2026-07-31T01:38:30.000Z",
+  "status": "v38_final_seal_before_append_only_v39",
+  "predecessor_chain": {
+    "v37_final_seal_path": "test-results/skills/writing-ai-requirements-v38-v37-final-seal.json",
+    "v37_final_seal_sha256": "sha256:096c81ee1f2bdb10ce5fb542d28c6b86142b89ea322fc65abb5a0294375ee383",
+    "v37_sealed_files": 62
+  },
+  "selection": {
+    "all_regular_files_with_path_fragment": "writing-ai-requirements-v38",
+    "unique_files": 8
+  },
+  "files": [
+    {
+      "path": "docs/superpowers/plans/2026-07-31-writing-ai-requirements-v38.md",
+      "sha256": "sha256:472f99851e28a49d622b802df891718f08fd4a46446459ff04f0c82d40248ffb",
+      "byte_length": 2668
+    },
+    {
+      "path": "docs/superpowers/specs/2026-07-31-writing-ai-requirements-v38-isolated-red-replay-design.md",
+      "sha256": "sha256:f09ca64c19d61a20ce1696aab164e2c04693c3de7938cf1b1c2d5bdcdcc8b327",
+      "byte_length": 4502
+    },
+    {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v38-successor-red.tap",
+      "sha256": "sha256:072e1a713ac5105ddf9f676211d995bfac961fd08b431dc61858bb50b727e539",
+      "byte_length": 4752
+    },
+    {
+      "path": "test-results/skills/writing-ai-requirements-v38-red.json",
+      "sha256": "sha256:d5ef830766e6d95e29ecb2f1d799b1a21cdababc1af22620cd4f21dc39217a85",
+      "byte_length": 2183
+    },
+    {
+      "path": "test-results/skills/writing-ai-requirements-v38-v37-final-seal.json",
+      "sha256": "sha256:096c81ee1f2bdb10ce5fb542d28c6b86142b89ea322fc65abb5a0294375ee383",
+      "byte_length": 13313
+    },
+    {
+      "path": "test-results/skills/writing-ai-requirements-v38.json",
+      "sha256": "sha256:edc16e2b8e8b1bd48056523b28820d0f061a7437510b92b5d36fb67f1e100a0a",
+      "byte_length": 3980
+    },
+    {
+      "path": "tests/contracts/writing-ai-requirements-v38-isolated-red-replay.test.mjs",
+      "sha256": "sha256:d9fa4243db0b08639b410465617b675816edc95eb02b79201e571dca7e403455",
+      "byte_length": 8641
+    },
+    {
+      "path": "tests/helpers/writing-ai-requirements-v38-isolated-red-replay.mjs",
+      "sha256": "sha256:b85c67bba09c3e98dda0d66d7f9b03067444b0eb43947a7d33f7e2172f0236bb",
+      "byte_length": 18708
+    }
+  ]
+}

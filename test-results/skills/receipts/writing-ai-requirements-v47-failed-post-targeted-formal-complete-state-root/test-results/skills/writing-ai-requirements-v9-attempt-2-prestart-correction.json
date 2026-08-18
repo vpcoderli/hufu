@@ -1,0 +1,35 @@
+{
+  "correction_version": 1,
+  "evidence_version": 9,
+  "attempt": 2,
+  "skill_name": "writing-ai-requirements",
+  "status": "invalid_prestart_freeze_order",
+  "created_at": "2026-07-27T19:48:15Z",
+  "request": {
+    "path": "test-results/skills/requests/writing-ai-requirements-v9-attempt-2-request.md",
+    "sha256": "sha256:58b4c3d5106b35247c74d5f12ecf41adb824e3f11736c9019b03dfdbd6029562",
+    "persisted_at_from_mtime": "2026-07-27T19:38:57.276Z"
+  },
+  "invocation": {
+    "path": "test-results/skills/invocations/writing-ai-requirements-v9-attempt-2-invocation.json",
+    "sha256": "sha256:b3dcdc55856192b0b335416072e201c0351a9dd4ae6f215e295eb2e7aa787622",
+    "persisted_at_from_mtime": "2026-07-27T19:39:22.911Z",
+    "recorded_started_at": "2026-07-27T19:39:17Z"
+  },
+  "raw": {
+    "path": "test-results/skills/raw/writing-ai-requirements-v9-attempt-2-green.md",
+    "sha256": "sha256:c6e89ba7a522f1e46e520cca6afedcb3e1e189de82c08950354223e487ede139",
+    "byte_length": 29353
+  },
+  "result": {
+    "path": "test-results/skills/results/writing-ai-requirements-v9-attempt-2-result.json",
+    "sha256": "sha256:e2260f93f460d9ae1974b993680154f21db1e5cd2cfa5d81a4e0d673f9273611"
+  },
+  "reported_capture": {
+    "captured_completed_at": "2026-07-27T19:43:53Z",
+    "child_final_payload": "sha256:c6e89ba7a522f1e46e520cca6afedcb3e1e189de82c08950354223e487ede139",
+    "child_final_byte_length": 71,
+    "child_final_payload_sha256": "sha256:28cdf05b3a07af8af006e7c994fe234c4a027de8d2a28bff428cbb8a7719ec9c"
+  },
+  "reason": "Attempt 2 corrected the completion-before-persistence ordering and its raw behavior passed the exact-five lifecycle. However, the invocation file was finalized 5.911 seconds after its recorded start, so not every governing input was frozen before that timestamp. Preserve attempt 2 and run a fresh evaluator only after a fully precreated invocation's future start has passed."
+}

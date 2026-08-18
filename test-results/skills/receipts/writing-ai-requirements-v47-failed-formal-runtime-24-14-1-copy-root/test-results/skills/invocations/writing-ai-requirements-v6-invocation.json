@@ -1,0 +1,45 @@
+{
+  "evidence_version": 6,
+  "run_id": "writing-ai-requirements-v6-green-20260728",
+  "created_at": "2026-07-27T17:34:56Z",
+  "recorded_started_at": "2026-07-27T17:35:26Z",
+  "tool": "collaboration.spawn_agent",
+  "task_name": "requirements_v6_auditable_behavior",
+  "fork_turns": "none",
+  "model_override": null,
+  "reasoning_effort_override": null,
+  "working_directory": "/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc",
+  "message": "Work in /Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc. Read test-results/skills/requests/writing-ai-requirements-v6-request.md completely and follow it exactly. This invocation has fork_turns none. Do not use prior conversation context.",
+  "request": {
+    "path": "test-results/skills/requests/writing-ai-requirements-v6-request.md",
+    "sha256": "sha256:96b7125f9752283587cfb10c90dd49028c857771dd559f5ad7ae79633190af9e",
+    "byte_length": 2257
+  },
+  "frozen_inputs": {
+    "scenario": {
+      "path": "tests/scenarios/writing-ai-requirements.md",
+      "sha256": "sha256:b7e47946c3d3d5983e1101e6bd4ef124dc8ae0ed6412f85cc91147d08bb6470d",
+      "byte_length": 1874
+    },
+    "skill": {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v6-SKILL.md",
+      "sha256": "sha256:8838c9418b5b93a6ae341f6455ed8b0aac50812f28da97458f030e7c52916eb6",
+      "byte_length": 5459
+    },
+    "schema": {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v6-schema.json",
+      "sha256": "sha256:27c7043d4fc847742a92d3a3600c00a6e59a9bf7ab1c1a643e63a4dc060f9030",
+      "byte_length": 7127
+    },
+    "validator": {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v6-validator.mjs",
+      "sha256": "sha256:6aabc2835a895fb8ac67c8a80b0c1648d54fb609c40edfe2d2ab63e81ce09d24",
+      "byte_length": 19068
+    }
+  },
+  "expected_capture": {
+    "raw_path": "test-results/skills/raw/writing-ai-requirements-v6-green.md",
+    "result_path": "test-results/skills/results/writing-ai-requirements-v6-result.json",
+    "child_return": "raw sha256 only"
+  }
+}

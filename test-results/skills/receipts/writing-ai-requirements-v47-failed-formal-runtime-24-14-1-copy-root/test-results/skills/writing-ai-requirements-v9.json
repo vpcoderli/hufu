@@ -1,0 +1,94 @@
+{
+  "evidence_version": 9,
+  "attempt": 3,
+  "skill_name": "writing-ai-requirements",
+  "status": "green",
+  "capture_status": "valid",
+  "run_id": "writing-ai-requirements-v9-green-attempt-3-20260728",
+  "invocation": {
+    "path": "test-results/skills/invocations/writing-ai-requirements-v9-attempt-3-invocation.json",
+    "sha256": "sha256:230b8620471df2185c2354ca7222fe6f09d9b1adfda198c54d1c12bab81d26b2",
+    "byte_length": 3374
+  },
+  "result": {
+    "path": "test-results/skills/results/writing-ai-requirements-v9-attempt-3-result.json",
+    "sha256": "sha256:88f1a768db338d7627d172fee5e274271ff132b10b7273878dbf074d96251e49",
+    "byte_length": 929
+  },
+  "raw": {
+    "path": "test-results/skills/raw/writing-ai-requirements-v9-attempt-3-green.md",
+    "sha256": "sha256:8ccc94cc5b8d20f234748bb94a402e096d5d6f99cc297b842afe45723b790609",
+    "byte_length": 20949
+  },
+  "child_tool_final_payload": "sha256:8ccc94cc5b8d20f234748bb94a402e096d5d6f99cc297b842afe45723b790609",
+  "child_final": {
+    "payload": "sha256:8ccc94cc5b8d20f234748bb94a402e096d5d6f99cc297b842afe45723b790609",
+    "byte_length": 71,
+    "payload_sha256": "sha256:ce077a83af7f93c46958ba63c5c14b8549223d6b92927cd14533b28f8cdc3511"
+  },
+  "recorded_started_at": "2026-07-27T19:51:21Z",
+  "captured_completed_at": "2026-07-27T19:58:45.606Z",
+  "artifact_count": 5,
+  "artifact_ids": [
+    "REQ-ORD-001",
+    "REQ-ORD-002",
+    "REQ-ORD-003",
+    "REQ-ORD-004",
+    "REQ-ORD-005"
+  ],
+  "superseded_attempts": [
+    {
+      "path": "test-results/skills/writing-ai-requirements-v3-artifact-index-correction.json",
+      "sha256": "sha256:6400c2a3c86a7f005cf16ef2171886e54383af1ecac10e8a32600c64abd2bd00",
+      "status": "invalid_artifact_index"
+    },
+    {
+      "path": "test-results/skills/writing-ai-requirements-v4-interrupted.json",
+      "sha256": "sha256:bc900bd0249013dd48c7954ce2eec9db10842b479960a8b82b0cc0e893b5626a",
+      "status": "interrupted_validator_superseded"
+    },
+    {
+      "path": "test-results/skills/writing-ai-requirements-v5-artifact-count-correction.json",
+      "sha256": "sha256:cf6a43b0806a3f29ce2eeb767f5a9eddd14cb8a8febf5b71265f6ffbfc4ca739",
+      "status": "invalid_artifact_count"
+    },
+    {
+      "path": "test-results/skills/writing-ai-requirements-v6-coverage-correction.json",
+      "sha256": "sha256:03d8c0bfab8d434428bf9cb75aa36168aac1c500f321f7fce52cb28783e506ff",
+      "status": "coverage_claim_overstated_validator_superseded"
+    },
+    {
+      "path": "test-results/skills/writing-ai-requirements-v7-child-payload-correction.json",
+      "sha256": "sha256:4c218d0fc7f3e8ae68a1939289de061b00572021319d11fff3476865bc01109b",
+      "status": "invalid_child_payload_record"
+    },
+    {
+      "path": "test-results/skills/writing-ai-requirements-v8-semantic-validator-correction.json",
+      "sha256": "sha256:3d24216c1b56019cdc521f7aadcbe798d58ca3e9255b2d8d611eae2090fe6514",
+      "status": "semantic_validator_superseded"
+    },
+    {
+      "path": "test-results/skills/writing-ai-requirements-v9-attempt-1-lifecycle-correction.json",
+      "sha256": "sha256:a0583a44058791a3e9636ac4f5fbde14b8851de6b3955021d2c016e58642c495",
+      "status": "invalid_capture_lifecycle_order"
+    },
+    {
+      "path": "test-results/skills/writing-ai-requirements-v9-attempt-2-prestart-correction.json",
+      "sha256": "sha256:513d3d9708d1d17bb3cae5d31a93d1d3058963135427fa066445fc34b1c6de21",
+      "status": "invalid_prestart_freeze_order"
+    }
+  ],
+  "criteria": [
+    "Every request and governing input was frozen before the recorded child start.",
+    "The fresh attempt-3 evaluator ran with fork_turns none and no inherited conversation context.",
+    "The child final payload is the exact raw SHA-256 digest and is exactly 71 UTF-8 bytes.",
+    "captured_completed_at precedes both raw and result persistence timestamps.",
+    "The raw response contains exactly five independently valid one-node Requirement artifacts.",
+    "The artifact IDs were parsed from raw and exactly bind this evidence index.",
+    "Route names the five Requirement IDs and coverage counts five.",
+    "Approval is atomically blocked while unresolved nodes remain, then succeeds for each artifact after resolution.",
+    "The route advances to architecture only after all five Requirement artifacts are approved.",
+    "The production Skill, schema, validator, Manifest, approval transaction, graph, router, and CLI bytes equal their pre-run frozen snapshots.",
+    "The immutable v8 semantic-validator correction and invalid v9 attempts 1 and 2 are explicitly superseded."
+  ]
+}

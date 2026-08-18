@@ -1,0 +1,169 @@
+{
+  "evidence_version": 44,
+  "recorded_at": "2026-07-31T04:52:01.000Z",
+  "status": "genuine_lane_closure_and_failure_semantics_red",
+  "pre_green": true,
+  "predecessor_seal": {
+    "path": "test-results/skills/writing-ai-requirements-v44-v43-final-seal.json",
+    "sha256": "sha256:9d817f5c4d01fe0b3d004bd1c5d770f804ec74cc37c321aaba9ecf7fc777684e",
+    "byte_length": 5199,
+    "sealed_v43_files": 18
+  },
+  "accepted_regression_witness": {
+    "classification": "passing_v43_vulnerability_reproduction_witness_not_tdd_red",
+    "contract": {
+      "path": "test-results/skills/red-contracts/writing-ai-requirements-v44-v43-shared-root-red.test.mjs",
+      "sha256": "sha256:0070a6b3a1b9fcce5d1dd6fc5e8b7e861c74164717e166d08c92e10ed4798b26",
+      "byte_length": 2361
+    },
+    "mutation": "\n// v44 genuine RED: changed after TAP authority\n",
+    "entrypoint_sha256_before": "sha256:dcc1765a62883924a3270a8e4d950e2f9c6a43e4a693b1c12bf96d1e443a1a69",
+    "entrypoint_sha256_after": "sha256:66119e1fb386d47423ad05cd2493b1b0bfc712b929256c425615012da3369b74",
+    "accepted_protocol_sha256": "sha256:7242e2067d5274c9c547fa81ee77d3088c1317980508df4e12bca5aefcd9af22",
+    "all_copied_roots_absent_after_replay": true,
+    "runs": [
+      {
+        "command": "npx --yes --package node@20.0.0 node --test --test-reporter=tap test-results/skills/red-contracts/writing-ai-requirements-v44-v43-shared-root-red.test.mjs",
+        "reported_version": "20.0.0",
+        "tests": 1,
+        "pass": 1,
+        "fail": 0,
+        "tap": {
+          "path": "test-results/skills/snapshots/writing-ai-requirements-v44-node20.0-shared-root-red.tap",
+          "sha256": "sha256:2156f04a650e0e9ea69f4f083bc7b84df78ff8bacbc4c2d9c969a53b0482862f",
+          "byte_length": 781
+        }
+      },
+      {
+        "command": "npx --yes --package node@24.14.1 node --test --test-reporter=tap test-results/skills/red-contracts/writing-ai-requirements-v44-v43-shared-root-red.test.mjs",
+        "reported_version": "24.14.1",
+        "tests": 1,
+        "pass": 1,
+        "fail": 0,
+        "tap": {
+          "path": "test-results/skills/snapshots/writing-ai-requirements-v44-node24.14-shared-root-red.tap",
+          "sha256": "sha256:f31d534e58e17499bfee575c90f13aa5d1a973f96ad244bd5cd692c056e3ac7d",
+          "byte_length": 797
+        }
+      },
+      {
+        "command": "npx --yes --package node@25.9.0 node --test --test-reporter=tap test-results/skills/red-contracts/writing-ai-requirements-v44-v43-shared-root-red.test.mjs",
+        "reported_version": "25.9.0",
+        "tests": 1,
+        "pass": 1,
+        "fail": 0,
+        "tap": {
+          "path": "test-results/skills/snapshots/writing-ai-requirements-v44-node25.9-shared-root-red.tap",
+          "sha256": "sha256:8279d79d372211a08de6acffbda420685f1f4e8846e4c1528561c53156127200",
+          "byte_length": 796
+        }
+      }
+    ]
+  },
+  "genuine_safety_expectation_red": {
+    "classification": "failing_tdd_red",
+    "contract": {
+      "path": "test-results/skills/red-contracts/writing-ai-requirements-v44-v43-safety-expectation-red.test.mjs",
+      "sha256": "sha256:d5fc5b3a4f3e2267559c4b85ad333126806f1a5f0e29121b32fcc0dd0178ac3a",
+      "byte_length": 1237
+    },
+    "expected": "current authority rejects a copied tree changed after TAP authority",
+    "actual": "immutable v43 accepted the changed copied tree",
+    "aggregate_counts": {
+      "tests": 3,
+      "pass": 0,
+      "fail": 3,
+      "skipped": 0,
+      "todo": 0
+    },
+    "runs": [
+      {
+        "command": "npx --yes --package node@20.0.0 node --test --test-reporter=tap test-results/skills/red-contracts/writing-ai-requirements-v44-v43-safety-expectation-red.test.mjs",
+        "reported_version": "20.0.0",
+        "tests": 1,
+        "pass": 0,
+        "fail": 1,
+        "tap": {
+          "path": "test-results/skills/snapshots/writing-ai-requirements-v44-node20.0-safety-expectation-red.tap",
+          "sha256": "sha256:40d0d15a424853f4740eb3e308abd41c976a3ed52a7b91ab876876306cf85c8c",
+          "byte_length": 889
+        }
+      },
+      {
+        "command": "npx --yes --package node@24.14.1 node --test --test-reporter=tap test-results/skills/red-contracts/writing-ai-requirements-v44-v43-safety-expectation-red.test.mjs",
+        "reported_version": "24.14.1",
+        "tests": 1,
+        "pass": 0,
+        "fail": 1,
+        "tap": {
+          "path": "test-results/skills/snapshots/writing-ai-requirements-v44-node24.14-safety-expectation-red.tap",
+          "sha256": "sha256:26dcf8a65211da67460ef528ada039450130a074e5737db8b8e2ab31f6fb6d13",
+          "byte_length": 1158
+        }
+      },
+      {
+        "command": "npx --yes --package node@25.9.0 node --test --test-reporter=tap test-results/skills/red-contracts/writing-ai-requirements-v44-v43-safety-expectation-red.test.mjs",
+        "reported_version": "25.9.0",
+        "tests": 1,
+        "pass": 0,
+        "fail": 1,
+        "tap": {
+          "path": "test-results/skills/snapshots/writing-ai-requirements-v44-node25.9-safety-expectation-red.tap",
+          "sha256": "sha256:00d49a9cc748c28adaf3586e8cc3dc75c94a12297a4d523ca5e058540f71b4f2",
+          "byte_length": 1159
+        }
+      }
+    ]
+  },
+  "failure_semantics_witness": {
+    "classification": "passing_v43_indistinguishability_witness",
+    "contract": {
+      "path": "test-results/skills/red-contracts/writing-ai-requirements-v44-v43-failure-semantics-red.test.mjs",
+      "sha256": "sha256:b7390ecea4375b853c8f4d7fa99e5e57268e465447f92d55d85b8b19ccd64566",
+      "byte_length": 5780
+    },
+    "command": "node --test --test-reporter=tap test-results/skills/red-contracts/writing-ai-requirements-v44-v43-failure-semantics-red.test.mjs",
+    "reported_version": "24.14.1",
+    "counts": {
+      "tests": 1,
+      "pass": 1,
+      "fail": 0,
+      "skipped": 0,
+      "todo": 0
+    },
+    "assertion": {
+      "failure_type": "testCodeFailure",
+      "error_code": "ERR_ASSERTION",
+      "error_name": "AssertionError"
+    },
+    "parent_cancel": {
+      "failure_type": "cancelledByParent",
+      "error_code": "ERR_TEST_FAILURE",
+      "error_name": "Error",
+      "diagnostic": "V44_USER_DIAGNOSTIC"
+    },
+    "v43_bytes": "{\"type\":\"test:fail\",\"name\":\"same failure\",\"skip\":false,\"todo\":false}\n",
+    "v43_bytes_sha256": "sha256:6e6c67e90d29dc29cbe89ae89d775c34cd7efe44e809903d0b8f426fbeea7aa2",
+    "v43_bytes_identical": true,
+    "tap": {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v44-failure-semantics-red.tap",
+      "sha256": "sha256:038d231e345bc00df179edc1794f859d72a8120d04739ca197153a71615da4ab",
+      "byte_length": 1020
+    }
+  },
+  "green_artifacts_absent_at_red": [
+    "tests/helpers/writing-ai-requirements-v44-copied-tree.mjs",
+    "tests/helpers/writing-ai-requirements-v44-isolated-semantic-protocol.mjs",
+    "tests/contracts/writing-ai-requirements-v44-isolated-semantic-protocol.test.mjs",
+    "test-results/skills/snapshots/writing-ai-requirements-v44-v35-semantic.jsonl",
+    "test-results/skills/snapshots/writing-ai-requirements-v44-v36-semantic.jsonl",
+    "test-results/skills/snapshots/writing-ai-requirements-v44-v37-semantic.jsonl",
+    "test-results/skills/writing-ai-requirements-v44.json"
+  ],
+  "evaluator": {
+    "required": false,
+    "attempts": 0,
+    "artifacts_created": 0
+  },
+  "task5_started": false
+}

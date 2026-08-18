@@ -1,0 +1,337 @@
+TAP version 13
+# Subtest: exact v33 evidence and preproduction quality inputs are byte-bound
+ok 1 - exact v33 evidence and preproduction quality inputs are byte-bound
+  ---
+  duration_ms: 256.938042
+  type: 'test'
+  ...
+# Subtest: sparse attacker length returns nonfatal dense-array error under 32 MiB heap
+not ok 2 - sparse attacker length returns nonfatal dense-array error under 32 MiB heap
+  ---
+  duration_ms: 218.543292
+  type: 'test'
+  location: '/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/test-results/skills/snapshots/writing-ai-requirements-v34-production-red.test.mjs:182:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    
+    <--- Last few GCs --->
+    
+    [78976:0x96340c000]       72 ms: Mark-Compact 35.5 (62.8) -> 23.7 (88.9) MB, pooled: 0 MB, 6.71 / 0.00 ms  (+ 1.5 ms in 64 steps since start of marking, biggest step 0.0 ms, walltime since start of marking 35 ms) (average mu = 0.884, current mu = 0.884) a[78976:0x96340c000]      148 ms: Mark-Compact 55.7 (112.9) -> 43.7 (172.1) MB, pooled: 0 MB, 22.92 / 0.00 ms  (average mu = 0.787, current mu = 0.699) allocation failure; scavenge might not succeed
+    
+    FATAL ERROR: Reached heap limit Allocation failed - JavaScript heap out of memory
+    ----- Native stack trace -----
+    
+     1: 0x100a7483c node::OOMErrorHandler(char const*, v8::OOMDetails const&) [/usr/local/bin/node]
+     2: 0x100c74620 v8::internal::V8::FatalProcessOutOfMemory(v8::internal::Isolate*, char const*, v8::OOMDetails const&) [/usr/local/bin/node]
+     3: 0x100ed3a1c v8::internal::Heap::stack() [/usr/local/bin/node]
+     4: 0x100ed1904 v8::internal::Heap::CollectGarbage(v8::internal::AllocationSpace, v8::internal::GarbageCollectionReason, v8::GCCallbackFlags) [/usr/local/bin/node]
+     5: 0x100ec642c v8::internal::HeapAllocator::AllocateRawWithRetryOrFailSlowPath(int, v8::internal::AllocationType, v8::internal::AllocationOrigin, v8::internal::AllocationAlignment) [/usr/local/bin/node]
+     6: 0x100e91ec8 v8::internal::FactoryBase<v8::internal::Factory>::NewFixedArrayWithFiller(v8::internal::DirectHandle<v8::internal::Map>, int, v8::internal::DirectHandle<v8::internal::HeapObject>, v8::internal::AllocationType) [/usr/local/bin/node]
+     7: 0x1011fa8f8 v8::internal::DirectHandle<v8::internal::NumberDictionary> v8::internal::HashTable<v8::internal::NumberDictionary, v8::internal::NumberDictionaryShape>::EnsureCapacity<v8::internal::Isolate, v8::internal::DirectHandle>(v8::internal::Isolate*, v8::internal::DirectHandle<v8::internal::NumberDictionary>, int, v8::internal::AllocationType) [/usr/local/bin/node]
+     8: 0x1011fb610 v8::internal::DirectHandle<v8::internal::NumberDictionary> v8::internal::Dictionary<v8::internal::NumberDictionary, v8::internal::NumberDictionaryShape>::Add<v8::internal::Isolate, v8::internal::DirectHandle, (v8::internal::AllocationType)0>(v8::internal::Isolate*, v8::internal::DirectHandle<v8::internal::NumberDictionary>, unsigned int, v8::internal::DirectHandle<v8::internal::Object>, v8::internal::PropertyDetails, v8::internal::InternalIndex*) [/usr/local/bin/node]
+     9: 0x1010a8d4c v8::internal::(anonymous namespace)::DictionaryElementsAccessor::AddImpl(v8::internal::DirectHandle<v8::internal::JSObject>, unsigned int, v8::internal::DirectHandle<v8::internal::Object>, v8::internal::PropertyAttributes, unsigned int) [/usr/local/bin/node]
+    10: 0x101185030 v8::internal::JSObject::AddDataElement(v8::internal::DirectHandle<v8::internal::JSObject>, unsigned int, v8::internal::DirectHandle<v8::internal::Object>, v8::internal::PropertyAttributes) [/usr/local/bin/node]
+    11: 0x10120b53c v8::internal::Object::AddDataProperty(v8::internal::LookupIterator*, v8::internal::DirectHandle<v8::internal::Object>, v8::internal::PropertyAttributes, v8::Maybe<v8::internal::ShouldThrow>, v8::internal::StoreOrigin, v8::internal::EnforceDefineSemantics) [/usr/local/bin/node]
+    12: 0x10117999c v8::internal::JSObject::DefineOwnPropertyIgnoreAttributes(v8::internal::LookupIterator*, v8::internal::DirectHandle<v8::internal::Object>, v8::internal::PropertyAttributes, v8::Maybe<v8::internal::ShouldThrow>, v8::internal::JSObject::AccessorInfoHandling, v8::internal::EnforceDefineSemantics, v8::internal::StoreOrigin) [/usr/local/bin/node]
+    13: 0x10117623c v8::internal::JSReceiver::CreateDataProperty(v8::internal::Isolate*, v8::internal::DirectHandle<v8::internal::JSReceiver>, v8::internal::PropertyKey, v8::internal::DirectHandle<v8::internal::Object>, v8::Maybe<v8::internal::ShouldThrow>) [/usr/local/bin/node]
+    14: 0x101340468 v8::internal::Runtime_CreateDataProperty(int, unsigned long*, v8::internal::Isolate*) [/usr/local/bin/node]
+    15: 0x10198e234 Builtins_CEntry_Return1_ArgvOnStack_NoBuiltinExit [/usr/local/bin/node]
+    16: 0x1019d1d10 Builtins_FastCreateDataProperty [/usr/local/bin/node]
+    17: 0x1019b3298 Builtins_ArrayFrom [/usr/local/bin/node]
+    18: 0x1336da8fc 
+    19: 0x1336db754 
+    20: 0x1018f0bec Builtins_InterpreterEntryTrampoline [/usr/local/bin/node]
+    21: 0x1018f0bec Builtins_InterpreterEntryTrampoline [/usr/local/bin/node]
+    22: 0x1018f0bec Builtins_InterpreterEntryTrampoline [/usr/local/bin/node]
+    23: 0x10192f7e8 Builtins_AsyncFunctionAwaitResolveClosure [/usr/local/bin/node]
+    24: 0x101a04e58 Builtins_PromiseFulfillReactionJob [/usr/local/bin/node]
+    25: 0x10191ebd0 Builtins_RunMicrotasks [/usr/local/bin/node]
+    26: 0x1018ee7b0 Builtins_JSRunMicrotasksEntry [/usr/local/bin/node]
+    27: 0x100e17b98 v8::internal::(anonymous namespace)::Invoke(v8::internal::Isolate*, v8::internal::(anonymous namespace)::InvokeParams const&) [/usr/local/bin/node]
+    28: 0x100e1840c v8::internal::(anonymous namespace)::InvokeWithTryCatch(v8::internal::Isolate*, v8::internal::(anonymous namespace)::InvokeParams const&) [/usr/local/bin/node]
+    29: 0x100e18548 v8::internal::Execution::TryRunMicrotasks(v8::internal::Isolate*, v8::internal::MicrotaskQueue*) [/usr/local/bin/node]
+    30: 0x100e4731c v8::internal::MicrotaskQueue::RunMicrotasks(v8::internal::Isolate*) [/usr/local/bin/node]
+    31: 0x100e47c7c v8::internal::MicrotaskQueue::PerformCheckpoint(v8::Isolate*) [/usr/local/bin/node]
+    32: 0x100975028 node::InternalCallbackScope::Close() [/usr/local/bin/node]
+    33: 0x100974ae8 node::InternalCallbackScope::~InternalCallbackScope() [/usr/local/bin/node]
+    34: 0x100a2a6e8 node::StartExecution(node::Environment*, std::__1::function<v8::MaybeLocal<v8::Value> (node::StartExecutionCallbackInfoWithModule const&)>) [/usr/local/bin/node]
+    35: 0x1009797c0 node::LoadEnvironment(node::Environment*, std::__1::function<v8::MaybeLocal<v8::Value> (node::StartExecutionCallbackInfoWithModule const&)>, std::__1::function<void (node::Environment*, v8::Local<v8::Value>, v8::Local<v8::Value>)>) [/usr/local/bin/node]
+    36: 0x100ac8864 node::NodeMainInstance::Run() [/usr/local/bin/node]
+    37: 0x100a2e468 node::Start(int, char**) [/usr/local/bin/node]
+    38: 0x18d03be00 start [/usr/lib/dyld]
+    
+    
+    null !== 0
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 0
+  actual: ~
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/test-results/skills/snapshots/writing-ai-requirements-v34-production-red.test.mjs:210:10)
+    async Test.run (node:internal/test_runner/test:1125:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:787:7)
+  ...
+# Subtest: raw Machine JSON rejects more than 1,048,576 UTF-8 bytes
+not ok 3 - raw Machine JSON rejects more than 1,048,576 UTF-8 bytes
+  ---
+  duration_ms: 22.233292
+  type: 'test'
+  location: '/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/test-results/skills/snapshots/writing-ai-requirements-v34-production-red.test.mjs:216:1'
+  failureType: 'testCodeFailure'
+  error: 'Missing expected exception.'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+    message: 'Machine Requirements JSON exceeds the maximum byte length'
+  operator: 'throws'
+  stack: |-
+    throwsDiagnostic (file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/test-results/skills/snapshots/writing-ai-requirements-v34-production-red.test.mjs:75:10)
+    TestContext.<anonymous> (file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/test-results/skills/snapshots/writing-ai-requirements-v34-production-red.test.mjs:219:3)
+    async Test.run (node:internal/test_runner/test:1125:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:787:7)
+  ...
+# Subtest: raw Machine JSON rejects nesting deeper than 64 containers
+not ok 4 - raw Machine JSON rejects nesting deeper than 64 containers
+  ---
+  duration_ms: 0.192458
+  type: 'test'
+  location: '/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/test-results/skills/snapshots/writing-ai-requirements-v34-production-red.test.mjs:226:1'
+  failureType: 'testCodeFailure'
+  error: 'Missing expected exception.'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+    message: 'Machine Requirements JSON exceeds the maximum nesting depth'
+  operator: 'throws'
+  stack: |-
+    throwsDiagnostic (file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/test-results/skills/snapshots/writing-ai-requirements-v34-production-red.test.mjs:75:10)
+    TestContext.<anonymous> (file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/test-results/skills/snapshots/writing-ai-requirements-v34-production-red.test.mjs:229:3)
+    async Test.run (node:internal/test_runner/test:1125:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:787:7)
+  ...
+# Subtest: raw Machine JSON rejects more than 50,000 parsed nodes
+not ok 5 - raw Machine JSON rejects more than 50,000 parsed nodes
+  ---
+  duration_ms: 8.509708
+  type: 'test'
+  location: '/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/test-results/skills/snapshots/writing-ai-requirements-v34-production-red.test.mjs:236:1'
+  failureType: 'testCodeFailure'
+  error: 'Missing expected exception.'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+    message: 'Machine Requirements JSON exceeds the maximum node count'
+  operator: 'throws'
+  stack: |-
+    throwsDiagnostic (file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/test-results/skills/snapshots/writing-ai-requirements-v34-production-red.test.mjs:75:10)
+    TestContext.<anonymous> (file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/test-results/skills/snapshots/writing-ai-requirements-v34-production-red.test.mjs:242:3)
+    async Test.run (node:internal/test_runner/test:1125:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:787:7)
+  ...
+# Subtest: raw Machine JSON rejects arrays longer than 10,000
+not ok 6 - raw Machine JSON rejects arrays longer than 10,000
+  ---
+  duration_ms: 0.578583
+  type: 'test'
+  location: '/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/test-results/skills/snapshots/writing-ai-requirements-v34-production-red.test.mjs:249:1'
+  failureType: 'testCodeFailure'
+  error: 'Missing expected exception.'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+    message: 'Machine Requirements JSON exceeds the maximum container entry count'
+  operator: 'throws'
+  stack: |-
+    throwsDiagnostic (file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/test-results/skills/snapshots/writing-ai-requirements-v34-production-red.test.mjs:75:10)
+    TestContext.<anonymous> (file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/test-results/skills/snapshots/writing-ai-requirements-v34-production-red.test.mjs:251:3)
+    async Test.run (node:internal/test_runner/test:1125:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:787:7)
+  ...
+# Subtest: raw Machine JSON rejects objects larger than 10,000 entries
+not ok 7 - raw Machine JSON rejects objects larger than 10,000 entries
+  ---
+  duration_ms: 5.259041
+  type: 'test'
+  location: '/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/test-results/skills/snapshots/writing-ai-requirements-v34-production-red.test.mjs:258:1'
+  failureType: 'testCodeFailure'
+  error: 'Missing expected exception.'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+    message: 'Machine Requirements JSON exceeds the maximum container entry count'
+  operator: 'throws'
+  stack: |-
+    throwsDiagnostic (file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/test-results/skills/snapshots/writing-ai-requirements-v34-production-red.test.mjs:75:10)
+    TestContext.<anonymous> (file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/test-results/skills/snapshots/writing-ai-requirements-v34-production-red.test.mjs:264:3)
+    async Test.run (node:internal/test_runner/test:1125:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:787:7)
+  ...
+# Subtest: bounded JSON and ordinary dense arrays remain valid controls
+ok 8 - bounded JSON and ordinary dense arrays remain valid controls
+  ---
+  duration_ms: 2.66275
+  type: 'test'
+  ...
+# Subtest: resolves accepts current Requirement and existing assumption controls
+ok 9 - resolves accepts current Requirement and existing assumption controls
+  ---
+  duration_ms: 8.6305
+  type: 'test'
+  ...
+# Subtest: resolves rejects a syntactically valid dangling target
+not ok 10 - resolves rejects a syntactically valid dangling target
+  ---
+  duration_ms: 0.737833
+  type: 'test'
+  location: '/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/test-results/skills/snapshots/writing-ai-requirements-v34-production-red.test.mjs:298:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    The input did not match the regular expression /resolves.*registered Requirement or assumption/i. Input:
+    
+    ''
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+  actual: ''
+  operator: 'match'
+  stack: |-
+    TestContext.<anonymous> (file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/test-results/skills/snapshots/writing-ai-requirements-v34-production-red.test.mjs:302:10)
+    async Test.run (node:internal/test_runner/test:1125:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:787:7)
+  ...
+# Subtest: resolves rejects duplicate targets
+not ok 11 - resolves rejects duplicate targets
+  ---
+  duration_ms: 0.529625
+  type: 'test'
+  location: '/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/test-results/skills/snapshots/writing-ai-requirements-v34-production-red.test.mjs:308:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    The input did not match the regular expression /resolves.*duplicate/i. Input:
+    
+    ''
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+  actual: ''
+  operator: 'match'
+  stack: |-
+    TestContext.<anonymous> (file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/test-results/skills/snapshots/writing-ai-requirements-v34-production-red.test.mjs:315:10)
+    async Test.run (node:internal/test_runner/test:1125:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:787:7)
+  ...
+# Subtest: policy parser rejects decoded duplicate keys
+not ok 12 - policy parser rejects decoded duplicate keys
+  ---
+  duration_ms: 31.428125
+  type: 'test'
+  location: '/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/test-results/skills/snapshots/writing-ai-requirements-v34-production-red.test.mjs:321:1'
+  failureType: 'testCodeFailure'
+  error: 'Expected "actual" to be strictly unequal to: 0'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 0
+  actual: 0
+  operator: 'notStrictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/test-results/skills/snapshots/writing-ai-requirements-v34-production-red.test.mjs:328:10)
+    async Test.run (node:internal/test_runner/test:1125:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:787:7)
+  ...
+# Subtest: policy rejects an unknown root key
+not ok 13 - policy rejects an unknown root key
+  ---
+  duration_ms: 30.013917
+  type: 'test'
+  location: '/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/test-results/skills/snapshots/writing-ai-requirements-v34-production-red.test.mjs:332:1'
+  failureType: 'testCodeFailure'
+  error: 'Expected "actual" to be strictly unequal to: 0'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 0
+  actual: 0
+  operator: 'notStrictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/test-results/skills/snapshots/writing-ai-requirements-v34-production-red.test.mjs:340:10)
+    async Test.run (node:internal/test_runner/test:1125:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:787:7)
+  ...
+# Subtest: policy rejects empty core alias arrays
+not ok 14 - policy rejects empty core alias arrays
+  ---
+  duration_ms: 29.153917
+  type: 'test'
+  location: '/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/test-results/skills/snapshots/writing-ai-requirements-v34-production-red.test.mjs:344:1'
+  failureType: 'testCodeFailure'
+  error: 'Expected "actual" to be strictly unequal to: 0'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 0
+  actual: 0
+  operator: 'notStrictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/test-results/skills/snapshots/writing-ai-requirements-v34-production-red.test.mjs:352:10)
+    async Test.run (node:internal/test_runner/test:1125:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:787:7)
+  ...
+# Subtest: policy rejects typo keys inside a verb override
+not ok 15 - policy rejects typo keys inside a verb override
+  ---
+  duration_ms: 30.200542
+  type: 'test'
+  location: '/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/test-results/skills/snapshots/writing-ai-requirements-v34-production-red.test.mjs:356:1'
+  failureType: 'testCodeFailure'
+  error: 'Expected "actual" to be strictly unequal to: 0'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 0
+  actual: 0
+  operator: 'notStrictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/test-results/skills/snapshots/writing-ai-requirements-v34-production-red.test.mjs:364:10)
+    async Test.run (node:internal/test_runner/test:1125:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:787:7)
+  ...
+# Subtest: policy rejects admit without its audited doubling override
+not ok 16 - policy rejects admit without its audited doubling override
+  ---
+  duration_ms: 29.772375
+  type: 'test'
+  location: '/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/test-results/skills/snapshots/writing-ai-requirements-v34-production-red.test.mjs:368:1'
+  failureType: 'testCodeFailure'
+  error: 'Expected "actual" to be strictly unequal to: 0'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 0
+  actual: 0
+  operator: 'notStrictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/test-results/skills/snapshots/writing-ai-requirements-v34-production-red.test.mjs:376:10)
+    async Test.run (node:internal/test_runner/test:1125:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:787:7)
+  ...
+# Subtest: policy accepts audited future verb, technology, and secret additions
+ok 17 - policy accepts audited future verb, technology, and secret additions
+  ---
+  duration_ms: 29.502125
+  type: 'test'
+  ...
+# Subtest: policy rejects overrides for unknown verb bases
+ok 18 - policy rejects overrides for unknown verb bases
+  ---
+  duration_ms: 24.893083
+  type: 'test'
+  ...
+1..18
+# tests 18
+# suites 0
+# pass 5
+# fail 13
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 766.925542

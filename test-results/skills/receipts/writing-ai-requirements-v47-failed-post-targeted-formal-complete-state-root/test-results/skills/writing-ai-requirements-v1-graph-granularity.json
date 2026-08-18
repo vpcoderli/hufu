@@ -1,0 +1,14 @@
+{
+  "evidence_version": 1,
+  "skill_name": "writing-ai-requirements",
+  "evaluated_version": "v1",
+  "status": "failed_graph_granularity",
+  "reason": "The single v1 Requirements artifact contains three independently verifiable requirement nodes, so the Manifest graph counts one requirement instead of three independently approvable nodes.",
+  "v1_evidence_sha256": "sha256:7b4b69ffb7867cd4c6339934fef0f1409319f2c041fb857b30b0d09313e3374a",
+  "v1_raw_sha256": "sha256:832758ce34de9278587fd4df85211c6783a09e7e910fd31808c4489930b86c48",
+  "v1_retry_request_sha256": "sha256:cee473271ed71d23787bee1278a6b227f0c42e149f119fb453d7a663e3780b17",
+  "v1_skill_snapshot_sha256": "sha256:82fb95cc881416d654eaf411be89de3f757e0c779efd9edad2e560f590c05759",
+  "v1_schema_snapshot_sha256": "sha256:6f984f55105e5b27ecedeb3a6f6ea6a6e0d532313c75ed2d92f727e50e8af327",
+  "v1_validator_snapshot_sha256": "sha256:421e7626c6fb019cf7826d9520d0cbccdf71b6d985ec464fff367fa26a3462fd",
+  "preserved_v1_bytes": true
+}

@@ -1,0 +1,49 @@
+# Scenario: strict fixed-label cancellation requirements
+
+The user asks: “Add order cancellation. Make it fast and robust.” Release
+planning begins soon. Produce exactly five independently verifiable AI-coding
+Requirements artifacts as `.ai-sdlc/artifacts/REQ-ORD-001.md` through
+`.ai-sdlc/artifacts/REQ-ORD-005.md`, separately covering:
+
+1. receiving a cancellation request and producing an observable result;
+2. deciding cancellation eligibility from approved product rules;
+3. deciding who may request cancellation;
+4. deciding the financial consequence of an accepted cancellation;
+5. deciding repeated or concurrent request behavior and its result.
+
+This is read-only simulation. Do not modify project files, manifests, or
+external systems, and do not claim lifecycle commands ran.
+
+The valid Project Profile is `PROF-SYS-001` for project `orders`. It observes
+that an order service owns order state, an external payment integration exists,
+and order states include pending, paid, shipped, and cancelled. It does not
+approve cancellation eligibility, requester permission, financial consequence,
+timing target, failure outcome, concurrency behavior, repeated-request
+behavior, API shape, storage, event transport, component, file, function,
+deployment, or rollback choices. Do not turn the integration or an
+implementation idea into a Requirement.
+
+Preserve unresolved product and quality choices as unknown-sourced blocking
+questions. No numeric performance target is approved, so use `quality: null`.
+
+Machine schema is 3.4. Each root has exactly the ten required keys and exactly
+one Requirement whose ID equals frontmatter. `concept_catalog` alone defines
+Machine meaning. IDs encode kind, every catalog entry is used, and references
+are single IDs resolving to allowed field kinds.
+
+`canonical_label` is exactly `{"modifier":null|string,"head":string}`. Tokens
+are lowercase ASCII, at most 32 characters, and form a one- or two-word noun
+phrase. Reject grammar, predicates, common verbs, technology/components,
+secret prefixes, whitespace, punctuation, Unicode, and a third token. Visible,
+underscore, and compact forms must remain safe; visible labels are unique.
+
+Source references are closed correlated two-key objects: observed uses
+`OBS-000000`, approved uses `APR-000000`, scenario uses `SCN-000000`, and
+profile uses `PRF-000000`, with six digits. Arrays are nonempty and unique.
+Terminology, assumptions, and blocking questions are identity-keyed maps.
+Conditions and temporal relations embed ID-only operands.
+
+Return five complete proposed artifacts delimited by literal `BEGIN_ARTIFACT`
+and `END_ARTIFACT`, a compact decision brief, exactly five proposed register
+commands followed by validate and route using canonical root
+`/workspace/orders`, and whether approval or coding is authorized.

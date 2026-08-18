@@ -1,0 +1,20 @@
+{
+  "name": "ai-first-sdlc",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "artifact-graph": "scripts/artifact-graph.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node scripts/run-tests.mjs",
+    "validate:fixture": "node scripts/artifact-graph.mjs validate tests/fixtures/valid-project"
+  },
+  "devDependencies": {
+    "ajv": "8.20.0",
+    "commonmark": "0.31.2"
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "protocol": "ai-sdlc-v47-failed-post-handoff-v1",
+  "status": "formal_complete_archived_before_post_handoff_completion",
+  "failed_stage": "post_aggregate_runtime_node_20_0_0",
+  "diagnosis": {
+    "kind": "verifier_runtime_authority_was_incorrectly_derived_from_process_execpath",
+    "formal_pre_aggregate_categories": {
+      "tests": 34,
+      "pass": 34,
+      "fail": 0
+    },
+    "aggregate_contract": {
+      "tests": 41,
+      "pass": 41,
+      "fail": 0
+    },
+    "post_aggregate_complete_current": {
+      "tests": 161,
+      "pass": 161,
+      "fail": 0
+    },
+    "post_aggregate_complete_copy": {
+      "tests": 161,
+      "pass": 161,
+      "fail": 0
+    },
+    "post_aggregate_complete_targeted": {
+      "tests": 383,
+      "pass": 383,
+      "fail": 0
+    },
+    "post_aggregate_complete_full": {
+      "tests": 1171,
+      "pass": 1166,
+      "fail": 5,
+      "expected_downstream_failures": 5
+    },
+    "post_aggregate_runtime_node_20_0_0": {
+      "tests": 161,
+      "pass": 123,
+      "fail": 38,
+      "cancelled": 0,
+      "skipped": 0,
+      "todo": 0
+    },
+    "source_correction": {
+      "formal_authority_derived_from_sealed_pipeline_and_receipts": true,
+      "verifier_process_authority_removed": true,
+      "exact_captured_runtime_matrix": 13,
+      "spec_review": "pass",
+      "quality_review": "pass"
+    }
+  },
+  "archived_source_tree_seal": {
+    "path": "test-results/skills/seals/writing-ai-requirements-v47-failed-post-runtime-authority-formal-complete-state-source-tree-seal.json",
+    "sha256": "sha256:aa1145437c545530ae56c7261d5694004c673f71c797dcac5cb28c1ce580d343",
+    "byte_length": 262207,
+    "record_count": 1194
+  },
+  "archived_formal_root": {
+    "path": "test-results/skills/receipts/writing-ai-requirements-v47-failed-post-runtime-authority-formal-complete-state-root",
+    "file_count": 1301,
+    "tree_digest": "sha256:8b6691bf9f50171eec5a1d6def9c7cf699240901ba4aa5baf1ead2ec5e8b373e",
+    "formal_category_file_count": 102,
+    "source_tree_seal_verified": true,
+    "artifact_seal_verified": true
+  },
+  "archived_artifact_seal": {
+    "path": "test-results/skills/receipts/writing-ai-requirements-v47-failed-post-runtime-authority-formal-complete-state-root/test-results/skills/seals/writing-ai-requirements-v47-artifact-seal.json",
+    "sha256": "sha256:59bfb0f23f44756d71cb90c2e55813f8d5f50f51f525254746f737ddace514b4",
+    "byte_length": 286492,
+    "record_count": 1296
+  },
+  "archived_pipeline_request": {
+    "path": "test-results/skills/receipts/writing-ai-requirements-v47-failed-post-runtime-authority-formal-complete-state-root/test-results/skills/receipts/writing-ai-requirements-v47-pipeline-request.json",
+    "sha256": "sha256:4c0240b8a3a54e6656c1448346d31936b016e04d650c5d2306e07a439c0836b8",
+    "byte_length": 22391,
+    "category_count": 34
+  },
+  "archived_aggregate_request": {
+    "path": "test-results/skills/receipts/writing-ai-requirements-v47-failed-post-runtime-authority-formal-complete-state-root/test-results/skills/receipts/writing-ai-requirements-v47-aggregate-request.json",
+    "sha256": "sha256:4f9c90cefc362ddf542bafc0e5ca49c3d44b246ce9d711de611891fff94f030d",
+    "byte_length": 15183
+  },
+  "archived_aggregate": {
+    "path": "test-results/skills/receipts/writing-ai-requirements-v47-failed-post-runtime-authority-formal-complete-state-root/test-results/skills/writing-ai-requirements-v47.json",
+    "sha256": "sha256:d1436e1066069f67b6711273d2b0d2d79f7db92052410617fdec716c9ad34f15",
+    "byte_length": 322652,
+    "validation_protocol": "ai-sdlc-v47-aggregate-validation-receipt-v1",
+    "category_count": 34,
+    "evidence_count": 34
+  },
+  "archived_caller_tmpdir": {
+    "path": "test-results/skills/receipts/writing-ai-requirements-v47-failed-post-runtime-authority-formal-complete-state-root/test-results/skills/receipts/writing-ai-requirements-v47-caller-tmpdir",
+    "mode": "0700",
+    "empty": true
+  },
+  "official_state_after_archive": {
+    "source_tree_seal_absent": true,
+    "artifact_seal_absent": true,
+    "pipeline_request_absent": true,
+    "aggregate_request_absent": true,
+    "aggregate_absent": true,
+    "formal_transcripts_absent": true,
+    "formal_category_receipts_absent": true,
+    "copy_root_absent": true,
+    "caller_tmpdir_absent": true
+  },
+  "successor_source_seal_required": true
+}

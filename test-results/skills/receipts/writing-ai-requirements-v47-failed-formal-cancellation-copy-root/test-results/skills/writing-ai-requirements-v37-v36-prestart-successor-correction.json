@@ -1,0 +1,137 @@
+{
+  "evidence_version": 37,
+  "subject_version": 36,
+  "status": "historical_prestart_capture_valid_current_contract_advanced",
+  "recorded_at": "2026-07-30T13:03:06.000Z",
+  "reason": "The immutable v36 invocation and evaluator evidence remain truthful. Seven current-facing contracts advanced under v37; the v36 matrix now reads exact archived generation sources.",
+  "successor": {
+    "version": 37,
+    "current_replay_authority": 37,
+    "historical_replay_authority": 36
+  },
+  "original_invocation_records": {
+    "generator": {
+      "path": "scripts/generate-requirements-label-policy.mjs",
+      "sha256": "sha256:8020e6544072c535d42fd30ed815f1b4ebb7e282e785c59cd722b45255d11f3e",
+      "byte_length": 12905,
+      "mtime_ms": 1785410961181.4695,
+      "mtime": "2026-07-30T11:29:21.181Z"
+    },
+    "own_key_test": {
+      "path": "tests/contracts/writing-ai-requirements-v36-own-key-policy.test.mjs",
+      "sha256": "sha256:735fa5c4cf98f0e3ef45b9150b19c1bdc2a80c592a50d1858be86038c39e6a82",
+      "byte_length": 4746,
+      "mtime_ms": 1785410117843.3496,
+      "mtime": "2026-07-30T11:15:17.843Z"
+    },
+    "morphology_test": {
+      "path": "tests/contracts/writing-ai-requirements-v35-morphology-policy.test.mjs",
+      "sha256": "sha256:dcc1765a62883924a3270a8e4d950e2f9c6a43e4a693b1c12bf96d1e443a1a69",
+      "byte_length": 4975,
+      "mtime_ms": 1785407215553.2566,
+      "mtime": "2026-07-30T10:26:55.553Z"
+    },
+    "quality_test": {
+      "path": "tests/contracts/writing-ai-requirements-v34-quality-hardening.test.mjs",
+      "sha256": "sha256:ef6b8d02dba43ee753ddd78e803de7816a7e39f1406e312cec7451084a67622b",
+      "byte_length": 9042,
+      "mtime_ms": 1785410691407.0352,
+      "mtime": "2026-07-30T11:24:51.407Z"
+    },
+    "matrix_test": {
+      "path": "tests/contracts/writing-ai-requirements-v36-frozen-matrix.test.mjs",
+      "sha256": "sha256:8bc6b5fcebc57a7a3e4c7461830205e0079a7f59ab7796dc0ca8cd7871bdbffa",
+      "byte_length": 12769,
+      "mtime_ms": 1785411021351.964,
+      "mtime": "2026-07-30T11:30:21.352Z"
+    },
+    "dead_export_test": {
+      "path": "tests/contracts/writing-ai-requirements-v36-dead-export.test.mjs",
+      "sha256": "sha256:ef6899123eee5a5c2fe8a1873353bdf8ebe1247a8f7b4d30b6eac794231e65cf",
+      "byte_length": 2579,
+      "mtime_ms": 1785410851380.3176,
+      "mtime": "2026-07-30T11:27:31.380Z"
+    },
+    "prestart_test": {
+      "path": "tests/contracts/writing-ai-requirements-v36-prestart-audit.test.mjs",
+      "sha256": "sha256:1b7bdff27230b48a3f053307f7fbdea2cae5b2f9b9af338c02f2811eb8a270e7",
+      "byte_length": 8738,
+      "mtime_ms": 1785413638889.799,
+      "mtime": "2026-07-30T12:13:58.890Z"
+    }
+  },
+  "successor_advanced_contracts": {
+    "generator": {
+      "path": "scripts/generate-requirements-label-policy.mjs",
+      "sha256": "sha256:791dcbc3c62140afcdcc519a30051fd680c6f886d599b6abba96f44b2b1d20fa",
+      "byte_length": 13291,
+      "mtime_ms": 1785415755775.4656,
+      "mtime": "2026-07-30T12:49:15.775Z"
+    },
+    "own_key_test": {
+      "path": "tests/contracts/writing-ai-requirements-v36-own-key-policy.test.mjs",
+      "sha256": "sha256:da2948483ab715cbc5d08887f933e9006910b97918d372b3b62b22e6353c3d1e",
+      "byte_length": 5426,
+      "mtime_ms": 1785415797615.372,
+      "mtime": "2026-07-30T12:49:57.615Z"
+    },
+    "morphology_test": {
+      "path": "tests/contracts/writing-ai-requirements-v35-morphology-policy.test.mjs",
+      "sha256": "sha256:b3adb9ad03cdb40960990e1ca09c36927d2fdea0f249443f8e822ffd45d327c3",
+      "byte_length": 5077,
+      "mtime_ms": 1785415797614.8171,
+      "mtime": "2026-07-30T12:49:57.615Z"
+    },
+    "quality_test": {
+      "path": "tests/contracts/writing-ai-requirements-v34-quality-hardening.test.mjs",
+      "sha256": "sha256:5336990356480183c02646ad22b9ff98dc570c61134520e6d0309abe77d75d6a",
+      "byte_length": 9308,
+      "mtime_ms": 1785416399388.1829,
+      "mtime": "2026-07-30T12:59:59.388Z"
+    },
+    "matrix_test": {
+      "path": "tests/contracts/writing-ai-requirements-v36-frozen-matrix.test.mjs",
+      "sha256": "sha256:1fbcfa4dfb5e2a812e93cbca50293fa5d1b31b6aec3b62c47cee1045f79471de",
+      "byte_length": 12987,
+      "mtime_ms": 1785416369009.2778,
+      "mtime": "2026-07-30T12:59:29.009Z"
+    },
+    "dead_export_test": {
+      "path": "tests/contracts/writing-ai-requirements-v36-dead-export.test.mjs",
+      "sha256": "sha256:d5668d00c21e0869a75509351ad9038bf12130cdc6fde8c4bbc5370462b37147",
+      "byte_length": 2583,
+      "mtime_ms": 1785416327284.6194,
+      "mtime": "2026-07-30T12:58:47.285Z"
+    },
+    "prestart_test": {
+      "path": "tests/contracts/writing-ai-requirements-v36-prestart-audit.test.mjs",
+      "sha256": "sha256:61290441c1956c73c8c61827265d57796e34f3f7d6357c311ad1d86181adc8eb",
+      "byte_length": 10299,
+      "mtime_ms": 1785416561244.3152,
+      "mtime": "2026-07-30T13:02:41.244Z"
+    }
+  },
+  "immutable_evaluator_evidence": {
+    "raw": {
+      "path": "test-results/skills/raw/writing-ai-requirements-v36-attempt-1-green.md",
+      "sha256": "sha256:d3c2cdaf19e3b422fe3a0954976e43eb8f898c58aeb235e9945515de5d2f5c93",
+      "byte_length": 41971
+    },
+    "result": {
+      "path": "test-results/skills/results/writing-ai-requirements-v36-attempt-1-result.json",
+      "sha256": "sha256:10f43ef8b37a2d68a85efd9637572bea583066b226b66d11f422b1545232575d",
+      "byte_length": 938
+    },
+    "aggregate": {
+      "path": "test-results/skills/writing-ai-requirements-v36.json",
+      "sha256": "sha256:528f9843bef111d6f79d4a894100be875e595a6a7a6cc7bb7a762786b592f03d",
+      "byte_length": 7589
+    },
+    "frozen_runtime": {
+      "path": "test-results/skills/writing-ai-requirements-v36-frozen-runtime.json",
+      "sha256": "sha256:59c9ef7516ac05ee85ebbb23c1f291784163c0a8ae1a35079ae4b803ee41318e",
+      "byte_length": 4395
+    }
+  },
+  "audit_rule": "Preserve all v36 evaluator evidence, frozen snapshots, and RED archives; validate only the v37 successor identities."
+}

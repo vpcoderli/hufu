@@ -1,0 +1,50 @@
+TAP version 13
+# Subtest: v41 accepts a genuine replay under the legal /private/tmp root
+not ok 1 - v41 accepts a genuine replay under the legal /private/tmp root
+  ---
+  duration_ms: 85.803125
+  type: 'test'
+  location: '/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/contracts/writing-ai-requirements-v41-portable-transcript.test.mjs:13:1'
+  failureType: 'testCodeFailure'
+  error: 'normalized transcript byte length mismatch'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    ensure (file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/helpers/writing-ai-requirements-v40-transcript-integrity.mjs:64:25)
+    assertCompleteTranscript (file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/helpers/writing-ai-requirements-v40-transcript-integrity.mjs:216:3)
+    spawnImpl (file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/helpers/writing-ai-requirements-v40-transcript-integrity.mjs:303:24)
+    spawnVerifiedNodeTest (file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/helpers/writing-ai-requirements-v39-sealed-child-environment.mjs:738:18)
+    replayVerifiedArchivedRed (file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/helpers/writing-ai-requirements-v39-sealed-child-environment.mjs:802:20)
+    async replayVerifiedArchivedRedWithTranscript (file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/helpers/writing-ai-requirements-v40-transcript-integrity.mjs:296:18)
+    async TestContext.<anonymous> (file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/contracts/writing-ai-requirements-v41-portable-transcript.test.mjs:18:20)
+    async Test.run (node:internal/test_runner/test:1125:7)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:358:3)
+  ...
+# Subtest: v41 accepts changed positions in complete Node internal frames
+not ok 2 - v41 accepts changed positions in complete Node internal frames
+  ---
+  duration_ms: 81.141458
+  type: 'test'
+  location: '/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/contracts/writing-ai-requirements-v41-portable-transcript.test.mjs:38:1'
+  failureType: 'testCodeFailure'
+  error: 'normalized transcript byte length mismatch'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    ensure (file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/helpers/writing-ai-requirements-v40-transcript-integrity.mjs:64:25)
+    assertCompleteTranscript (file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/helpers/writing-ai-requirements-v40-transcript-integrity.mjs:216:3)
+    spawnImpl (file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/helpers/writing-ai-requirements-v40-transcript-integrity.mjs:303:24)
+    spawnVerifiedNodeTest (file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/helpers/writing-ai-requirements-v39-sealed-child-environment.mjs:738:18)
+    replayVerifiedArchivedRed (file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/helpers/writing-ai-requirements-v39-sealed-child-environment.mjs:802:20)
+    async replayVerifiedArchivedRedWithTranscript (file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/helpers/writing-ai-requirements-v40-transcript-integrity.mjs:296:18)
+    async TestContext.<anonymous> (file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/contracts/writing-ai-requirements-v41-portable-transcript.test.mjs:40:18)
+    async Test.run (node:internal/test_runner/test:1125:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:787:7)
+  ...
+1..2
+# tests 2
+# suites 0
+# pass 0
+# fail 2
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 198.57425

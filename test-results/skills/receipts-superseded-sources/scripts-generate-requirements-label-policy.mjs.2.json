@@ -1,0 +1,32 @@
+{
+  "protocol": "ai-sdlc-v51-superseded-source-receipt-v1",
+  "recorded_at": "2026-08-17T09:04:00.589Z",
+  "asserted": {
+    "repo_path": "scripts/generate-requirements-label-policy.mjs",
+    "lexical_type": "regular_file",
+    "lexical_mode": "0644",
+    "byte_length": 14659,
+    "sha256": "sha256:3b6ab1c4d79a9cd85b8f00cabb0b812d6b09e71c861de819b1320a6bded3d8c7"
+  },
+  "context": {
+    "note": "recorded for history only and never asserted: device ids reshuffle across mounts, inodes do not survive a volume restore, and mtime is rewritten by any checkout or copy, so none carries durable identity",
+    "lexical_device": "16777230",
+    "lexical_inode": "73326769",
+    "mtime": "2026-08-17T09:01:00.789Z"
+  },
+  "supersedes": {
+    "repo_path": "scripts/generate-requirements-label-policy.mjs",
+    "sha256": "sha256:ffa866e304de64085f22f97eb6ec349d590d83e059f807e1445e2993ef35eed2",
+    "byte_length": 13966,
+    "bound_by": [
+      {
+        "record": "test-results/skills/receipts-superseded-sources/scripts-generate-requirements-label-policy.mjs.json",
+        "pointer": [
+          "asserted"
+        ],
+        "sha256": "sha256:12d93e40019d29f08887902fa39a92ae9f81ff2566d6250807e0080a75fa9017",
+        "byte_length": 2955
+      }
+    ]
+  }
+}

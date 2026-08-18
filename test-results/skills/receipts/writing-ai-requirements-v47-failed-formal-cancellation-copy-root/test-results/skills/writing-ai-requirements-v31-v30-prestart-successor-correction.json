@@ -1,0 +1,63 @@
+{
+  "evidence_version": 31,
+  "subject_version": 30,
+  "status": "historical_prestart_capture_valid_current_contract_advanced",
+  "recorded_at": "2026-07-29T12:48:26.000Z",
+  "reason": "The v30 invocation truthfully bound the then-current dead-export, Skill-example, artifact-helper, and prestart contract bytes before its sole evaluator. Those sources intentionally contain mutable-current assertions and advanced after v31 installed schema 3.4 fixed labels and only-v31 replay authority. The v30 invocation, raw output, result, aggregate, frozen-runtime record, replay verifier, snapshots, matrix, and security contracts remain byte-identical.",
+  "original_invocation": {
+    "path": "test-results/skills/invocations/writing-ai-requirements-v30-attempt-1-invocation.json",
+    "recorded_started_at": "2026-07-29T11:38:00.000Z"
+  },
+  "successor": {
+    "version": 31,
+    "current_replay_authority": 31,
+    "historical_replay_authority": 30
+  },
+  "successor_advanced_contracts": {
+    "dead_export_test": {
+      "path": "tests/contracts/writing-ai-requirements-v30-dead-export.test.mjs",
+      "sha256": "sha256:0a635b37254b45f315d23e2fc9d2ec4c0d0d489903eeeac1309255632c49b01e",
+      "byte_length": 3751,
+      "mtime_ms": 1785324363149.615,
+      "mtime": "2026-07-29T11:26:03.150Z"
+    },
+    "skill_examples_test": {
+      "path": "tests/contracts/writing-ai-requirements-v30-skill-examples.test.mjs",
+      "sha256": "sha256:3a5b8b0c1c086ded425ab6b42f93d06fcd99a56a7fda0a17b354d84b1edbbb55",
+      "byte_length": 4140,
+      "mtime_ms": 1785322878438.3481,
+      "mtime": "2026-07-29T11:01:18.438Z"
+    },
+    "artifact_helper_test": {
+      "path": "tests/contracts/writing-ai-requirements-v30-artifact-helper.test.mjs",
+      "sha256": "sha256:fd5347a4ee48dbf8185c0ff7423a18e651372e531cb9d1fe67b2c787e535dc6b",
+      "byte_length": 1868,
+      "mtime_ms": 1785322812618.366,
+      "mtime": "2026-07-29T11:00:12.618Z"
+    },
+    "prestart_test": {
+      "path": "tests/contracts/writing-ai-requirements-v30-prestart-audit.test.mjs",
+      "sha256": "sha256:5bdb94de3c16b0de4ab8bc3ea21ce6b6cabaef5e1aa921583cfb6b604c7808cf",
+      "byte_length": 6687,
+      "mtime_ms": 1785324910628.7556,
+      "mtime": "2026-07-29T11:35:10.629Z"
+    }
+  },
+  "unbound_current_contract_advance": {
+    "path": "tests/contracts/writing-ai-requirements-v30-concept-catalog.test.mjs",
+    "original_snapshot": {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v31-v30-red-catalog-contract.test.mjs",
+      "sha256": "sha256:31ba3b290af3fdf322bd4e77d1f644220fbcce3bdde953b3491b3ac530528419",
+      "byte_length": 9821
+    }
+  },
+  "immutable_v30_evidence": [
+    "test-results/skills/raw/writing-ai-requirements-v30-attempt-1-green.md",
+    "test-results/skills/results/writing-ai-requirements-v30-attempt-1-result.json",
+    "test-results/skills/writing-ai-requirements-v30.json",
+    "test-results/skills/writing-ai-requirements-v30-frozen-runtime.json",
+    "test-results/skills/invocations/writing-ai-requirements-v30-attempt-1-invocation.json",
+    "test-results/skills/snapshots/writing-ai-requirements-v30-replay-verifier.mjs"
+  ],
+  "audit_rule": "Verify immutable v30 inputs byte-for-byte. For successor-advanced current-facing contracts, retain invocation identities and require each live path mtime to be later than the v30 evaluator start."
+}

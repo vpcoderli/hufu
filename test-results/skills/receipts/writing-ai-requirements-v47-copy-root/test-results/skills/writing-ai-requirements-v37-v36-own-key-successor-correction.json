@@ -1,0 +1,26 @@
+{
+  "evidence_version": 37,
+  "subject_version": 36,
+  "recorded_at": "2026-07-30T12:50:16.000Z",
+  "status": "current_facing_error_assertions_superseded",
+  "reason": "The v36 current-facing own-key contract required dynamic layer names. v37 retains the same descriptor safety and getter-zero behavior while fixing each structural error to a static, single-line, non-disclosing message. The v36 hostile RED archive remains immutable.",
+  "original_current_contract": {
+    "path": "tests/contracts/writing-ai-requirements-v36-own-key-policy.test.mjs",
+    "sha256": "sha256:735fa5c4cf98f0e3ef45b9150b19c1bdc2a80c592a50d1858be86038c39e6a82",
+    "byte_length": 4746
+  },
+  "immutable_archive_contract": {
+    "path": "test-results/skills/snapshots/writing-ai-requirements-v36-production-red-closure/tests/contracts/writing-ai-requirements-v36-own-key-policy.test.mjs",
+    "sha256": "sha256:735fa5c4cf98f0e3ef45b9150b19c1bdc2a80c592a50d1858be86038c39e6a82",
+    "byte_length": 4746,
+    "manifest_sha256": "sha256:25a8f66ce22ce45af1afcc24d30b1b2ebb81ac8aff0e664b0fbb357f6f6a6fb1"
+  },
+  "successor_current_contract": {
+    "path": "tests/contracts/writing-ai-requirements-v36-own-key-policy.test.mjs",
+    "sha256": "sha256:da2948483ab715cbc5d08887f933e9006910b97918d372b3b62b22e6353c3d1e",
+    "byte_length": 5426,
+    "fixed_structural_messages": 6,
+    "getter_zero_behavior_preserved": true
+  },
+  "historical_v36_archive_bytes_modified": 0
+}

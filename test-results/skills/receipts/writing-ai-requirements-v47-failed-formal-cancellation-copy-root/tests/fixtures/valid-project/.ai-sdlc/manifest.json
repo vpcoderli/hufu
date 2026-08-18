@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "project_id": "valid-project",
+  "workflow_state": "REQUIREMENTS_DRAFT",
+  "artifacts": {
+    "REQ-SYS-001": {
+      "artifact_id": "REQ-SYS-001",
+      "artifact_type": "requirements",
+      "status": "draft",
+      "path": ".ai-sdlc/artifacts/REQ-SYS-001.md",
+      "content_hash": "sha256:f752177be90f64f35899da6abd8c040effe8f73eefcf20cef2f3f307c7178927",
+      "depends_on": [],
+      "satisfies": [],
+      "verified_by": [],
+      "implemented_by": [],
+      "supersedes": []
+    }
+  },
+  "edges": [],
+  "approvals": [],
+  "invalidations": [],
+  "execution_state": {
+    "active_tasks": [],
+    "completed_tasks": []
+  }
+}

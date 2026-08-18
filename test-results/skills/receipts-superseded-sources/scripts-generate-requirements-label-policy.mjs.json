@@ -1,0 +1,78 @@
+{
+  "protocol": "ai-sdlc-v51-superseded-source-receipt-v1",
+  "recorded_at": "2026-08-17T08:23:42.738Z",
+  "asserted": {
+    "repo_path": "scripts/generate-requirements-label-policy.mjs",
+    "lexical_type": "regular_file",
+    "lexical_mode": "0644",
+    "byte_length": 13966,
+    "sha256": "sha256:ffa866e304de64085f22f97eb6ec349d590d83e059f807e1445e2993ef35eed2"
+  },
+  "context": {
+    "note": "recorded for history only and never asserted: device ids reshuffle across mounts, inodes do not survive a volume restore, and mtime is rewritten by any checkout or copy, so none carries durable identity",
+    "lexical_device": "16777230",
+    "lexical_inode": "72835948",
+    "mtime": "2026-08-17T08:19:54.156Z"
+  },
+  "supersedes": {
+    "repo_path": "scripts/generate-requirements-label-policy.mjs",
+    "sha256": "sha256:791dcbc3c62140afcdcc519a30051fd680c6f886d599b6abba96f44b2b1d20fa",
+    "byte_length": 13291,
+    "bound_by": [
+      {
+        "record": "test-results/skills/invocations/writing-ai-requirements-v37-attempt-1-invocation.json",
+        "pointer": [
+          "prestart_inputs",
+          "generator"
+        ],
+        "sha256": "sha256:c1af1dd43f9ababc69271724c32b3fa4a8e6a7880eba1746cb6322f6b003ddaa",
+        "byte_length": 18323
+      },
+      {
+        "record": "test-results/skills/writing-ai-requirements-v37-frozen-runtime.json",
+        "pointer": [
+          "generation_sources",
+          "generator"
+        ],
+        "sha256": "sha256:a998289a09e303cfd9cd2fa54d113466055662a49b091e6a07d712657be1f5de",
+        "byte_length": 4399
+      },
+      {
+        "record": "test-results/skills/writing-ai-requirements-v37-v33-prestart-successor-correction.json",
+        "pointer": [
+          "successor_advanced_contracts",
+          "generator"
+        ],
+        "sha256": "sha256:87a6d3bff397bab6bdba83189669cd98258da447f2e01a1a9e96301238b9a3bc",
+        "byte_length": 3138
+      },
+      {
+        "record": "test-results/skills/writing-ai-requirements-v37-v34-prestart-successor-correction.json",
+        "pointer": [
+          "successor_advanced_contracts",
+          "generator"
+        ],
+        "sha256": "sha256:7e1202dc314a763b02b52d0293590454a6e8e0b551c91b8dc41b9cb7ae41b3a9",
+        "byte_length": 2490
+      },
+      {
+        "record": "test-results/skills/writing-ai-requirements-v37-v35-prestart-successor-correction.json",
+        "pointer": [
+          "successor_advanced_contracts",
+          "generator"
+        ],
+        "sha256": "sha256:afbc9c158459053e9e0631ec535e467fc310e7ca0bc9c8110e0ef371c3b28985",
+        "byte_length": 4705
+      },
+      {
+        "record": "test-results/skills/writing-ai-requirements-v37-v36-prestart-successor-correction.json",
+        "pointer": [
+          "successor_advanced_contracts",
+          "generator"
+        ],
+        "sha256": "sha256:98e123d0bb71d03a6857a78d9636220690c7ff5ee29e3e6922fff946ab678d70",
+        "byte_length": 5985
+      }
+    ]
+  }
+}

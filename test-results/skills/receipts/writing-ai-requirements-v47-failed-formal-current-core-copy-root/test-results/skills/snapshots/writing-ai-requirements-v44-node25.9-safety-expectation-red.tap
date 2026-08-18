@@ -1,0 +1,32 @@
+TAP version 13
+# Subtest: current authority must reject a tree changed after TAP authority
+not ok 1 - current authority must reject a tree changed after TAP authority
+  ---
+  duration_ms: 155.242542
+  type: 'test'
+  location: '/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/test-results/skills/red-contracts/writing-ai-requirements-v44-v43-safety-expectation-red.test.mjs:14:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    immutable v43 accepted a copied tree changed between authorities
+    
+    false !== true
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/test-results/skills/red-contracts/writing-ai-requirements-v44-v43-safety-expectation-red.test.mjs:37:10)
+    async Test.run (node:internal/test_runner/test:1208:7)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:385:3)
+  ...
+1..1
+# tests 1
+# suites 0
+# pass 0
+# fail 1
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 190.336708

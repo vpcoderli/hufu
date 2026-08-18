@@ -1,0 +1,27 @@
+{
+  "evidence_version": 4,
+  "skill_name": "writing-ai-requirements",
+  "status": "interrupted_validator_superseded",
+  "recorded_at": "2026-07-27T17:26:47Z",
+  "run_id": "writing-ai-requirements-v4-green-20260728",
+  "invocation": {
+    "path": "test-results/skills/invocations/writing-ai-requirements-v4-invocation.json",
+    "sha256": "sha256:ffdbb6ed30df42aacf946de1276736379da4e721703eae152d919fc0ac7c145b"
+  },
+  "request": {
+    "path": "test-results/skills/requests/writing-ai-requirements-v4-request.md",
+    "sha256": "sha256:b86612908eac39f43b5093eaa1bf663d05d4f5488488ccaeb3b2736e0a78f085"
+  },
+  "frozen_validator": {
+    "path": "test-results/skills/snapshots/writing-ai-requirements-v4-validator.mjs",
+    "sha256": "sha256:5883905419c9ae0dfcdbbb2577e618202fcb3b062cf916a3ff32124b4bbe6b03"
+  },
+  "superseding_validator": {
+    "path": "lib/requirements.mjs",
+    "sha256": "sha256:6aabc2835a895fb8ac67c8a80b0c1648d54fb609c40edfe2d2ab63e81ce09d24"
+  },
+  "child_status": "interrupted",
+  "raw_persisted": false,
+  "result_persisted": false,
+  "reason": "The exact third reviewer probe exposed greedy bounded implementation matching after this run began. The child was interrupted before capture, and this frozen validator cannot qualify as final green evidence."
+}

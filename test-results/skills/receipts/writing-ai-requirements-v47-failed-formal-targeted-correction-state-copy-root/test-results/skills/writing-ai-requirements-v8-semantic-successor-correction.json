@@ -1,0 +1,20 @@
+{
+  "correction_version": 1,
+  "evidence_version": 8,
+  "skill_name": "writing-ai-requirements",
+  "status": "semantic_validator_successor_advanced",
+  "created_at": "2026-07-27T20:08:40Z",
+  "superseded_correction": {
+    "path": "test-results/skills/writing-ai-requirements-v8-semantic-validator-correction.json",
+    "sha256": "sha256:3d24216c1b56019cdc521f7aadcbe798d58ca3e9255b2d8d611eae2090fe6514"
+  },
+  "prior_superseding_validator": {
+    "path": "test-results/skills/snapshots/writing-ai-requirements-v9-validator.mjs",
+    "sha256": "sha256:1833e928fad829422cc315b8a8b1673ddfcb3d6a78282a7b13e63c9f90870d54"
+  },
+  "current_validator": {
+    "path": "lib/requirements.mjs",
+    "sha256": "sha256:92657a97876690038629ace3cc3321baeab156da702b4541f9874519c732234d"
+  },
+  "reason": "The immutable v8 semantic correction correctly recorded the first clause-first successor hash while pointing to a mutable production path. Final compatibility testing then advanced that successor to exclude provenance source_refs and terminology labels from quality claims, and to distinguish measurable-quality definition language from affirmative quality claims. Preserve the original correction and bind its prior hash to the immutable v9 validator snapshot."
+}

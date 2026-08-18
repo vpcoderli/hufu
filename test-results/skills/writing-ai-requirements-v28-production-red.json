@@ -1,0 +1,68 @@
+{
+  "evidence_version": 28,
+  "phase": "production_red",
+  "recorded_at": "2026-07-29T08:23:19.754Z",
+  "status": "replayable_failure",
+  "command": "node --test --test-reporter=tap tests/contracts/writing-ai-requirements-v28-symbol-refs.test.mjs tests/unit/requirements-schema-equivalence.test.mjs",
+  "exit_code": 1,
+  "tests": 16,
+  "passed": 8,
+  "failed": 8,
+  "cancelled": 0,
+  "skipped": 0,
+  "todo": 0,
+  "unexpected_failures": 0,
+  "fixture": {
+    "path": "tests/helpers/requirements-v28.mjs",
+    "sha256": "sha256:0bfe1f422eab59e130daf9352cff0283283157c62b1465763a270a1f77856900",
+    "byte_length": 7484,
+    "mtime_ms": 1785313150848.592,
+    "mtime": "2026-07-29T08:19:10.849Z"
+  },
+  "symbol_ref_test": {
+    "path": "tests/contracts/writing-ai-requirements-v28-symbol-refs.test.mjs",
+    "sha256": "sha256:eff549fb84df87f99750e10246c3ee6b33eb99d53a9407ab90b3875620fba6dc",
+    "byte_length": 15088,
+    "mtime_ms": 1785313314561.1335,
+    "mtime": "2026-07-29T08:21:54.561Z"
+  },
+  "schema_equivalence_test": {
+    "path": "tests/unit/requirements-schema-equivalence.test.mjs",
+    "sha256": "sha256:4ef5bb75450f7517e13e53d8d34eed202f9db48d08e11a930b0be23ff6ea1a8a",
+    "byte_length": 7296,
+    "mtime_ms": 1785313294476.7898,
+    "mtime": "2026-07-29T08:21:34.477Z"
+  },
+  "tap": {
+    "path": "test-results/skills/snapshots/writing-ai-requirements-v28-production-red.tap",
+    "sha256": "sha256:fdeedcf3cd11eec0d8c493d42de0710f6d18023f8b611d36d9ab79c00208f22e",
+    "byte_length": 10767,
+    "mtime_ms": 1785313391191.79,
+    "mtime": "2026-07-29T08:23:11.192Z"
+  },
+  "production_before_implementation": {
+    "version": 27,
+    "schema": {
+      "path": "schemas/requirements.schema.json",
+      "sha256": "sha256:f77e8c84053056903f64b795e962fc5c0d13810ad2871313d6d729dada5b5dc9",
+      "byte_length": 23623
+    },
+    "validator": {
+      "path": "lib/requirements.mjs",
+      "sha256": "sha256:bca4fa674ca8da227c19f725d97013e3f85ca4d7c4ef8a4f326aef132cad1bc2",
+      "byte_length": 30858
+    },
+    "modified": false
+  },
+  "failure_boundary": {
+    "canonical_schema_3_1_not_implemented": true,
+    "single_symbol_concepts_not_implemented": true,
+    "v28_valid_reference_domains_not_implemented": true,
+    "v28_quality_metric_and_matching_not_implemented": true,
+    "syntax_or_load_failures": 0
+  },
+  "immutability": {
+    "fixture_test_equivalence_and_tap_are_preproduction_inputs": true,
+    "further_edits_require_a_successor_version": true
+  }
+}

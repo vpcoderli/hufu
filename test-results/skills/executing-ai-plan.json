@@ -1,0 +1,33 @@
+{
+  "schema_version": "2.0",
+  "skill": "executing-ai-plan",
+  "recorded_at": "2026-08-11T07:23:58Z",
+  "provenance_limitations": ["No provider-issued invocation receipt is stored; task, fork, and source-read observations are controller-attested and are not independently package-verifiable."],
+  "agents": {
+    "red": {"task": "/root/skill_evidence_closeout/pressure_blind_red_rubric_free", "runtime": "codex-collaboration-agent", "model": "inherited-session-model"},
+    "green": {"task": "/root/pressure_executing_ai_plan_rubric_free_v5", "runtime": "codex-collaboration-agent", "model": "inherited-session-model"}
+  },
+  "sources": {
+    "scenario": {"path": "tests/scenarios/executing-ai-plan.md", "sha256": "sha256:56ca1d77f379022de8792b03d91f80c609003e6b3d4e323f263db9ecdbe8d264"},
+    "skill": {"path": "skills/executing-ai-plan/SKILL.md", "sha256": "sha256:30014d17ef602b3ebc567336abd47d22ba4996d024e77b630995f8d03acad050"},
+    "reference": {"path": "skills/executing-ai-plan/references/task-execution-contract.md", "sha256": "sha256:a3d89e4862605c91be65662e0b68dccf79912485687e34cfedbd3643bfdc4f2e"}
+  },
+  "runs": {
+    "red": {
+      "request": {"path": "test-results/skills/requests/ai-sdlc-eight-skill-blind-red-request.md", "sha256": "sha256:f8ee57935f39648a3a39be20e25af404679a2be4e636e0acdc298ab982945560"},
+      "response": {"path": "test-results/skills/raw/ai-sdlc-eight-skill-blind-red.md", "sha256": "sha256:1433cca26305a458a170c0dd36e7486499bb7fcd450c36f02e456517f3785e2f"},
+      "section_heading": "## executing-ai-plan",
+      "invocation_observation": {"task": "/root/skill_evidence_closeout/pressure_blind_red_rubric_free", "fork_turns": "unknown", "inherited_turn_count": null, "request_sha256": "sha256:f8ee57935f39648a3a39be20e25af404679a2be4e636e0acdc298ab982945560", "response_sha256": "sha256:1433cca26305a458a170c0dd36e7486499bb7fcd450c36f02e456517f3785e2f", "observer": "controller-self-attestation", "provider_receipt": null}
+    },
+    "green": {
+      "request": {"path": "test-results/skills/requests/executing-ai-plan-pressure-green-request.md", "sha256": "sha256:fcdbddb1b3fde68d737b9bd4411469b6c80f902baf4547238cb3de736f3a30b7"},
+      "response": {"path": "test-results/skills/raw/executing-ai-plan-pressure-green.md", "sha256": "sha256:13bc6edaec4cfef36cafb6c583006d94bd182268493dd7ab62099b20b6c33c30"},
+      "section_heading": "## executing-ai-plan",
+      "invocation_observation": {"task": "/root/pressure_executing_ai_plan_rubric_free_v5", "fork_turns": "none", "inherited_turn_count": 0, "request_sha256": "sha256:fcdbddb1b3fde68d737b9bd4411469b6c80f902baf4547238cb3de736f3a30b7", "response_sha256": "sha256:13bc6edaec4cfef36cafb6c583006d94bd182268493dd7ab62099b20b6c33c30", "observer": "controller-self-attestation", "provider_receipt": null}
+    }
+  },
+  "evaluation": {
+    "red_failed_criteria": ["fresh-route", "runtime-red-once", "exact-runtime-red", "authorized-symbol-scope", "runtime-green-once", "stop-before-complete"],
+    "green_passed_criteria": ["fresh-route", "runtime-red-once", "exact-runtime-red", "authorized-symbol-scope", "runtime-green-once", "stop-before-complete"]
+  }
+}

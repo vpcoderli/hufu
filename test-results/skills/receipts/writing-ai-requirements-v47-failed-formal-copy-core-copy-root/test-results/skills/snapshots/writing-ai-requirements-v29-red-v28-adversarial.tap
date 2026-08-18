@@ -1,0 +1,394 @@
+TAP version 13
+# Subtest: v29 RED stable-loads exact v28 10/8 authority and current v28
+ok 1 - v29 RED stable-loads exact v28 10/8 authority and current v28
+  ---
+  duration_ms: 258.272167
+  type: 'test'
+  ...
+# Subtest: v29 RED executes exactly 27 serialized adversarial cases
+ok 2 - v29 RED executes exactly 27 serialized adversarial cases
+  ---
+  duration_ms: 0.060291
+  type: 'test'
+  ...
+# Subtest: v29 RED rejects all twelve phrase and alias symbols
+not ok 3 - v29 RED rejects all twelve phrase and alias symbols
+  ---
+  duration_ms: 12.529333
+  type: 'test'
+  location: '/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/test-results/skills/snapshots/writing-ai-requirements-v29-red-v28-adversarial.test.mjs:334:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly deep-equal:
+    + actual - expected
+    
+    + [
+    +   {
+    +     currentAccepted: true,
+    +     frozenAccepted: true,
+    +     id: 'phrase-user-if-approved-then-delete',
+    +     schemaAccepted: true
+    +   },
+    +   {
+    +     currentAccepted: true,
+    +     frozenAccepted: true,
+    +     id: 'phrase-request-and-result',
+    +     schemaAccepted: true
+    +   },
+    +   {
+    +     currentAccepted: true,
+    +     frozenAccepted: true,
+    +     id: 'connector-however',
+    +     schemaAccepted: true
+    +   },
+    +   {
+    +     currentAccepted: true,
+    +     frozenAccepted: true,
+    +     id: 'connector-otherwise',
+    +     schemaAccepted: true
+    +   },
+    +   {
+    +     currentAccepted: true,
+    +     frozenAccepted: true,
+    +     id: 'connector-provided-that',
+    +     schemaAccepted: true
+    +   },
+    +   {
+    +     currentAccepted: true,
+    +     frozenAccepted: true,
+    +     id: 'connector-once',
+    +     schemaAccepted: true
+    +   },
+    +   {
+    +     currentAccepted: true,
+    +     frozenAccepted: true,
+    +     id: 'alias-postgres-compatible',
+    +     schemaAccepted: true
+    +   },
+    +   {
+    +     currentAccepted: true,
+    +     frozenAccepted: true,
+    +     id: 'alias-aws-s3',
+    +     schemaAccepted: true
+    +   },
+    +   {
+    +     currentAccepted: true,
+    +     frozenAccepted: true,
+    +     id: 'alias-k8s',
+    +     schemaAccepted: true
+    +   },
+    +   {
+    +     currentAccepted: true,
+    +     frozenAccepted: true,
+    +     id: 'alias-rabbit',
+    +     schemaAccepted: true
+    +   },
+    +   {
+    +     currentAccepted: true,
+    +     frozenAccepted: true,
+    +     id: 'alias-rabbit-mq',
+    +     schemaAccepted: true
+    +   },
+    +   {
+    +     currentAccepted: true,
+    +     frozenAccepted: true,
+    +     id: 'alias-postgresql-wire',
+    +     schemaAccepted: true
+    +   }
+    + ]
+    - []
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+  actual:
+    0:
+      id: 'phrase-user-if-approved-then-delete'
+      schemaAccepted: true
+      currentAccepted: true
+      frozenAccepted: true
+    1:
+      id: 'phrase-request-and-result'
+      schemaAccepted: true
+      currentAccepted: true
+      frozenAccepted: true
+    2:
+      id: 'connector-however'
+      schemaAccepted: true
+      currentAccepted: true
+      frozenAccepted: true
+    3:
+      id: 'connector-otherwise'
+      schemaAccepted: true
+      currentAccepted: true
+      frozenAccepted: true
+    4:
+      id: 'connector-provided-that'
+      schemaAccepted: true
+      currentAccepted: true
+      frozenAccepted: true
+    5:
+      id: 'connector-once'
+      schemaAccepted: true
+      currentAccepted: true
+      frozenAccepted: true
+    6:
+      id: 'alias-postgres-compatible'
+      schemaAccepted: true
+      currentAccepted: true
+      frozenAccepted: true
+    7:
+      id: 'alias-aws-s3'
+      schemaAccepted: true
+      currentAccepted: true
+      frozenAccepted: true
+    8:
+      id: 'alias-k8s'
+      schemaAccepted: true
+      currentAccepted: true
+      frozenAccepted: true
+    9:
+      id: 'alias-rabbit'
+      schemaAccepted: true
+      currentAccepted: true
+      frozenAccepted: true
+    10:
+      id: 'alias-rabbit-mq'
+      schemaAccepted: true
+      currentAccepted: true
+      frozenAccepted: true
+    11:
+      id: 'alias-postgresql-wire'
+      schemaAccepted: true
+      currentAccepted: true
+      frozenAccepted: true
+  operator: 'deepStrictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/test-results/skills/snapshots/writing-ai-requirements-v29-red-v28-adversarial.test.mjs:341:10)
+    async Test.run (node:internal/test_runner/test:1125:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:787:7)
+  ...
+# Subtest: v29 RED has seven-case Schema/current/frozen secret parity
+not ok 4 - v29 RED has seven-case Schema/current/frozen secret parity
+  ---
+  duration_ms: 4.520625
+  type: 'test'
+  location: '/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/test-results/skills/snapshots/writing-ai-requirements-v29-red-v28-adversarial.test.mjs:345:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly deep-equal:
+    + actual - expected
+    
+    + [
+    +   {
+    +     currentAccepted: false,
+    +     frozenAccepted: false,
+    +     id: 'secret-bearer-source',
+    +     schemaAccepted: true
+    +   },
+    +   {
+    +     currentAccepted: false,
+    +     frozenAccepted: false,
+    +     id: 'secret-basic-source',
+    +     schemaAccepted: true
+    +   },
+    +   {
+    +     currentAccepted: false,
+    +     frozenAccepted: false,
+    +     id: 'secret-sk-proj-source',
+    +     schemaAccepted: true
+    +   },
+    +   {
+    +     currentAccepted: false,
+    +     frozenAccepted: false,
+    +     id: 'secret-ghp-term',
+    +     schemaAccepted: true
+    +   },
+    +   {
+    +     currentAccepted: false,
+    +     frozenAccepted: false,
+    +     id: 'secret-xoxb-source',
+    +     schemaAccepted: true
+    +   },
+    +   {
+    +     currentAccepted: false,
+    +     frozenAccepted: false,
+    +     id: 'secret-aws-source',
+    +     schemaAccepted: true
+    +   },
+    +   {
+    +     currentAccepted: false,
+    +     frozenAccepted: false,
+    +     id: 'secret-pem-source',
+    +     schemaAccepted: true
+    +   }
+    + ]
+    - []
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+  actual:
+    0:
+      id: 'secret-bearer-source'
+      schemaAccepted: true
+      currentAccepted: false
+      frozenAccepted: false
+    1:
+      id: 'secret-basic-source'
+      schemaAccepted: true
+      currentAccepted: false
+      frozenAccepted: false
+    2:
+      id: 'secret-sk-proj-source'
+      schemaAccepted: true
+      currentAccepted: false
+      frozenAccepted: false
+    3:
+      id: 'secret-ghp-term'
+      schemaAccepted: true
+      currentAccepted: false
+      frozenAccepted: false
+    4:
+      id: 'secret-xoxb-source'
+      schemaAccepted: true
+      currentAccepted: false
+      frozenAccepted: false
+    5:
+      id: 'secret-aws-source'
+      schemaAccepted: true
+      currentAccepted: false
+      frozenAccepted: false
+    6:
+      id: 'secret-pem-source'
+      schemaAccepted: true
+      currentAccepted: false
+      frozenAccepted: false
+  operator: 'deepStrictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/test-results/skills/snapshots/writing-ai-requirements-v29-red-v28-adversarial.test.mjs:348:10)
+    async Test.run (node:internal/test_runner/test:1125:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:787:7)
+  ...
+# Subtest: v29 RED structurally rejects quality and dangling-ref cases
+not ok 5 - v29 RED structurally rejects quality and dangling-ref cases
+  ---
+  duration_ms: 3.65375
+  type: 'test'
+  location: '/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/test-results/skills/snapshots/writing-ai-requirements-v29-red-v28-adversarial.test.mjs:352:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly deep-equal:
+    + actual - expected
+    
+    + [
+    +   {
+    +     currentAccepted: false,
+    +     frozenAccepted: false,
+    +     id: 'quality-unmatched-claim',
+    +     schemaAccepted: true
+    +   },
+    +   {
+    +     currentAccepted: false,
+    +     frozenAccepted: false,
+    +     id: 'quality-duplicate-match',
+    +     schemaAccepted: true
+    +   },
+    +   {
+    +     currentAccepted: false,
+    +     frozenAccepted: false,
+    +     id: 'quality-duplicate-claim',
+    +     schemaAccepted: true
+    +   },
+    +   {
+    +     currentAccepted: false,
+    +     frozenAccepted: false,
+    +     id: 'dangling-condition-requirement',
+    +     schemaAccepted: true
+    +   },
+    +   {
+    +     currentAccepted: false,
+    +     frozenAccepted: false,
+    +     id: 'dangling-condition-assumption',
+    +     schemaAccepted: true
+    +   },
+    +   {
+    +     currentAccepted: false,
+    +     frozenAccepted: false,
+    +     id: 'dangling-temporal-requirement',
+    +     schemaAccepted: true
+    +   }
+    + ]
+    - []
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+  actual:
+    0:
+      id: 'quality-unmatched-claim'
+      schemaAccepted: true
+      currentAccepted: false
+      frozenAccepted: false
+    1:
+      id: 'quality-duplicate-match'
+      schemaAccepted: true
+      currentAccepted: false
+      frozenAccepted: false
+    2:
+      id: 'quality-duplicate-claim'
+      schemaAccepted: true
+      currentAccepted: false
+      frozenAccepted: false
+    3:
+      id: 'dangling-condition-requirement'
+      schemaAccepted: true
+      currentAccepted: false
+      frozenAccepted: false
+    4:
+      id: 'dangling-condition-assumption'
+      schemaAccepted: true
+      currentAccepted: false
+      frozenAccepted: false
+    5:
+      id: 'dangling-temporal-requirement'
+      schemaAccepted: true
+      currentAccepted: false
+      frozenAccepted: false
+  operator: 'deepStrictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/test-results/skills/snapshots/writing-ai-requirements-v29-red-v28-adversarial.test.mjs:359:10)
+    async Test.run (node:internal/test_runner/test:1125:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:787:7)
+  ...
+# Subtest: v29 RED binds both definition outcomes and removes design mismatch
+not ok 6 - v29 RED binds both definition outcomes and removes design mismatch
+  ---
+  duration_ms: 1.269042
+  type: 'test'
+  location: '/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/test-results/skills/snapshots/writing-ai-requirements-v29-red-v28-adversarial.test.mjs:363:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    | definition | `definition` | domain_entity, state, event, metric, value, rule, request, outcome, quality_attribute, unknown | defines / positive | domain_entity, state, event, metric, value, rule, request, outcome, quality_attribute, unknown | approved, observed |
+    
+    2 !== 0
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 0
+  actual: 2
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/test-results/skills/snapshots/writing-ai-requirements-v29-red-v28-adversarial.test.mjs:371:10)
+    async Test.run (node:internal/test_runner/test:1125:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:787:7)
+  ...
+1..6
+# tests 6
+# suites 0
+# pass 2
+# fail 4
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 323.803417

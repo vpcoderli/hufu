@@ -1,0 +1,12 @@
+{
+  "run_id": "profiling-project-v3-20260727T135812Z",
+  "attempt": 1,
+  "started_at": "2026-07-27T13:58:12Z",
+  "completed_at": "2026-07-27T14:00:48Z",
+  "outcome": "no_final_before_cap",
+  "input_path": "tests/scenarios/profiling-project-v2-audit-input.md",
+  "input_sha256": "sha256:a2f20fb2dc40c9b7a11f336def038b5bbe71bf47e194c294083438daf7cfb514",
+  "skill_sha256": "sha256:c1f4c4fd388067480e4f8dba6f08dabc288b028682c52c8a7ae651acb208ce33",
+  "response": null,
+  "response_sha256": null
+}

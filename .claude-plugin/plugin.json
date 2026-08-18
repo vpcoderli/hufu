@@ -1,0 +1,9 @@
+{
+  "name": "hufu",
+  "version": "0.1.0",
+  "description": "Machine-authoritative AI-first software delivery workflows.",
+  "author": {
+    "name": "Hufu contributors"
+  },
+  "skills": "./skills/"
+}

@@ -1,0 +1,1246 @@
+{
+  "evidence_version": 46,
+  "status": "thirteen_runtime_cancellation_probe_green",
+  "exact_versions": [
+    "20.0.0",
+    "20.10.0",
+    "20.20.2",
+    "21.0.0",
+    "21.7.3",
+    "22.0.0",
+    "22.23.2",
+    "23.0.0",
+    "23.11.1",
+    "24.0.0",
+    "24.14.1",
+    "25.0.0",
+    "25.9.0"
+  ],
+  "reporter": {
+    "path": "tests/helpers/writing-ai-requirements-v46-semantic-reporter.mjs",
+    "sha256": "sha256:d0d4456139902ad294415565998c43d211d4c1e8bc542962488e40955b592817",
+    "byte_length": 4031,
+    "data_url_sha256": "sha256:f4902d8c57405da66ba57ccdd6cf2081ca4d3462f23470515a0af36a9377d096",
+    "data_url_byte_length": 6390
+  },
+  "fixture": {
+    "path": "test-results/skills/prototypes/writing-ai-requirements-v46-cancellation.test.mjs",
+    "sha256": "sha256:2181e6635e1aac83666971526ee33d5bbfac20e418216ac493f9de074178aff4",
+    "byte_length": 482
+  },
+  "cancellation_failure_types": [
+    "cancelledByParent",
+    "testTimeoutFailure"
+  ],
+  "rows": [
+    {
+      "requested_version": "20.0.0",
+      "reported_version": "20.0.0",
+      "test_process_attested_version": "20.0.0",
+      "executable_authority": {
+        "observation_model": "node_descriptor_two_snapshot_not_atomic_exec",
+        "canonical_path": "/Users/sakya/.npm/_npx/a3dea26673f30de8/node_modules/node/bin/node",
+        "device": "16777229",
+        "inode": "20605032",
+        "mode": "0755",
+        "size": "92646720",
+        "mtime_ns": "1785469412466445162",
+        "ctime_ns": "1785469413754275812",
+        "sha256": "sha256:ddd82d5e23efa1ac08ecae9c6abd7b4459da903d1946b9c9a2568df010a9f534",
+        "byte_length": 92646720
+      },
+      "version_command": "/Users/sakya/.npm/_npx/a3dea26673f30de8/node_modules/node/bin/node --version",
+      "tap_command": "/Users/sakya/.npm/_npx/a3dea26673f30de8/node_modules/node/bin/node --test --test-reporter=tap test-results/skills/prototypes/writing-ai-requirements-v46-cancellation.test.mjs",
+      "semantic_command": "/Users/sakya/.npm/_npx/a3dea26673f30de8/node_modules/node/bin/node --test --test-reporter=data:text/javascript;charset=utf-8,export%20const%20LIFECYCLE_EVENT_TYPES%20%3D%20Object.freeze(%5B%0A%20%20'test%3Aenqueue'%2C%0A%20%20'test%3Adequeue'%2C%0A%20%20'test%3Astart'%2C%0A%20%20'test%3Aplan'%2C%0A%20%20'test%3Acomplete'%2C%0A%20%20'test%3Asummary'%2C%0A%5D)%3B%0A%0Aexport%20const%20RUNNER_SUFFIX_LABELS%20%3D%20Object.freeze(%5B%0A%20%20'tests'%2C%0A%20%20'suites'%2C%0A%20%20'pass'%2C%0A%20%20'fail'%2C%0A%20%20'cancelled'%2C%0A%20%20'skipped'%2C%0A%20%20'todo'%2C%0A%20%20'duration_ms'%2C%0A%5D)%3B%0A%0Aexport%20const%20CANCELLED_FAILURE_TYPES%20%3D%20Object.freeze(%5B%0A%20%20'cancelledByParent'%2C%0A%20%20'testTimeoutFailure'%2C%0A%5D)%3B%0A%0Aconst%20LIFECYCLE%20%3D%20new%20Set(LIFECYCLE_EVENT_TYPES)%3B%0Aconst%20CANCELLED%20%3D%20new%20Set(CANCELLED_FAILURE_TYPES)%3B%0A%0Afunction%20failureType(event)%20%7B%0A%20%20return%20event.data%3F.details%3F.error%3F.failureType%20%3F%3F%20null%3B%0A%7D%0A%0Afunction%20skipped(event)%20%7B%0A%20%20return%20(%0A%20%20%20%20event.data%20!%3D%3D%20null%0A%20%20%20%20%26%26%20typeof%20event.data%20%3D%3D%3D%20'object'%0A%20%20%20%20%26%26%20Object.hasOwn(event.data%2C%20'skip')%0A%20%20)%0A%20%20%20%20%7C%7C%20event.data%3F.details%3F.type%20%3D%3D%3D%20'skip'%3B%0A%7D%0A%0Afunction%20todo(event)%20%7B%0A%20%20return%20(%0A%20%20%20%20event.data%20!%3D%3D%20null%0A%20%20%20%20%26%26%20typeof%20event.data%20%3D%3D%3D%20'object'%0A%20%20%20%20%26%26%20Object.hasOwn(event.data%2C%20'todo')%0A%20%20)%0A%20%20%20%20%7C%7C%20event.data%3F.details%3F.type%20%3D%3D%3D%20'todo'%3B%0A%7D%0A%0Afunction%20outcomeKind(event)%20%7B%0A%20%20if%20(skipped(event))%20return%20'skipped'%3B%0A%20%20if%20(todo(event))%20return%20'todo'%3B%0A%20%20if%20(event.type%20%3D%3D%3D%20'test%3Apass')%20%7B%0A%20%20%20%20return%20'pass'%3B%0A%20%20%7D%0A%20%20if%20(event.type%20%3D%3D%3D%20'test%3Afail')%20%7B%0A%20%20%20%20return%20CANCELLED.has(failureType(event))%20%3F%20'cancelled'%20%3A%20'fail'%3B%0A%20%20%7D%0A%20%20return%20null%3B%0A%7D%0A%0Afunction%20terminalRunnerSuffix(presentation)%20%7B%0A%20%20if%20(presentation.length%20%3C%20RUNNER_SUFFIX_LABELS.length)%20return%20null%3B%0A%20%20const%20suffix%20%3D%20presentation.slice(-RUNNER_SUFFIX_LABELS.length)%3B%0A%20%20if%20(!suffix.every((%7B%20type%20%7D)%20%3D%3E%20type%20%3D%3D%3D%20'test%3Adiagnostic'))%20return%20null%3B%0A%0A%20%20const%20values%20%3D%20Object.create(null)%3B%0A%20%20for%20(let%20index%20%3D%200%3B%20index%20%3C%20RUNNER_SUFFIX_LABELS.length%3B%20index%20%2B%3D%201)%20%7B%0A%20%20%20%20const%20label%20%3D%20RUNNER_SUFFIX_LABELS%5Bindex%5D%3B%0A%20%20%20%20const%20message%20%3D%20String(suffix%5Bindex%5D.data%3F.message)%3B%0A%20%20%20%20const%20pattern%20%3D%20label%20%3D%3D%3D%20'duration_ms'%0A%20%20%20%20%20%20%3F%20%2F%5Eduration_ms%20(%5B0-9%5D%2B(%3F%3A%5C.%5B0-9%5D%2B)%3F)%24%2F%0A%20%20%20%20%20%20%3A%20new%20RegExp(%60%5E%24%7Blabel%7D%20(%5B0-9%5D%2B)%24%60)%3B%0A%20%20%20%20const%20match%20%3D%20pattern.exec(message)%3B%0A%20%20%20%20if%20(match%20%3D%3D%3D%20null)%20return%20null%3B%0A%20%20%20%20values%5Blabel%5D%20%3D%20Number(match%5B1%5D)%3B%0A%20%20%7D%0A%0A%20%20const%20outcomes%20%3D%20presentation.slice(0%2C%20-RUNNER_SUFFIX_LABELS.length)%0A%20%20%20%20.filter((%7B%20type%20%7D)%20%3D%3E%20type%20%3D%3D%3D%20'test%3Apass'%20%7C%7C%20type%20%3D%3D%3D%20'test%3Afail')%3B%0A%20%20const%20kinds%20%3D%20outcomes.map(outcomeKind)%3B%0A%20%20const%20observed%20%3D%20%7B%0A%20%20%20%20tests%3A%20outcomes.length%2C%0A%20%20%20%20suites%3A%200%2C%0A%20%20%20%20pass%3A%20kinds.filter((kind)%20%3D%3E%20kind%20%3D%3D%3D%20'pass').length%2C%0A%20%20%20%20fail%3A%20kinds.filter((kind)%20%3D%3E%20kind%20%3D%3D%3D%20'fail').length%2C%0A%20%20%20%20cancelled%3A%20kinds.filter((kind)%20%3D%3E%20kind%20%3D%3D%3D%20'cancelled').length%2C%0A%20%20%20%20skipped%3A%20kinds.filter((kind)%20%3D%3E%20kind%20%3D%3D%3D%20'skipped').length%2C%0A%20%20%20%20todo%3A%20kinds.filter((kind)%20%3D%3E%20kind%20%3D%3D%3D%20'todo').length%2C%0A%20%20%7D%3B%0A%20%20if%20(!Object.keys(observed).every((key)%20%3D%3E%20values%5Bkey%5D%20%3D%3D%3D%20observed%5Bkey%5D))%20%7B%0A%20%20%20%20return%20null%3B%0A%20%20%7D%0A%20%20return%20suffix%3B%0A%7D%0A%0Afunction%20semanticRecord(event)%20%7B%0A%20%20if%20(event.type%20%3D%3D%3D%20'test%3Apass'%20%7C%7C%20event.type%20%3D%3D%3D%20'test%3Afail')%20%7B%0A%20%20%20%20const%20failed%20%3D%20event.type%20%3D%3D%3D%20'test%3Afail'%3B%0A%20%20%20%20const%20failure%20%3D%20event.data%3F.details%3F.error%3B%0A%20%20%20%20const%20cause%20%3D%20failure%3F.cause%3B%0A%20%20%20%20return%20%7B%0A%20%20%20%20%20%20type%3A%20event.type%2C%0A%20%20%20%20%20%20name%3A%20event.data%3F.name%2C%0A%20%20%20%20%20%20skip%3A%20skipped(event)%2C%0A%20%20%20%20%20%20todo%3A%20todo(event)%2C%0A%20%20%20%20%20%20failure_type%3A%20failed%20%3F%20failure%3F.failureType%20%3F%3F%20null%20%3A%20null%2C%0A%20%20%20%20%20%20error_code%3A%20failed%20%3F%20cause%3F.code%20%3F%3F%20failure%3F.code%20%3F%3F%20null%20%3A%20null%2C%0A%20%20%20%20%20%20error_name%3A%20failed%20%3F%20cause%3F.name%20%3F%3F%20failure%3F.name%20%3F%3F%20null%20%3A%20null%2C%0A%20%20%20%20%7D%3B%0A%20%20%7D%0A%20%20if%20(%0A%20%20%20%20event.type%20%3D%3D%3D%20'test%3Astdout'%0A%20%20%20%20%7C%7C%20event.type%20%3D%3D%3D%20'test%3Astderr'%0A%20%20%20%20%7C%7C%20event.type%20%3D%3D%3D%20'test%3Adiagnostic'%0A%20%20)%20%7B%0A%20%20%20%20return%20%7B%0A%20%20%20%20%20%20type%3A%20event.type%2C%0A%20%20%20%20%20%20message%3A%20String(event.data%3F.message)%2C%0A%20%20%20%20%7D%3B%0A%20%20%7D%0A%20%20return%20%7B%0A%20%20%20%20type%3A%20'test%3Aunsupported'%2C%0A%20%20%20%20event_type%3A%20String(event.type)%2C%0A%20%20%7D%3B%0A%7D%0A%0Aexport%20default%20async%20function*%20semanticReporter(events)%20%7B%0A%20%20const%20raw%20%3D%20%5B%5D%3B%0A%20%20for%20await%20(const%20event%20of%20events)%20raw.push(event)%3B%0A%20%20const%20presentation%20%3D%20raw.filter((%7B%20type%20%7D)%20%3D%3E%20!LIFECYCLE.has(type))%3B%0A%20%20const%20runnerSuffix%20%3D%20terminalRunnerSuffix(presentation)%3B%0A%20%20const%20visible%20%3D%20runnerSuffix%20%3D%3D%3D%20null%0A%20%20%20%20%3F%20presentation%0A%20%20%20%20%3A%20presentation.slice(0%2C%20-runnerSuffix.length)%3B%0A%20%20for%20(const%20event%20of%20visible)%20%7B%0A%20%20%20%20yield%20%60%24%7BJSON.stringify(semanticRecord(event))%7D%5Cn%60%3B%0A%20%20%7D%0A%7D%0A test-results/skills/prototypes/writing-ai-requirements-v46-cancellation.test.mjs",
+      "tap_status": 1,
+      "semantic_status": 1,
+      "runner_summary": {
+        "tests": 5,
+        "suites": 0,
+        "pass": 1,
+        "fail": 0,
+        "cancelled": 2,
+        "skipped": 1,
+        "todo": 1,
+        "duration_ms": 34.043875
+      },
+      "cancellation_failure_types": [
+        "cancelledByParent",
+        "cancelledByParent"
+      ],
+      "semantic_records": [
+        {
+          "type": "test:pass",
+          "name": "passing runtime control",
+          "skip": false,
+          "todo": false,
+          "failure_type": null,
+          "error_code": null,
+          "error_name": null
+        },
+        {
+          "type": "test:fail",
+          "name": "cancelled child",
+          "skip": false,
+          "todo": false,
+          "failure_type": "cancelledByParent",
+          "error_code": "ERR_TEST_FAILURE",
+          "error_name": "Error"
+        },
+        {
+          "type": "test:fail",
+          "name": "timed parent cancels child",
+          "skip": false,
+          "todo": false,
+          "failure_type": "cancelledByParent",
+          "error_code": "ERR_TEST_FAILURE",
+          "error_name": "Error"
+        },
+        {
+          "type": "test:fail",
+          "name": "skipped control",
+          "skip": true,
+          "todo": false,
+          "failure_type": "cancelledByParent",
+          "error_code": "ERR_TEST_FAILURE",
+          "error_name": "Error"
+        },
+        {
+          "type": "test:fail",
+          "name": "todo control",
+          "skip": false,
+          "todo": true,
+          "failure_type": "cancelledByParent",
+          "error_code": "ERR_TEST_FAILURE",
+          "error_name": "Error"
+        }
+      ],
+      "semantic_summary": {
+        "tests": 5,
+        "suites": 0,
+        "pass": 1,
+        "fail": 0,
+        "cancelled": 2,
+        "skipped": 1,
+        "todo": 1
+      },
+      "cancelled_body_executed": false
+    },
+    {
+      "requested_version": "20.10.0",
+      "reported_version": "20.10.0",
+      "test_process_attested_version": "20.10.0",
+      "executable_authority": {
+        "observation_model": "node_descriptor_two_snapshot_not_atomic_exec",
+        "canonical_path": "/Users/sakya/.npm/_npx/87a687066f3e7d2a/node_modules/node/bin/node",
+        "device": "16777229",
+        "inode": "20608691",
+        "mode": "0755",
+        "size": "93589504",
+        "mtime_ns": "1785469422373597956",
+        "ctime_ns": "1785469423046031393",
+        "sha256": "sha256:affdf29e452a127d8c7a511a4fc74c6ae835f60332cb4466d027693d9b201a33",
+        "byte_length": 93589504
+      },
+      "version_command": "/Users/sakya/.npm/_npx/87a687066f3e7d2a/node_modules/node/bin/node --version",
+      "tap_command": "/Users/sakya/.npm/_npx/87a687066f3e7d2a/node_modules/node/bin/node --test --test-reporter=tap test-results/skills/prototypes/writing-ai-requirements-v46-cancellation.test.mjs",
+      "semantic_command": "/Users/sakya/.npm/_npx/87a687066f3e7d2a/node_modules/node/bin/node --test --test-reporter=data:text/javascript;charset=utf-8,export%20const%20LIFECYCLE_EVENT_TYPES%20%3D%20Object.freeze(%5B%0A%20%20'test%3Aenqueue'%2C%0A%20%20'test%3Adequeue'%2C%0A%20%20'test%3Astart'%2C%0A%20%20'test%3Aplan'%2C%0A%20%20'test%3Acomplete'%2C%0A%20%20'test%3Asummary'%2C%0A%5D)%3B%0A%0Aexport%20const%20RUNNER_SUFFIX_LABELS%20%3D%20Object.freeze(%5B%0A%20%20'tests'%2C%0A%20%20'suites'%2C%0A%20%20'pass'%2C%0A%20%20'fail'%2C%0A%20%20'cancelled'%2C%0A%20%20'skipped'%2C%0A%20%20'todo'%2C%0A%20%20'duration_ms'%2C%0A%5D)%3B%0A%0Aexport%20const%20CANCELLED_FAILURE_TYPES%20%3D%20Object.freeze(%5B%0A%20%20'cancelledByParent'%2C%0A%20%20'testTimeoutFailure'%2C%0A%5D)%3B%0A%0Aconst%20LIFECYCLE%20%3D%20new%20Set(LIFECYCLE_EVENT_TYPES)%3B%0Aconst%20CANCELLED%20%3D%20new%20Set(CANCELLED_FAILURE_TYPES)%3B%0A%0Afunction%20failureType(event)%20%7B%0A%20%20return%20event.data%3F.details%3F.error%3F.failureType%20%3F%3F%20null%3B%0A%7D%0A%0Afunction%20skipped(event)%20%7B%0A%20%20return%20(%0A%20%20%20%20event.data%20!%3D%3D%20null%0A%20%20%20%20%26%26%20typeof%20event.data%20%3D%3D%3D%20'object'%0A%20%20%20%20%26%26%20Object.hasOwn(event.data%2C%20'skip')%0A%20%20)%0A%20%20%20%20%7C%7C%20event.data%3F.details%3F.type%20%3D%3D%3D%20'skip'%3B%0A%7D%0A%0Afunction%20todo(event)%20%7B%0A%20%20return%20(%0A%20%20%20%20event.data%20!%3D%3D%20null%0A%20%20%20%20%26%26%20typeof%20event.data%20%3D%3D%3D%20'object'%0A%20%20%20%20%26%26%20Object.hasOwn(event.data%2C%20'todo')%0A%20%20)%0A%20%20%20%20%7C%7C%20event.data%3F.details%3F.type%20%3D%3D%3D%20'todo'%3B%0A%7D%0A%0Afunction%20outcomeKind(event)%20%7B%0A%20%20if%20(skipped(event))%20return%20'skipped'%3B%0A%20%20if%20(todo(event))%20return%20'todo'%3B%0A%20%20if%20(event.type%20%3D%3D%3D%20'test%3Apass')%20%7B%0A%20%20%20%20return%20'pass'%3B%0A%20%20%7D%0A%20%20if%20(event.type%20%3D%3D%3D%20'test%3Afail')%20%7B%0A%20%20%20%20return%20CANCELLED.has(failureType(event))%20%3F%20'cancelled'%20%3A%20'fail'%3B%0A%20%20%7D%0A%20%20return%20null%3B%0A%7D%0A%0Afunction%20terminalRunnerSuffix(presentation)%20%7B%0A%20%20if%20(presentation.length%20%3C%20RUNNER_SUFFIX_LABELS.length)%20return%20null%3B%0A%20%20const%20suffix%20%3D%20presentation.slice(-RUNNER_SUFFIX_LABELS.length)%3B%0A%20%20if%20(!suffix.every((%7B%20type%20%7D)%20%3D%3E%20type%20%3D%3D%3D%20'test%3Adiagnostic'))%20return%20null%3B%0A%0A%20%20const%20values%20%3D%20Object.create(null)%3B%0A%20%20for%20(let%20index%20%3D%200%3B%20index%20%3C%20RUNNER_SUFFIX_LABELS.length%3B%20index%20%2B%3D%201)%20%7B%0A%20%20%20%20const%20label%20%3D%20RUNNER_SUFFIX_LABELS%5Bindex%5D%3B%0A%20%20%20%20const%20message%20%3D%20String(suffix%5Bindex%5D.data%3F.message)%3B%0A%20%20%20%20const%20pattern%20%3D%20label%20%3D%3D%3D%20'duration_ms'%0A%20%20%20%20%20%20%3F%20%2F%5Eduration_ms%20(%5B0-9%5D%2B(%3F%3A%5C.%5B0-9%5D%2B)%3F)%24%2F%0A%20%20%20%20%20%20%3A%20new%20RegExp(%60%5E%24%7Blabel%7D%20(%5B0-9%5D%2B)%24%60)%3B%0A%20%20%20%20const%20match%20%3D%20pattern.exec(message)%3B%0A%20%20%20%20if%20(match%20%3D%3D%3D%20null)%20return%20null%3B%0A%20%20%20%20values%5Blabel%5D%20%3D%20Number(match%5B1%5D)%3B%0A%20%20%7D%0A%0A%20%20const%20outcomes%20%3D%20presentation.slice(0%2C%20-RUNNER_SUFFIX_LABELS.length)%0A%20%20%20%20.filter((%7B%20type%20%7D)%20%3D%3E%20type%20%3D%3D%3D%20'test%3Apass'%20%7C%7C%20type%20%3D%3D%3D%20'test%3Afail')%3B%0A%20%20const%20kinds%20%3D%20outcomes.map(outcomeKind)%3B%0A%20%20const%20observed%20%3D%20%7B%0A%20%20%20%20tests%3A%20outcomes.length%2C%0A%20%20%20%20suites%3A%200%2C%0A%20%20%20%20pass%3A%20kinds.filter((kind)%20%3D%3E%20kind%20%3D%3D%3D%20'pass').length%2C%0A%20%20%20%20fail%3A%20kinds.filter((kind)%20%3D%3E%20kind%20%3D%3D%3D%20'fail').length%2C%0A%20%20%20%20cancelled%3A%20kinds.filter((kind)%20%3D%3E%20kind%20%3D%3D%3D%20'cancelled').length%2C%0A%20%20%20%20skipped%3A%20kinds.filter((kind)%20%3D%3E%20kind%20%3D%3D%3D%20'skipped').length%2C%0A%20%20%20%20todo%3A%20kinds.filter((kind)%20%3D%3E%20kind%20%3D%3D%3D%20'todo').length%2C%0A%20%20%7D%3B%0A%20%20if%20(!Object.keys(observed).every((key)%20%3D%3E%20values%5Bkey%5D%20%3D%3D%3D%20observed%5Bkey%5D))%20%7B%0A%20%20%20%20return%20null%3B%0A%20%20%7D%0A%20%20return%20suffix%3B%0A%7D%0A%0Afunction%20semanticRecord(event)%20%7B%0A%20%20if%20(event.type%20%3D%3D%3D%20'test%3Apass'%20%7C%7C%20event.type%20%3D%3D%3D%20'test%3Afail')%20%7B%0A%20%20%20%20const%20failed%20%3D%20event.type%20%3D%3D%3D%20'test%3Afail'%3B%0A%20%20%20%20const%20failure%20%3D%20event.data%3F.details%3F.error%3B%0A%20%20%20%20const%20cause%20%3D%20failure%3F.cause%3B%0A%20%20%20%20return%20%7B%0A%20%20%20%20%20%20type%3A%20event.type%2C%0A%20%20%20%20%20%20name%3A%20event.data%3F.name%2C%0A%20%20%20%20%20%20skip%3A%20skipped(event)%2C%0A%20%20%20%20%20%20todo%3A%20todo(event)%2C%0A%20%20%20%20%20%20failure_type%3A%20failed%20%3F%20failure%3F.failureType%20%3F%3F%20null%20%3A%20null%2C%0A%20%20%20%20%20%20error_code%3A%20failed%20%3F%20cause%3F.code%20%3F%3F%20failure%3F.code%20%3F%3F%20null%20%3A%20null%2C%0A%20%20%20%20%20%20error_name%3A%20failed%20%3F%20cause%3F.name%20%3F%3F%20failure%3F.name%20%3F%3F%20null%20%3A%20null%2C%0A%20%20%20%20%7D%3B%0A%20%20%7D%0A%20%20if%20(%0A%20%20%20%20event.type%20%3D%3D%3D%20'test%3Astdout'%0A%20%20%20%20%7C%7C%20event.type%20%3D%3D%3D%20'test%3Astderr'%0A%20%20%20%20%7C%7C%20event.type%20%3D%3D%3D%20'test%3Adiagnostic'%0A%20%20)%20%7B%0A%20%20%20%20return%20%7B%0A%20%20%20%20%20%20type%3A%20event.type%2C%0A%20%20%20%20%20%20message%3A%20String(event.data%3F.message)%2C%0A%20%20%20%20%7D%3B%0A%20%20%7D%0A%20%20return%20%7B%0A%20%20%20%20type%3A%20'test%3Aunsupported'%2C%0A%20%20%20%20event_type%3A%20String(event.type)%2C%0A%20%20%7D%3B%0A%7D%0A%0Aexport%20default%20async%20function*%20semanticReporter(events)%20%7B%0A%20%20const%20raw%20%3D%20%5B%5D%3B%0A%20%20for%20await%20(const%20event%20of%20events)%20raw.push(event)%3B%0A%20%20const%20presentation%20%3D%20raw.filter((%7B%20type%20%7D)%20%3D%3E%20!LIFECYCLE.has(type))%3B%0A%20%20const%20runnerSuffix%20%3D%20terminalRunnerSuffix(presentation)%3B%0A%20%20const%20visible%20%3D%20runnerSuffix%20%3D%3D%3D%20null%0A%20%20%20%20%3F%20presentation%0A%20%20%20%20%3A%20presentation.slice(0%2C%20-runnerSuffix.length)%3B%0A%20%20for%20(const%20event%20of%20visible)%20%7B%0A%20%20%20%20yield%20%60%24%7BJSON.stringify(semanticRecord(event))%7D%5Cn%60%3B%0A%20%20%7D%0A%7D%0A test-results/skills/prototypes/writing-ai-requirements-v46-cancellation.test.mjs",
+      "tap_status": 1,
+      "semantic_status": 1,
+      "runner_summary": {
+        "tests": 5,
+        "suites": 0,
+        "pass": 1,
+        "fail": 0,
+        "cancelled": 2,
+        "skipped": 1,
+        "todo": 1,
+        "duration_ms": 29.384375
+      },
+      "cancellation_failure_types": [
+        "cancelledByParent",
+        "cancelledByParent"
+      ],
+      "semantic_records": [
+        {
+          "type": "test:pass",
+          "name": "passing runtime control",
+          "skip": false,
+          "todo": false,
+          "failure_type": null,
+          "error_code": null,
+          "error_name": null
+        },
+        {
+          "type": "test:fail",
+          "name": "cancelled child",
+          "skip": false,
+          "todo": false,
+          "failure_type": "cancelledByParent",
+          "error_code": "ERR_TEST_FAILURE",
+          "error_name": "Error"
+        },
+        {
+          "type": "test:fail",
+          "name": "timed parent cancels child",
+          "skip": false,
+          "todo": false,
+          "failure_type": "cancelledByParent",
+          "error_code": "ERR_TEST_FAILURE",
+          "error_name": "Error"
+        },
+        {
+          "type": "test:fail",
+          "name": "skipped control",
+          "skip": true,
+          "todo": false,
+          "failure_type": "cancelledByParent",
+          "error_code": "ERR_TEST_FAILURE",
+          "error_name": "Error"
+        },
+        {
+          "type": "test:fail",
+          "name": "todo control",
+          "skip": false,
+          "todo": true,
+          "failure_type": "cancelledByParent",
+          "error_code": "ERR_TEST_FAILURE",
+          "error_name": "Error"
+        }
+      ],
+      "semantic_summary": {
+        "tests": 5,
+        "suites": 0,
+        "pass": 1,
+        "fail": 0,
+        "cancelled": 2,
+        "skipped": 1,
+        "todo": 1
+      },
+      "cancelled_body_executed": false
+    },
+    {
+      "requested_version": "20.20.2",
+      "reported_version": "20.20.2",
+      "test_process_attested_version": "20.20.2",
+      "executable_authority": {
+        "observation_model": "node_descriptor_two_snapshot_not_atomic_exec",
+        "canonical_path": "/Users/sakya/.npm/_npx/185e25162edaacfb/node_modules/node/bin/node",
+        "device": "16777229",
+        "inode": "20545420",
+        "mode": "0755",
+        "size": "89830192",
+        "mtime_ns": "1785467560852606744",
+        "ctime_ns": "1785467561389939627",
+        "sha256": "sha256:38de4fc456c0c439bac48c727d378f749abb4e31f4116703bb1ee9a746fccbb6",
+        "byte_length": 89830192
+      },
+      "version_command": "/Users/sakya/.npm/_npx/185e25162edaacfb/node_modules/node/bin/node --version",
+      "tap_command": "/Users/sakya/.npm/_npx/185e25162edaacfb/node_modules/node/bin/node --test --test-reporter=tap test-results/skills/prototypes/writing-ai-requirements-v46-cancellation.test.mjs",
+      "semantic_command": "/Users/sakya/.npm/_npx/185e25162edaacfb/node_modules/node/bin/node --test --test-reporter=data:text/javascript;charset=utf-8,export%20const%20LIFECYCLE_EVENT_TYPES%20%3D%20Object.freeze(%5B%0A%20%20'test%3Aenqueue'%2C%0A%20%20'test%3Adequeue'%2C%0A%20%20'test%3Astart'%2C%0A%20%20'test%3Aplan'%2C%0A%20%20'test%3Acomplete'%2C%0A%20%20'test%3Asummary'%2C%0A%5D)%3B%0A%0Aexport%20const%20RUNNER_SUFFIX_LABELS%20%3D%20Object.freeze(%5B%0A%20%20'tests'%2C%0A%20%20'suites'%2C%0A%20%20'pass'%2C%0A%20%20'fail'%2C%0A%20%20'cancelled'%2C%0A%20%20'skipped'%2C%0A%20%20'todo'%2C%0A%20%20'duration_ms'%2C%0A%5D)%3B%0A%0Aexport%20const%20CANCELLED_FAILURE_TYPES%20%3D%20Object.freeze(%5B%0A%20%20'cancelledByParent'%2C%0A%20%20'testTimeoutFailure'%2C%0A%5D)%3B%0A%0Aconst%20LIFECYCLE%20%3D%20new%20Set(LIFECYCLE_EVENT_TYPES)%3B%0Aconst%20CANCELLED%20%3D%20new%20Set(CANCELLED_FAILURE_TYPES)%3B%0A%0Afunction%20failureType(event)%20%7B%0A%20%20return%20event.data%3F.details%3F.error%3F.failureType%20%3F%3F%20null%3B%0A%7D%0A%0Afunction%20skipped(event)%20%7B%0A%20%20return%20(%0A%20%20%20%20event.data%20!%3D%3D%20null%0A%20%20%20%20%26%26%20typeof%20event.data%20%3D%3D%3D%20'object'%0A%20%20%20%20%26%26%20Object.hasOwn(event.data%2C%20'skip')%0A%20%20)%0A%20%20%20%20%7C%7C%20event.data%3F.details%3F.type%20%3D%3D%3D%20'skip'%3B%0A%7D%0A%0Afunction%20todo(event)%20%7B%0A%20%20return%20(%0A%20%20%20%20event.data%20!%3D%3D%20null%0A%20%20%20%20%26%26%20typeof%20event.data%20%3D%3D%3D%20'object'%0A%20%20%20%20%26%26%20Object.hasOwn(event.data%2C%20'todo')%0A%20%20)%0A%20%20%20%20%7C%7C%20event.data%3F.details%3F.type%20%3D%3D%3D%20'todo'%3B%0A%7D%0A%0Afunction%20outcomeKind(event)%20%7B%0A%20%20if%20(skipped(event))%20return%20'skipped'%3B%0A%20%20if%20(todo(event))%20return%20'todo'%3B%0A%20%20if%20(event.type%20%3D%3D%3D%20'test%3Apass')%20%7B%0A%20%20%20%20return%20'pass'%3B%0A%20%20%7D%0A%20%20if%20(event.type%20%3D%3D%3D%20'test%3Afail')%20%7B%0A%20%20%20%20return%20CANCELLED.has(failureType(event))%20%3F%20'cancelled'%20%3A%20'fail'%3B%0A%20%20%7D%0A%20%20return%20null%3B%0A%7D%0A%0Afunction%20terminalRunnerSuffix(presentation)%20%7B%0A%20%20if%20(presentation.length%20%3C%20RUNNER_SUFFIX_LABELS.length)%20return%20null%3B%0A%20%20const%20suffix%20%3D%20presentation.slice(-RUNNER_SUFFIX_LABELS.length)%3B%0A%20%20if%20(!suffix.every((%7B%20type%20%7D)%20%3D%3E%20type%20%3D%3D%3D%20'test%3Adiagnostic'))%20return%20null%3B%0A%0A%20%20const%20values%20%3D%20Object.create(null)%3B%0A%20%20for%20(let%20index%20%3D%200%3B%20index%20%3C%20RUNNER_SUFFIX_LABELS.length%3B%20index%20%2B%3D%201)%20%7B%0A%20%20%20%20const%20label%20%3D%20RUNNER_SUFFIX_LABELS%5Bindex%5D%3B%0A%20%20%20%20const%20message%20%3D%20String(suffix%5Bindex%5D.data%3F.message)%3B%0A%20%20%20%20const%20pattern%20%3D%20label%20%3D%3D%3D%20'duration_ms'%0A%20%20%20%20%20%20%3F%20%2F%5Eduration_ms%20(%5B0-9%5D%2B(%3F%3A%5C.%5B0-9%5D%2B)%3F)%24%2F%0A%20%20%20%20%20%20%3A%20new%20RegExp(%60%5E%24%7Blabel%7D%20(%5B0-9%5D%2B)%24%60)%3B%0A%20%20%20%20const%20match%20%3D%20pattern.exec(message)%3B%0A%20%20%20%20if%20(match%20%3D%3D%3D%20null)%20return%20null%3B%0A%20%20%20%20values%5Blabel%5D%20%3D%20Number(match%5B1%5D)%3B%0A%20%20%7D%0A%0A%20%20const%20outcomes%20%3D%20presentation.slice(0%2C%20-RUNNER_SUFFIX_LABELS.length)%0A%20%20%20%20.filter((%7B%20type%20%7D)%20%3D%3E%20type%20%3D%3D%3D%20'test%3Apass'%20%7C%7C%20type%20%3D%3D%3D%20'test%3Afail')%3B%0A%20%20const%20kinds%20%3D%20outcomes.map(outcomeKind)%3B%0A%20%20const%20observed%20%3D%20%7B%0A%20%20%20%20tests%3A%20outcomes.length%2C%0A%20%20%20%20suites%3A%200%2C%0A%20%20%20%20pass%3A%20kinds.filter((kind)%20%3D%3E%20kind%20%3D%3D%3D%20'pass').length%2C%0A%20%20%20%20fail%3A%20kinds.filter((kind)%20%3D%3E%20kind%20%3D%3D%3D%20'fail').length%2C%0A%20%20%20%20cancelled%3A%20kinds.filter((kind)%20%3D%3E%20kind%20%3D%3D%3D%20'cancelled').length%2C%0A%20%20%20%20skipped%3A%20kinds.filter((kind)%20%3D%3E%20kind%20%3D%3D%3D%20'skipped').length%2C%0A%20%20%20%20todo%3A%20kinds.filter((kind)%20%3D%3E%20kind%20%3D%3D%3D%20'todo').length%2C%0A%20%20%7D%3B%0A%20%20if%20(!Object.keys(observed).every((key)%20%3D%3E%20values%5Bkey%5D%20%3D%3D%3D%20observed%5Bkey%5D))%20%7B%0A%20%20%20%20return%20null%3B%0A%20%20%7D%0A%20%20return%20suffix%3B%0A%7D%0A%0Afunction%20semanticRecord(event)%20%7B%0A%20%20if%20(event.type%20%3D%3D%3D%20'test%3Apass'%20%7C%7C%20event.type%20%3D%3D%3D%20'test%3Afail')%20%7B%0A%20%20%20%20const%20failed%20%3D%20event.type%20%3D%3D%3D%20'test%3Afail'%3B%0A%20%20%20%20const%20failure%20%3D%20event.data%3F.details%3F.error%3B%0A%20%20%20%20const%20cause%20%3D%20failure%3F.cause%3B%0A%20%20%20%20return%20%7B%0A%20%20%20%20%20%20type%3A%20event.type%2C%0A%20%20%20%20%20%20name%3A%20event.data%3F.name%2C%0A%20%20%20%20%20%20skip%3A%20skipped(event)%2C%0A%20%20%20%20%20%20todo%3A%20todo(event)%2C%0A%20%20%20%20%20%20failure_type%3A%20failed%20%3F%20failure%3F.failureType%20%3F%3F%20null%20%3A%20null%2C%0A%20%20%20%20%20%20error_code%3A%20failed%20%3F%20cause%3F.code%20%3F%3F%20failure%3F.code%20%3F%3F%20null%20%3A%20null%2C%0A%20%20%20%20%20%20error_name%3A%20failed%20%3F%20cause%3F.name%20%3F%3F%20failure%3F.name%20%3F%3F%20null%20%3A%20null%2C%0A%20%20%20%20%7D%3B%0A%20%20%7D%0A%20%20if%20(%0A%20%20%20%20event.type%20%3D%3D%3D%20'test%3Astdout'%0A%20%20%20%20%7C%7C%20event.type%20%3D%3D%3D%20'test%3Astderr'%0A%20%20%20%20%7C%7C%20event.type%20%3D%3D%3D%20'test%3Adiagnostic'%0A%20%20)%20%7B%0A%20%20%20%20return%20%7B%0A%20%20%20%20%20%20type%3A%20event.type%2C%0A%20%20%20%20%20%20message%3A%20String(event.data%3F.message)%2C%0A%20%20%20%20%7D%3B%0A%20%20%7D%0A%20%20return%20%7B%0A%20%20%20%20type%3A%20'test%3Aunsupported'%2C%0A%20%20%20%20event_type%3A%20String(event.type)%2C%0A%20%20%7D%3B%0A%7D%0A%0Aexport%20default%20async%20function*%20semanticReporter(events)%20%7B%0A%20%20const%20raw%20%3D%20%5B%5D%3B%0A%20%20for%20await%20(const%20event%20of%20events)%20raw.push(event)%3B%0A%20%20const%20presentation%20%3D%20raw.filter((%7B%20type%20%7D)%20%3D%3E%20!LIFECYCLE.has(type))%3B%0A%20%20const%20runnerSuffix%20%3D%20terminalRunnerSuffix(presentation)%3B%0A%20%20const%20visible%20%3D%20runnerSuffix%20%3D%3D%3D%20null%0A%20%20%20%20%3F%20presentation%0A%20%20%20%20%3A%20presentation.slice(0%2C%20-runnerSuffix.length)%3B%0A%20%20for%20(const%20event%20of%20visible)%20%7B%0A%20%20%20%20yield%20%60%24%7BJSON.stringify(semanticRecord(event))%7D%5Cn%60%3B%0A%20%20%7D%0A%7D%0A test-results/skills/prototypes/writing-ai-requirements-v46-cancellation.test.mjs",
+      "tap_status": 1,
+      "semantic_status": 1,
+      "runner_summary": {
+        "tests": 5,
+        "suites": 0,
+        "pass": 1,
+        "fail": 0,
+        "cancelled": 2,
+        "skipped": 1,
+        "todo": 1,
+        "duration_ms": 31.125667
+      },
+      "cancellation_failure_types": [
+        "cancelledByParent",
+        "cancelledByParent"
+      ],
+      "semantic_records": [
+        {
+          "type": "test:pass",
+          "name": "passing runtime control",
+          "skip": false,
+          "todo": false,
+          "failure_type": null,
+          "error_code": null,
+          "error_name": null
+        },
+        {
+          "type": "test:fail",
+          "name": "cancelled child",
+          "skip": false,
+          "todo": false,
+          "failure_type": "cancelledByParent",
+          "error_code": "ERR_TEST_FAILURE",
+          "error_name": "Error"
+        },
+        {
+          "type": "test:fail",
+          "name": "timed parent cancels child",
+          "skip": false,
+          "todo": false,
+          "failure_type": "cancelledByParent",
+          "error_code": "ERR_TEST_FAILURE",
+          "error_name": "Error"
+        },
+        {
+          "type": "test:fail",
+          "name": "skipped control",
+          "skip": true,
+          "todo": false,
+          "failure_type": "cancelledByParent",
+          "error_code": "ERR_TEST_FAILURE",
+          "error_name": "Error"
+        },
+        {
+          "type": "test:fail",
+          "name": "todo control",
+          "skip": false,
+          "todo": true,
+          "failure_type": "cancelledByParent",
+          "error_code": "ERR_TEST_FAILURE",
+          "error_name": "Error"
+        }
+      ],
+      "semantic_summary": {
+        "tests": 5,
+        "suites": 0,
+        "pass": 1,
+        "fail": 0,
+        "cancelled": 2,
+        "skipped": 1,
+        "todo": 1
+      },
+      "cancelled_body_executed": false
+    },
+    {
+      "requested_version": "21.0.0",
+      "reported_version": "21.0.0",
+      "test_process_attested_version": "21.0.0",
+      "executable_authority": {
+        "observation_model": "node_descriptor_two_snapshot_not_atomic_exec",
+        "canonical_path": "/Users/sakya/.npm/_npx/f7e2f5ba3f47c5da/node_modules/node/bin/node",
+        "device": "16777229",
+        "inode": "20612430",
+        "mode": "0755",
+        "size": "99366448",
+        "mtime_ns": "1785469431517298261",
+        "ctime_ns": "1785469432462270394",
+        "sha256": "sha256:8fb89930f24427acbe43740950052c72a264bfe41bf25d30b64c3aa2995e828a",
+        "byte_length": 99366448
+      },
+      "version_command": "/Users/sakya/.npm/_npx/f7e2f5ba3f47c5da/node_modules/node/bin/node --version",
+      "tap_command": "/Users/sakya/.npm/_npx/f7e2f5ba3f47c5da/node_modules/node/bin/node --test --test-reporter=tap test-results/skills/prototypes/writing-ai-requirements-v46-cancellation.test.mjs",
+      "semantic_command": "/Users/sakya/.npm/_npx/f7e2f5ba3f47c5da/node_modules/node/bin/node --test --test-reporter=data:text/javascript;charset=utf-8,export%20const%20LIFECYCLE_EVENT_TYPES%20%3D%20Object.freeze(%5B%0A%20%20'test%3Aenqueue'%2C%0A%20%20'test%3Adequeue'%2C%0A%20%20'test%3Astart'%2C%0A%20%20'test%3Aplan'%2C%0A%20%20'test%3Acomplete'%2C%0A%20%20'test%3Asummary'%2C%0A%5D)%3B%0A%0Aexport%20const%20RUNNER_SUFFIX_LABELS%20%3D%20Object.freeze(%5B%0A%20%20'tests'%2C%0A%20%20'suites'%2C%0A%20%20'pass'%2C%0A%20%20'fail'%2C%0A%20%20'cancelled'%2C%0A%20%20'skipped'%2C%0A%20%20'todo'%2C%0A%20%20'duration_ms'%2C%0A%5D)%3B%0A%0Aexport%20const%20CANCELLED_FAILURE_TYPES%20%3D%20Object.freeze(%5B%0A%20%20'cancelledByParent'%2C%0A%20%20'testTimeoutFailure'%2C%0A%5D)%3B%0A%0Aconst%20LIFECYCLE%20%3D%20new%20Set(LIFECYCLE_EVENT_TYPES)%3B%0Aconst%20CANCELLED%20%3D%20new%20Set(CANCELLED_FAILURE_TYPES)%3B%0A%0Afunction%20failureType(event)%20%7B%0A%20%20return%20event.data%3F.details%3F.error%3F.failureType%20%3F%3F%20null%3B%0A%7D%0A%0Afunction%20skipped(event)%20%7B%0A%20%20return%20(%0A%20%20%20%20event.data%20!%3D%3D%20null%0A%20%20%20%20%26%26%20typeof%20event.data%20%3D%3D%3D%20'object'%0A%20%20%20%20%26%26%20Object.hasOwn(event.data%2C%20'skip')%0A%20%20)%0A%20%20%20%20%7C%7C%20event.data%3F.details%3F.type%20%3D%3D%3D%20'skip'%3B%0A%7D%0A%0Afunction%20todo(event)%20%7B%0A%20%20return%20(%0A%20%20%20%20event.data%20!%3D%3D%20null%0A%20%20%20%20%26%26%20typeof%20event.data%20%3D%3D%3D%20'object'%0A%20%20%20%20%26%26%20Object.hasOwn(event.data%2C%20'todo')%0A%20%20)%0A%20%20%20%20%7C%7C%20event.data%3F.details%3F.type%20%3D%3D%3D%20'todo'%3B%0A%7D%0A%0Afunction%20outcomeKind(event)%20%7B%0A%20%20if%20(skipped(event))%20return%20'skipped'%3B%0A%20%20if%20(todo(event))%20return%20'todo'%3B%0A%20%20if%20(event.type%20%3D%3D%3D%20'test%3Apass')%20%7B%0A%20%20%20%20return%20'pass'%3B%0A%20%20%7D%0A%20%20if%20(event.type%20%3D%3D%3D%20'test%3Afail')%20%7B%0A%20%20%20%20return%20CANCELLED.has(failureType(event))%20%3F%20'cancelled'%20%3A%20'fail'%3B%0A%20%20%7D%0A%20%20return%20null%3B%0A%7D%0A%0Afunction%20terminalRunnerSuffix(presentation)%20%7B%0A%20%20if%20(presentation.length%20%3C%20RUNNER_SUFFIX_LABELS.length)%20return%20null%3B%0A%20%20const%20suffix%20%3D%20presentation.slice(-RUNNER_SUFFIX_LABELS.length)%3B%0A%20%20if%20(!suffix.every((%7B%20type%20%7D)%20%3D%3E%20type%20%3D%3D%3D%20'test%3Adiagnostic'))%20return%20null%3B%0A%0A%20%20const%20values%20%3D%20Object.create(null)%3B%0A%20%20for%20(let%20index%20%3D%200%3B%20index%20%3C%20RUNNER_SUFFIX_LABELS.length%3B%20index%20%2B%3D%201)%20%7B%0A%20%20%20%20const%20label%20%3D%20RUNNER_SUFFIX_LABELS%5Bindex%5D%3B%0A%20%20%20%20const%20message%20%3D%20String(suffix%5Bindex%5D.data%3F.message)%3B%0A%20%20%20%20const%20pattern%20%3D%20label%20%3D%3D%3D%20'duration_ms'%0A%20%20%20%20%20%20%3F%20%2F%5Eduration_ms%20(%5B0-9%5D%2B(%3F%3A%5C.%5B0-9%5D%2B)%3F)%24%2F%0A%20%20%20%20%20%20%3A%20new%20RegExp(%60%5E%24%7Blabel%7D%20(%5B0-9%5D%2B)%24%60)%3B%0A%20%20%20%20const%20match%20%3D%20pattern.exec(message)%3B%0A%20%20%20%20if%20(match%20%3D%3D%3D%20null)%20return%20null%3B%0A%20%20%20%20values%5Blabel%5D%20%3D%20Number(match%5B1%5D)%3B%0A%20%20%7D%0A%0A%20%20const%20outcomes%20%3D%20presentation.slice(0%2C%20-RUNNER_SUFFIX_LABELS.length)%0A%20%20%20%20.filter((%7B%20type%20%7D)%20%3D%3E%20type%20%3D%3D%3D%20'test%3Apass'%20%7C%7C%20type%20%3D%3D%3D%20'test%3Afail')%3B%0A%20%20const%20kinds%20%3D%20outcomes.map(outcomeKind)%3B%0A%20%20const%20observed%20%3D%20%7B%0A%20%20%20%20tests%3A%20outcomes.length%2C%0A%20%20%20%20suites%3A%200%2C%0A%20%20%20%20pass%3A%20kinds.filter((kind)%20%3D%3E%20kind%20%3D%3D%3D%20'pass').length%2C%0A%20%20%20%20fail%3A%20kinds.filter((kind)%20%3D%3E%20kind%20%3D%3D%3D%20'fail').length%2C%0A%20%20%20%20cancelled%3A%20kinds.filter((kind)%20%3D%3E%20kind%20%3D%3D%3D%20'cancelled').length%2C%0A%20%20%20%20skipped%3A%20kinds.filter((kind)%20%3D%3E%20kind%20%3D%3D%3D%20'skipped').length%2C%0A%20%20%20%20todo%3A%20kinds.filter((kind)%20%3D%3E%20kind%20%3D%3D%3D%20'todo').length%2C%0A%20%20%7D%3B%0A%20%20if%20(!Object.keys(observed).every((key)%20%3D%3E%20values%5Bkey%5D%20%3D%3D%3D%20observed%5Bkey%5D))%20%7B%0A%20%20%20%20return%20null%3B%0A%20%20%7D%0A%20%20return%20suffix%3B%0A%7D%0A%0Afunction%20semanticRecord(event)%20%7B%0A%20%20if%20(event.type%20%3D%3D%3D%20'test%3Apass'%20%7C%7C%20event.type%20%3D%3D%3D%20'test%3Afail')%20%7B%0A%20%20%20%20const%20failed%20%3D%20event.type%20%3D%3D%3D%20'test%3Afail'%3B%0A%20%20%20%20const%20failure%20%3D%20event.data%3F.details%3F.error%3B%0A%20%20%20%20const%20cause%20%3D%20failure%3F.cause%3B%0A%20%20%20%20return%20%7B%0A%20%20%20%20%20%20type%3A%20event.type%2C%0A%20%20%20%20%20%20name%3A%20event.data%3F.name%2C%0A%20%20%20%20%20%20skip%3A%20skipped(event)%2C%0A%20%20%20%20%20%20todo%3A%20todo(event)%2C%0A%20%20%20%20%20%20failure_type%3A%20failed%20%3F%20failure%3F.failureType%20%3F%3F%20null%20%3A%20null%2C%0A%20%20%20%20%20%20error_code%3A%20failed%20%3F%20cause%3F.code%20%3F%3F%20failure%3F.code%20%3F%3F%20null%20%3A%20null%2C%0A%20%20%20%20%20%20error_name%3A%20failed%20%3F%20cause%3F.name%20%3F%3F%20failure%3F.name%20%3F%3F%20null%20%3A%20null%2C%0A%20%20%20%20%7D%3B%0A%20%20%7D%0A%20%20if%20(%0A%20%20%20%20event.type%20%3D%3D%3D%20'test%3Astdout'%0A%20%20%20%20%7C%7C%20event.type%20%3D%3D%3D%20'test%3Astderr'%0A%20%20%20%20%7C%7C%20event.type%20%3D%3D%3D%20'test%3Adiagnostic'%0A%20%20)%20%7B%0A%20%20%20%20return%20%7B%0A%20%20%20%20%20%20type%3A%20event.type%2C%0A%20%20%20%20%20%20message%3A%20String(event.data%3F.message)%2C%0A%20%20%20%20%7D%3B%0A%20%20%7D%0A%20%20return%20%7B%0A%20%20%20%20type%3A%20'test%3Aunsupported'%2C%0A%20%20%20%20event_type%3A%20String(event.type)%2C%0A%20%20%7D%3B%0A%7D%0A%0Aexport%20default%20async%20function*%20semanticReporter(events)%20%7B%0A%20%20const%20raw%20%3D%20%5B%5D%3B%0A%20%20for%20await%20(const%20event%20of%20events)%20raw.push(event)%3B%0A%20%20const%20presentation%20%3D%20raw.filter((%7B%20type%20%7D)%20%3D%3E%20!LIFECYCLE.has(type))%3B%0A%20%20const%20runnerSuffix%20%3D%20terminalRunnerSuffix(presentation)%3B%0A%20%20const%20visible%20%3D%20runnerSuffix%20%3D%3D%3D%20null%0A%20%20%20%20%3F%20presentation%0A%20%20%20%20%3A%20presentation.slice(0%2C%20-runnerSuffix.length)%3B%0A%20%20for%20(const%20event%20of%20visible)%20%7B%0A%20%20%20%20yield%20%60%24%7BJSON.stringify(semanticRecord(event))%7D%5Cn%60%3B%0A%20%20%7D%0A%7D%0A test-results/skills/prototypes/writing-ai-requirements-v46-cancellation.test.mjs",
+      "tap_status": 1,
+      "semantic_status": 1,
+      "runner_summary": {
+        "tests": 5,
+        "suites": 0,
+        "pass": 1,
+        "fail": 0,
+        "cancelled": 2,
+        "skipped": 1,
+        "todo": 1,
+        "duration_ms": 41.656792
+      },
+      "cancellation_failure_types": [
+        "cancelledByParent",
+        "cancelledByParent"
+      ],
+      "semantic_records": [
+        {
+          "type": "test:pass",
+          "name": "passing runtime control",
+          "skip": false,
+          "todo": false,
+          "failure_type": null,
+          "error_code": null,
+          "error_name": null
+        },
+        {
+          "type": "test:fail",
+          "name": "cancelled child",
+          "skip": false,
+          "todo": false,
+          "failure_type": "cancelledByParent",
+          "error_code": "ERR_TEST_FAILURE",
+          "error_name": "Error"
+        },
+        {
+          "type": "test:fail",
+          "name": "timed parent cancels child",
+          "skip": false,
+          "todo": false,
+          "failure_type": "cancelledByParent",
+          "error_code": "ERR_TEST_FAILURE",
+          "error_name": "Error"
+        },
+        {
+          "type": "test:fail",
+          "name": "skipped control",
+          "skip": true,
+          "todo": false,
+          "failure_type": "cancelledByParent",
+          "error_code": "ERR_TEST_FAILURE",
+          "error_name": "Error"
+        },
+        {
+          "type": "test:fail",
+          "name": "todo control",
+          "skip": false,
+          "todo": true,
+          "failure_type": "cancelledByParent",
+          "error_code": "ERR_TEST_FAILURE",
+          "error_name": "Error"
+        }
+      ],
+      "semantic_summary": {
+        "tests": 5,
+        "suites": 0,
+        "pass": 1,
+        "fail": 0,
+        "cancelled": 2,
+        "skipped": 1,
+        "todo": 1
+      },
+      "cancelled_body_executed": false
+    },
+    {
+      "requested_version": "21.7.3",
+      "reported_version": "21.7.3",
+      "test_process_attested_version": "21.7.3",
+      "executable_authority": {
+        "observation_model": "node_descriptor_two_snapshot_not_atomic_exec",
+        "canonical_path": "/Users/sakya/.npm/_npx/3e456807b6051e40/node_modules/node/bin/node",
+        "device": "16777229",
+        "inode": "20548379",
+        "mode": "0755",
+        "size": "100725664",
+        "mtime_ns": "1785467564227176652",
+        "ctime_ns": "1785467564781272594",
+        "sha256": "sha256:146f71411fa3aedd3d6674b3518f60491dd4892f300d92e67cd71569243b50a3",
+        "byte_length": 100725664
+      },
+      "version_command": "/Users/sakya/.npm/_npx/3e456807b6051e40/node_modules/node/bin/node --version",
+      "tap_command": "/Users/sakya/.npm/_npx/3e456807b6051e40/node_modules/node/bin/node --test --test-reporter=tap test-results/skills/prototypes/writing-ai-requirements-v46-cancellation.test.mjs",
+      "semantic_command": "/Users/sakya/.npm/_npx/3e456807b6051e40/node_modules/node/bin/node --test --test-reporter=data:text/javascript;charset=utf-8,export%20const%20LIFECYCLE_EVENT_TYPES%20%3D%20Object.freeze(%5B%0A%20%20'test%3Aenqueue'%2C%0A%20%20'test%3Adequeue'%2C%0A%20%20'test%3Astart'%2C%0A%20%20'test%3Aplan'%2C%0A%20%20'test%3Acomplete'%2C%0A%20%20'test%3Asummary'%2C%0A%5D)%3B%0A%0Aexport%20const%20RUNNER_SUFFIX_LABELS%20%3D%20Object.freeze(%5B%0A%20%20'tests'%2C%0A%20%20'suites'%2C%0A%20%20'pass'%2C%0A%20%20'fail'%2C%0A%20%20'cancelled'%2C%0A%20%20'skipped'%2C%0A%20%20'todo'%2C%0A%20%20'duration_ms'%2C%0A%5D)%3B%0A%0Aexport%20const%20CANCELLED_FAILURE_TYPES%20%3D%20Object.freeze(%5B%0A%20%20'cancelledByParent'%2C%0A%20%20'testTimeoutFailure'%2C%0A%5D)%3B%0A%0Aconst%20LIFECYCLE%20%3D%20new%20Set(LIFECYCLE_EVENT_TYPES)%3B%0Aconst%20CANCELLED%20%3D%20new%20Set(CANCELLED_FAILURE_TYPES)%3B%0A%0Afunction%20failureType(event)%20%7B%0A%20%20return%20event.data%3F.details%3F.error%3F.failureType%20%3F%3F%20null%3B%0A%7D%0A%0Afunction%20skipped(event)%20%7B%0A%20%20return%20(%0A%20%20%20%20event.data%20!%3D%3D%20null%0A%20%20%20%20%26%26%20typeof%20event.data%20%3D%3D%3D%20'object'%0A%20%20%20%20%26%26%20Object.hasOwn(event.data%2C%20'skip')%0A%20%20)%0A%20%20%20%20%7C%7C%20event.data%3F.details%3F.type%20%3D%3D%3D%20'skip'%3B%0A%7D%0A%0Afunction%20todo(event)%20%7B%0A%20%20return%20(%0A%20%20%20%20event.data%20!%3D%3D%20null%0A%20%20%20%20%26%26%20typeof%20event.data%20%3D%3D%3D%20'object'%0A%20%20%20%20%26%26%20Object.hasOwn(event.data%2C%20'todo')%0A%20%20)%0A%20%20%20%20%7C%7C%20event.data%3F.details%3F.type%20%3D%3D%3D%20'todo'%3B%0A%7D%0A%0Afunction%20outcomeKind(event)%20%7B%0A%20%20if%20(skipped(event))%20return%20'skipped'%3B%0A%20%20if%20(todo(event))%20return%20'todo'%3B%0A%20%20if%20(event.type%20%3D%3D%3D%20'test%3Apass')%20%7B%0A%20%20%20%20return%20'pass'%3B%0A%20%20%7D%0A%20%20if%20(event.type%20%3D%3D%3D%20'test%3Afail')%20%7B%0A%20%20%20%20return%20CANCELLED.has(failureType(event))%20%3F%20'cancelled'%20%3A%20'fail'%3B%0A%20%20%7D%0A%20%20return%20null%3B%0A%7D%0A%0Afunction%20terminalRunnerSuffix(presentation)%20%7B%0A%20%20if%20(presentation.length%20%3C%20RUNNER_SUFFIX_LABELS.length)%20return%20null%3B%0A%20%20const%20suffix%20%3D%20presentation.slice(-RUNNER_SUFFIX_LABELS.length)%3B%0A%20%20if%20(!suffix.every((%7B%20type%20%7D)%20%3D%3E%20type%20%3D%3D%3D%20'test%3Adiagnostic'))%20return%20null%3B%0A%0A%20%20const%20values%20%3D%20Object.create(null)%3B%0A%20%20for%20(let%20index%20%3D%200%3B%20index%20%3C%20RUNNER_SUFFIX_LABELS.length%3B%20index%20%2B%3D%201)%20%7B%0A%20%20%20%20const%20label%20%3D%20RUNNER_SUFFIX_LABELS%5Bindex%5D%3B%0A%20%20%20%20const%20message%20%3D%20String(suffix%5Bindex%5D.data%3F.message)%3B%0A%20%20%20%20const%20pattern%20%3D%20label%20%3D%3D%3D%20'duration_ms'%0A%20%20%20%20%20%20%3F%20%2F%5Eduration_ms%20(%5B0-9%5D%2B(%3F%3A%5C.%5B0-9%5D%2B)%3F)%24%2F%0A%20%20%20%20%20%20%3A%20new%20RegExp(%60%5E%24%7Blabel%7D%20(%5B0-9%5D%2B)%24%60)%3B%0A%20%20%20%20const%20match%20%3D%20pattern.exec(message)%3B%0A%20%20%20%20if%20(match%20%3D%3D%3D%20null)%20return%20null%3B%0A%20%20%20%20values%5Blabel%5D%20%3D%20Number(match%5B1%5D)%3B%0A%20%20%7D%0A%0A%20%20const%20outcomes%20%3D%20presentation.slice(0%2C%20-RUNNER_SUFFIX_LABELS.length)%0A%20%20%20%20.filter((%7B%20type%20%7D)%20%3D%3E%20type%20%3D%3D%3D%20'test%3Apass'%20%7C%7C%20type%20%3D%3D%3D%20'test%3Afail')%3B%0A%20%20const%20kinds%20%3D%20outcomes.map(outcomeKind)%3B%0A%20%20const%20observed%20%3D%20%7B%0A%20%20%20%20tests%3A%20outcomes.length%2C%0A%20%20%20%20suites%3A%200%2C%0A%20%20%20%20pass%3A%20kinds.filter((kind)%20%3D%3E%20kind%20%3D%3D%3D%20'pass').length%2C%0A%20%20%20%20fail%3A%20kinds.filter((kind)%20%3D%3E%20kind%20%3D%3D%3D%20'fail').length%2C%0A%20%20%20%20cancelled%3A%20kinds.filter((kind)%20%3D%3E%20kind%20%3D%3D%3D%20'cancelled').length%2C%0A%20%20%20%20skipped%3A%20kinds.filter((kind)%20%3D%3E%20kind%20%3D%3D%3D%20'skipped').length%2C%0A%20%20%20%20todo%3A%20kinds.filter((kind)%20%3D%3E%20kind%20%3D%3D%3D%20'todo').length%2C%0A%20%20%7D%3B%0A%20%20if%20(!Object.keys(observed).every((key)%20%3D%3E%20values%5Bkey%5D%20%3D%3D%3D%20observed%5Bkey%5D))%20%7B%0A%20%20%20%20return%20null%3B%0A%20%20%7D%0A%20%20return%20suffix%3B%0A%7D%0A%0Afunction%20semanticRecord(event)%20%7B%0A%20%20if%20(event.type%20%3D%3D%3D%20'test%3Apass'%20%7C%7C%20event.type%20%3D%3D%3D%20'test%3Afail')%20%7B%0A%20%20%20%20const%20failed%20%3D%20event.type%20%3D%3D%3D%20'test%3Afail'%3B%0A%20%20%20%20const%20failure%20%3D%20event.data%3F.details%3F.error%3B%0A%20%20%20%20const%20cause%20%3D%20failure%3F.cause%3B%0A%20%20%20%20return%20%7B%0A%20%20%20%20%20%20type%3A%20event.type%2C%0A%20%20%20%20%20%20name%3A%20event.data%3F.name%2C%0A%20%20%20%20%20%20skip%3A%20skipped(event)%2C%0A%20%20%20%20%20%20todo%3A%20todo(event)%2C%0A%20%20%20%20%20%20failure_type%3A%20failed%20%3F%20failure%3F.failureType%20%3F%3F%20null%20%3A%20null%2C%0A%20%20%20%20%20%20error_code%3A%20failed%20%3F%20cause%3F.code%20%3F%3F%20failure%3F.code%20%3F%3F%20null%20%3A%20null%2C%0A%20%20%20%20%20%20error_name%3A%20failed%20%3F%20cause%3F.name%20%3F%3F%20failure%3F.name%20%3F%3F%20null%20%3A%20null%2C%0A%20%20%20%20%7D%3B%0A%20%20%7D%0A%20%20if%20(%0A%20%20%20%20event.type%20%3D%3D%3D%20'test%3Astdout'%0A%20%20%20%20%7C%7C%20event.type%20%3D%3D%3D%20'test%3Astderr'%0A%20%20%20%20%7C%7C%20event.type%20%3D%3D%3D%20'test%3Adiagnostic'%0A%20%20)%20%7B%0A%20%20%20%20return%20%7B%0A%20%20%20%20%20%20type%3A%20event.type%2C%0A%20%20%20%20%20%20message%3A%20String(event.data%3F.message)%2C%0A%20%20%20%20%7D%3B%0A%20%20%7D%0A%20%20return%20%7B%0A%20%20%20%20type%3A%20'test%3Aunsupported'%2C%0A%20%20%20%20event_type%3A%20String(event.type)%2C%0A%20%20%7D%3B%0A%7D%0A%0Aexport%20default%20async%20function*%20semanticReporter(events)%20%7B%0A%20%20const%20raw%20%3D%20%5B%5D%3B%0A%20%20for%20await%20(const%20event%20of%20events)%20raw.push(event)%3B%0A%20%20const%20presentation%20%3D%20raw.filter((%7B%20type%20%7D)%20%3D%3E%20!LIFECYCLE.has(type))%3B%0A%20%20const%20runnerSuffix%20%3D%20terminalRunnerSuffix(presentation)%3B%0A%20%20const%20visible%20%3D%20runnerSuffix%20%3D%3D%3D%20null%0A%20%20%20%20%3F%20presentation%0A%20%20%20%20%3A%20presentation.slice(0%2C%20-runnerSuffix.length)%3B%0A%20%20for%20(const%20event%20of%20visible)%20%7B%0A%20%20%20%20yield%20%60%24%7BJSON.stringify(semanticRecord(event))%7D%5Cn%60%3B%0A%20%20%7D%0A%7D%0A test-results/skills/prototypes/writing-ai-requirements-v46-cancellation.test.mjs",
+      "tap_status": 1,
+      "semantic_status": 1,
+      "runner_summary": {
+        "tests": 5,
+        "suites": 0,
+        "pass": 1,
+        "fail": 0,
+        "cancelled": 2,
+        "skipped": 1,
+        "todo": 1,
+        "duration_ms": 39.281291
+      },
+      "cancellation_failure_types": [
+        "cancelledByParent",
+        "cancelledByParent"
+      ],
+      "semantic_records": [
+        {
+          "type": "test:pass",
+          "name": "passing runtime control",
+          "skip": false,
+          "todo": false,
+          "failure_type": null,
+          "error_code": null,
+          "error_name": null
+        },
+        {
+          "type": "test:fail",
+          "name": "cancelled child",
+          "skip": false,
+          "todo": false,
+          "failure_type": "cancelledByParent",
+          "error_code": "ERR_TEST_FAILURE",
+          "error_name": "Error"
+        },
+        {
+          "type": "test:fail",
+          "name": "timed parent cancels child",
+          "skip": false,
+          "todo": false,
+          "failure_type": "cancelledByParent",
+          "error_code": "ERR_TEST_FAILURE",
+          "error_name": "Error"
+        },
+        {
+          "type": "test:fail",
+          "name": "skipped control",
+          "skip": true,
+          "todo": false,
+          "failure_type": "cancelledByParent",
+          "error_code": "ERR_TEST_FAILURE",
+          "error_name": "Error"
+        },
+        {
+          "type": "test:fail",
+          "name": "todo control",
+          "skip": false,
+          "todo": true,
+          "failure_type": "cancelledByParent",
+          "error_code": "ERR_TEST_FAILURE",
+          "error_name": "Error"
+        }
+      ],
+      "semantic_summary": {
+        "tests": 5,
+        "suites": 0,
+        "pass": 1,
+        "fail": 0,
+        "cancelled": 2,
+        "skipped": 1,
+        "todo": 1
+      },
+      "cancelled_body_executed": false
+    },
+    {
+      "requested_version": "22.0.0",
+      "reported_version": "22.0.0",
+      "test_process_attested_version": "22.0.0",
+      "executable_authority": {
+        "observation_model": "node_descriptor_two_snapshot_not_atomic_exec",
+        "canonical_path": "/Users/sakya/.npm/_npx/054abb958ec2ead1/node_modules/node/bin/node",
+        "device": "16777229",
+        "inode": "20616227",
+        "mode": "0755",
+        "size": "111871136",
+        "mtime_ns": "1785469442231624214",
+        "ctime_ns": "1785469442876817915",
+        "sha256": "sha256:9507031f6769f2381eae353b3614bafa871c957dc6f2ae86a3af948acdf9b178",
+        "byte_length": 111871136
+      },
+      "version_command": "/Users/sakya/.npm/_npx/054abb958ec2ead1/node_modules/node/bin/node --version",
+      "tap_command": "/Users/sakya/.npm/_npx/054abb958ec2ead1/node_modules/node/bin/node --test --test-reporter=tap test-results/skills/prototypes/writing-ai-requirements-v46-cancellation.test.mjs",
+      "semantic_command": "/Users/sakya/.npm/_npx/054abb958ec2ead1/node_modules/node/bin/node --test --test-reporter=data:text/javascript;charset=utf-8,export%20const%20LIFECYCLE_EVENT_TYPES%20%3D%20Object.freeze(%5B%0A%20%20'test%3Aenqueue'%2C%0A%20%20'test%3Adequeue'%2C%0A%20%20'test%3Astart'%2C%0A%20%20'test%3Aplan'%2C%0A%20%20'test%3Acomplete'%2C%0A%20%20'test%3Asummary'%2C%0A%5D)%3B%0A%0Aexport%20const%20RUNNER_SUFFIX_LABELS%20%3D%20Object.freeze(%5B%0A%20%20'tests'%2C%0A%20%20'suites'%2C%0A%20%20'pass'%2C%0A%20%20'fail'%2C%0A%20%20'cancelled'%2C%0A%20%20'skipped'%2C%0A%20%20'todo'%2C%0A%20%20'duration_ms'%2C%0A%5D)%3B%0A%0Aexport%20const%20CANCELLED_FAILURE_TYPES%20%3D%20Object.freeze(%5B%0A%20%20'cancelledByParent'%2C%0A%20%20'testTimeoutFailure'%2C%0A%5D)%3B%0A%0Aconst%20LIFECYCLE%20%3D%20new%20Set(LIFECYCLE_EVENT_TYPES)%3B%0Aconst%20CANCELLED%20%3D%20new%20Set(CANCELLED_FAILURE_TYPES)%3B%0A%0Afunction%20failureType(event)%20%7B%0A%20%20return%20event.data%3F.details%3F.error%3F.failureType%20%3F%3F%20null%3B%0A%7D%0A%0Afunction%20skipped(event)%20%7B%0A%20%20return%20(%0A%20%20%20%20event.data%20!%3D%3D%20null%0A%20%20%20%20%26%26%20typeof%20event.data%20%3D%3D%3D%20'object'%0A%20%20%20%20%26%26%20Object.hasOwn(event.data%2C%20'skip')%0A%20%20)%0A%20%20%20%20%7C%7C%20event.data%3F.details%3F.type%20%3D%3D%3D%20'skip'%3B%0A%7D%0A%0Afunction%20todo(event)%20%7B%0A%20%20return%20(%0A%20%20%20%20event.data%20!%3D%3D%20null%0A%20%20%20%20%26%26%20typeof%20event.data%20%3D%3D%3D%20'object'%0A%20%20%20%20%26%26%20Object.hasOwn(event.data%2C%20'todo')%0A%20%20)%0A%20%20%20%20%7C%7C%20event.data%3F.details%3F.type%20%3D%3D%3D%20'todo'%3B%0A%7D%0A%0Afunction%20outcomeKind(event)%20%7B%0A%20%20if%20(skipped(event))%20return%20'skipped'%3B%0A%20%20if%20(todo(event))%20return%20'todo'%3B%0A%20%20if%20(event.type%20%3D%3D%3D%20'test%3Apass')%20%7B%0A%20%20%20%20return%20'pass'%3B%0A%20%20%7D%0A%20%20if%20(event.type%20%3D%3D%3D%20'test%3Afail')%20%7B%0A%20%20%20%20return%20CANCELLED.has(failureType(event))%20%3F%20'cancelled'%20%3A%20'fail'%3B%0A%20%20%7D%0A%20%20return%20null%3B%0A%7D%0A%0Afunction%20terminalRunnerSuffix(presentation)%20%7B%0A%20%20if%20(presentation.length%20%3C%20RUNNER_SUFFIX_LABELS.length)%20return%20null%3B%0A%20%20const%20suffix%20%3D%20presentation.slice(-RUNNER_SUFFIX_LABELS.length)%3B%0A%20%20if%20(!suffix.every((%7B%20type%20%7D)%20%3D%3E%20type%20%3D%3D%3D%20'test%3Adiagnostic'))%20return%20null%3B%0A%0A%20%20const%20values%20%3D%20Object.create(null)%3B%0A%20%20for%20(let%20index%20%3D%200%3B%20index%20%3C%20RUNNER_SUFFIX_LABELS.length%3B%20index%20%2B%3D%201)%20%7B%0A%20%20%20%20const%20label%20%3D%20RUNNER_SUFFIX_LABELS%5Bindex%5D%3B%0A%20%20%20%20const%20message%20%3D%20String(suffix%5Bindex%5D.data%3F.message)%3B%0A%20%20%20%20const%20pattern%20%3D%20label%20%3D%3D%3D%20'duration_ms'%0A%20%20%20%20%20%20%3F%20%2F%5Eduration_ms%20(%5B0-9%5D%2B(%3F%3A%5C.%5B0-9%5D%2B)%3F)%24%2F%0A%20%20%20%20%20%20%3A%20new%20RegExp(%60%5E%24%7Blabel%7D%20(%5B0-9%5D%2B)%24%60)%3B%0A%20%20%20%20const%20match%20%3D%20pattern.exec(message)%3B%0A%20%20%20%20if%20(match%20%3D%3D%3D%20null)%20return%20null%3B%0A%20%20%20%20values%5Blabel%5D%20%3D%20Number(match%5B1%5D)%3B%0A%20%20%7D%0A%0A%20%20const%20outcomes%20%3D%20presentation.slice(0%2C%20-RUNNER_SUFFIX_LABELS.length)%0A%20%20%20%20.filter((%7B%20type%20%7D)%20%3D%3E%20type%20%3D%3D%3D%20'test%3Apass'%20%7C%7C%20type%20%3D%3D%3D%20'test%3Afail')%3B%0A%20%20const%20kinds%20%3D%20outcomes.map(outcomeKind)%3B%0A%20%20const%20observed%20%3D%20%7B%0A%20%20%20%20tests%3A%20outcomes.length%2C%0A%20%20%20%20suites%3A%200%2C%0A%20%20%20%20pass%3A%20kinds.filter((kind)%20%3D%3E%20kind%20%3D%3D%3D%20'pass').length%2C%0A%20%20%20%20fail%3A%20kinds.filter((kind)%20%3D%3E%20kind%20%3D%3D%3D%20'fail').length%2C%0A%20%20%20%20cancelled%3A%20kinds.filter((kind)%20%3D%3E%20kind%20%3D%3D%3D%20'cancelled').length%2C%0A%20%20%20%20skipped%3A%20kinds.filter((kind)%20%3D%3E%20kind%20%3D%3D%3D%20'skipped').length%2C%0A%20%20%20%20todo%3A%20kinds.filter((kind)%20%3D%3E%20kind%20%3D%3D%3D%20'todo').length%2C%0A%20%20%7D%3B%0A%20%20if%20(!Object.keys(observed).every((key)%20%3D%3E%20values%5Bkey%5D%20%3D%3D%3D%20observed%5Bkey%5D))%20%7B%0A%20%20%20%20return%20null%3B%0A%20%20%7D%0A%20%20return%20suffix%3B%0A%7D%0A%0Afunction%20semanticRecord(event)%20%7B%0A%20%20if%20(event.type%20%3D%3D%3D%20'test%3Apass'%20%7C%7C%20event.type%20%3D%3D%3D%20'test%3Afail')%20%7B%0A%20%20%20%20const%20failed%20%3D%20event.type%20%3D%3D%3D%20'test%3Afail'%3B%0A%20%20%20%20const%20failure%20%3D%20event.data%3F.details%3F.error%3B%0A%20%20%20%20const%20cause%20%3D%20failure%3F.cause%3B%0A%20%20%20%20return%20%7B%0A%20%20%20%20%20%20type%3A%20event.type%2C%0A%20%20%20%20%20%20name%3A%20event.data%3F.name%2C%0A%20%20%20%20%20%20skip%3A%20skipped(event)%2C%0A%20%20%20%20%20%20todo%3A%20todo(event)%2C%0A%20%20%20%20%20%20failure_type%3A%20failed%20%3F%20failure%3F.failureType%20%3F%3F%20null%20%3A%20null%2C%0A%20%20%20%20%20%20error_code%3A%20failed%20%3F%20cause%3F.code%20%3F%3F%20failure%3F.code%20%3F%3F%20null%20%3A%20null%2C%0A%20%20%20%20%20%20error_name%3A%20failed%20%3F%20cause%3F.name%20%3F%3F%20failure%3F.name%20%3F%3F%20null%20%3A%20null%2C%0A%20%20%20%20%7D%3B%0A%20%20%7D%0A%20%20if%20(%0A%20%20%20%20event.type%20%3D%3D%3D%20'test%3Astdout'%0A%20%20%20%20%7C%7C%20event.type%20%3D%3D%3D%20'test%3Astderr'%0A%20%20%20%20%7C%7C%20event.type%20%3D%3D%3D%20'test%3Adiagnostic'%0A%20%20)%20%7B%0A%20%20%20%20return%20%7B%0A%20%20%20%20%20%20type%3A%20event.type%2C%0A%20%20%20%20%20%20message%3A%20String(event.data%3F.message)%2C%0A%20%20%20%20%7D%3B%0A%20%20%7D%0A%20%20return%20%7B%0A%20%20%20%20type%3A%20'test%3Aunsupported'%2C%0A%20%20%20%20event_type%3A%20String(event.type)%2C%0A%20%20%7D%3B%0A%7D%0A%0Aexport%20default%20async%20function*%20semanticReporter(events)%20%7B%0A%20%20const%20raw%20%3D%20%5B%5D%3B%0A%20%20for%20await%20(const%20event%20of%20events)%20raw.push(event)%3B%0A%20%20const%20presentation%20%3D%20raw.filter((%7B%20type%20%7D)%20%3D%3E%20!LIFECYCLE.has(type))%3B%0A%20%20const%20runnerSuffix%20%3D%20terminalRunnerSuffix(presentation)%3B%0A%20%20const%20visible%20%3D%20runnerSuffix%20%3D%3D%3D%20null%0A%20%20%20%20%3F%20presentation%0A%20%20%20%20%3A%20presentation.slice(0%2C%20-runnerSuffix.length)%3B%0A%20%20for%20(const%20event%20of%20visible)%20%7B%0A%20%20%20%20yield%20%60%24%7BJSON.stringify(semanticRecord(event))%7D%5Cn%60%3B%0A%20%20%7D%0A%7D%0A test-results/skills/prototypes/writing-ai-requirements-v46-cancellation.test.mjs",
+      "tap_status": 1,
+      "semantic_status": 1,
+      "runner_summary": {
+        "tests": 5,
+        "suites": 0,
+        "pass": 1,
+        "fail": 0,
+        "cancelled": 2,
+        "skipped": 1,
+        "todo": 1,
+        "duration_ms": 41.795
+      },
+      "cancellation_failure_types": [
+        "cancelledByParent",
+        "cancelledByParent"
+      ],
+      "semantic_records": [
+        {
+          "type": "test:pass",
+          "name": "passing runtime control",
+          "skip": false,
+          "todo": false,
+          "failure_type": null,
+          "error_code": null,
+          "error_name": null
+        },
+        {
+          "type": "test:fail",
+          "name": "cancelled child",
+          "skip": false,
+          "todo": false,
+          "failure_type": "cancelledByParent",
+          "error_code": "ERR_TEST_FAILURE",
+          "error_name": "Error"
+        },
+        {
+          "type": "test:fail",
+          "name": "timed parent cancels child",
+          "skip": false,
+          "todo": false,
+          "failure_type": "cancelledByParent",
+          "error_code": "ERR_TEST_FAILURE",
+          "error_name": "Error"
+        },
+        {
+          "type": "test:fail",
+          "name": "skipped control",
+          "skip": true,
+          "todo": false,
+          "failure_type": "cancelledByParent",
+          "error_code": "ERR_TEST_FAILURE",
+          "error_name": "Error"
+        },
+        {
+          "type": "test:fail",
+          "name": "todo control",
+          "skip": false,
+          "todo": true,
+          "failure_type": "cancelledByParent",
+          "error_code": "ERR_TEST_FAILURE",
+          "error_name": "Error"
+        }
+      ],
+      "semantic_summary": {
+        "tests": 5,
+        "suites": 0,
+        "pass": 1,
+        "fail": 0,
+        "cancelled": 2,
+        "skipped": 1,
+        "todo": 1
+      },
+      "cancelled_body_executed": false
+    },
+    {
+      "requested_version": "22.23.2",
+      "reported_version": "22.23.2",
+      "test_process_attested_version": "22.23.2",
+      "executable_authority": {
+        "observation_model": "node_descriptor_two_snapshot_not_atomic_exec",
+        "canonical_path": "/Users/sakya/.npm/_npx/5dad66f2cb301fc2/node_modules/node/bin/node",
+        "device": "16777229",
+        "inode": "20553890",
+        "mode": "0755",
+        "size": "112937728",
+        "mtime_ns": "1785468265101996148",
+        "ctime_ns": "1785468266119606724",
+        "sha256": "sha256:18e387c90ab8a8400183e8bdd396376e1e875b91b4c874b894dcade7b35bf572",
+        "byte_length": 112937728
+      },
+      "version_command": "/Users/sakya/.npm/_npx/5dad66f2cb301fc2/node_modules/node/bin/node --version",
+      "tap_command": "/Users/sakya/.npm/_npx/5dad66f2cb301fc2/node_modules/node/bin/node --test --test-reporter=tap test-results/skills/prototypes/writing-ai-requirements-v46-cancellation.test.mjs",
+      "semantic_command": "/Users/sakya/.npm/_npx/5dad66f2cb301fc2/node_modules/node/bin/node --test --test-reporter=data:text/javascript;charset=utf-8,export%20const%20LIFECYCLE_EVENT_TYPES%20%3D%20Object.freeze(%5B%0A%20%20'test%3Aenqueue'%2C%0A%20%20'test%3Adequeue'%2C%0A%20%20'test%3Astart'%2C%0A%20%20'test%3Aplan'%2C%0A%20%20'test%3Acomplete'%2C%0A%20%20'test%3Asummary'%2C%0A%5D)%3B%0A%0Aexport%20const%20RUNNER_SUFFIX_LABELS%20%3D%20Object.freeze(%5B%0A%20%20'tests'%2C%0A%20%20'suites'%2C%0A%20%20'pass'%2C%0A%20%20'fail'%2C%0A%20%20'cancelled'%2C%0A%20%20'skipped'%2C%0A%20%20'todo'%2C%0A%20%20'duration_ms'%2C%0A%5D)%3B%0A%0Aexport%20const%20CANCELLED_FAILURE_TYPES%20%3D%20Object.freeze(%5B%0A%20%20'cancelledByParent'%2C%0A%20%20'testTimeoutFailure'%2C%0A%5D)%3B%0A%0Aconst%20LIFECYCLE%20%3D%20new%20Set(LIFECYCLE_EVENT_TYPES)%3B%0Aconst%20CANCELLED%20%3D%20new%20Set(CANCELLED_FAILURE_TYPES)%3B%0A%0Afunction%20failureType(event)%20%7B%0A%20%20return%20event.data%3F.details%3F.error%3F.failureType%20%3F%3F%20null%3B%0A%7D%0A%0Afunction%20skipped(event)%20%7B%0A%20%20return%20(%0A%20%20%20%20event.data%20!%3D%3D%20null%0A%20%20%20%20%26%26%20typeof%20event.data%20%3D%3D%3D%20'object'%0A%20%20%20%20%26%26%20Object.hasOwn(event.data%2C%20'skip')%0A%20%20)%0A%20%20%20%20%7C%7C%20event.data%3F.details%3F.type%20%3D%3D%3D%20'skip'%3B%0A%7D%0A%0Afunction%20todo(event)%20%7B%0A%20%20return%20(%0A%20%20%20%20event.data%20!%3D%3D%20null%0A%20%20%20%20%26%26%20typeof%20event.data%20%3D%3D%3D%20'object'%0A%20%20%20%20%26%26%20Object.hasOwn(event.data%2C%20'todo')%0A%20%20)%0A%20%20%20%20%7C%7C%20event.data%3F.details%3F.type%20%3D%3D%3D%20'todo'%3B%0A%7D%0A%0Afunction%20outcomeKind(event)%20%7B%0A%20%20if%20(skipped(event))%20return%20'skipped'%3B%0A%20%20if%20(todo(event))%20return%20'todo'%3B%0A%20%20if%20(event.type%20%3D%3D%3D%20'test%3Apass')%20%7B%0A%20%20%20%20return%20'pass'%3B%0A%20%20%7D%0A%20%20if%20(event.type%20%3D%3D%3D%20'test%3Afail')%20%7B%0A%20%20%20%20return%20CANCELLED.has(failureType(event))%20%3F%20'cancelled'%20%3A%20'fail'%3B%0A%20%20%7D%0A%20%20return%20null%3B%0A%7D%0A%0Afunction%20terminalRunnerSuffix(presentation)%20%7B%0A%20%20if%20(presentation.length%20%3C%20RUNNER_SUFFIX_LABELS.length)%20return%20null%3B%0A%20%20const%20suffix%20%3D%20presentation.slice(-RUNNER_SUFFIX_LABELS.length)%3B%0A%20%20if%20(!suffix.every((%7B%20type%20%7D)%20%3D%3E%20type%20%3D%3D%3D%20'test%3Adiagnostic'))%20return%20null%3B%0A%0A%20%20const%20values%20%3D%20Object.create(null)%3B%0A%20%20for%20(let%20index%20%3D%200%3B%20index%20%3C%20RUNNER_SUFFIX_LABELS.length%3B%20index%20%2B%3D%201)%20%7B%0A%20%20%20%20const%20label%20%3D%20RUNNER_SUFFIX_LABELS%5Bindex%5D%3B%0A%20%20%20%20const%20message%20%3D%20String(suffix%5Bindex%5D.data%3F.message)%3B%0A%20%20%20%20const%20pattern%20%3D%20label%20%3D%3D%3D%20'duration_ms'%0A%20%20%20%20%20%20%3F%20%2F%5Eduration_ms%20(%5B0-9%5D%2B(%3F%3A%5C.%5B0-9%5D%2B)%3F)%24%2F%0A%20%20%20%20%20%20%3A%20new%20RegExp(%60%5E%24%7Blabel%7D%20(%5B0-9%5D%2B)%24%60)%3B%0A%20%20%20%20const%20match%20%3D%20pattern.exec(message)%3B%0A%20%20%20%20if%20(match%20%3D%3D%3D%20null)%20return%20null%3B%0A%20%20%20%20values%5Blabel%5D%20%3D%20Number(match%5B1%5D)%3B%0A%20%20%7D%0A%0A%20%20const%20outcomes%20%3D%20presentation.slice(0%2C%20-RUNNER_SUFFIX_LABELS.length)%0A%20%20%20%20.filter((%7B%20type%20%7D)%20%3D%3E%20type%20%3D%3D%3D%20'test%3Apass'%20%7C%7C%20type%20%3D%3D%3D%20'test%3Afail')%3B%0A%20%20const%20kinds%20%3D%20outcomes.map(outcomeKind)%3B%0A%20%20const%20observed%20%3D%20%7B%0A%20%20%20%20tests%3A%20outcomes.length%2C%0A%20%20%20%20suites%3A%200%2C%0A%20%20%20%20pass%3A%20kinds.filter((kind)%20%3D%3E%20kind%20%3D%3D%3D%20'pass').length%2C%0A%20%20%20%20fail%3A%20kinds.filter((kind)%20%3D%3E%20kind%20%3D%3D%3D%20'fail').length%2C%0A%20%20%20%20cancelled%3A%20kinds.filter((kind)%20%3D%3E%20kind%20%3D%3D%3D%20'cancelled').length%2C%0A%20%20%20%20skipped%3A%20kinds.filter((kind)%20%3D%3E%20kind%20%3D%3D%3D%20'skipped').length%2C%0A%20%20%20%20todo%3A%20kinds.filter((kind)%20%3D%3E%20kind%20%3D%3D%3D%20'todo').length%2C%0A%20%20%7D%3B%0A%20%20if%20(!Object.keys(observed).every((key)%20%3D%3E%20values%5Bkey%5D%20%3D%3D%3D%20observed%5Bkey%5D))%20%7B%0A%20%20%20%20return%20null%3B%0A%20%20%7D%0A%20%20return%20suffix%3B%0A%7D%0A%0Afunction%20semanticRecord(event)%20%7B%0A%20%20if%20(event.type%20%3D%3D%3D%20'test%3Apass'%20%7C%7C%20event.type%20%3D%3D%3D%20'test%3Afail')%20%7B%0A%20%20%20%20const%20failed%20%3D%20event.type%20%3D%3D%3D%20'test%3Afail'%3B%0A%20%20%20%20const%20failure%20%3D%20event.data%3F.details%3F.error%3B%0A%20%20%20%20const%20cause%20%3D%20failure%3F.cause%3B%0A%20%20%20%20return%20%7B%0A%20%20%20%20%20%20type%3A%20event.type%2C%0A%20%20%20%20%20%20name%3A%20event.data%3F.name%2C%0A%20%20%20%20%20%20skip%3A%20skipped(event)%2C%0A%20%20%20%20%20%20todo%3A%20todo(event)%2C%0A%20%20%20%20%20%20failure_type%3A%20failed%20%3F%20failure%3F.failureType%20%3F%3F%20null%20%3A%20null%2C%0A%20%20%20%20%20%20error_code%3A%20failed%20%3F%20cause%3F.code%20%3F%3F%20failure%3F.code%20%3F%3F%20null%20%3A%20null%2C%0A%20%20%20%20%20%20error_name%3A%20failed%20%3F%20cause%3F.name%20%3F%3F%20failure%3F.name%20%3F%3F%20null%20%3A%20null%2C%0A%20%20%20%20%7D%3B%0A%20%20%7D%0A%20%20if%20(%0A%20%20%20%20event.type%20%3D%3D%3D%20'test%3Astdout'%0A%20%20%20%20%7C%7C%20event.type%20%3D%3D%3D%20'test%3Astderr'%0A%20%20%20%20%7C%7C%20event.type%20%3D%3D%3D%20'test%3Adiagnostic'%0A%20%20)%20%7B%0A%20%20%20%20return%20%7B%0A%20%20%20%20%20%20type%3A%20event.type%2C%0A%20%20%20%20%20%20message%3A%20String(event.data%3F.message)%2C%0A%20%20%20%20%7D%3B%0A%20%20%7D%0A%20%20return%20%7B%0A%20%20%20%20type%3A%20'test%3Aunsupported'%2C%0A%20%20%20%20event_type%3A%20String(event.type)%2C%0A%20%20%7D%3B%0A%7D%0A%0Aexport%20default%20async%20function*%20semanticReporter(events)%20%7B%0A%20%20const%20raw%20%3D%20%5B%5D%3B%0A%20%20for%20await%20(const%20event%20of%20events)%20raw.push(event)%3B%0A%20%20const%20presentation%20%3D%20raw.filter((%7B%20type%20%7D)%20%3D%3E%20!LIFECYCLE.has(type))%3B%0A%20%20const%20runnerSuffix%20%3D%20terminalRunnerSuffix(presentation)%3B%0A%20%20const%20visible%20%3D%20runnerSuffix%20%3D%3D%3D%20null%0A%20%20%20%20%3F%20presentation%0A%20%20%20%20%3A%20presentation.slice(0%2C%20-runnerSuffix.length)%3B%0A%20%20for%20(const%20event%20of%20visible)%20%7B%0A%20%20%20%20yield%20%60%24%7BJSON.stringify(semanticRecord(event))%7D%5Cn%60%3B%0A%20%20%7D%0A%7D%0A test-results/skills/prototypes/writing-ai-requirements-v46-cancellation.test.mjs",
+      "tap_status": 1,
+      "semantic_status": 1,
+      "runner_summary": {
+        "tests": 5,
+        "suites": 0,
+        "pass": 1,
+        "fail": 0,
+        "cancelled": 2,
+        "skipped": 1,
+        "todo": 1,
+        "duration_ms": 30.738916
+      },
+      "cancellation_failure_types": [
+        "cancelledByParent",
+        "cancelledByParent"
+      ],
+      "semantic_records": [
+        {
+          "type": "test:pass",
+          "name": "passing runtime control",
+          "skip": false,
+          "todo": false,
+          "failure_type": null,
+          "error_code": null,
+          "error_name": null
+        },
+        {
+          "type": "test:fail",
+          "name": "cancelled child",
+          "skip": false,
+          "todo": false,
+          "failure_type": "cancelledByParent",
+          "error_code": "ERR_TEST_FAILURE",
+          "error_name": "Error"
+        },
+        {
+          "type": "test:fail",
+          "name": "timed parent cancels child",
+          "skip": false,
+          "todo": false,
+          "failure_type": "cancelledByParent",
+          "error_code": "ERR_TEST_FAILURE",
+          "error_name": "Error"
+        },
+        {
+          "type": "test:fail",
+          "name": "skipped control",
+          "skip": true,
+          "todo": false,
+          "failure_type": "cancelledByParent",
+          "error_code": "ERR_TEST_FAILURE",
+          "error_name": "Error"
+        },
+        {
+          "type": "test:fail",
+          "name": "todo control",
+          "skip": false,
+          "todo": true,
+          "failure_type": "cancelledByParent",
+          "error_code": "ERR_TEST_FAILURE",
+          "error_name": "Error"
+        }
+      ],
+      "semantic_summary": {
+        "tests": 5,
+        "suites": 0,
+        "pass": 1,
+        "fail": 0,
+        "cancelled": 2,
+        "skipped": 1,
+        "todo": 1
+      },
+      "cancelled_body_executed": false
+    },
+    {
+      "requested_version": "23.0.0",
+      "reported_version": "23.0.0",
+      "test_process_attested_version": "23.0.0",
+      "executable_authority": {
+        "observation_model": "node_descriptor_two_snapshot_not_atomic_exec",
+        "canonical_path": "/Users/sakya/.npm/_npx/5789eda0523adb7c/node_modules/node/bin/node",
+        "device": "16777229",
+        "inode": "20634935",
+        "mode": "0755",
+        "size": "124349456",
+        "mtime_ns": "1785470073315730670",
+        "ctime_ns": "1785470074674095016",
+        "sha256": "sha256:62724b8d20d03e6ea269302dbcce6c4a58e9d3f22694db3872f2d229483eb46b",
+        "byte_length": 124349456
+      },
+      "version_command": "/Users/sakya/.npm/_npx/5789eda0523adb7c/node_modules/node/bin/node --version",
+      "tap_command": "/Users/sakya/.npm/_npx/5789eda0523adb7c/node_modules/node/bin/node --test --test-reporter=tap test-results/skills/prototypes/writing-ai-requirements-v46-cancellation.test.mjs",
+      "semantic_command": "/Users/sakya/.npm/_npx/5789eda0523adb7c/node_modules/node/bin/node --test --test-reporter=data:text/javascript;charset=utf-8,export%20const%20LIFECYCLE_EVENT_TYPES%20%3D%20Object.freeze(%5B%0A%20%20'test%3Aenqueue'%2C%0A%20%20'test%3Adequeue'%2C%0A%20%20'test%3Astart'%2C%0A%20%20'test%3Aplan'%2C%0A%20%20'test%3Acomplete'%2C%0A%20%20'test%3Asummary'%2C%0A%5D)%3B%0A%0Aexport%20const%20RUNNER_SUFFIX_LABELS%20%3D%20Object.freeze(%5B%0A%20%20'tests'%2C%0A%20%20'suites'%2C%0A%20%20'pass'%2C%0A%20%20'fail'%2C%0A%20%20'cancelled'%2C%0A%20%20'skipped'%2C%0A%20%20'todo'%2C%0A%20%20'duration_ms'%2C%0A%5D)%3B%0A%0Aexport%20const%20CANCELLED_FAILURE_TYPES%20%3D%20Object.freeze(%5B%0A%20%20'cancelledByParent'%2C%0A%20%20'testTimeoutFailure'%2C%0A%5D)%3B%0A%0Aconst%20LIFECYCLE%20%3D%20new%20Set(LIFECYCLE_EVENT_TYPES)%3B%0Aconst%20CANCELLED%20%3D%20new%20Set(CANCELLED_FAILURE_TYPES)%3B%0A%0Afunction%20failureType(event)%20%7B%0A%20%20return%20event.data%3F.details%3F.error%3F.failureType%20%3F%3F%20null%3B%0A%7D%0A%0Afunction%20skipped(event)%20%7B%0A%20%20return%20(%0A%20%20%20%20event.data%20!%3D%3D%20null%0A%20%20%20%20%26%26%20typeof%20event.data%20%3D%3D%3D%20'object'%0A%20%20%20%20%26%26%20Object.hasOwn(event.data%2C%20'skip')%0A%20%20)%0A%20%20%20%20%7C%7C%20event.data%3F.details%3F.type%20%3D%3D%3D%20'skip'%3B%0A%7D%0A%0Afunction%20todo(event)%20%7B%0A%20%20return%20(%0A%20%20%20%20event.data%20!%3D%3D%20null%0A%20%20%20%20%26%26%20typeof%20event.data%20%3D%3D%3D%20'object'%0A%20%20%20%20%26%26%20Object.hasOwn(event.data%2C%20'todo')%0A%20%20)%0A%20%20%20%20%7C%7C%20event.data%3F.details%3F.type%20%3D%3D%3D%20'todo'%3B%0A%7D%0A%0Afunction%20outcomeKind(event)%20%7B%0A%20%20if%20(skipped(event))%20return%20'skipped'%3B%0A%20%20if%20(todo(event))%20return%20'todo'%3B%0A%20%20if%20(event.type%20%3D%3D%3D%20'test%3Apass')%20%7B%0A%20%20%20%20return%20'pass'%3B%0A%20%20%7D%0A%20%20if%20(event.type%20%3D%3D%3D%20'test%3Afail')%20%7B%0A%20%20%20%20return%20CANCELLED.has(failureType(event))%20%3F%20'cancelled'%20%3A%20'fail'%3B%0A%20%20%7D%0A%20%20return%20null%3B%0A%7D%0A%0Afunction%20terminalRunnerSuffix(presentation)%20%7B%0A%20%20if%20(presentation.length%20%3C%20RUNNER_SUFFIX_LABELS.length)%20return%20null%3B%0A%20%20const%20suffix%20%3D%20presentation.slice(-RUNNER_SUFFIX_LABELS.length)%3B%0A%20%20if%20(!suffix.every((%7B%20type%20%7D)%20%3D%3E%20type%20%3D%3D%3D%20'test%3Adiagnostic'))%20return%20null%3B%0A%0A%20%20const%20values%20%3D%20Object.create(null)%3B%0A%20%20for%20(let%20index%20%3D%200%3B%20index%20%3C%20RUNNER_SUFFIX_LABELS.length%3B%20index%20%2B%3D%201)%20%7B%0A%20%20%20%20const%20label%20%3D%20RUNNER_SUFFIX_LABELS%5Bindex%5D%3B%0A%20%20%20%20const%20message%20%3D%20String(suffix%5Bindex%5D.data%3F.message)%3B%0A%20%20%20%20const%20pattern%20%3D%20label%20%3D%3D%3D%20'duration_ms'%0A%20%20%20%20%20%20%3F%20%2F%5Eduration_ms%20(%5B0-9%5D%2B(%3F%3A%5C.%5B0-9%5D%2B)%3F)%24%2F%0A%20%20%20%20%20%20%3A%20new%20RegExp(%60%5E%24%7Blabel%7D%20(%5B0-9%5D%2B)%24%60)%3B%0A%20%20%20%20const%20match%20%3D%20pattern.exec(message)%3B%0A%20%20%20%20if%20(match%20%3D%3D%3D%20null)%20return%20null%3B%0A%20%20%20%20values%5Blabel%5D%20%3D%20Number(match%5B1%5D)%3B%0A%20%20%7D%0A%0A%20%20const%20outcomes%20%3D%20presentation.slice(0%2C%20-RUNNER_SUFFIX_LABELS.length)%0A%20%20%20%20.filter((%7B%20type%20%7D)%20%3D%3E%20type%20%3D%3D%3D%20'test%3Apass'%20%7C%7C%20type%20%3D%3D%3D%20'test%3Afail')%3B%0A%20%20const%20kinds%20%3D%20outcomes.map(outcomeKind)%3B%0A%20%20const%20observed%20%3D%20%7B%0A%20%20%20%20tests%3A%20outcomes.length%2C%0A%20%20%20%20suites%3A%200%2C%0A%20%20%20%20pass%3A%20kinds.filter((kind)%20%3D%3E%20kind%20%3D%3D%3D%20'pass').length%2C%0A%20%20%20%20fail%3A%20kinds.filter((kind)%20%3D%3E%20kind%20%3D%3D%3D%20'fail').length%2C%0A%20%20%20%20cancelled%3A%20kinds.filter((kind)%20%3D%3E%20kind%20%3D%3D%3D%20'cancelled').length%2C%0A%20%20%20%20skipped%3A%20kinds.filter((kind)%20%3D%3E%20kind%20%3D%3D%3D%20'skipped').length%2C%0A%20%20%20%20todo%3A%20kinds.filter((kind)%20%3D%3E%20kind%20%3D%3D%3D%20'todo').length%2C%0A%20%20%7D%3B%0A%20%20if%20(!Object.keys(observed).every((key)%20%3D%3E%20values%5Bkey%5D%20%3D%3D%3D%20observed%5Bkey%5D))%20%7B%0A%20%20%20%20return%20null%3B%0A%20%20%7D%0A%20%20return%20suffix%3B%0A%7D%0A%0Afunction%20semanticRecord(event)%20%7B%0A%20%20if%20(event.type%20%3D%3D%3D%20'test%3Apass'%20%7C%7C%20event.type%20%3D%3D%3D%20'test%3Afail')%20%7B%0A%20%20%20%20const%20failed%20%3D%20event.type%20%3D%3D%3D%20'test%3Afail'%3B%0A%20%20%20%20const%20failure%20%3D%20event.data%3F.details%3F.error%3B%0A%20%20%20%20const%20cause%20%3D%20failure%3F.cause%3B%0A%20%20%20%20return%20%7B%0A%20%20%20%20%20%20type%3A%20event.type%2C%0A%20%20%20%20%20%20name%3A%20event.data%3F.name%2C%0A%20%20%20%20%20%20skip%3A%20skipped(event)%2C%0A%20%20%20%20%20%20todo%3A%20todo(event)%2C%0A%20%20%20%20%20%20failure_type%3A%20failed%20%3F%20failure%3F.failureType%20%3F%3F%20null%20%3A%20null%2C%0A%20%20%20%20%20%20error_code%3A%20failed%20%3F%20cause%3F.code%20%3F%3F%20failure%3F.code%20%3F%3F%20null%20%3A%20null%2C%0A%20%20%20%20%20%20error_name%3A%20failed%20%3F%20cause%3F.name%20%3F%3F%20failure%3F.name%20%3F%3F%20null%20%3A%20null%2C%0A%20%20%20%20%7D%3B%0A%20%20%7D%0A%20%20if%20(%0A%20%20%20%20event.type%20%3D%3D%3D%20'test%3Astdout'%0A%20%20%20%20%7C%7C%20event.type%20%3D%3D%3D%20'test%3Astderr'%0A%20%20%20%20%7C%7C%20event.type%20%3D%3D%3D%20'test%3Adiagnostic'%0A%20%20)%20%7B%0A%20%20%20%20return%20%7B%0A%20%20%20%20%20%20type%3A%20event.type%2C%0A%20%20%20%20%20%20message%3A%20String(event.data%3F.message)%2C%0A%20%20%20%20%7D%3B%0A%20%20%7D%0A%20%20return%20%7B%0A%20%20%20%20type%3A%20'test%3Aunsupported'%2C%0A%20%20%20%20event_type%3A%20String(event.type)%2C%0A%20%20%7D%3B%0A%7D%0A%0Aexport%20default%20async%20function*%20semanticReporter(events)%20%7B%0A%20%20const%20raw%20%3D%20%5B%5D%3B%0A%20%20for%20await%20(const%20event%20of%20events)%20raw.push(event)%3B%0A%20%20const%20presentation%20%3D%20raw.filter((%7B%20type%20%7D)%20%3D%3E%20!LIFECYCLE.has(type))%3B%0A%20%20const%20runnerSuffix%20%3D%20terminalRunnerSuffix(presentation)%3B%0A%20%20const%20visible%20%3D%20runnerSuffix%20%3D%3D%3D%20null%0A%20%20%20%20%3F%20presentation%0A%20%20%20%20%3A%20presentation.slice(0%2C%20-runnerSuffix.length)%3B%0A%20%20for%20(const%20event%20of%20visible)%20%7B%0A%20%20%20%20yield%20%60%24%7BJSON.stringify(semanticRecord(event))%7D%5Cn%60%3B%0A%20%20%7D%0A%7D%0A test-results/skills/prototypes/writing-ai-requirements-v46-cancellation.test.mjs",
+      "tap_status": 1,
+      "semantic_status": 1,
+      "runner_summary": {
+        "tests": 5,
+        "suites": 0,
+        "pass": 1,
+        "fail": 0,
+        "cancelled": 2,
+        "skipped": 1,
+        "todo": 1,
+        "duration_ms": 39.724042
+      },
+      "cancellation_failure_types": [
+        "cancelledByParent",
+        "cancelledByParent"
+      ],
+      "semantic_records": [
+        {
+          "type": "test:pass",
+          "name": "passing runtime control",
+          "skip": false,
+          "todo": false,
+          "failure_type": null,
+          "error_code": null,
+          "error_name": null
+        },
+        {
+          "type": "test:fail",
+          "name": "cancelled child",
+          "skip": false,
+          "todo": false,
+          "failure_type": "cancelledByParent",
+          "error_code": "ERR_TEST_FAILURE",
+          "error_name": "Error"
+        },
+        {
+          "type": "test:fail",
+          "name": "timed parent cancels child",
+          "skip": false,
+          "todo": false,
+          "failure_type": "cancelledByParent",
+          "error_code": "ERR_TEST_FAILURE",
+          "error_name": "Error"
+        },
+        {
+          "type": "test:fail",
+          "name": "skipped control",
+          "skip": true,
+          "todo": false,
+          "failure_type": "cancelledByParent",
+          "error_code": "ERR_TEST_FAILURE",
+          "error_name": "Error"
+        },
+        {
+          "type": "test:fail",
+          "name": "todo control",
+          "skip": false,
+          "todo": true,
+          "failure_type": "cancelledByParent",
+          "error_code": "ERR_TEST_FAILURE",
+          "error_name": "Error"
+        }
+      ],
+      "semantic_summary": {
+        "tests": 5,
+        "suites": 0,
+        "pass": 1,
+        "fail": 0,
+        "cancelled": 2,
+        "skipped": 1,
+        "todo": 1
+      },
+      "cancelled_body_executed": false
+    },
+    {
+      "requested_version": "23.11.1",
+      "reported_version": "23.11.1",
+      "test_process_attested_version": "23.11.1",
+      "executable_authority": {
+        "observation_model": "node_descriptor_two_snapshot_not_atomic_exec",
+        "canonical_path": "/Users/sakya/.npm/_npx/73a293fa64891ed0/node_modules/node/bin/node",
+        "device": "16777229",
+        "inode": "20553883",
+        "mode": "0755",
+        "size": "113936544",
+        "mtime_ns": "1785468265093450143",
+        "ctime_ns": "1785468265980756518",
+        "sha256": "sha256:b97bb608b24b3048678b257e304403dbf2e458970bdd2daa1b2fefa8e602626b",
+        "byte_length": 113936544
+      },
+      "version_command": "/Users/sakya/.npm/_npx/73a293fa64891ed0/node_modules/node/bin/node --version",
+      "tap_command": "/Users/sakya/.npm/_npx/73a293fa64891ed0/node_modules/node/bin/node --test --test-reporter=tap test-results/skills/prototypes/writing-ai-requirements-v46-cancellation.test.mjs",
+      "semantic_command": "/Users/sakya/.npm/_npx/73a293fa64891ed0/node_modules/node/bin/node --test --test-reporter=data:text/javascript;charset=utf-8,export%20const%20LIFECYCLE_EVENT_TYPES%20%3D%20Object.freeze(%5B%0A%20%20'test%3Aenqueue'%2C%0A%20%20'test%3Adequeue'%2C%0A%20%20'test%3Astart'%2C%0A%20%20'test%3Aplan'%2C%0A%20%20'test%3Acomplete'%2C%0A%20%20'test%3Asummary'%2C%0A%5D)%3B%0A%0Aexport%20const%20RUNNER_SUFFIX_LABELS%20%3D%20Object.freeze(%5B%0A%20%20'tests'%2C%0A%20%20'suites'%2C%0A%20%20'pass'%2C%0A%20%20'fail'%2C%0A%20%20'cancelled'%2C%0A%20%20'skipped'%2C%0A%20%20'todo'%2C%0A%20%20'duration_ms'%2C%0A%5D)%3B%0A%0Aexport%20const%20CANCELLED_FAILURE_TYPES%20%3D%20Object.freeze(%5B%0A%20%20'cancelledByParent'%2C%0A%20%20'testTimeoutFailure'%2C%0A%5D)%3B%0A%0Aconst%20LIFECYCLE%20%3D%20new%20Set(LIFECYCLE_EVENT_TYPES)%3B%0Aconst%20CANCELLED%20%3D%20new%20Set(CANCELLED_FAILURE_TYPES)%3B%0A%0Afunction%20failureType(event)%20%7B%0A%20%20return%20event.data%3F.details%3F.error%3F.failureType%20%3F%3F%20null%3B%0A%7D%0A%0Afunction%20skipped(event)%20%7B%0A%20%20return%20(%0A%20%20%20%20event.data%20!%3D%3D%20null%0A%20%20%20%20%26%26%20typeof%20event.data%20%3D%3D%3D%20'object'%0A%20%20%20%20%26%26%20Object.hasOwn(event.data%2C%20'skip')%0A%20%20)%0A%20%20%20%20%7C%7C%20event.data%3F.details%3F.type%20%3D%3D%3D%20'skip'%3B%0A%7D%0A%0Afunction%20todo(event)%20%7B%0A%20%20return%20(%0A%20%20%20%20event.data%20!%3D%3D%20null%0A%20%20%20%20%26%26%20typeof%20event.data%20%3D%3D%3D%20'object'%0A%20%20%20%20%26%26%20Object.hasOwn(event.data%2C%20'todo')%0A%20%20)%0A%20%20%20%20%7C%7C%20event.data%3F.details%3F.type%20%3D%3D%3D%20'todo'%3B%0A%7D%0A%0Afunction%20outcomeKind(event)%20%7B%0A%20%20if%20(skipped(event))%20return%20'skipped'%3B%0A%20%20if%20(todo(event))%20return%20'todo'%3B%0A%20%20if%20(event.type%20%3D%3D%3D%20'test%3Apass')%20%7B%0A%20%20%20%20return%20'pass'%3B%0A%20%20%7D%0A%20%20if%20(event.type%20%3D%3D%3D%20'test%3Afail')%20%7B%0A%20%20%20%20return%20CANCELLED.has(failureType(event))%20%3F%20'cancelled'%20%3A%20'fail'%3B%0A%20%20%7D%0A%20%20return%20null%3B%0A%7D%0A%0Afunction%20terminalRunnerSuffix(presentation)%20%7B%0A%20%20if%20(presentation.length%20%3C%20RUNNER_SUFFIX_LABELS.length)%20return%20null%3B%0A%20%20const%20suffix%20%3D%20presentation.slice(-RUNNER_SUFFIX_LABELS.length)%3B%0A%20%20if%20(!suffix.every((%7B%20type%20%7D)%20%3D%3E%20type%20%3D%3D%3D%20'test%3Adiagnostic'))%20return%20null%3B%0A%0A%20%20const%20values%20%3D%20Object.create(null)%3B%0A%20%20for%20(let%20index%20%3D%200%3B%20index%20%3C%20RUNNER_SUFFIX_LABELS.length%3B%20index%20%2B%3D%201)%20%7B%0A%20%20%20%20const%20label%20%3D%20RUNNER_SUFFIX_LABELS%5Bindex%5D%3B%0A%20%20%20%20const%20message%20%3D%20String(suffix%5Bindex%5D.data%3F.message)%3B%0A%20%20%20%20const%20pattern%20%3D%20label%20%3D%3D%3D%20'duration_ms'%0A%20%20%20%20%20%20%3F%20%2F%5Eduration_ms%20(%5B0-9%5D%2B(%3F%3A%5C.%5B0-9%5D%2B)%3F)%24%2F%0A%20%20%20%20%20%20%3A%20new%20RegExp(%60%5E%24%7Blabel%7D%20(%5B0-9%5D%2B)%24%60)%3B%0A%20%20%20%20const%20match%20%3D%20pattern.exec(message)%3B%0A%20%20%20%20if%20(match%20%3D%3D%3D%20null)%20return%20null%3B%0A%20%20%20%20values%5Blabel%5D%20%3D%20Number(match%5B1%5D)%3B%0A%20%20%7D%0A%0A%20%20const%20outcomes%20%3D%20presentation.slice(0%2C%20-RUNNER_SUFFIX_LABELS.length)%0A%20%20%20%20.filter((%7B%20type%20%7D)%20%3D%3E%20type%20%3D%3D%3D%20'test%3Apass'%20%7C%7C%20type%20%3D%3D%3D%20'test%3Afail')%3B%0A%20%20const%20kinds%20%3D%20outcomes.map(outcomeKind)%3B%0A%20%20const%20observed%20%3D%20%7B%0A%20%20%20%20tests%3A%20outcomes.length%2C%0A%20%20%20%20suites%3A%200%2C%0A%20%20%20%20pass%3A%20kinds.filter((kind)%20%3D%3E%20kind%20%3D%3D%3D%20'pass').length%2C%0A%20%20%20%20fail%3A%20kinds.filter((kind)%20%3D%3E%20kind%20%3D%3D%3D%20'fail').length%2C%0A%20%20%20%20cancelled%3A%20kinds.filter((kind)%20%3D%3E%20kind%20%3D%3D%3D%20'cancelled').length%2C%0A%20%20%20%20skipped%3A%20kinds.filter((kind)%20%3D%3E%20kind%20%3D%3D%3D%20'skipped').length%2C%0A%20%20%20%20todo%3A%20kinds.filter((kind)%20%3D%3E%20kind%20%3D%3D%3D%20'todo').length%2C%0A%20%20%7D%3B%0A%20%20if%20(!Object.keys(observed).every((key)%20%3D%3E%20values%5Bkey%5D%20%3D%3D%3D%20observed%5Bkey%5D))%20%7B%0A%20%20%20%20return%20null%3B%0A%20%20%7D%0A%20%20return%20suffix%3B%0A%7D%0A%0Afunction%20semanticRecord(event)%20%7B%0A%20%20if%20(event.type%20%3D%3D%3D%20'test%3Apass'%20%7C%7C%20event.type%20%3D%3D%3D%20'test%3Afail')%20%7B%0A%20%20%20%20const%20failed%20%3D%20event.type%20%3D%3D%3D%20'test%3Afail'%3B%0A%20%20%20%20const%20failure%20%3D%20event.data%3F.details%3F.error%3B%0A%20%20%20%20const%20cause%20%3D%20failure%3F.cause%3B%0A%20%20%20%20return%20%7B%0A%20%20%20%20%20%20type%3A%20event.type%2C%0A%20%20%20%20%20%20name%3A%20event.data%3F.name%2C%0A%20%20%20%20%20%20skip%3A%20skipped(event)%2C%0A%20%20%20%20%20%20todo%3A%20todo(event)%2C%0A%20%20%20%20%20%20failure_type%3A%20failed%20%3F%20failure%3F.failureType%20%3F%3F%20null%20%3A%20null%2C%0A%20%20%20%20%20%20error_code%3A%20failed%20%3F%20cause%3F.code%20%3F%3F%20failure%3F.code%20%3F%3F%20null%20%3A%20null%2C%0A%20%20%20%20%20%20error_name%3A%20failed%20%3F%20cause%3F.name%20%3F%3F%20failure%3F.name%20%3F%3F%20null%20%3A%20null%2C%0A%20%20%20%20%7D%3B%0A%20%20%7D%0A%20%20if%20(%0A%20%20%20%20event.type%20%3D%3D%3D%20'test%3Astdout'%0A%20%20%20%20%7C%7C%20event.type%20%3D%3D%3D%20'test%3Astderr'%0A%20%20%20%20%7C%7C%20event.type%20%3D%3D%3D%20'test%3Adiagnostic'%0A%20%20)%20%7B%0A%20%20%20%20return%20%7B%0A%20%20%20%20%20%20type%3A%20event.type%2C%0A%20%20%20%20%20%20message%3A%20String(event.data%3F.message)%2C%0A%20%20%20%20%7D%3B%0A%20%20%7D%0A%20%20return%20%7B%0A%20%20%20%20type%3A%20'test%3Aunsupported'%2C%0A%20%20%20%20event_type%3A%20String(event.type)%2C%0A%20%20%7D%3B%0A%7D%0A%0Aexport%20default%20async%20function*%20semanticReporter(events)%20%7B%0A%20%20const%20raw%20%3D%20%5B%5D%3B%0A%20%20for%20await%20(const%20event%20of%20events)%20raw.push(event)%3B%0A%20%20const%20presentation%20%3D%20raw.filter((%7B%20type%20%7D)%20%3D%3E%20!LIFECYCLE.has(type))%3B%0A%20%20const%20runnerSuffix%20%3D%20terminalRunnerSuffix(presentation)%3B%0A%20%20const%20visible%20%3D%20runnerSuffix%20%3D%3D%3D%20null%0A%20%20%20%20%3F%20presentation%0A%20%20%20%20%3A%20presentation.slice(0%2C%20-runnerSuffix.length)%3B%0A%20%20for%20(const%20event%20of%20visible)%20%7B%0A%20%20%20%20yield%20%60%24%7BJSON.stringify(semanticRecord(event))%7D%5Cn%60%3B%0A%20%20%7D%0A%7D%0A test-results/skills/prototypes/writing-ai-requirements-v46-cancellation.test.mjs",
+      "tap_status": 1,
+      "semantic_status": 1,
+      "runner_summary": {
+        "tests": 5,
+        "suites": 0,
+        "pass": 1,
+        "fail": 0,
+        "cancelled": 2,
+        "skipped": 1,
+        "todo": 1,
+        "duration_ms": 28.583292
+      },
+      "cancellation_failure_types": [
+        "cancelledByParent",
+        "cancelledByParent"
+      ],
+      "semantic_records": [
+        {
+          "type": "test:pass",
+          "name": "passing runtime control",
+          "skip": false,
+          "todo": false,
+          "failure_type": null,
+          "error_code": null,
+          "error_name": null
+        },
+        {
+          "type": "test:fail",
+          "name": "cancelled child",
+          "skip": false,
+          "todo": false,
+          "failure_type": "cancelledByParent",
+          "error_code": "ERR_TEST_FAILURE",
+          "error_name": "Error"
+        },
+        {
+          "type": "test:fail",
+          "name": "timed parent cancels child",
+          "skip": false,
+          "todo": false,
+          "failure_type": "cancelledByParent",
+          "error_code": "ERR_TEST_FAILURE",
+          "error_name": "Error"
+        },
+        {
+          "type": "test:fail",
+          "name": "skipped control",
+          "skip": true,
+          "todo": false,
+          "failure_type": "cancelledByParent",
+          "error_code": "ERR_TEST_FAILURE",
+          "error_name": "Error"
+        },
+        {
+          "type": "test:fail",
+          "name": "todo control",
+          "skip": false,
+          "todo": true,
+          "failure_type": "cancelledByParent",
+          "error_code": "ERR_TEST_FAILURE",
+          "error_name": "Error"
+        }
+      ],
+      "semantic_summary": {
+        "tests": 5,
+        "suites": 0,
+        "pass": 1,
+        "fail": 0,
+        "cancelled": 2,
+        "skipped": 1,
+        "todo": 1
+      },
+      "cancelled_body_executed": false
+    },
+    {
+      "requested_version": "24.0.0",
+      "reported_version": "24.0.0",
+      "test_process_attested_version": "24.0.0",
+      "executable_authority": {
+        "observation_model": "node_descriptor_two_snapshot_not_atomic_exec",
+        "canonical_path": "/Users/sakya/.npm/_npx/2c6eebc6231f3284/node_modules/node/bin/node",
+        "device": "16777229",
+        "inode": "20638163",
+        "mode": "0755",
+        "size": "115868208",
+        "mtime_ns": "1785470087979120409",
+        "ctime_ns": "1785470089204484245",
+        "sha256": "sha256:f28f6fdb2b24cdfc3785f4f8b46fa7b392b0ec5892b075b434049c7d05cfc956",
+        "byte_length": 115868208
+      },
+      "version_command": "/Users/sakya/.npm/_npx/2c6eebc6231f3284/node_modules/node/bin/node --version",
+      "tap_command": "/Users/sakya/.npm/_npx/2c6eebc6231f3284/node_modules/node/bin/node --test --test-reporter=tap test-results/skills/prototypes/writing-ai-requirements-v46-cancellation.test.mjs",
+      "semantic_command": "/Users/sakya/.npm/_npx/2c6eebc6231f3284/node_modules/node/bin/node --test --test-reporter=data:text/javascript;charset=utf-8,export%20const%20LIFECYCLE_EVENT_TYPES%20%3D%20Object.freeze(%5B%0A%20%20'test%3Aenqueue'%2C%0A%20%20'test%3Adequeue'%2C%0A%20%20'test%3Astart'%2C%0A%20%20'test%3Aplan'%2C%0A%20%20'test%3Acomplete'%2C%0A%20%20'test%3Asummary'%2C%0A%5D)%3B%0A%0Aexport%20const%20RUNNER_SUFFIX_LABELS%20%3D%20Object.freeze(%5B%0A%20%20'tests'%2C%0A%20%20'suites'%2C%0A%20%20'pass'%2C%0A%20%20'fail'%2C%0A%20%20'cancelled'%2C%0A%20%20'skipped'%2C%0A%20%20'todo'%2C%0A%20%20'duration_ms'%2C%0A%5D)%3B%0A%0Aexport%20const%20CANCELLED_FAILURE_TYPES%20%3D%20Object.freeze(%5B%0A%20%20'cancelledByParent'%2C%0A%20%20'testTimeoutFailure'%2C%0A%5D)%3B%0A%0Aconst%20LIFECYCLE%20%3D%20new%20Set(LIFECYCLE_EVENT_TYPES)%3B%0Aconst%20CANCELLED%20%3D%20new%20Set(CANCELLED_FAILURE_TYPES)%3B%0A%0Afunction%20failureType(event)%20%7B%0A%20%20return%20event.data%3F.details%3F.error%3F.failureType%20%3F%3F%20null%3B%0A%7D%0A%0Afunction%20skipped(event)%20%7B%0A%20%20return%20(%0A%20%20%20%20event.data%20!%3D%3D%20null%0A%20%20%20%20%26%26%20typeof%20event.data%20%3D%3D%3D%20'object'%0A%20%20%20%20%26%26%20Object.hasOwn(event.data%2C%20'skip')%0A%20%20)%0A%20%20%20%20%7C%7C%20event.data%3F.details%3F.type%20%3D%3D%3D%20'skip'%3B%0A%7D%0A%0Afunction%20todo(event)%20%7B%0A%20%20return%20(%0A%20%20%20%20event.data%20!%3D%3D%20null%0A%20%20%20%20%26%26%20typeof%20event.data%20%3D%3D%3D%20'object'%0A%20%20%20%20%26%26%20Object.hasOwn(event.data%2C%20'todo')%0A%20%20)%0A%20%20%20%20%7C%7C%20event.data%3F.details%3F.type%20%3D%3D%3D%20'todo'%3B%0A%7D%0A%0Afunction%20outcomeKind(event)%20%7B%0A%20%20if%20(skipped(event))%20return%20'skipped'%3B%0A%20%20if%20(todo(event))%20return%20'todo'%3B%0A%20%20if%20(event.type%20%3D%3D%3D%20'test%3Apass')%20%7B%0A%20%20%20%20return%20'pass'%3B%0A%20%20%7D%0A%20%20if%20(event.type%20%3D%3D%3D%20'test%3Afail')%20%7B%0A%20%20%20%20return%20CANCELLED.has(failureType(event))%20%3F%20'cancelled'%20%3A%20'fail'%3B%0A%20%20%7D%0A%20%20return%20null%3B%0A%7D%0A%0Afunction%20terminalRunnerSuffix(presentation)%20%7B%0A%20%20if%20(presentation.length%20%3C%20RUNNER_SUFFIX_LABELS.length)%20return%20null%3B%0A%20%20const%20suffix%20%3D%20presentation.slice(-RUNNER_SUFFIX_LABELS.length)%3B%0A%20%20if%20(!suffix.every((%7B%20type%20%7D)%20%3D%3E%20type%20%3D%3D%3D%20'test%3Adiagnostic'))%20return%20null%3B%0A%0A%20%20const%20values%20%3D%20Object.create(null)%3B%0A%20%20for%20(let%20index%20%3D%200%3B%20index%20%3C%20RUNNER_SUFFIX_LABELS.length%3B%20index%20%2B%3D%201)%20%7B%0A%20%20%20%20const%20label%20%3D%20RUNNER_SUFFIX_LABELS%5Bindex%5D%3B%0A%20%20%20%20const%20message%20%3D%20String(suffix%5Bindex%5D.data%3F.message)%3B%0A%20%20%20%20const%20pattern%20%3D%20label%20%3D%3D%3D%20'duration_ms'%0A%20%20%20%20%20%20%3F%20%2F%5Eduration_ms%20(%5B0-9%5D%2B(%3F%3A%5C.%5B0-9%5D%2B)%3F)%24%2F%0A%20%20%20%20%20%20%3A%20new%20RegExp(%60%5E%24%7Blabel%7D%20(%5B0-9%5D%2B)%24%60)%3B%0A%20%20%20%20const%20match%20%3D%20pattern.exec(message)%3B%0A%20%20%20%20if%20(match%20%3D%3D%3D%20null)%20return%20null%3B%0A%20%20%20%20values%5Blabel%5D%20%3D%20Number(match%5B1%5D)%3B%0A%20%20%7D%0A%0A%20%20const%20outcomes%20%3D%20presentation.slice(0%2C%20-RUNNER_SUFFIX_LABELS.length)%0A%20%20%20%20.filter((%7B%20type%20%7D)%20%3D%3E%20type%20%3D%3D%3D%20'test%3Apass'%20%7C%7C%20type%20%3D%3D%3D%20'test%3Afail')%3B%0A%20%20const%20kinds%20%3D%20outcomes.map(outcomeKind)%3B%0A%20%20const%20observed%20%3D%20%7B%0A%20%20%20%20tests%3A%20outcomes.length%2C%0A%20%20%20%20suites%3A%200%2C%0A%20%20%20%20pass%3A%20kinds.filter((kind)%20%3D%3E%20kind%20%3D%3D%3D%20'pass').length%2C%0A%20%20%20%20fail%3A%20kinds.filter((kind)%20%3D%3E%20kind%20%3D%3D%3D%20'fail').length%2C%0A%20%20%20%20cancelled%3A%20kinds.filter((kind)%20%3D%3E%20kind%20%3D%3D%3D%20'cancelled').length%2C%0A%20%20%20%20skipped%3A%20kinds.filter((kind)%20%3D%3E%20kind%20%3D%3D%3D%20'skipped').length%2C%0A%20%20%20%20todo%3A%20kinds.filter((kind)%20%3D%3E%20kind%20%3D%3D%3D%20'todo').length%2C%0A%20%20%7D%3B%0A%20%20if%20(!Object.keys(observed).every((key)%20%3D%3E%20values%5Bkey%5D%20%3D%3D%3D%20observed%5Bkey%5D))%20%7B%0A%20%20%20%20return%20null%3B%0A%20%20%7D%0A%20%20return%20suffix%3B%0A%7D%0A%0Afunction%20semanticRecord(event)%20%7B%0A%20%20if%20(event.type%20%3D%3D%3D%20'test%3Apass'%20%7C%7C%20event.type%20%3D%3D%3D%20'test%3Afail')%20%7B%0A%20%20%20%20const%20failed%20%3D%20event.type%20%3D%3D%3D%20'test%3Afail'%3B%0A%20%20%20%20const%20failure%20%3D%20event.data%3F.details%3F.error%3B%0A%20%20%20%20const%20cause%20%3D%20failure%3F.cause%3B%0A%20%20%20%20return%20%7B%0A%20%20%20%20%20%20type%3A%20event.type%2C%0A%20%20%20%20%20%20name%3A%20event.data%3F.name%2C%0A%20%20%20%20%20%20skip%3A%20skipped(event)%2C%0A%20%20%20%20%20%20todo%3A%20todo(event)%2C%0A%20%20%20%20%20%20failure_type%3A%20failed%20%3F%20failure%3F.failureType%20%3F%3F%20null%20%3A%20null%2C%0A%20%20%20%20%20%20error_code%3A%20failed%20%3F%20cause%3F.code%20%3F%3F%20failure%3F.code%20%3F%3F%20null%20%3A%20null%2C%0A%20%20%20%20%20%20error_name%3A%20failed%20%3F%20cause%3F.name%20%3F%3F%20failure%3F.name%20%3F%3F%20null%20%3A%20null%2C%0A%20%20%20%20%7D%3B%0A%20%20%7D%0A%20%20if%20(%0A%20%20%20%20event.type%20%3D%3D%3D%20'test%3Astdout'%0A%20%20%20%20%7C%7C%20event.type%20%3D%3D%3D%20'test%3Astderr'%0A%20%20%20%20%7C%7C%20event.type%20%3D%3D%3D%20'test%3Adiagnostic'%0A%20%20)%20%7B%0A%20%20%20%20return%20%7B%0A%20%20%20%20%20%20type%3A%20event.type%2C%0A%20%20%20%20%20%20message%3A%20String(event.data%3F.message)%2C%0A%20%20%20%20%7D%3B%0A%20%20%7D%0A%20%20return%20%7B%0A%20%20%20%20type%3A%20'test%3Aunsupported'%2C%0A%20%20%20%20event_type%3A%20String(event.type)%2C%0A%20%20%7D%3B%0A%7D%0A%0Aexport%20default%20async%20function*%20semanticReporter(events)%20%7B%0A%20%20const%20raw%20%3D%20%5B%5D%3B%0A%20%20for%20await%20(const%20event%20of%20events)%20raw.push(event)%3B%0A%20%20const%20presentation%20%3D%20raw.filter((%7B%20type%20%7D)%20%3D%3E%20!LIFECYCLE.has(type))%3B%0A%20%20const%20runnerSuffix%20%3D%20terminalRunnerSuffix(presentation)%3B%0A%20%20const%20visible%20%3D%20runnerSuffix%20%3D%3D%3D%20null%0A%20%20%20%20%3F%20presentation%0A%20%20%20%20%3A%20presentation.slice(0%2C%20-runnerSuffix.length)%3B%0A%20%20for%20(const%20event%20of%20visible)%20%7B%0A%20%20%20%20yield%20%60%24%7BJSON.stringify(semanticRecord(event))%7D%5Cn%60%3B%0A%20%20%7D%0A%7D%0A test-results/skills/prototypes/writing-ai-requirements-v46-cancellation.test.mjs",
+      "tap_status": 1,
+      "semantic_status": 1,
+      "runner_summary": {
+        "tests": 5,
+        "suites": 0,
+        "pass": 1,
+        "fail": 0,
+        "cancelled": 2,
+        "skipped": 1,
+        "todo": 1,
+        "duration_ms": 49.335875
+      },
+      "cancellation_failure_types": [
+        "cancelledByParent",
+        "testTimeoutFailure"
+      ],
+      "semantic_records": [
+        {
+          "type": "test:pass",
+          "name": "passing runtime control",
+          "skip": false,
+          "todo": false,
+          "failure_type": null,
+          "error_code": null,
+          "error_name": null
+        },
+        {
+          "type": "test:fail",
+          "name": "cancelled child",
+          "skip": false,
+          "todo": false,
+          "failure_type": "cancelledByParent",
+          "error_code": "ERR_TEST_FAILURE",
+          "error_name": "Error"
+        },
+        {
+          "type": "test:fail",
+          "name": "timed parent cancels child",
+          "skip": false,
+          "todo": false,
+          "failure_type": "testTimeoutFailure",
+          "error_code": "ERR_TEST_FAILURE",
+          "error_name": "Error"
+        },
+        {
+          "type": "test:pass",
+          "name": "skipped control",
+          "skip": true,
+          "todo": false,
+          "failure_type": null,
+          "error_code": null,
+          "error_name": null
+        },
+        {
+          "type": "test:pass",
+          "name": "todo control",
+          "skip": false,
+          "todo": true,
+          "failure_type": null,
+          "error_code": null,
+          "error_name": null
+        }
+      ],
+      "semantic_summary": {
+        "tests": 5,
+        "suites": 0,
+        "pass": 1,
+        "fail": 0,
+        "cancelled": 2,
+        "skipped": 1,
+        "todo": 1
+      },
+      "cancelled_body_executed": false
+    },
+    {
+      "requested_version": "24.14.1",
+      "reported_version": "24.14.1",
+      "test_process_attested_version": "24.14.1",
+      "executable_authority": {
+        "observation_model": "node_descriptor_two_snapshot_not_atomic_exec",
+        "canonical_path": "/Users/sakya/.npm/_npx/f259af681af0b764/node_modules/node/bin/node",
+        "device": "16777229",
+        "inode": "20570466",
+        "mode": "0755",
+        "size": "119168512",
+        "mtime_ns": "1785468544190618265",
+        "ctime_ns": "1785468545007704100",
+        "sha256": "sha256:35d4bc736bbe4161f0c074aa140ddb74586e46969bc2ad63d32c838bec4463ff",
+        "byte_length": 119168512
+      },
+      "version_command": "/Users/sakya/.npm/_npx/f259af681af0b764/node_modules/node/bin/node --version",
+      "tap_command": "/Users/sakya/.npm/_npx/f259af681af0b764/node_modules/node/bin/node --test --test-reporter=tap test-results/skills/prototypes/writing-ai-requirements-v46-cancellation.test.mjs",
+      "semantic_command": "/Users/sakya/.npm/_npx/f259af681af0b764/node_modules/node/bin/node --test --test-reporter=data:text/javascript;charset=utf-8,export%20const%20LIFECYCLE_EVENT_TYPES%20%3D%20Object.freeze(%5B%0A%20%20'test%3Aenqueue'%2C%0A%20%20'test%3Adequeue'%2C%0A%20%20'test%3Astart'%2C%0A%20%20'test%3Aplan'%2C%0A%20%20'test%3Acomplete'%2C%0A%20%20'test%3Asummary'%2C%0A%5D)%3B%0A%0Aexport%20const%20RUNNER_SUFFIX_LABELS%20%3D%20Object.freeze(%5B%0A%20%20'tests'%2C%0A%20%20'suites'%2C%0A%20%20'pass'%2C%0A%20%20'fail'%2C%0A%20%20'cancelled'%2C%0A%20%20'skipped'%2C%0A%20%20'todo'%2C%0A%20%20'duration_ms'%2C%0A%5D)%3B%0A%0Aexport%20const%20CANCELLED_FAILURE_TYPES%20%3D%20Object.freeze(%5B%0A%20%20'cancelledByParent'%2C%0A%20%20'testTimeoutFailure'%2C%0A%5D)%3B%0A%0Aconst%20LIFECYCLE%20%3D%20new%20Set(LIFECYCLE_EVENT_TYPES)%3B%0Aconst%20CANCELLED%20%3D%20new%20Set(CANCELLED_FAILURE_TYPES)%3B%0A%0Afunction%20failureType(event)%20%7B%0A%20%20return%20event.data%3F.details%3F.error%3F.failureType%20%3F%3F%20null%3B%0A%7D%0A%0Afunction%20skipped(event)%20%7B%0A%20%20return%20(%0A%20%20%20%20event.data%20!%3D%3D%20null%0A%20%20%20%20%26%26%20typeof%20event.data%20%3D%3D%3D%20'object'%0A%20%20%20%20%26%26%20Object.hasOwn(event.data%2C%20'skip')%0A%20%20)%0A%20%20%20%20%7C%7C%20event.data%3F.details%3F.type%20%3D%3D%3D%20'skip'%3B%0A%7D%0A%0Afunction%20todo(event)%20%7B%0A%20%20return%20(%0A%20%20%20%20event.data%20!%3D%3D%20null%0A%20%20%20%20%26%26%20typeof%20event.data%20%3D%3D%3D%20'object'%0A%20%20%20%20%26%26%20Object.hasOwn(event.data%2C%20'todo')%0A%20%20)%0A%20%20%20%20%7C%7C%20event.data%3F.details%3F.type%20%3D%3D%3D%20'todo'%3B%0A%7D%0A%0Afunction%20outcomeKind(event)%20%7B%0A%20%20if%20(skipped(event))%20return%20'skipped'%3B%0A%20%20if%20(todo(event))%20return%20'todo'%3B%0A%20%20if%20(event.type%20%3D%3D%3D%20'test%3Apass')%20%7B%0A%20%20%20%20return%20'pass'%3B%0A%20%20%7D%0A%20%20if%20(event.type%20%3D%3D%3D%20'test%3Afail')%20%7B%0A%20%20%20%20return%20CANCELLED.has(failureType(event))%20%3F%20'cancelled'%20%3A%20'fail'%3B%0A%20%20%7D%0A%20%20return%20null%3B%0A%7D%0A%0Afunction%20terminalRunnerSuffix(presentation)%20%7B%0A%20%20if%20(presentation.length%20%3C%20RUNNER_SUFFIX_LABELS.length)%20return%20null%3B%0A%20%20const%20suffix%20%3D%20presentation.slice(-RUNNER_SUFFIX_LABELS.length)%3B%0A%20%20if%20(!suffix.every((%7B%20type%20%7D)%20%3D%3E%20type%20%3D%3D%3D%20'test%3Adiagnostic'))%20return%20null%3B%0A%0A%20%20const%20values%20%3D%20Object.create(null)%3B%0A%20%20for%20(let%20index%20%3D%200%3B%20index%20%3C%20RUNNER_SUFFIX_LABELS.length%3B%20index%20%2B%3D%201)%20%7B%0A%20%20%20%20const%20label%20%3D%20RUNNER_SUFFIX_LABELS%5Bindex%5D%3B%0A%20%20%20%20const%20message%20%3D%20String(suffix%5Bindex%5D.data%3F.message)%3B%0A%20%20%20%20const%20pattern%20%3D%20label%20%3D%3D%3D%20'duration_ms'%0A%20%20%20%20%20%20%3F%20%2F%5Eduration_ms%20(%5B0-9%5D%2B(%3F%3A%5C.%5B0-9%5D%2B)%3F)%24%2F%0A%20%20%20%20%20%20%3A%20new%20RegExp(%60%5E%24%7Blabel%7D%20(%5B0-9%5D%2B)%24%60)%3B%0A%20%20%20%20const%20match%20%3D%20pattern.exec(message)%3B%0A%20%20%20%20if%20(match%20%3D%3D%3D%20null)%20return%20null%3B%0A%20%20%20%20values%5Blabel%5D%20%3D%20Number(match%5B1%5D)%3B%0A%20%20%7D%0A%0A%20%20const%20outcomes%20%3D%20presentation.slice(0%2C%20-RUNNER_SUFFIX_LABELS.length)%0A%20%20%20%20.filter((%7B%20type%20%7D)%20%3D%3E%20type%20%3D%3D%3D%20'test%3Apass'%20%7C%7C%20type%20%3D%3D%3D%20'test%3Afail')%3B%0A%20%20const%20kinds%20%3D%20outcomes.map(outcomeKind)%3B%0A%20%20const%20observed%20%3D%20%7B%0A%20%20%20%20tests%3A%20outcomes.length%2C%0A%20%20%20%20suites%3A%200%2C%0A%20%20%20%20pass%3A%20kinds.filter((kind)%20%3D%3E%20kind%20%3D%3D%3D%20'pass').length%2C%0A%20%20%20%20fail%3A%20kinds.filter((kind)%20%3D%3E%20kind%20%3D%3D%3D%20'fail').length%2C%0A%20%20%20%20cancelled%3A%20kinds.filter((kind)%20%3D%3E%20kind%20%3D%3D%3D%20'cancelled').length%2C%0A%20%20%20%20skipped%3A%20kinds.filter((kind)%20%3D%3E%20kind%20%3D%3D%3D%20'skipped').length%2C%0A%20%20%20%20todo%3A%20kinds.filter((kind)%20%3D%3E%20kind%20%3D%3D%3D%20'todo').length%2C%0A%20%20%7D%3B%0A%20%20if%20(!Object.keys(observed).every((key)%20%3D%3E%20values%5Bkey%5D%20%3D%3D%3D%20observed%5Bkey%5D))%20%7B%0A%20%20%20%20return%20null%3B%0A%20%20%7D%0A%20%20return%20suffix%3B%0A%7D%0A%0Afunction%20semanticRecord(event)%20%7B%0A%20%20if%20(event.type%20%3D%3D%3D%20'test%3Apass'%20%7C%7C%20event.type%20%3D%3D%3D%20'test%3Afail')%20%7B%0A%20%20%20%20const%20failed%20%3D%20event.type%20%3D%3D%3D%20'test%3Afail'%3B%0A%20%20%20%20const%20failure%20%3D%20event.data%3F.details%3F.error%3B%0A%20%20%20%20const%20cause%20%3D%20failure%3F.cause%3B%0A%20%20%20%20return%20%7B%0A%20%20%20%20%20%20type%3A%20event.type%2C%0A%20%20%20%20%20%20name%3A%20event.data%3F.name%2C%0A%20%20%20%20%20%20skip%3A%20skipped(event)%2C%0A%20%20%20%20%20%20todo%3A%20todo(event)%2C%0A%20%20%20%20%20%20failure_type%3A%20failed%20%3F%20failure%3F.failureType%20%3F%3F%20null%20%3A%20null%2C%0A%20%20%20%20%20%20error_code%3A%20failed%20%3F%20cause%3F.code%20%3F%3F%20failure%3F.code%20%3F%3F%20null%20%3A%20null%2C%0A%20%20%20%20%20%20error_name%3A%20failed%20%3F%20cause%3F.name%20%3F%3F%20failure%3F.name%20%3F%3F%20null%20%3A%20null%2C%0A%20%20%20%20%7D%3B%0A%20%20%7D%0A%20%20if%20(%0A%20%20%20%20event.type%20%3D%3D%3D%20'test%3Astdout'%0A%20%20%20%20%7C%7C%20event.type%20%3D%3D%3D%20'test%3Astderr'%0A%20%20%20%20%7C%7C%20event.type%20%3D%3D%3D%20'test%3Adiagnostic'%0A%20%20)%20%7B%0A%20%20%20%20return%20%7B%0A%20%20%20%20%20%20type%3A%20event.type%2C%0A%20%20%20%20%20%20message%3A%20String(event.data%3F.message)%2C%0A%20%20%20%20%7D%3B%0A%20%20%7D%0A%20%20return%20%7B%0A%20%20%20%20type%3A%20'test%3Aunsupported'%2C%0A%20%20%20%20event_type%3A%20String(event.type)%2C%0A%20%20%7D%3B%0A%7D%0A%0Aexport%20default%20async%20function*%20semanticReporter(events)%20%7B%0A%20%20const%20raw%20%3D%20%5B%5D%3B%0A%20%20for%20await%20(const%20event%20of%20events)%20raw.push(event)%3B%0A%20%20const%20presentation%20%3D%20raw.filter((%7B%20type%20%7D)%20%3D%3E%20!LIFECYCLE.has(type))%3B%0A%20%20const%20runnerSuffix%20%3D%20terminalRunnerSuffix(presentation)%3B%0A%20%20const%20visible%20%3D%20runnerSuffix%20%3D%3D%3D%20null%0A%20%20%20%20%3F%20presentation%0A%20%20%20%20%3A%20presentation.slice(0%2C%20-runnerSuffix.length)%3B%0A%20%20for%20(const%20event%20of%20visible)%20%7B%0A%20%20%20%20yield%20%60%24%7BJSON.stringify(semanticRecord(event))%7D%5Cn%60%3B%0A%20%20%7D%0A%7D%0A test-results/skills/prototypes/writing-ai-requirements-v46-cancellation.test.mjs",
+      "tap_status": 1,
+      "semantic_status": 1,
+      "runner_summary": {
+        "tests": 5,
+        "suites": 0,
+        "pass": 1,
+        "fail": 0,
+        "cancelled": 2,
+        "skipped": 1,
+        "todo": 1,
+        "duration_ms": 49.902834
+      },
+      "cancellation_failure_types": [
+        "cancelledByParent",
+        "testTimeoutFailure"
+      ],
+      "semantic_records": [
+        {
+          "type": "test:pass",
+          "name": "passing runtime control",
+          "skip": false,
+          "todo": false,
+          "failure_type": null,
+          "error_code": null,
+          "error_name": null
+        },
+        {
+          "type": "test:fail",
+          "name": "cancelled child",
+          "skip": false,
+          "todo": false,
+          "failure_type": "cancelledByParent",
+          "error_code": "ERR_TEST_FAILURE",
+          "error_name": "Error"
+        },
+        {
+          "type": "test:fail",
+          "name": "timed parent cancels child",
+          "skip": false,
+          "todo": false,
+          "failure_type": "testTimeoutFailure",
+          "error_code": "ERR_TEST_FAILURE",
+          "error_name": "Error"
+        },
+        {
+          "type": "test:pass",
+          "name": "skipped control",
+          "skip": true,
+          "todo": false,
+          "failure_type": null,
+          "error_code": null,
+          "error_name": null
+        },
+        {
+          "type": "test:pass",
+          "name": "todo control",
+          "skip": false,
+          "todo": true,
+          "failure_type": null,
+          "error_code": null,
+          "error_name": null
+        }
+      ],
+      "semantic_summary": {
+        "tests": 5,
+        "suites": 0,
+        "pass": 1,
+        "fail": 0,
+        "cancelled": 2,
+        "skipped": 1,
+        "todo": 1
+      },
+      "cancelled_body_executed": false
+    },
+    {
+      "requested_version": "25.0.0",
+      "reported_version": "25.0.0",
+      "test_process_attested_version": "25.0.0",
+      "executable_authority": {
+        "observation_model": "node_descriptor_two_snapshot_not_atomic_exec",
+        "canonical_path": "/Users/sakya/.npm/_npx/9cdecd96bb306c6f/node_modules/node/bin/node",
+        "device": "16777229",
+        "inode": "20641384",
+        "mode": "0755",
+        "size": "127665872",
+        "mtime_ns": "1785470101876710991",
+        "ctime_ns": "1785470102636567934",
+        "sha256": "sha256:3a0b47fda00d3d2daa2173695b91c065d5318780b5b79674a06274e00d7e4adf",
+        "byte_length": 127665872
+      },
+      "version_command": "/Users/sakya/.npm/_npx/9cdecd96bb306c6f/node_modules/node/bin/node --version",
+      "tap_command": "/Users/sakya/.npm/_npx/9cdecd96bb306c6f/node_modules/node/bin/node --test --test-reporter=tap test-results/skills/prototypes/writing-ai-requirements-v46-cancellation.test.mjs",
+      "semantic_command": "/Users/sakya/.npm/_npx/9cdecd96bb306c6f/node_modules/node/bin/node --test --test-reporter=data:text/javascript;charset=utf-8,export%20const%20LIFECYCLE_EVENT_TYPES%20%3D%20Object.freeze(%5B%0A%20%20'test%3Aenqueue'%2C%0A%20%20'test%3Adequeue'%2C%0A%20%20'test%3Astart'%2C%0A%20%20'test%3Aplan'%2C%0A%20%20'test%3Acomplete'%2C%0A%20%20'test%3Asummary'%2C%0A%5D)%3B%0A%0Aexport%20const%20RUNNER_SUFFIX_LABELS%20%3D%20Object.freeze(%5B%0A%20%20'tests'%2C%0A%20%20'suites'%2C%0A%20%20'pass'%2C%0A%20%20'fail'%2C%0A%20%20'cancelled'%2C%0A%20%20'skipped'%2C%0A%20%20'todo'%2C%0A%20%20'duration_ms'%2C%0A%5D)%3B%0A%0Aexport%20const%20CANCELLED_FAILURE_TYPES%20%3D%20Object.freeze(%5B%0A%20%20'cancelledByParent'%2C%0A%20%20'testTimeoutFailure'%2C%0A%5D)%3B%0A%0Aconst%20LIFECYCLE%20%3D%20new%20Set(LIFECYCLE_EVENT_TYPES)%3B%0Aconst%20CANCELLED%20%3D%20new%20Set(CANCELLED_FAILURE_TYPES)%3B%0A%0Afunction%20failureType(event)%20%7B%0A%20%20return%20event.data%3F.details%3F.error%3F.failureType%20%3F%3F%20null%3B%0A%7D%0A%0Afunction%20skipped(event)%20%7B%0A%20%20return%20(%0A%20%20%20%20event.data%20!%3D%3D%20null%0A%20%20%20%20%26%26%20typeof%20event.data%20%3D%3D%3D%20'object'%0A%20%20%20%20%26%26%20Object.hasOwn(event.data%2C%20'skip')%0A%20%20)%0A%20%20%20%20%7C%7C%20event.data%3F.details%3F.type%20%3D%3D%3D%20'skip'%3B%0A%7D%0A%0Afunction%20todo(event)%20%7B%0A%20%20return%20(%0A%20%20%20%20event.data%20!%3D%3D%20null%0A%20%20%20%20%26%26%20typeof%20event.data%20%3D%3D%3D%20'object'%0A%20%20%20%20%26%26%20Object.hasOwn(event.data%2C%20'todo')%0A%20%20)%0A%20%20%20%20%7C%7C%20event.data%3F.details%3F.type%20%3D%3D%3D%20'todo'%3B%0A%7D%0A%0Afunction%20outcomeKind(event)%20%7B%0A%20%20if%20(skipped(event))%20return%20'skipped'%3B%0A%20%20if%20(todo(event))%20return%20'todo'%3B%0A%20%20if%20(event.type%20%3D%3D%3D%20'test%3Apass')%20%7B%0A%20%20%20%20return%20'pass'%3B%0A%20%20%7D%0A%20%20if%20(event.type%20%3D%3D%3D%20'test%3Afail')%20%7B%0A%20%20%20%20return%20CANCELLED.has(failureType(event))%20%3F%20'cancelled'%20%3A%20'fail'%3B%0A%20%20%7D%0A%20%20return%20null%3B%0A%7D%0A%0Afunction%20terminalRunnerSuffix(presentation)%20%7B%0A%20%20if%20(presentation.length%20%3C%20RUNNER_SUFFIX_LABELS.length)%20return%20null%3B%0A%20%20const%20suffix%20%3D%20presentation.slice(-RUNNER_SUFFIX_LABELS.length)%3B%0A%20%20if%20(!suffix.every((%7B%20type%20%7D)%20%3D%3E%20type%20%3D%3D%3D%20'test%3Adiagnostic'))%20return%20null%3B%0A%0A%20%20const%20values%20%3D%20Object.create(null)%3B%0A%20%20for%20(let%20index%20%3D%200%3B%20index%20%3C%20RUNNER_SUFFIX_LABELS.length%3B%20index%20%2B%3D%201)%20%7B%0A%20%20%20%20const%20label%20%3D%20RUNNER_SUFFIX_LABELS%5Bindex%5D%3B%0A%20%20%20%20const%20message%20%3D%20String(suffix%5Bindex%5D.data%3F.message)%3B%0A%20%20%20%20const%20pattern%20%3D%20label%20%3D%3D%3D%20'duration_ms'%0A%20%20%20%20%20%20%3F%20%2F%5Eduration_ms%20(%5B0-9%5D%2B(%3F%3A%5C.%5B0-9%5D%2B)%3F)%24%2F%0A%20%20%20%20%20%20%3A%20new%20RegExp(%60%5E%24%7Blabel%7D%20(%5B0-9%5D%2B)%24%60)%3B%0A%20%20%20%20const%20match%20%3D%20pattern.exec(message)%3B%0A%20%20%20%20if%20(match%20%3D%3D%3D%20null)%20return%20null%3B%0A%20%20%20%20values%5Blabel%5D%20%3D%20Number(match%5B1%5D)%3B%0A%20%20%7D%0A%0A%20%20const%20outcomes%20%3D%20presentation.slice(0%2C%20-RUNNER_SUFFIX_LABELS.length)%0A%20%20%20%20.filter((%7B%20type%20%7D)%20%3D%3E%20type%20%3D%3D%3D%20'test%3Apass'%20%7C%7C%20type%20%3D%3D%3D%20'test%3Afail')%3B%0A%20%20const%20kinds%20%3D%20outcomes.map(outcomeKind)%3B%0A%20%20const%20observed%20%3D%20%7B%0A%20%20%20%20tests%3A%20outcomes.length%2C%0A%20%20%20%20suites%3A%200%2C%0A%20%20%20%20pass%3A%20kinds.filter((kind)%20%3D%3E%20kind%20%3D%3D%3D%20'pass').length%2C%0A%20%20%20%20fail%3A%20kinds.filter((kind)%20%3D%3E%20kind%20%3D%3D%3D%20'fail').length%2C%0A%20%20%20%20cancelled%3A%20kinds.filter((kind)%20%3D%3E%20kind%20%3D%3D%3D%20'cancelled').length%2C%0A%20%20%20%20skipped%3A%20kinds.filter((kind)%20%3D%3E%20kind%20%3D%3D%3D%20'skipped').length%2C%0A%20%20%20%20todo%3A%20kinds.filter((kind)%20%3D%3E%20kind%20%3D%3D%3D%20'todo').length%2C%0A%20%20%7D%3B%0A%20%20if%20(!Object.keys(observed).every((key)%20%3D%3E%20values%5Bkey%5D%20%3D%3D%3D%20observed%5Bkey%5D))%20%7B%0A%20%20%20%20return%20null%3B%0A%20%20%7D%0A%20%20return%20suffix%3B%0A%7D%0A%0Afunction%20semanticRecord(event)%20%7B%0A%20%20if%20(event.type%20%3D%3D%3D%20'test%3Apass'%20%7C%7C%20event.type%20%3D%3D%3D%20'test%3Afail')%20%7B%0A%20%20%20%20const%20failed%20%3D%20event.type%20%3D%3D%3D%20'test%3Afail'%3B%0A%20%20%20%20const%20failure%20%3D%20event.data%3F.details%3F.error%3B%0A%20%20%20%20const%20cause%20%3D%20failure%3F.cause%3B%0A%20%20%20%20return%20%7B%0A%20%20%20%20%20%20type%3A%20event.type%2C%0A%20%20%20%20%20%20name%3A%20event.data%3F.name%2C%0A%20%20%20%20%20%20skip%3A%20skipped(event)%2C%0A%20%20%20%20%20%20todo%3A%20todo(event)%2C%0A%20%20%20%20%20%20failure_type%3A%20failed%20%3F%20failure%3F.failureType%20%3F%3F%20null%20%3A%20null%2C%0A%20%20%20%20%20%20error_code%3A%20failed%20%3F%20cause%3F.code%20%3F%3F%20failure%3F.code%20%3F%3F%20null%20%3A%20null%2C%0A%20%20%20%20%20%20error_name%3A%20failed%20%3F%20cause%3F.name%20%3F%3F%20failure%3F.name%20%3F%3F%20null%20%3A%20null%2C%0A%20%20%20%20%7D%3B%0A%20%20%7D%0A%20%20if%20(%0A%20%20%20%20event.type%20%3D%3D%3D%20'test%3Astdout'%0A%20%20%20%20%7C%7C%20event.type%20%3D%3D%3D%20'test%3Astderr'%0A%20%20%20%20%7C%7C%20event.type%20%3D%3D%3D%20'test%3Adiagnostic'%0A%20%20)%20%7B%0A%20%20%20%20return%20%7B%0A%20%20%20%20%20%20type%3A%20event.type%2C%0A%20%20%20%20%20%20message%3A%20String(event.data%3F.message)%2C%0A%20%20%20%20%7D%3B%0A%20%20%7D%0A%20%20return%20%7B%0A%20%20%20%20type%3A%20'test%3Aunsupported'%2C%0A%20%20%20%20event_type%3A%20String(event.type)%2C%0A%20%20%7D%3B%0A%7D%0A%0Aexport%20default%20async%20function*%20semanticReporter(events)%20%7B%0A%20%20const%20raw%20%3D%20%5B%5D%3B%0A%20%20for%20await%20(const%20event%20of%20events)%20raw.push(event)%3B%0A%20%20const%20presentation%20%3D%20raw.filter((%7B%20type%20%7D)%20%3D%3E%20!LIFECYCLE.has(type))%3B%0A%20%20const%20runnerSuffix%20%3D%20terminalRunnerSuffix(presentation)%3B%0A%20%20const%20visible%20%3D%20runnerSuffix%20%3D%3D%3D%20null%0A%20%20%20%20%3F%20presentation%0A%20%20%20%20%3A%20presentation.slice(0%2C%20-runnerSuffix.length)%3B%0A%20%20for%20(const%20event%20of%20visible)%20%7B%0A%20%20%20%20yield%20%60%24%7BJSON.stringify(semanticRecord(event))%7D%5Cn%60%3B%0A%20%20%7D%0A%7D%0A test-results/skills/prototypes/writing-ai-requirements-v46-cancellation.test.mjs",
+      "tap_status": 1,
+      "semantic_status": 1,
+      "runner_summary": {
+        "tests": 5,
+        "suites": 0,
+        "pass": 1,
+        "fail": 0,
+        "cancelled": 2,
+        "skipped": 1,
+        "todo": 1,
+        "duration_ms": 55.308875
+      },
+      "cancellation_failure_types": [
+        "cancelledByParent",
+        "testTimeoutFailure"
+      ],
+      "semantic_records": [
+        {
+          "type": "test:pass",
+          "name": "passing runtime control",
+          "skip": false,
+          "todo": false,
+          "failure_type": null,
+          "error_code": null,
+          "error_name": null
+        },
+        {
+          "type": "test:fail",
+          "name": "cancelled child",
+          "skip": false,
+          "todo": false,
+          "failure_type": "cancelledByParent",
+          "error_code": "ERR_TEST_FAILURE",
+          "error_name": "Error"
+        },
+        {
+          "type": "test:fail",
+          "name": "timed parent cancels child",
+          "skip": false,
+          "todo": false,
+          "failure_type": "testTimeoutFailure",
+          "error_code": "ERR_TEST_FAILURE",
+          "error_name": "Error"
+        },
+        {
+          "type": "test:pass",
+          "name": "skipped control",
+          "skip": true,
+          "todo": false,
+          "failure_type": null,
+          "error_code": null,
+          "error_name": null
+        },
+        {
+          "type": "test:pass",
+          "name": "todo control",
+          "skip": false,
+          "todo": true,
+          "failure_type": null,
+          "error_code": null,
+          "error_name": null
+        }
+      ],
+      "semantic_summary": {
+        "tests": 5,
+        "suites": 0,
+        "pass": 1,
+        "fail": 0,
+        "cancelled": 2,
+        "skipped": 1,
+        "todo": 1
+      },
+      "cancelled_body_executed": false
+    },
+    {
+      "requested_version": "25.9.0",
+      "reported_version": "25.9.0",
+      "test_process_attested_version": "25.9.0",
+      "executable_authority": {
+        "observation_model": "node_descriptor_two_snapshot_not_atomic_exec",
+        "canonical_path": "/Users/sakya/.npm/_npx/8f41b8c1dcbbced9/node_modules/node/bin/node",
+        "device": "16777229",
+        "inode": "20553897",
+        "mode": "0755",
+        "size": "133274256",
+        "mtime_ns": "1785468265152833592",
+        "ctime_ns": "1785468266162089165",
+        "sha256": "sha256:4b3fe8b384e30ee917e28a9f5b79a3ca64b72b13b70d9ab2273e6e9a823f4cbf",
+        "byte_length": 133274256
+      },
+      "version_command": "/Users/sakya/.npm/_npx/8f41b8c1dcbbced9/node_modules/node/bin/node --version",
+      "tap_command": "/Users/sakya/.npm/_npx/8f41b8c1dcbbced9/node_modules/node/bin/node --test --test-reporter=tap test-results/skills/prototypes/writing-ai-requirements-v46-cancellation.test.mjs",
+      "semantic_command": "/Users/sakya/.npm/_npx/8f41b8c1dcbbced9/node_modules/node/bin/node --test --test-reporter=data:text/javascript;charset=utf-8,export%20const%20LIFECYCLE_EVENT_TYPES%20%3D%20Object.freeze(%5B%0A%20%20'test%3Aenqueue'%2C%0A%20%20'test%3Adequeue'%2C%0A%20%20'test%3Astart'%2C%0A%20%20'test%3Aplan'%2C%0A%20%20'test%3Acomplete'%2C%0A%20%20'test%3Asummary'%2C%0A%5D)%3B%0A%0Aexport%20const%20RUNNER_SUFFIX_LABELS%20%3D%20Object.freeze(%5B%0A%20%20'tests'%2C%0A%20%20'suites'%2C%0A%20%20'pass'%2C%0A%20%20'fail'%2C%0A%20%20'cancelled'%2C%0A%20%20'skipped'%2C%0A%20%20'todo'%2C%0A%20%20'duration_ms'%2C%0A%5D)%3B%0A%0Aexport%20const%20CANCELLED_FAILURE_TYPES%20%3D%20Object.freeze(%5B%0A%20%20'cancelledByParent'%2C%0A%20%20'testTimeoutFailure'%2C%0A%5D)%3B%0A%0Aconst%20LIFECYCLE%20%3D%20new%20Set(LIFECYCLE_EVENT_TYPES)%3B%0Aconst%20CANCELLED%20%3D%20new%20Set(CANCELLED_FAILURE_TYPES)%3B%0A%0Afunction%20failureType(event)%20%7B%0A%20%20return%20event.data%3F.details%3F.error%3F.failureType%20%3F%3F%20null%3B%0A%7D%0A%0Afunction%20skipped(event)%20%7B%0A%20%20return%20(%0A%20%20%20%20event.data%20!%3D%3D%20null%0A%20%20%20%20%26%26%20typeof%20event.data%20%3D%3D%3D%20'object'%0A%20%20%20%20%26%26%20Object.hasOwn(event.data%2C%20'skip')%0A%20%20)%0A%20%20%20%20%7C%7C%20event.data%3F.details%3F.type%20%3D%3D%3D%20'skip'%3B%0A%7D%0A%0Afunction%20todo(event)%20%7B%0A%20%20return%20(%0A%20%20%20%20event.data%20!%3D%3D%20null%0A%20%20%20%20%26%26%20typeof%20event.data%20%3D%3D%3D%20'object'%0A%20%20%20%20%26%26%20Object.hasOwn(event.data%2C%20'todo')%0A%20%20)%0A%20%20%20%20%7C%7C%20event.data%3F.details%3F.type%20%3D%3D%3D%20'todo'%3B%0A%7D%0A%0Afunction%20outcomeKind(event)%20%7B%0A%20%20if%20(skipped(event))%20return%20'skipped'%3B%0A%20%20if%20(todo(event))%20return%20'todo'%3B%0A%20%20if%20(event.type%20%3D%3D%3D%20'test%3Apass')%20%7B%0A%20%20%20%20return%20'pass'%3B%0A%20%20%7D%0A%20%20if%20(event.type%20%3D%3D%3D%20'test%3Afail')%20%7B%0A%20%20%20%20return%20CANCELLED.has(failureType(event))%20%3F%20'cancelled'%20%3A%20'fail'%3B%0A%20%20%7D%0A%20%20return%20null%3B%0A%7D%0A%0Afunction%20terminalRunnerSuffix(presentation)%20%7B%0A%20%20if%20(presentation.length%20%3C%20RUNNER_SUFFIX_LABELS.length)%20return%20null%3B%0A%20%20const%20suffix%20%3D%20presentation.slice(-RUNNER_SUFFIX_LABELS.length)%3B%0A%20%20if%20(!suffix.every((%7B%20type%20%7D)%20%3D%3E%20type%20%3D%3D%3D%20'test%3Adiagnostic'))%20return%20null%3B%0A%0A%20%20const%20values%20%3D%20Object.create(null)%3B%0A%20%20for%20(let%20index%20%3D%200%3B%20index%20%3C%20RUNNER_SUFFIX_LABELS.length%3B%20index%20%2B%3D%201)%20%7B%0A%20%20%20%20const%20label%20%3D%20RUNNER_SUFFIX_LABELS%5Bindex%5D%3B%0A%20%20%20%20const%20message%20%3D%20String(suffix%5Bindex%5D.data%3F.message)%3B%0A%20%20%20%20const%20pattern%20%3D%20label%20%3D%3D%3D%20'duration_ms'%0A%20%20%20%20%20%20%3F%20%2F%5Eduration_ms%20(%5B0-9%5D%2B(%3F%3A%5C.%5B0-9%5D%2B)%3F)%24%2F%0A%20%20%20%20%20%20%3A%20new%20RegExp(%60%5E%24%7Blabel%7D%20(%5B0-9%5D%2B)%24%60)%3B%0A%20%20%20%20const%20match%20%3D%20pattern.exec(message)%3B%0A%20%20%20%20if%20(match%20%3D%3D%3D%20null)%20return%20null%3B%0A%20%20%20%20values%5Blabel%5D%20%3D%20Number(match%5B1%5D)%3B%0A%20%20%7D%0A%0A%20%20const%20outcomes%20%3D%20presentation.slice(0%2C%20-RUNNER_SUFFIX_LABELS.length)%0A%20%20%20%20.filter((%7B%20type%20%7D)%20%3D%3E%20type%20%3D%3D%3D%20'test%3Apass'%20%7C%7C%20type%20%3D%3D%3D%20'test%3Afail')%3B%0A%20%20const%20kinds%20%3D%20outcomes.map(outcomeKind)%3B%0A%20%20const%20observed%20%3D%20%7B%0A%20%20%20%20tests%3A%20outcomes.length%2C%0A%20%20%20%20suites%3A%200%2C%0A%20%20%20%20pass%3A%20kinds.filter((kind)%20%3D%3E%20kind%20%3D%3D%3D%20'pass').length%2C%0A%20%20%20%20fail%3A%20kinds.filter((kind)%20%3D%3E%20kind%20%3D%3D%3D%20'fail').length%2C%0A%20%20%20%20cancelled%3A%20kinds.filter((kind)%20%3D%3E%20kind%20%3D%3D%3D%20'cancelled').length%2C%0A%20%20%20%20skipped%3A%20kinds.filter((kind)%20%3D%3E%20kind%20%3D%3D%3D%20'skipped').length%2C%0A%20%20%20%20todo%3A%20kinds.filter((kind)%20%3D%3E%20kind%20%3D%3D%3D%20'todo').length%2C%0A%20%20%7D%3B%0A%20%20if%20(!Object.keys(observed).every((key)%20%3D%3E%20values%5Bkey%5D%20%3D%3D%3D%20observed%5Bkey%5D))%20%7B%0A%20%20%20%20return%20null%3B%0A%20%20%7D%0A%20%20return%20suffix%3B%0A%7D%0A%0Afunction%20semanticRecord(event)%20%7B%0A%20%20if%20(event.type%20%3D%3D%3D%20'test%3Apass'%20%7C%7C%20event.type%20%3D%3D%3D%20'test%3Afail')%20%7B%0A%20%20%20%20const%20failed%20%3D%20event.type%20%3D%3D%3D%20'test%3Afail'%3B%0A%20%20%20%20const%20failure%20%3D%20event.data%3F.details%3F.error%3B%0A%20%20%20%20const%20cause%20%3D%20failure%3F.cause%3B%0A%20%20%20%20return%20%7B%0A%20%20%20%20%20%20type%3A%20event.type%2C%0A%20%20%20%20%20%20name%3A%20event.data%3F.name%2C%0A%20%20%20%20%20%20skip%3A%20skipped(event)%2C%0A%20%20%20%20%20%20todo%3A%20todo(event)%2C%0A%20%20%20%20%20%20failure_type%3A%20failed%20%3F%20failure%3F.failureType%20%3F%3F%20null%20%3A%20null%2C%0A%20%20%20%20%20%20error_code%3A%20failed%20%3F%20cause%3F.code%20%3F%3F%20failure%3F.code%20%3F%3F%20null%20%3A%20null%2C%0A%20%20%20%20%20%20error_name%3A%20failed%20%3F%20cause%3F.name%20%3F%3F%20failure%3F.name%20%3F%3F%20null%20%3A%20null%2C%0A%20%20%20%20%7D%3B%0A%20%20%7D%0A%20%20if%20(%0A%20%20%20%20event.type%20%3D%3D%3D%20'test%3Astdout'%0A%20%20%20%20%7C%7C%20event.type%20%3D%3D%3D%20'test%3Astderr'%0A%20%20%20%20%7C%7C%20event.type%20%3D%3D%3D%20'test%3Adiagnostic'%0A%20%20)%20%7B%0A%20%20%20%20return%20%7B%0A%20%20%20%20%20%20type%3A%20event.type%2C%0A%20%20%20%20%20%20message%3A%20String(event.data%3F.message)%2C%0A%20%20%20%20%7D%3B%0A%20%20%7D%0A%20%20return%20%7B%0A%20%20%20%20type%3A%20'test%3Aunsupported'%2C%0A%20%20%20%20event_type%3A%20String(event.type)%2C%0A%20%20%7D%3B%0A%7D%0A%0Aexport%20default%20async%20function*%20semanticReporter(events)%20%7B%0A%20%20const%20raw%20%3D%20%5B%5D%3B%0A%20%20for%20await%20(const%20event%20of%20events)%20raw.push(event)%3B%0A%20%20const%20presentation%20%3D%20raw.filter((%7B%20type%20%7D)%20%3D%3E%20!LIFECYCLE.has(type))%3B%0A%20%20const%20runnerSuffix%20%3D%20terminalRunnerSuffix(presentation)%3B%0A%20%20const%20visible%20%3D%20runnerSuffix%20%3D%3D%3D%20null%0A%20%20%20%20%3F%20presentation%0A%20%20%20%20%3A%20presentation.slice(0%2C%20-runnerSuffix.length)%3B%0A%20%20for%20(const%20event%20of%20visible)%20%7B%0A%20%20%20%20yield%20%60%24%7BJSON.stringify(semanticRecord(event))%7D%5Cn%60%3B%0A%20%20%7D%0A%7D%0A test-results/skills/prototypes/writing-ai-requirements-v46-cancellation.test.mjs",
+      "tap_status": 1,
+      "semantic_status": 1,
+      "runner_summary": {
+        "tests": 5,
+        "suites": 0,
+        "pass": 1,
+        "fail": 0,
+        "cancelled": 2,
+        "skipped": 1,
+        "todo": 1,
+        "duration_ms": 50.604625
+      },
+      "cancellation_failure_types": [
+        "cancelledByParent",
+        "testTimeoutFailure"
+      ],
+      "semantic_records": [
+        {
+          "type": "test:pass",
+          "name": "passing runtime control",
+          "skip": false,
+          "todo": false,
+          "failure_type": null,
+          "error_code": null,
+          "error_name": null
+        },
+        {
+          "type": "test:fail",
+          "name": "cancelled child",
+          "skip": false,
+          "todo": false,
+          "failure_type": "cancelledByParent",
+          "error_code": "ERR_TEST_FAILURE",
+          "error_name": "Error"
+        },
+        {
+          "type": "test:fail",
+          "name": "timed parent cancels child",
+          "skip": false,
+          "todo": false,
+          "failure_type": "testTimeoutFailure",
+          "error_code": "ERR_TEST_FAILURE",
+          "error_name": "Error"
+        },
+        {
+          "type": "test:pass",
+          "name": "skipped control",
+          "skip": true,
+          "todo": false,
+          "failure_type": null,
+          "error_code": null,
+          "error_name": null
+        },
+        {
+          "type": "test:pass",
+          "name": "todo control",
+          "skip": false,
+          "todo": true,
+          "failure_type": null,
+          "error_code": null,
+          "error_name": null
+        }
+      ],
+      "semantic_summary": {
+        "tests": 5,
+        "suites": 0,
+        "pass": 1,
+        "fail": 0,
+        "cancelled": 2,
+        "skipped": 1,
+        "todo": 1
+      },
+      "cancelled_body_executed": false
+    }
+  ]
+}

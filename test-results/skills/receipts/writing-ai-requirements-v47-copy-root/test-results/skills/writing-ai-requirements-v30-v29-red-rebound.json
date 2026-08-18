@@ -1,0 +1,77 @@
+{
+  "evidence_version": 30,
+  "recorded_at": "2026-07-29T10:55:51.000Z",
+  "status": "immutable_exact_v28_rebound_red",
+  "command": "node --test --test-reporter=tap test-results/skills/snapshots/writing-ai-requirements-v30-v29-red-rebound.test.mjs",
+  "exit_code": 1,
+  "tests": 6,
+  "pass": 2,
+  "fail": 4,
+  "cancelled": 0,
+  "skipped": 0,
+  "todo": 0,
+  "formal_serialized_cases": 27,
+  "categories": {
+    "phrase_and_alias": {
+      "cases": 12,
+      "schema_wrong_acceptances": 12,
+      "saved_current_v28_wrong_acceptances": 12,
+      "true_frozen_wrong_acceptances": 12,
+      "parity_mismatches": 0
+    },
+    "secret_placements": {
+      "cases": 7,
+      "schema_wrong_acceptances": 7,
+      "saved_current_v28_wrong_acceptances": 0,
+      "true_frozen_wrong_acceptances": 0,
+      "parity_mismatches": 7
+    },
+    "quality_and_dangling_refs": {
+      "cases": 6,
+      "schema_wrong_acceptances": 6,
+      "saved_current_v28_wrong_acceptances": 0,
+      "true_frozen_wrong_acceptances": 0,
+      "parity_mismatches": 6
+    },
+    "definition_design": {
+      "cases": 2,
+      "schema_wrong_acceptances": 0,
+      "saved_current_v28_wrong_acceptances": 0,
+      "true_frozen_wrong_acceptances": 0,
+      "v28_design_wrong_inclusions": 2
+    }
+  },
+  "rebound_test": {
+    "path": "test-results/skills/snapshots/writing-ai-requirements-v30-v29-red-rebound.test.mjs",
+    "sha256": "sha256:cb3ad8fa0eddcce2476dc403e6900c31b8e944ad517d47d18790cd78613b12e3",
+    "byte_length": 11827,
+    "mtime_ms": 1785322501918.1628,
+    "mtime": "2026-07-29T10:55:01.918Z"
+  },
+  "rebound_tap": {
+    "path": "test-results/skills/snapshots/writing-ai-requirements-v30-v29-red-rebound.tap",
+    "sha256": "sha256:9531bf8546bf3d45da040707dbc69bc874f6c9d73bf9c1a47426da1f38655e60",
+    "byte_length": 4541,
+    "mtime_ms": 1785322544002.3323,
+    "mtime": "2026-07-29T10:55:44.002Z"
+  },
+  "stability_correction": {
+    "path": "test-results/skills/writing-ai-requirements-v29-red-stability-correction.json",
+    "sha256": "sha256:e47a159b78916c3aa07946d0aa6aa2cbae3e0d0a389a4ac5a7daca5fbc879983",
+    "byte_length": 2279,
+    "mtime_ms": 1785322402819.233,
+    "mtime": "2026-07-29T10:53:22.819Z"
+  },
+  "saved_authority": {
+    "record": "sha256:ffd07da74cbc5c864d4af3d7a9ec65023669bcf81758312c3947e87c1f9f61da",
+    "schema": "sha256:7e07e1a51b2af447f0b61c5e5b077c36d8fa5034873829871f58a79e37a687bf",
+    "saved_current_v28_validator": "sha256:24f5ef7d01654278ef28d968b179cbc285cfd1eb29e27f20af304ae06250c412",
+    "replay_verifier": "sha256:bb81396d8bb919472c2109b9242ee20005dfaa2abd9ee346d2c7bdc506049e50",
+    "matrix": "sha256:ced49e90ef2f47b4b82d5a842c2e143a8365fb16195fdfc01366bbb3ca232705",
+    "fixture": "sha256:0bfe1f422eab59e130daf9352cff0283283157c62b1465763a270a1f77856900",
+    "design": "sha256:edd81a1533c4ddb34fea137ff2fc3d0c4d2fb22a2c7215ed18a6343a8e16773c",
+    "frozen_inputs": 10,
+    "runtime_modules": 8,
+    "mutable_current_imports": 0
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "evidence_version": 36,
+  "status": "immutable_preproduction_own_key_red_closure",
+  "entrypoint": "tests/contracts/writing-ai-requirements-v36-own-key-policy.test.mjs",
+  "expected": {
+    "tests": 10,
+    "pass": 1,
+    "fail": 9,
+    "skipped": 0,
+    "todo": 0,
+    "passing_subtests": [
+      "the ordinary current policy remains a valid control"
+    ],
+    "failing_subtests": [
+      "a non-enumerable unknown policy-root key is rejected",
+      "a symbol policy-root key is rejected",
+      "an accessor policy-root field is rejected without invocation",
+      "a non-enumerable unknown override-map key is rejected",
+      "a symbol override-map key is rejected",
+      "an accessor reviewed-base override is rejected without invocation",
+      "a non-enumerable unknown single-override key is rejected",
+      "a symbol single-override key is rejected",
+      "an accessor override field is rejected without invocation"
+    ]
+  },
+  "capture_bindings": {
+    "design_sha256": "sha256:92c7cc6b912482df912c16692ef23080cb0c543bd5861d294062f1b07ddcad59",
+    "preproduction_test_sha256": "sha256:735fa5c4cf98f0e3ef45b9150b19c1bdc2a80c592a50d1858be86038c39e6a82",
+    "preproduction_generator_sha256": "sha256:b06865c086bf9ebda5c1f216d63aeff1757fa50aa7122a47625c06e64ff2d87e",
+    "preproduction_policy_sha256": "sha256:57959fbf87475f0941b3844fd99a56b3186387f9128c7e07778cec91c2bc2c77",
+    "production_files_modified_before_red": false
+  },
+  "files": [
+    {
+      "path": "lib/frontmatter.mjs",
+      "sha256": "sha256:d719d2b081d17c05166bb573ada67dc225636f91e12b644111ba4464592cb2c0",
+      "byte_length": 7159
+    },
+    {
+      "path": "lib/project-profile.mjs",
+      "sha256": "sha256:73267963a6123760b16ba0381510386587c362500192ee0a4cb5f1b02af0d3e9",
+      "byte_length": 14398
+    },
+    {
+      "path": "lib/requirements.mjs",
+      "sha256": "sha256:14f0a8569dad02c617e7b1e7c26f41e794830f0d750ae518e06b9a35dbccd0b4",
+      "byte_length": 54116
+    },
+    {
+      "path": "policies/requirements-label-policy-v35.json",
+      "sha256": "sha256:57959fbf87475f0941b3844fd99a56b3186387f9128c7e07778cec91c2bc2c77",
+      "byte_length": 5951
+    },
+    {
+      "path": "scripts/generate-requirements-label-policy.mjs",
+      "sha256": "sha256:b06865c086bf9ebda5c1f216d63aeff1757fa50aa7122a47625c06e64ff2d87e",
+      "byte_length": 11507
+    },
+    {
+      "path": "tests/contracts/writing-ai-requirements-v36-own-key-policy.test.mjs",
+      "sha256": "sha256:735fa5c4cf98f0e3ef45b9150b19c1bdc2a80c592a50d1858be86038c39e6a82",
+      "byte_length": 4746
+    }
+  ]
+}

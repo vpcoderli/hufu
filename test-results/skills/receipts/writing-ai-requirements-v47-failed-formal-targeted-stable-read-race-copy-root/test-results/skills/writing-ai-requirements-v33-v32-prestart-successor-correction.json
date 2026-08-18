@@ -1,0 +1,87 @@
+{
+  "evidence_version": 33,
+  "subject_version": 32,
+  "status": "historical_prestart_capture_valid_current_contract_advanced",
+  "recorded_at": "2026-07-30T09:06:00.000Z",
+  "reason": "The immutable v32 invocation remains a truthful pre-evaluator capture. Five current-facing contracts advanced under v33 for schema 3.6, generated label policy, approved catalog-label provenance, and only-v33 replay authority. Frozen v32 inputs, verifier, runtime record, matrix, security, raw output, result, and aggregate remain immutable.",
+  "successor": {
+    "version": 33,
+    "current_replay_authority": 33,
+    "historical_replay_authority": 32
+  },
+  "original_invocation_records": {
+    "canonical_label_test": {
+      "path": "tests/contracts/writing-ai-requirements-v32-canonical-label.test.mjs",
+      "sha256": "sha256:0de70012c1c27af0da37a99589e83eaae0e848dcded26a54232f07188b5ff8d4",
+      "byte_length": 3969,
+      "mtime_ms": 1785398600508.0254,
+      "mtime": "2026-07-30T08:03:20.508Z"
+    },
+    "skill_examples_test": {
+      "path": "tests/contracts/writing-ai-requirements-v32-skill-examples.test.mjs",
+      "sha256": "sha256:1c78dfecf8f92b9cca768c3b0f3faa0c70d2f1e7eb831d2e750c9a4f86776708",
+      "byte_length": 3528,
+      "mtime_ms": 1785399548636.3918,
+      "mtime": "2026-07-30T08:19:08.636Z"
+    },
+    "artifact_helper_test": {
+      "path": "tests/contracts/writing-ai-requirements-v32-artifact-helper.test.mjs",
+      "sha256": "sha256:62b72b85261f08ec0452e3b032cc5f6f959d3024b9dcd530d24b81f71e1e684d",
+      "byte_length": 1864,
+      "mtime_ms": 1785399490680.7756,
+      "mtime": "2026-07-30T08:18:10.681Z"
+    },
+    "dead_export_test": {
+      "path": "tests/contracts/writing-ai-requirements-v32-dead-export.test.mjs",
+      "sha256": "sha256:229971c287725ac8903c49996e0989fe4b9d311be3a6dfdff69c1f8d53b09051",
+      "byte_length": 3763,
+      "mtime_ms": 1785399548635.6963,
+      "mtime": "2026-07-30T08:19:08.636Z"
+    },
+    "prestart_test": {
+      "path": "tests/contracts/writing-ai-requirements-v32-prestart-audit.test.mjs",
+      "sha256": "sha256:4daab7ad24933cd5eba97f31dc4fad83724a76af022ed7c443651c776ada4774",
+      "byte_length": 6667,
+      "mtime_ms": 1785399975508.5637,
+      "mtime": "2026-07-30T08:26:15.509Z"
+    }
+  },
+  "successor_advanced_contracts": {
+    "canonical_label_test": {
+      "path": "tests/contracts/writing-ai-requirements-v32-canonical-label.test.mjs",
+      "sha256": "sha256:b1ffd1b8529e975c06d3205e81753d9c2c91bab3b27aa46cbccdeb7456ce6917",
+      "byte_length": 3970,
+      "mtime_ms": 1785401807209.095,
+      "mtime": "2026-07-30T08:56:47.209Z"
+    },
+    "skill_examples_test": {
+      "path": "tests/contracts/writing-ai-requirements-v32-skill-examples.test.mjs",
+      "sha256": "sha256:d967668d86a8219424b90692c811112e1c1756b83a0b60a0e29cea4d7e109aa3",
+      "byte_length": 3566,
+      "mtime_ms": 1785401974590.227,
+      "mtime": "2026-07-30T08:59:34.590Z"
+    },
+    "artifact_helper_test": {
+      "path": "tests/contracts/writing-ai-requirements-v32-artifact-helper.test.mjs",
+      "sha256": "sha256:e76321a85aefec77c664741a2fb7bc67850435cc7881ed633f4fa1f4dabd71d5",
+      "byte_length": 1864,
+      "mtime_ms": 1785401802203.9949,
+      "mtime": "2026-07-30T08:56:42.204Z"
+    },
+    "dead_export_test": {
+      "path": "tests/contracts/writing-ai-requirements-v32-dead-export.test.mjs",
+      "sha256": "sha256:ff3848a0ab7545d2d4af7de99ee77377cf3c484d2a21a203f1d01b0feee9ffb5",
+      "byte_length": 3763,
+      "mtime_ms": 1785402237258.2988,
+      "mtime": "2026-07-30T09:03:57.258Z"
+    },
+    "prestart_test": {
+      "path": "tests/contracts/writing-ai-requirements-v32-prestart-audit.test.mjs",
+      "sha256": "sha256:8ea70067c9e1b12476a96786b3980787b5bee5b286beb3b7a2e072ffaf6c4f87",
+      "byte_length": 7831,
+      "mtime_ms": 1785402321585.7776,
+      "mtime": "2026-07-30T09:05:21.586Z"
+    }
+  },
+  "audit_rule": "Verify immutable v32 prestart inputs byte-for-byte. For the five successor-advanced contracts, retain original invocation records and require the current v33 identities."
+}

@@ -1,0 +1,81 @@
+{
+  "evidence_version": 42,
+  "recorded_at": "2026-07-31T03:22:21.000Z",
+  "status": "relationship_red_corrected_before_final_contract",
+  "state_at_discovery": {
+    "first_green_helper_existed": true,
+    "family_relationship_result": "Node20/modern difference is not exactly the type lines",
+    "final_contract_existed": false,
+    "final_aggregate_existed": false,
+    "runtime_normalizer_changed": false,
+    "runtime_snapshot_comparison_weakened": false
+  },
+  "observed_v37_relationship": {
+    "node20_lines": 460,
+    "modern_lines_after_exact_type_removal": 479,
+    "lcs_lines": 460,
+    "modern_insertions": 19,
+    "node20_deletions": 0,
+    "replacements": 0,
+    "insertion": {
+      "exact_line": "    ",
+      "bytes_with_lf": 5,
+      "count": 19,
+      "failed_subtests": 19,
+      "count_per_failed_subtest": 1,
+      "passing_subtests": 1,
+      "count_per_passing_subtest": 0,
+      "immediate_predecessor": "final assertion diff line matching `    - ...`",
+      "immediate_successor": "  code: 'ERR_ASSERTION'"
+    }
+  },
+  "corrected_modern_to_node20_differences": [
+    {
+      "archive_id": "v35-production-red",
+      "exact_type_lines": 8,
+      "exact_four_space_assertion_lines": 0
+    },
+    {
+      "archive_id": "v36-own-key-red",
+      "exact_type_lines": 10,
+      "exact_four_space_assertion_lines": 0
+    },
+    {
+      "archive_id": "v37-fixed-error-red",
+      "exact_type_lines": 20,
+      "exact_four_space_assertion_lines": 19
+    }
+  ],
+  "bound_artifacts": [
+    {
+      "path": "test-results/skills/writing-ai-requirements-v42-three-family-red-correction.json",
+      "sha256": "sha256:ce4bba37405abfa4c0c53cd2672e2c5eaf1a86cc75dcf0bb403176b377580c88",
+      "byte_length": 4264
+    },
+    {
+      "path": "docs/superpowers/specs/2026-07-31-writing-ai-requirements-v42-modern-assertion-separator-design-correction.md",
+      "sha256": "sha256:741b685f12f8dc373a205916132003cf8f98fd3c572e216d262823838c5b4bd9",
+      "byte_length": 3006
+    },
+    {
+      "path": "docs/superpowers/plans/2026-07-31-writing-ai-requirements-v42-modern-assertion-separator-correction.md",
+      "sha256": "sha256:d5bf1215554b806bd10c0a09c225ca9100fc81fb3b6ebbe199d909c0886a6219",
+      "byte_length": 2379
+    },
+    {
+      "path": "tests/helpers/writing-ai-requirements-v42-node-transcript-family.mjs",
+      "sha256": "sha256:feb42f884820873049dc99eb7c9ecf9f77cbeb5976157af191a2bc5a658f9bde",
+      "byte_length": 17104
+    },
+    {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v42-node20-v37-normalized.tap",
+      "sha256": "sha256:1b2a36f7d7a9327b3ac03a277547058478dce1d7e6d29b48f169d091991edf25",
+      "byte_length": 22899
+    },
+    {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v41-v37-normalized.tap",
+      "sha256": "sha256:0d4fbedfc5f4c058ac531c6397af21df35f45c6786c91f69ce27ba2a43f318e6",
+      "byte_length": 23294
+    }
+  ]
+}

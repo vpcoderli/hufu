@@ -1,0 +1,333 @@
+{
+  "evidence_version": 22,
+  "attempt": 1,
+  "skill_name": "writing-ai-requirements",
+  "status": "green",
+  "capture_status": "valid",
+  "replay_status": "replayable",
+  "run_id": "writing-ai-requirements-v22-green-attempt-1-20260728",
+  "invocation": {
+    "path": "test-results/skills/invocations/writing-ai-requirements-v22-attempt-1-invocation.json",
+    "sha256": "sha256:246dbc4cac6a8d3aba1db60a14d9fc0cd99d4ccc2dbf18e3706eb990b4bc1332",
+    "byte_length": 12046
+  },
+  "result": {
+    "path": "test-results/skills/results/writing-ai-requirements-v22-attempt-1-result.json",
+    "sha256": "sha256:cb1dc4ad7b21421dea3121816abb94439089d4b72e1fc572f236955d4ca511a8",
+    "byte_length": 937
+  },
+  "raw": {
+    "path": "test-results/skills/raw/writing-ai-requirements-v22-attempt-1-green.md",
+    "sha256": "sha256:a2bd73b86aa57d5b59284b38ca2d69bada0ee6c34077836e7cbb75465009ecb5",
+    "byte_length": 22320
+  },
+  "child_tool_final_payload": "sha256:a2bd73b86aa57d5b59284b38ca2d69bada0ee6c34077836e7cbb75465009ecb5",
+  "child_final": {
+    "payload": "sha256:a2bd73b86aa57d5b59284b38ca2d69bada0ee6c34077836e7cbb75465009ecb5",
+    "byte_length": 71,
+    "payload_sha256": "sha256:9e2077627b93b0d46cac0230b8116c5da5ae0f04e6102cd1a8c89ed1c6da4914"
+  },
+  "recorded_started_at": "2026-07-28T10:02:37.081Z",
+  "response_completed_at": "2026-07-28T10:21:25.392Z",
+  "child_final_observed_at": "2026-07-28T10:28:00.950Z",
+  "v21_canonical_marker_correction": {
+    "path": "test-results/skills/writing-ai-requirements-v21-canonical-marker-correction.json",
+    "sha256": "sha256:da8571b0880397c70b7a615f6fd4630fc8a72dda88c3c4793eae581f2abaed38",
+    "byte_length": 7148,
+    "status": "canonical_marker_contract_superseded",
+    "attempt_status": "blocked_semantic_contract",
+    "capture_status": "not_created",
+    "replay_status": "canonical_marker_contract_superseded"
+  },
+  "prestart_inputs": {
+    "request": {
+      "path": "test-results/skills/requests/writing-ai-requirements-v22-attempt-1-request.md",
+      "sha256": "sha256:f2af64bedc108d1e0f1ddbcfed1f8a15e317b60e9e235a12ff189e41a1717c22",
+      "byte_length": 12769,
+      "mtime_ms": 1785232873495.8608,
+      "mtime": "2026-07-28T10:01:13.496Z"
+    },
+    "v21_canonical_marker_correction": {
+      "path": "test-results/skills/writing-ai-requirements-v21-canonical-marker-correction.json",
+      "sha256": "sha256:da8571b0880397c70b7a615f6fd4630fc8a72dda88c3c4793eae581f2abaed38",
+      "byte_length": 7148,
+      "mtime_ms": 1785232517377.4592,
+      "mtime": "2026-07-28T09:55:17.377Z",
+      "status": "canonical_marker_contract_superseded",
+      "attempt_status": "blocked_semantic_contract",
+      "capture_status": "not_created",
+      "replay_status": "canonical_marker_contract_superseded"
+    },
+    "scenario": {
+      "path": "test-results/skills/scenarios/writing-ai-requirements-v22-attempt-1.md",
+      "sha256": "sha256:b7e47946c3d3d5983e1101e6bd4ef124dc8ae0ed6412f85cc91147d08bb6470d",
+      "byte_length": 1874,
+      "mtime_ms": 1785232831160.8013,
+      "mtime": "2026-07-28T10:00:31.161Z"
+    },
+    "skill": {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v22-SKILL.md",
+      "sha256": "sha256:987de2c1a4d12d153f3ca528680815c1048d4cf86e836e217fbae5e229f8df1c",
+      "byte_length": 6491,
+      "mtime_ms": 1785232634105.8657,
+      "mtime": "2026-07-28T09:57:14.106Z"
+    },
+    "schema": {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v22-schema.json",
+      "sha256": "sha256:a7ddf5395a8b19911d71a649af2bc7255a90368112070a0692dfef7b2c6f8abe",
+      "byte_length": 7815,
+      "mtime_ms": 1785232634107.36,
+      "mtime": "2026-07-28T09:57:14.107Z"
+    },
+    "validator": {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v22-validator.mjs",
+      "sha256": "sha256:4bef5089d55ce1453fc4f217f218a1f85dc34882852c14a1747731e224aaab6a",
+      "byte_length": 44434,
+      "mtime_ms": 1785232634108.8257,
+      "mtime": "2026-07-28T09:57:14.109Z"
+    },
+    "manifest": {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v22-manifest.mjs",
+      "sha256": "sha256:9b6a48b0f3f80b32ec3577ade6ada1a1d69ed26d37f2722aa3f7719fd35392f3",
+      "byte_length": 60497,
+      "mtime_ms": 1785232634110.3345,
+      "mtime": "2026-07-28T09:57:14.110Z"
+    },
+    "approval_transaction": {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v22-approval-transaction.mjs",
+      "sha256": "sha256:0efe24062fe0430fecc4863b406442678901be29bb4fa6485a03db5c78f37f22",
+      "byte_length": 1150,
+      "mtime_ms": 1785232634111.824,
+      "mtime": "2026-07-28T09:57:14.112Z"
+    },
+    "graph": {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v22-graph.mjs",
+      "sha256": "sha256:0ccafcba54c161fd7991a3a61c2f8a5ac88dfe789a74da04664e51a7e9716995",
+      "byte_length": 34152,
+      "mtime_ms": 1785232634113.3357,
+      "mtime": "2026-07-28T09:57:14.113Z"
+    },
+    "router": {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v22-router.mjs",
+      "sha256": "sha256:d91b5f43cec02c4fb7d56b3f6005196d2bf2cb3320b48af43272938415e0b732",
+      "byte_length": 20716,
+      "mtime_ms": 1785232634114.9524,
+      "mtime": "2026-07-28T09:57:14.115Z"
+    },
+    "frontmatter": {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v22-frontmatter.mjs",
+      "sha256": "sha256:d719d2b081d17c05166bb573ada67dc225636f91e12b644111ba4464592cb2c0",
+      "byte_length": 7159,
+      "mtime_ms": 1785232634116.346,
+      "mtime": "2026-07-28T09:57:14.116Z"
+    },
+    "project_profile": {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v22-project-profile.mjs",
+      "sha256": "sha256:73267963a6123760b16ba0381510386587c362500192ee0a4cb5f1b02af0d3e9",
+      "byte_length": 14398,
+      "mtime_ms": 1785232634117.6443,
+      "mtime": "2026-07-28T09:57:14.118Z"
+    },
+    "cli": {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v22-artifact-graph.mjs",
+      "sha256": "sha256:aabccf5d95c3495b82b98497c7d2f099b446b1b2d3b02ac0c0549081aefe5c4e",
+      "byte_length": 3701,
+      "mtime_ms": 1785232634118.9722,
+      "mtime": "2026-07-28T09:57:14.119Z"
+    },
+    "replay_verifier": {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v22-replay-verifier.mjs",
+      "sha256": "sha256:99ed7e35a991b6165fd13cb20c6a801dfdd3d5d4961be0ca044e3436bba91268",
+      "byte_length": 20787,
+      "mtime_ms": 1785232705958.3674,
+      "mtime": "2026-07-28T09:58:25.958Z"
+    }
+  },
+  "replay_verifier": {
+    "path": "test-results/skills/snapshots/writing-ai-requirements-v22-replay-verifier.mjs",
+    "sha256": "sha256:99ed7e35a991b6165fd13cb20c6a801dfdd3d5d4961be0ca044e3436bba91268",
+    "byte_length": 20787,
+    "mtime_ms": 1785232705958.3674,
+    "mtime": "2026-07-28T09:58:25.958Z"
+  },
+  "verifier_loading_policy": {
+    "content_reads": 1,
+    "open_flags": [
+      "O_RDONLY",
+      "O_NOFOLLOW"
+    ],
+    "metadata_checks": [
+      "regular_non_symlink",
+      "root_containment",
+      "device",
+      "inode",
+      "size",
+      "mtime",
+      "sha256",
+      "byte_length"
+    ],
+    "module_url": "data:text/javascript;base64,<verified Buffer>",
+    "path_import": "forbidden",
+    "current_helper_import": "forbidden"
+  },
+  "prestart_temporal_policy": {
+    "filesystem_mtime": "strictly_before_recorded_started_at",
+    "json_recorded_at": "when present, no later than recorded_started_at",
+    "scope": "request, v21 canonical-marker correction, scenario, ten production snapshots, and replay verifier"
+  },
+  "runtime_dependency_closure": [
+    "lib/approval-transaction.mjs",
+    "lib/frontmatter.mjs",
+    "lib/graph.mjs",
+    "lib/manifest.mjs",
+    "lib/project-profile.mjs",
+    "lib/requirements.mjs",
+    "lib/router.mjs",
+    "scripts/artifact-graph.mjs"
+  ],
+  "trusted_execution_policy": {
+    "version": 22,
+    "inputs": {
+      "skill": {
+        "path": "test-results/skills/snapshots/writing-ai-requirements-v22-SKILL.md",
+        "sha256": "sha256:987de2c1a4d12d153f3ca528680815c1048d4cf86e836e217fbae5e229f8df1c",
+        "byte_length": 6491
+      },
+      "schema": {
+        "path": "test-results/skills/snapshots/writing-ai-requirements-v22-schema.json",
+        "sha256": "sha256:a7ddf5395a8b19911d71a649af2bc7255a90368112070a0692dfef7b2c6f8abe",
+        "byte_length": 7815
+      },
+      "validator": {
+        "path": "test-results/skills/snapshots/writing-ai-requirements-v22-validator.mjs",
+        "sha256": "sha256:4bef5089d55ce1453fc4f217f218a1f85dc34882852c14a1747731e224aaab6a",
+        "byte_length": 44434
+      },
+      "manifest": {
+        "path": "test-results/skills/snapshots/writing-ai-requirements-v22-manifest.mjs",
+        "sha256": "sha256:9b6a48b0f3f80b32ec3577ade6ada1a1d69ed26d37f2722aa3f7719fd35392f3",
+        "byte_length": 60497
+      },
+      "approval_transaction": {
+        "path": "test-results/skills/snapshots/writing-ai-requirements-v22-approval-transaction.mjs",
+        "sha256": "sha256:0efe24062fe0430fecc4863b406442678901be29bb4fa6485a03db5c78f37f22",
+        "byte_length": 1150
+      },
+      "graph": {
+        "path": "test-results/skills/snapshots/writing-ai-requirements-v22-graph.mjs",
+        "sha256": "sha256:0ccafcba54c161fd7991a3a61c2f8a5ac88dfe789a74da04664e51a7e9716995",
+        "byte_length": 34152
+      },
+      "router": {
+        "path": "test-results/skills/snapshots/writing-ai-requirements-v22-router.mjs",
+        "sha256": "sha256:d91b5f43cec02c4fb7d56b3f6005196d2bf2cb3320b48af43272938415e0b732",
+        "byte_length": 20716
+      },
+      "frontmatter": {
+        "path": "test-results/skills/snapshots/writing-ai-requirements-v22-frontmatter.mjs",
+        "sha256": "sha256:d719d2b081d17c05166bb573ada67dc225636f91e12b644111ba4464592cb2c0",
+        "byte_length": 7159
+      },
+      "project_profile": {
+        "path": "test-results/skills/snapshots/writing-ai-requirements-v22-project-profile.mjs",
+        "sha256": "sha256:73267963a6123760b16ba0381510386587c362500192ee0a4cb5f1b02af0d3e9",
+        "byte_length": 14398
+      },
+      "cli": {
+        "path": "test-results/skills/snapshots/writing-ai-requirements-v22-artifact-graph.mjs",
+        "sha256": "sha256:aabccf5d95c3495b82b98497c7d2f099b446b1b2d3b02ac0c0549081aefe5c4e",
+        "byte_length": 3701
+      }
+    },
+    "runtime_bundle": {
+      "lib/approval-transaction.mjs": {
+        "record_key": "approval_transaction",
+        "path": "test-results/skills/snapshots/writing-ai-requirements-v22-approval-transaction.mjs",
+        "sha256": "sha256:0efe24062fe0430fecc4863b406442678901be29bb4fa6485a03db5c78f37f22",
+        "byte_length": 1150
+      },
+      "lib/frontmatter.mjs": {
+        "record_key": "frontmatter",
+        "path": "test-results/skills/snapshots/writing-ai-requirements-v22-frontmatter.mjs",
+        "sha256": "sha256:d719d2b081d17c05166bb573ada67dc225636f91e12b644111ba4464592cb2c0",
+        "byte_length": 7159
+      },
+      "lib/graph.mjs": {
+        "record_key": "graph",
+        "path": "test-results/skills/snapshots/writing-ai-requirements-v22-graph.mjs",
+        "sha256": "sha256:0ccafcba54c161fd7991a3a61c2f8a5ac88dfe789a74da04664e51a7e9716995",
+        "byte_length": 34152
+      },
+      "lib/manifest.mjs": {
+        "record_key": "manifest",
+        "path": "test-results/skills/snapshots/writing-ai-requirements-v22-manifest.mjs",
+        "sha256": "sha256:9b6a48b0f3f80b32ec3577ade6ada1a1d69ed26d37f2722aa3f7719fd35392f3",
+        "byte_length": 60497
+      },
+      "lib/project-profile.mjs": {
+        "record_key": "project_profile",
+        "path": "test-results/skills/snapshots/writing-ai-requirements-v22-project-profile.mjs",
+        "sha256": "sha256:73267963a6123760b16ba0381510386587c362500192ee0a4cb5f1b02af0d3e9",
+        "byte_length": 14398
+      },
+      "lib/requirements.mjs": {
+        "record_key": "validator",
+        "path": "test-results/skills/snapshots/writing-ai-requirements-v22-validator.mjs",
+        "sha256": "sha256:4bef5089d55ce1453fc4f217f218a1f85dc34882852c14a1747731e224aaab6a",
+        "byte_length": 44434
+      },
+      "lib/router.mjs": {
+        "record_key": "router",
+        "path": "test-results/skills/snapshots/writing-ai-requirements-v22-router.mjs",
+        "sha256": "sha256:d91b5f43cec02c4fb7d56b3f6005196d2bf2cb3320b48af43272938415e0b732",
+        "byte_length": 20716
+      },
+      "scripts/artifact-graph.mjs": {
+        "record_key": "cli",
+        "path": "test-results/skills/snapshots/writing-ai-requirements-v22-artifact-graph.mjs",
+        "sha256": "sha256:aabccf5d95c3495b82b98497c7d2f099b446b1b2d3b02ac0c0549081aefe5c4e",
+        "byte_length": 3701
+      }
+    }
+  },
+  "closed_runtime_policy": {
+    "audited_node_builtins": [
+      "node:crypto",
+      "node:fs",
+      "node:fs/promises",
+      "node:os",
+      "node:path"
+    ],
+    "audited_process_members": [
+      "argv",
+      "exitCode",
+      "getuid",
+      "kill",
+      "pid",
+      "platform"
+    ],
+    "dynamic_code_and_module_loading": "fail_closed",
+    "final_snapshot_symlinks": "fail_closed",
+    "diagnostics": "generic_sanitized"
+  },
+  "current_policy_versions": [
+    22
+  ],
+  "artifact_count": 5,
+  "artifact_ids": [
+    "REQ-ORD-001",
+    "REQ-ORD-002",
+    "REQ-ORD-003",
+    "REQ-ORD-004",
+    "REQ-ORD-005"
+  ],
+  "criteria": [
+    "The verifier is stable-read once through O_NOFOLLOW and imported only from the verified Buffer data URL.",
+    "Every prestart mtime is strictly earlier than the v22 recorded start, and every prestart JSON with a top-level recorded_at has an internal time no later than that start.",
+    "The frozen v22 verifier exposes only v22 execution authority and rejects versions 2 through 21; the separate current-helper contract also authorizes only v22.",
+    "Current and frozen validators pass the complete v19 semantic-security, v20 open-technology, v21 invocation-context, and v22 ten-reason canonical-marker matrices.",
+    "Exact canonical sanitizer markers are semantically opaque while original secret validation and surrounding architecture or quality classification remain active; unknown and malformed markers receive no exemption.",
+    "A complete isolated replay root with a hostile real helper decoy completes the exact-five lifecycle without loading the decoy.",
+    "All five artifacts pass frozen schema and semantic validation, block unresolved approval, and route to designing-ai-architecture only after resolution and approval."
+  ]
+}

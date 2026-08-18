@@ -1,0 +1,85 @@
+{
+  "evidence_version": 28,
+  "amendment_version": 1,
+  "recorded_at": "2026-07-29T09:35:42.992Z",
+  "status": "append_only_design_amendment",
+  "preservation": {
+    "v28_capture_files_modified": 0,
+    "v28_frozen_inputs_modified": 0,
+    "v28_evaluator_files_modified": 0,
+    "v28_aggregate_modified": false
+  },
+  "superseded_design_claim": {
+    "path": "docs/superpowers/specs/2026-07-29-writing-ai-requirements-v28-symbol-refs-design.md",
+    "sha256": "sha256:edd81a1533c4ddb34fea137ff2fc3d0c4d2fb22a2c7215ed18a6343a8e16773c",
+    "byte_length": 9558,
+    "mtime_ms": 1785312534773.6255,
+    "mtime": "2026-07-29T08:08:54.774Z",
+    "location": "definition row in the 21-position design table",
+    "incorrect_subject_kind": "quality_attribute",
+    "incorrect_object_kind": "quality_attribute"
+  },
+  "historical_implementation_observation": {
+    "schema": {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v28-schema.json",
+      "sha256": "sha256:7e07e1a51b2af447f0b61c5e5b077c36d8fa5034873829871f58a79e37a687bf",
+      "byte_length": 33209
+    },
+    "validator": {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v28-validator.mjs",
+      "sha256": "sha256:24f5ef7d01654278ef28d968b179cbc285cfd1eb29e27f20af304ae06250c412",
+      "byte_length": 36784
+    },
+    "definition_subject_quality_attribute_accepted": false,
+    "definition_object_quality_attribute_accepted": false,
+    "schema_runtime_parity": true
+  },
+  "immutable_red_binding": {
+    "test": {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v29-red-v28-adversarial.test.mjs",
+      "sha256": "sha256:a7f69fd04c92b5939aa50e1e27af9691c9043506f4bcfbb77630129cbc9dc7d8",
+      "byte_length": 11709,
+      "mtime_ms": 1785317711771.9087,
+      "mtime": "2026-07-29T09:35:11.772Z"
+    },
+    "tap": {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v29-red-v28-adversarial.tap",
+      "sha256": "sha256:f3314761c59de3e14990e4fd8324161b96e46f3faa34381100e36025a433ae5d",
+      "byte_length": 11705,
+      "mtime_ms": 1785317722092.509,
+      "mtime": "2026-07-29T09:35:22.093Z"
+    },
+    "definition_cases": 2,
+    "design_wrong_inclusions": 2,
+    "schema_wrong_acceptances": 0,
+    "current_runtime_wrong_acceptances": 0,
+    "true_frozen_runtime_wrong_acceptances": 0
+  },
+  "successor_requirement": {
+    "version": 29,
+    "machine_schema": "3.2",
+    "definition_subject_kinds": [
+      "domain_entity",
+      "state",
+      "event",
+      "metric",
+      "value",
+      "rule",
+      "request",
+      "outcome",
+      "unknown"
+    ],
+    "definition_object_kinds": [
+      "domain_entity",
+      "state",
+      "event",
+      "metric",
+      "value",
+      "rule",
+      "request",
+      "outcome",
+      "unknown"
+    ],
+    "quality_attribute_concept_kind_allowed": false
+  }
+}

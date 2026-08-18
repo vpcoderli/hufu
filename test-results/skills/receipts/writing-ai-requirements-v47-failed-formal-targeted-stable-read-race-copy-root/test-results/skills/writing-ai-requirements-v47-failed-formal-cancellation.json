@@ -1,0 +1,60 @@
+{
+  "protocol": "ai-sdlc-v47-failed-formal-run-v1",
+  "status": "rolled_back_before_artifact_seal",
+  "failed_stage": "cancellation_probe",
+  "diagnosis": {
+    "kind": "non_reproducible_fail_closed_sequential_pipeline_rejection",
+    "completed_categories_before_rollback": 15,
+    "completed_through": "runtime_node_25_9_0",
+    "direct_probe_reproduction": {
+      "status": 0,
+      "signal": null,
+      "stderr_byte_length": 0,
+      "stdout_sha256": "sha256:2c53b8f7970282c64896684847055180ccab686bae1831b3adf0b3b48ee1cd52",
+      "stdout_byte_length": 124000
+    },
+    "isolated_collector_command_reproduction": {
+      "status": 0,
+      "reported_runtime": "24.14.1",
+      "evidence_kind": "cancellation_matrix",
+      "row_count": 13,
+      "launcher_authority": null,
+      "contract_result_verified": true
+    },
+    "recovery_or_temporary_paths_found": 0,
+    "cancellation_semantics_failed": false,
+    "source_correction_required": false,
+    "repeat_same_category_requires_pipeline_diagnostics": true
+  },
+  "archived_source_tree_seal": {
+    "path": "test-results/skills/seals/writing-ai-requirements-v47-failed-formal-cancellation-source-tree-seal.json",
+    "sha256": "sha256:a9441baae0676f34c0842c06eaf7829768d537adf3c8877b17236070bd08e302",
+    "byte_length": 259710,
+    "record_count": 1184
+  },
+  "archived_pipeline_request": {
+    "path": "test-results/skills/receipts/writing-ai-requirements-v47-failed-formal-cancellation-pipeline-request.json",
+    "sha256": "sha256:941d99a897340c52430770538d0f93b6c2cbdf1d2fcd8edb4449dfe735242325",
+    "byte_length": 22391,
+    "category_count": 34
+  },
+  "archived_copy_root": {
+    "path": "test-results/skills/receipts/writing-ai-requirements-v47-failed-formal-cancellation-copy-root",
+    "file_count": 1185,
+    "source_tree_seal_verified": true,
+    "verified_seal_sha256": "sha256:a9441baae0676f34c0842c06eaf7829768d537adf3c8877b17236070bd08e302"
+  },
+  "archived_caller_tmpdir": {
+    "path": "test-results/skills/receipts/writing-ai-requirements-v47-failed-formal-cancellation-caller-tmpdir",
+    "mode": "0700",
+    "empty": true
+  },
+  "rollback_state": {
+    "aggregate_request_absent": true,
+    "artifact_seal_absent": true,
+    "aggregate_absent": true,
+    "formal_transcripts_absent": true,
+    "formal_category_receipts_absent": true
+  },
+  "successor_source_seal_required": true
+}

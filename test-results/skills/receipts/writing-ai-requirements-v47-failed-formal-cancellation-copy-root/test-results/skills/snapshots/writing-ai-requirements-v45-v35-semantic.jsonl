@@ -1,0 +1,8 @@
+{"type":"test:pass","name":"v34 evaluator evidence and all ten frozen inputs remain byte-bound","skip":false,"todo":false,"failure_type":null,"error_code":null,"error_name":null}
+{"type":"test:pass","name":"the unmodified current reviewed policy is a valid control","skip":false,"todo":false,"failure_type":null,"error_code":null,"error_name":null}
+{"type":"test:fail","name":"stop without a complete explicit override is rejected","skip":false,"todo":false,"failure_type":"testCodeFailure","error_code":"ERR_ASSERTION","error_name":"AssertionError"}
+{"type":"test:pass","name":"stop with audited explicit forms generates safely","skip":false,"todo":false,"failure_type":null,"error_code":null,"error_name":null}
+{"type":"test:fail","name":"run without a complete explicit override is rejected","skip":false,"todo":false,"failure_type":"testCodeFailure","error_code":"ERR_ASSERTION","error_name":"AssertionError"}
+{"type":"test:pass","name":"run with audited explicit forms generates safely","skip":false,"todo":false,"failure_type":null,"error_code":null,"error_name":null}
+{"type":"test:fail","name":"plan without a complete explicit override is rejected","skip":false,"todo":false,"failure_type":"testCodeFailure","error_code":"ERR_ASSERTION","error_name":"AssertionError"}
+{"type":"test:pass","name":"plan with audited explicit forms generates safely","skip":false,"todo":false,"failure_type":null,"error_code":null,"error_name":null}

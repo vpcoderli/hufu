@@ -1,0 +1,92 @@
+{
+  "evidence_version": 34,
+  "subject_version": 31,
+  "status": "historical_prestart_capture_valid_current_contract_advanced_third_time",
+  "recorded_at": "2026-07-30T10:00:00.000Z",
+  "reason": "The immutable v31 invocation remains truthful. Its current-facing contracts advanced under v34 to Machine schema 3.7 and v34 current replay authority. This append-only record chains the immutable v33 correction to the new identities.",
+  "successor": {
+    "version": 34,
+    "current_replay_authority": 34,
+    "historical_replay_authority": 31
+  },
+  "previous_successor_correction": {
+    "path": "test-results/skills/writing-ai-requirements-v33-v31-current-contract-successor-correction.json",
+    "sha256": "sha256:361a49cfb6f0fee7e0501402ae36195ba6d41a561db20aaf0ae2fe5f435ef72e",
+    "byte_length": 6091
+  },
+  "previous_successor_records": {
+    "fixed_label_test": {
+      "path": "tests/contracts/writing-ai-requirements-v31-fixed-label.test.mjs",
+      "sha256": "sha256:945b4243875eb0824d92c0cae4d179a6e43e038350e0d653b277ba05bdf13bf5",
+      "byte_length": 3926,
+      "mtime_ms": 1785401807208.4749,
+      "mtime": "2026-07-30T08:56:47.208Z"
+    },
+    "skill_examples_test": {
+      "path": "tests/contracts/writing-ai-requirements-v31-skill-examples.test.mjs",
+      "sha256": "sha256:d967668d86a8219424b90692c811112e1c1756b83a0b60a0e29cea4d7e109aa3",
+      "byte_length": 3566,
+      "mtime_ms": 1785401974589.6953,
+      "mtime": "2026-07-30T08:59:34.590Z"
+    },
+    "artifact_helper_test": {
+      "path": "tests/contracts/writing-ai-requirements-v31-artifact-helper.test.mjs",
+      "sha256": "sha256:256253c0aa5c09298255f6f3bd29ddf1d5ed61291333b71e2d44be0cfa8a844c",
+      "byte_length": 1864,
+      "mtime_ms": 1785401802203.1545,
+      "mtime": "2026-07-30T08:56:42.203Z"
+    },
+    "dead_export_test": {
+      "path": "tests/contracts/writing-ai-requirements-v31-dead-export.test.mjs",
+      "sha256": "sha256:53c51e07204a3bf51f06d4a76adfbb90aaaa9e6b5e0c0506ebc2b009c3309836",
+      "byte_length": 3755,
+      "mtime_ms": 1785402237257.8367,
+      "mtime": "2026-07-30T09:03:57.258Z"
+    },
+    "prestart_test": {
+      "path": "tests/contracts/writing-ai-requirements-v31-prestart-audit.test.mjs",
+      "sha256": "sha256:efa442e4b6389bffb69f703f17d99b068a6153b8505e7d0215260fa249be3cd7",
+      "byte_length": 9194,
+      "mtime_ms": 1785402321585.034,
+      "mtime": "2026-07-30T09:05:21.585Z"
+    }
+  },
+  "successor_advanced_contracts": {
+    "fixed_label_test": {
+      "path": "tests/contracts/writing-ai-requirements-v31-fixed-label.test.mjs",
+      "sha256": "sha256:11d7147a1c596766b269f6af7761ae72dabbbb97bff3e1de1eb26c7548ee17b9",
+      "byte_length": 3926,
+      "mtime_ms": 1785405204771.747,
+      "mtime": "2026-07-30T09:53:24.772Z"
+    },
+    "skill_examples_test": {
+      "path": "tests/contracts/writing-ai-requirements-v31-skill-examples.test.mjs",
+      "sha256": "sha256:3d0d36d328a20952fb1f2338a0e63ee60998c0aed565ffa5cbb41b7ab82ea92f",
+      "byte_length": 3566,
+      "mtime_ms": 1785405204772,
+      "mtime": "2026-07-30T09:53:24.772Z"
+    },
+    "artifact_helper_test": {
+      "path": "tests/contracts/writing-ai-requirements-v31-artifact-helper.test.mjs",
+      "sha256": "sha256:ed0c40b032b02a601367c683df551ff2c4cbe7204f323838ead56d4df6a72610",
+      "byte_length": 1864,
+      "mtime_ms": 1785405204771.462,
+      "mtime": "2026-07-30T09:53:24.771Z"
+    },
+    "dead_export_test": {
+      "path": "tests/contracts/writing-ai-requirements-v31-dead-export.test.mjs",
+      "sha256": "sha256:3d03883b12416ecbad63519be33321599397f199fa2e17e8d94e3323b3f56e03",
+      "byte_length": 3755,
+      "mtime_ms": 1785405729502.795,
+      "mtime": "2026-07-30T10:02:09.503Z"
+    },
+    "prestart_test": {
+      "path": "tests/contracts/writing-ai-requirements-v31-prestart-audit.test.mjs",
+      "sha256": "sha256:8a441c48c4c55fdc3db1c5c305c34ac5e221dcd7e5cb17806a6a3e256d0fa8b0",
+      "byte_length": 10140,
+      "mtime_ms": 1785405390937.117,
+      "mtime": "2026-07-30T09:56:30.937Z"
+    }
+  },
+  "audit_rule": "Preserve the invocation and earlier corrections; validate this fourth-link successor record."
+}

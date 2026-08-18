@@ -1,0 +1,159 @@
+TAP version 13
+# Subtest: the ordinary current policy remains a valid control
+ok 1 - the ordinary current policy remains a valid control
+  ---
+  duration_ms: <DURATION_MS>
+  ...
+# Subtest: a non-enumerable unknown policy-root key is rejected
+not ok 2 - a non-enumerable unknown policy-root key is rejected
+  ---
+  duration_ms: <DURATION_MS>
+  location: '<COPIED_ROOT_URL>/tests/contracts/writing-ai-requirements-v36-own-key-policy.test.mjs:48:1'
+  failureType: 'testCodeFailure'
+  error: 'Missing expected exception.'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+  operator: 'throws'
+  stack: |-
+    TestContext.<anonymous> (<COPIED_ROOT_URL>/tests/contracts/writing-ai-requirements-v36-own-key-policy.test.mjs:54:10)
+    async Test.run (node:internal/test_runner/test:<LINE>:<COLUMN>)
+    async Test.processPendingSubtests (node:internal/test_runner/test:<LINE>:<COLUMN>)
+  ...
+# Subtest: a symbol policy-root key is rejected
+not ok 3 - a symbol policy-root key is rejected
+  ---
+  duration_ms: <DURATION_MS>
+  location: '<COPIED_ROOT_URL>/tests/contracts/writing-ai-requirements-v36-own-key-policy.test.mjs:60:1'
+  failureType: 'testCodeFailure'
+  error: 'Missing expected exception.'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+  operator: 'throws'
+  stack: |-
+    TestContext.<anonymous> (<COPIED_ROOT_URL>/tests/contracts/writing-ai-requirements-v36-own-key-policy.test.mjs:63:10)
+    async Test.run (node:internal/test_runner/test:<LINE>:<COLUMN>)
+    async Test.processPendingSubtests (node:internal/test_runner/test:<LINE>:<COLUMN>)
+  ...
+# Subtest: an accessor policy-root field is rejected without invocation
+not ok 4 - an accessor policy-root field is rejected without invocation
+  ---
+  duration_ms: <DURATION_MS>
+  location: '<COPIED_ROOT_URL>/tests/contracts/writing-ai-requirements-v36-own-key-policy.test.mjs:69:1'
+  failureType: 'testCodeFailure'
+  error: 'Missing expected exception.'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+  operator: 'throws'
+  stack: |-
+    TestContext.<anonymous> (<COPIED_ROOT_URL>/tests/contracts/writing-ai-requirements-v36-own-key-policy.test.mjs:80:10)
+    async Test.run (node:internal/test_runner/test:<LINE>:<COLUMN>)
+    async Test.processPendingSubtests (node:internal/test_runner/test:<LINE>:<COLUMN>)
+  ...
+# Subtest: a non-enumerable unknown override-map key is rejected
+not ok 5 - a non-enumerable unknown override-map key is rejected
+  ---
+  duration_ms: <DURATION_MS>
+  location: '<COPIED_ROOT_URL>/tests/contracts/writing-ai-requirements-v36-own-key-policy.test.mjs:87:1'
+  failureType: 'testCodeFailure'
+  error: 'Missing expected exception.'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+  operator: 'throws'
+  stack: |-
+    TestContext.<anonymous> (<COPIED_ROOT_URL>/tests/contracts/writing-ai-requirements-v36-own-key-policy.test.mjs:93:10)
+    async Test.run (node:internal/test_runner/test:<LINE>:<COLUMN>)
+    async Test.processPendingSubtests (node:internal/test_runner/test:<LINE>:<COLUMN>)
+  ...
+# Subtest: a symbol override-map key is rejected
+not ok 6 - a symbol override-map key is rejected
+  ---
+  duration_ms: <DURATION_MS>
+  location: '<COPIED_ROOT_URL>/tests/contracts/writing-ai-requirements-v36-own-key-policy.test.mjs:99:1'
+  failureType: 'testCodeFailure'
+  error: 'Missing expected exception.'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+  operator: 'throws'
+  stack: |-
+    TestContext.<anonymous> (<COPIED_ROOT_URL>/tests/contracts/writing-ai-requirements-v36-own-key-policy.test.mjs:103:10)
+    async Test.run (node:internal/test_runner/test:<LINE>:<COLUMN>)
+    async Test.processPendingSubtests (node:internal/test_runner/test:<LINE>:<COLUMN>)
+  ...
+# Subtest: an accessor reviewed-base override is rejected without invocation
+not ok 7 - an accessor reviewed-base override is rejected without invocation
+  ---
+  duration_ms: <DURATION_MS>
+  location: '<COPIED_ROOT_URL>/tests/contracts/writing-ai-requirements-v36-own-key-policy.test.mjs:109:1'
+  failureType: 'testCodeFailure'
+  error: 'Missing expected exception.'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+  operator: 'throws'
+  stack: |-
+    TestContext.<anonymous> (<COPIED_ROOT_URL>/tests/contracts/writing-ai-requirements-v36-own-key-policy.test.mjs:121:10)
+    async Test.run (node:internal/test_runner/test:<LINE>:<COLUMN>)
+    async Test.processPendingSubtests (node:internal/test_runner/test:<LINE>:<COLUMN>)
+  ...
+# Subtest: a non-enumerable unknown single-override key is rejected
+not ok 8 - a non-enumerable unknown single-override key is rejected
+  ---
+  duration_ms: <DURATION_MS>
+  location: '<COPIED_ROOT_URL>/tests/contracts/writing-ai-requirements-v36-own-key-policy.test.mjs:128:1'
+  failureType: 'testCodeFailure'
+  error: 'Missing expected exception.'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+  operator: 'throws'
+  stack: |-
+    TestContext.<anonymous> (<COPIED_ROOT_URL>/tests/contracts/writing-ai-requirements-v36-own-key-policy.test.mjs:134:10)
+    async Test.run (node:internal/test_runner/test:<LINE>:<COLUMN>)
+    async Test.processPendingSubtests (node:internal/test_runner/test:<LINE>:<COLUMN>)
+  ...
+# Subtest: a symbol single-override key is rejected
+not ok 9 - a symbol single-override key is rejected
+  ---
+  duration_ms: <DURATION_MS>
+  location: '<COPIED_ROOT_URL>/tests/contracts/writing-ai-requirements-v36-own-key-policy.test.mjs:140:1'
+  failureType: 'testCodeFailure'
+  error: 'Missing expected exception.'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+  operator: 'throws'
+  stack: |-
+    TestContext.<anonymous> (<COPIED_ROOT_URL>/tests/contracts/writing-ai-requirements-v36-own-key-policy.test.mjs:143:10)
+    async Test.run (node:internal/test_runner/test:<LINE>:<COLUMN>)
+    async Test.processPendingSubtests (node:internal/test_runner/test:<LINE>:<COLUMN>)
+  ...
+# Subtest: an accessor override field is rejected without invocation
+not ok 10 - an accessor override field is rejected without invocation
+  ---
+  duration_ms: <DURATION_MS>
+  location: '<COPIED_ROOT_URL>/tests/contracts/writing-ai-requirements-v36-own-key-policy.test.mjs:149:1'
+  failureType: 'testCodeFailure'
+  error: 'Missing expected exception.'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+  operator: 'throws'
+  stack: |-
+    TestContext.<anonymous> (<COPIED_ROOT_URL>/tests/contracts/writing-ai-requirements-v36-own-key-policy.test.mjs:161:10)
+    async Test.run (node:internal/test_runner/test:<LINE>:<COLUMN>)
+    async Test.processPendingSubtests (node:internal/test_runner/test:<LINE>:<COLUMN>)
+  ...
+1..10
+# tests 10
+# suites 0
+# pass 1
+# fail 9
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms <DURATION_MS>

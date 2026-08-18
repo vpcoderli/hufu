@@ -1,0 +1,23 @@
+{
+  "protocol": "ai-sdlc-v51-portable-executable-receipt-v1",
+  "recorded_at": "2026-08-17T07:19:56.477Z",
+  "asserted": {
+    "lexical_path": "/usr/local/bin/node",
+    "lexical_type": "regular_file",
+    "lexical_mode": "0755",
+    "lexical_byte_length": 240672256,
+    "readlink_target": null,
+    "realpath_target": "/usr/local/bin/node",
+    "target_sha256": "sha256:91d3afb67a7dc211f642f2328f822505ff1c1ad381e98ffdd21b003970deeeda",
+    "target_byte_length": 240672256
+  },
+  "context": {
+    "note": "recorded for history only and never asserted: device ids reshuffle across mounts and inodes do not survive a volume restore, so neither carries durable identity",
+    "lexical_device": "16777230",
+    "lexical_inode": "833670"
+  },
+  "supersedes": {
+    "path": "test-results/skills/receipts/writing-ai-requirements-v47-pre_aggregate_core_current.json",
+    "sha256": "sha256:c384ba8ed197473e02a4c649935a6ad4c066933199a60ec1f770a2dd6734e472"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "protocol": "ai-sdlc-v47-failed-formal-run-v1",
+  "status": "rolled_back_before_artifact_seal",
+  "failed_stage": "pre_aggregate_core_targeted",
+  "diagnosis": {
+    "kind": "correction_contract_rejected_valid_formal_in_progress_state",
+    "completed_categories_before_rollback": 16,
+    "completed_through": "cancellation_probe",
+    "exact_correction_reproduction": {
+      "status": 1,
+      "tests": 3,
+      "pass": 2,
+      "fail": 1,
+      "failed_test": "v47 pathless cancellation correction preserves the failed archive and runs the exact matrix in a closed environment",
+      "failure_code": "ERR_ASSERTION",
+      "failure_message": "Missing expected exception.",
+      "failure_function": "assertRolledBackFormalState"
+    },
+    "formal_in_progress_source_seal_present": true,
+    "formal_in_progress_pipeline_request_present": true,
+    "production_collector_semantics_failed": false,
+    "source_correction_required": true
+  },
+  "archived_source_tree_seal": {
+    "path": "test-results/skills/seals/writing-ai-requirements-v47-failed-formal-targeted-correction-state-source-tree-seal.json",
+    "sha256": "sha256:b2d3ec99b22c73c9394adfe6fa85a35da47c97ba92d8b6880ee11b0ee114691a",
+    "byte_length": 260189,
+    "record_count": 1186
+  },
+  "archived_pipeline_request": {
+    "path": "test-results/skills/receipts/writing-ai-requirements-v47-failed-formal-targeted-correction-state-pipeline-request.json",
+    "sha256": "sha256:c4937c928fd67c3d63ed8cfb7e254f431ed898424e63d5574c61f0c9cea475ec",
+    "byte_length": 22391,
+    "category_count": 34
+  },
+  "archived_copy_root": {
+    "path": "test-results/skills/receipts/writing-ai-requirements-v47-failed-formal-targeted-correction-state-copy-root",
+    "file_count": 1187,
+    "source_tree_seal_verified": true,
+    "verified_seal_sha256": "sha256:b2d3ec99b22c73c9394adfe6fa85a35da47c97ba92d8b6880ee11b0ee114691a"
+  },
+  "archived_caller_tmpdir": {
+    "path": "test-results/skills/receipts/writing-ai-requirements-v47-failed-formal-targeted-correction-state-caller-tmpdir",
+    "mode": "0700",
+    "empty": true
+  },
+  "rollback_state": {
+    "aggregate_request_absent": true,
+    "artifact_seal_absent": true,
+    "aggregate_absent": true,
+    "formal_transcripts_absent": true,
+    "formal_category_receipts_absent": true
+  },
+  "successor_source_seal_required": true
+}

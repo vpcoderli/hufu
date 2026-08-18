@@ -1,0 +1,122 @@
+{
+  "evidence_version": 42,
+  "recorded_at": "2026-07-31T03:17:33.000Z",
+  "status": "red_discovery_corrects_unimplemented_two_family_design",
+  "supersession": {
+    "scope": "shared legacy-node-20-21 snapshot claims only",
+    "green_helper_existed": false,
+    "green_family_snapshots_existed": false,
+    "normalization_changed": false,
+    "corrected_families": [
+      "node-20",
+      "node-21",
+      "modern-node-22-plus"
+    ]
+  },
+  "observed_default_root_captures": [
+    {
+      "archive_id": "v35-production-red",
+      "node20": {
+        "version": "20.20.2",
+        "sha256": "sha256:ec7f8737261b449f84adb528ccbcda71fe83d88f6ca912dfab94713c320de507",
+        "byte_length": 3129,
+        "path_occurrences": 3,
+        "url_occurrences": 3,
+        "duration_lines": 9,
+        "node_internal_positions": 6
+      },
+      "node21": {
+        "version": "21.7.3",
+        "sha256": "sha256:eabe05ef9e94fcc4060db2a54cf8269475080ba204063e9ce5d21199e5a70e50",
+        "byte_length": 3126,
+        "path_occurrences": 0,
+        "url_occurrences": 6,
+        "duration_lines": 9,
+        "node_internal_positions": 6
+      },
+      "line_count_each": 84,
+      "different_lines": 3,
+      "difference": "complete YAML location root token PATH versus URL"
+    },
+    {
+      "archive_id": "v36-own-key-red",
+      "node20": {
+        "version": "20.20.2",
+        "sha256": "sha256:8a245827027a2fb11cc82b2c1314a88609d2134a9ee9d8be0788a9c4a1369e71",
+        "byte_length": 6735,
+        "path_occurrences": 9,
+        "url_occurrences": 9,
+        "duration_lines": 11,
+        "node_internal_positions": 18
+      },
+      "node21": {
+        "version": "21.7.3",
+        "sha256": "sha256:7d54536d1295c7b171bbb1dadab076b47b2690facb284f9e119a4d937efdaa1c",
+        "byte_length": 6726,
+        "path_occurrences": 0,
+        "url_occurrences": 18,
+        "duration_lines": 11,
+        "node_internal_positions": 18
+      },
+      "line_count_each": 160,
+      "different_lines": 9,
+      "difference": "complete YAML location root token PATH versus URL"
+    },
+    {
+      "archive_id": "v37-fixed-error-red",
+      "node20": {
+        "version": "20.20.2",
+        "sha256": "sha256:1b2a36f7d7a9327b3ac03a277547058478dce1d7e6d29b48f169d091991edf25",
+        "byte_length": 22899,
+        "path_occurrences": 19,
+        "url_occurrences": 38,
+        "duration_lines": 21,
+        "node_internal_positions": 42
+      },
+      "node21": {
+        "version": "21.7.3",
+        "sha256": "sha256:13a80033332adadfbba7db375f18584c64c60e5cf04495a5456183d553ef7a56",
+        "byte_length": 22880,
+        "path_occurrences": 0,
+        "url_occurrences": 57,
+        "duration_lines": 21,
+        "node_internal_positions": 42
+      },
+      "line_count_each": 460,
+      "different_lines": 19,
+      "difference": "complete YAML location root token PATH versus URL"
+    }
+  ],
+  "bound_artifacts": [
+    {
+      "path": "docs/superpowers/specs/2026-07-31-writing-ai-requirements-v42-node-transcript-family-design.md",
+      "sha256": "sha256:8003416bfaf1221ad13ee9bdf61921bcc4f59cf03bd1aefcde086a47e12237e8",
+      "byte_length": 7103
+    },
+    {
+      "path": "docs/superpowers/plans/2026-07-31-writing-ai-requirements-v42.md",
+      "sha256": "sha256:3c6e196599362d17a8e2e3ff059fdf72520144f45d979c2592d8512dea86360e",
+      "byte_length": 4887
+    },
+    {
+      "path": "test-results/skills/writing-ai-requirements-v42-red.json",
+      "sha256": "sha256:782839693c85b771cc9bd59af2c1ec0d7ff2e6955fb3eaebd673e5f2b53a04bf",
+      "byte_length": 2915
+    },
+    {
+      "path": "docs/superpowers/specs/2026-07-31-writing-ai-requirements-v42-three-family-design-correction.md",
+      "sha256": "sha256:b1ee550bb865590c0cbbd119849c3571a00e4baa9f14395b74240c35734604d9",
+      "byte_length": 3397
+    },
+    {
+      "path": "docs/superpowers/plans/2026-07-31-writing-ai-requirements-v42-three-family-correction.md",
+      "sha256": "sha256:e0368ee0d36c8e371b2c7c77b4c2df04b41a378e0d2b04e5797ea003717942e8",
+      "byte_length": 3082
+    },
+    {
+      "path": "test-results/skills/writing-ai-requirements-v42-v41-final-seal.json",
+      "sha256": "sha256:22d5f772b7d0f911172ff4e615151707d2276418c67bc86a7bfe4323ee41ee0a",
+      "byte_length": 3320
+    }
+  ]
+}

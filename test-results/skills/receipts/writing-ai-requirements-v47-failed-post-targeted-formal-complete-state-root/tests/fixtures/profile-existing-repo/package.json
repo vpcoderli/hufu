@@ -1,0 +1,22 @@
+{
+  "name": "profile-existing-repo-fixture",
+  "version": "1.4.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/server.mjs",
+    "lint": "eslint src tests",
+    "typecheck": "tsc --noEmit",
+    "test:unit": "node --test tests/unit/*.test.mjs",
+    "test:contract": "vitest run --config vitest.contract.config.mjs",
+    "deploy": "sh deploy/release.sh"
+  },
+  "devDependencies": {
+    "eslint": "9.31.0",
+    "typescript": "5.8.3",
+    "vitest": "3.2.4"
+  }
+}

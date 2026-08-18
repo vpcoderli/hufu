@@ -1,0 +1,41 @@
+{
+  "evidence_version": 30,
+  "subject_version": 29,
+  "status": "historical_prestart_capture_valid_current_contract_advanced",
+  "recorded_at": "2026-07-29T11:31:20.000Z",
+  "reason": "The v29 invocation truthfully bound the then-current dead-export and prestart contract bytes before its sole evaluator. Those two contract sources intentionally contain mutable-current assertions and therefore advanced after the v30 successor installed only-v30 replay authority. The v29 invocation, raw output, result, aggregate, frozen-runtime record, replay verifier, and snapshots remain byte-identical. Historical audits preserve the original identities below and treat only these two current-facing contract paths as successor-advanced.",
+  "original_invocation": {
+    "path": "test-results/skills/invocations/writing-ai-requirements-v29-attempt-1-invocation.json",
+    "recorded_started_at": "2026-07-29T10:14:00.000Z"
+  },
+  "successor": {
+    "version": 30,
+    "current_replay_authority": 30,
+    "historical_replay_authority": 29
+  },
+  "successor_advanced_contracts": {
+    "dead_export_test": {
+      "path": "tests/contracts/writing-ai-requirements-v29-dead-export.test.mjs",
+      "sha256": "sha256:2e187fa5f2d7fd498fb5c97d1adcf915a6206c32e4034a8818f2d304dea7172f",
+      "byte_length": 3743,
+      "mtime_ms": 1785319622116.7332,
+      "mtime": "2026-07-29T10:07:02.117Z"
+    },
+    "prestart_test": {
+      "path": "tests/contracts/writing-ai-requirements-v29-prestart-audit.test.mjs",
+      "sha256": "sha256:058f84e9bba6586ad11bd1fb2df19da10213a76045e9a0a313a6dad56cc7ba09",
+      "byte_length": 6586,
+      "mtime_ms": 1785319880891.3347,
+      "mtime": "2026-07-29T10:11:20.891Z"
+    }
+  },
+  "immutable_v29_evidence": [
+    "test-results/skills/raw/writing-ai-requirements-v29-attempt-1-green.md",
+    "test-results/skills/results/writing-ai-requirements-v29-attempt-1-result.json",
+    "test-results/skills/writing-ai-requirements-v29.json",
+    "test-results/skills/writing-ai-requirements-v29-frozen-runtime.json",
+    "test-results/skills/invocations/writing-ai-requirements-v29-attempt-1-invocation.json",
+    "test-results/skills/snapshots/writing-ai-requirements-v29-replay-verifier.mjs"
+  ],
+  "audit_rule": "Verify every immutable v29 prestart input byte-for-byte. For the two successor-advanced contract paths, verify that the invocation retains the exact original identity recorded here and that the live path mtime is later than the v29 evaluator start."
+}

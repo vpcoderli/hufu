@@ -1,0 +1,140 @@
+TAP version 13
+# Subtest: v42 accepts every correct v41 replay under the default root
+not ok 1 - v42 accepts every correct v41 replay under the default root
+  ---
+  duration_ms: 309.473333
+  location: 'file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/contracts/writing-ai-requirements-v42-node-family.test.mjs:40:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly deep-equal:
+    + actual - expected
+    
+      [
+        {
+          archive_id: 'v35-production-red',
+    +     error: 'portable transcript path-occurrences mismatch',
+    +     status: 'rejected'
+    -     error: null,
+    -     status: 'fulfilled'
+        },
+        {
+          archive_id: 'v36-own-key-red',
+    +     error: 'portable transcript path-occurrences mismatch',
+    +     status: 'rejected'
+    -     error: null,
+    -     status: 'fulfilled'
+        },
+        {
+          archive_id: 'v37-fixed-error-red',
+    +     error: 'portable transcript path-occurrences mismatch',
+    +     status: 'rejected'
+    -     error: null,
+    -     status: 'fulfilled'
+        }
+      ]
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+    0:
+      archive_id: 'v35-production-red'
+      status: 'fulfilled'
+    1:
+      archive_id: 'v36-own-key-red'
+      status: 'fulfilled'
+    2:
+      archive_id: 'v37-fixed-error-red'
+      status: 'fulfilled'
+  actual:
+    0:
+      archive_id: 'v35-production-red'
+      status: 'rejected'
+      error: 'portable transcript path-occurrences mismatch'
+    1:
+      archive_id: 'v36-own-key-red'
+      status: 'rejected'
+      error: 'portable transcript path-occurrences mismatch'
+    2:
+      archive_id: 'v37-fixed-error-red'
+      status: 'rejected'
+      error: 'portable transcript path-occurrences mismatch'
+  operator: 'deepStrictEqual'
+  stack: |-
+    replayAllWithV41 (file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/contracts/writing-ai-requirements-v42-node-family.test.mjs:30:10)
+    async TestContext.<anonymous> (file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/contracts/writing-ai-requirements-v42-node-family.test.mjs:41:3)
+    async Test.run (node:internal/test_runner/test:640:9)
+    async startSubtest (node:internal/test_runner/harness:218:3)
+  ...
+# Subtest: v42 accepts every correct v41 replay under /private/tmp
+not ok 2 - v42 accepts every correct v41 replay under /private/tmp
+  ---
+  duration_ms: 300.81875
+  location: 'file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/contracts/writing-ai-requirements-v42-node-family.test.mjs:44:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly deep-equal:
+    + actual - expected
+    
+      [
+        {
+          archive_id: 'v35-production-red',
+    +     error: 'portable transcript path-occurrences mismatch',
+    +     status: 'rejected'
+    -     error: null,
+    -     status: 'fulfilled'
+        },
+        {
+          archive_id: 'v36-own-key-red',
+    +     error: 'portable transcript path-occurrences mismatch',
+    +     status: 'rejected'
+    -     error: null,
+    -     status: 'fulfilled'
+        },
+        {
+          archive_id: 'v37-fixed-error-red',
+    +     error: 'portable transcript path-occurrences mismatch',
+    +     status: 'rejected'
+    -     error: null,
+    -     status: 'fulfilled'
+        }
+      ]
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+    0:
+      archive_id: 'v35-production-red'
+      status: 'fulfilled'
+    1:
+      archive_id: 'v36-own-key-red'
+      status: 'fulfilled'
+    2:
+      archive_id: 'v37-fixed-error-red'
+      status: 'fulfilled'
+  actual:
+    0:
+      archive_id: 'v35-production-red'
+      status: 'rejected'
+      error: 'portable transcript path-occurrences mismatch'
+    1:
+      archive_id: 'v36-own-key-red'
+      status: 'rejected'
+      error: 'portable transcript path-occurrences mismatch'
+    2:
+      archive_id: 'v37-fixed-error-red'
+      status: 'rejected'
+      error: 'portable transcript path-occurrences mismatch'
+  operator: 'deepStrictEqual'
+  stack: |-
+    replayAllWithV41 (file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/contracts/writing-ai-requirements-v42-node-family.test.mjs:30:10)
+    async TestContext.<anonymous> (file:///Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/tests/contracts/writing-ai-requirements-v42-node-family.test.mjs:49:5)
+    async Test.run (node:internal/test_runner/test:640:9)
+    async Test.processPendingSubtests (node:internal/test_runner/test:382:7)
+  ...
+1..2
+# tests 2
+# suites 0
+# pass 0
+# fail 2
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 658.296375

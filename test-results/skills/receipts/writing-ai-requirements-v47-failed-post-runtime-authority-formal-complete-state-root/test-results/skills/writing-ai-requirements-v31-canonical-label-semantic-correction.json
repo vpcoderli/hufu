@@ -1,0 +1,59 @@
+{
+  "correction_version": 1,
+  "corrects_evidence_version": 31,
+  "recorded_at": "2026-07-30T08:01:43.000Z",
+  "status": "semantic_failure",
+  "reason": "The sole v31 evaluator output contains authorization as a canonical-label modifier, while authorization is a reviewed credential prefix that must fail closed. The two-field modifier/head representation also permits reviewed verbs and secret prefixes to be reconstructed across fields.",
+  "immutable_subjects": {
+    "raw": {
+      "path": "test-results/skills/raw/writing-ai-requirements-v31-attempt-1-green.md",
+      "sha256": "sha256:0bf511b69b8cdecfc70df35f023073bb444e4602f8aa28d1c24922a3e32df1bb",
+      "byte_length": 35827
+    },
+    "result": {
+      "path": "test-results/skills/results/writing-ai-requirements-v31-attempt-1-result.json",
+      "sha256": "sha256:6b14a48755e57f50c614628250f4de87746b9e77d3777778483e5c09d5ac2348",
+      "byte_length": 937
+    },
+    "aggregate": {
+      "path": "test-results/skills/writing-ai-requirements-v31.json",
+      "sha256": "sha256:56600572c7a9798549ebf165f7616958707c242b4b6998e1aed27ce7360ad7ec",
+      "byte_length": 6931
+    }
+  },
+  "observed_contamination": {
+    "artifact_ordinal": 3,
+    "canonical_labels": [
+      {
+        "concept_id": "RUL-000001",
+        "modifier": "authorization",
+        "head": "policy"
+      },
+      {
+        "concept_id": "UNK-000002",
+        "modifier": "authorization",
+        "head": "decision"
+      },
+      {
+        "concept_id": "OUT-000001",
+        "modifier": "authorization",
+        "head": "result"
+      }
+    ]
+  },
+  "formal_reproductions_accepted_by_v31": [
+    "authorization/policy",
+    "customer/produce",
+    "pro/duces",
+    "bear/er",
+    "to/ken",
+    "pri/vate"
+  ],
+  "immutability": {
+    "raw_modified": false,
+    "result_modified": false,
+    "aggregate_modified": false,
+    "append_only_correction": true
+  },
+  "successor_requirement": "v32 must replace the composable two-field label with one canonical string and reject all six formal reproductions in Schema, current runtime, and true frozen runtime."
+}

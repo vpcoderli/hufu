@@ -1,0 +1,62 @@
+{
+  "correction_version": 27,
+  "corrects_evidence_version": 26,
+  "recorded_at": "2026-07-29T06:52:29.000Z",
+  "capture_status": "original_v26_red_preserved",
+  "original_replay_status": "nonreplayable_item_6_path_binding",
+  "successor_replay_status": "replayable_original_semantic_failure",
+  "historical_files_modified": 0,
+  "history_policy": "The v25 and v26 evidence, corrections, invocations, raw output, snapshots, and tests remain immutable. This append-only successor corrects only the v26 RED replayability claim and reindexes the exact original v25 matrix bytes at an immutable snapshot path.",
+  "corrected_records": {
+    "v26_red": {
+      "path": "test-results/skills/writing-ai-requirements-v26-red.json",
+      "sha256": "sha256:3219f6ea83057031838210de05d63490aefd3092bbd7223ed0a96a973b1f0a55",
+      "byte_length": 5373
+    },
+    "v25_atomic_protocol_correction": {
+      "path": "test-results/skills/writing-ai-requirements-v25-atomic-protocol-correction.json",
+      "sha256": "sha256:ecb996c2fc4fea93133f5c1e6f810c2ecad85b8ef28d741106f5f15f1d730cf0",
+      "byte_length": 5224
+    }
+  },
+  "defect": {
+    "item": 6,
+    "description": "The original v26 RED test read invocation.matrix_test. That invocation correctly captured the then-current path tests/contracts/writing-ai-requirements-v25-clause-protocol.test.mjs, but later current-contract migration changed the bytes at that mutable path. Stable metadata validation therefore fails before the intended item-6 semantic assertion.",
+    "contradiction_corrected": "The earlier correction called the capture valid while the v26 RED record called the whole command replayable. The capture remains historically valid; the original command is not replayable at its original mutable matrix path."
+  },
+  "reindex": {
+    "original_path": "tests/contracts/writing-ai-requirements-v25-clause-protocol.test.mjs",
+    "snapshot_path": "test-results/skills/snapshots/writing-ai-requirements-v25-clause-protocol-matrix.test.mjs",
+    "sha256": "sha256:7f3f73746ee7a3b87ac4c20de5b930f6a3868a08d0764bc4206ffc2689f81064",
+    "byte_length": 12731,
+    "mtime_ms": 1785287634459.2063,
+    "mtime": "2026-07-29T01:13:54.459Z",
+    "byte_identity": "exact_original_bytes"
+  },
+  "successor_replay": {
+    "command": "node --test test-results/skills/snapshots/writing-ai-requirements-v26-red-v25-protocol-replay.test.mjs",
+    "test": {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v26-red-v25-protocol-replay.test.mjs",
+      "sha256": "sha256:25b730cc52b092ba3a6a77fcb3be77c06e573c020463ee51894be1373deabdb4",
+      "byte_length": 18773,
+      "mtime_ms": 1785307816717.8337
+    },
+    "exit_code": 1,
+    "tests": 6,
+    "passed": 0,
+    "failed": 6,
+    "cancelled": 0,
+    "skipped": 0,
+    "todo": 0,
+    "path_or_hash_failures": 0,
+    "semantic_failures": 6,
+    "observations": {
+      "unknown_technology_wrong_accepts": 280,
+      "adjacent_proposition_wrong_accepts": 112,
+      "legacy_declaration_runtime_wrong_accepts": 14,
+      "structural_acceptance_set_defects": 4,
+      "marker_order_wrong_rejects": 14,
+      "mutable_helper_import_detected": true
+    }
+  }
+}

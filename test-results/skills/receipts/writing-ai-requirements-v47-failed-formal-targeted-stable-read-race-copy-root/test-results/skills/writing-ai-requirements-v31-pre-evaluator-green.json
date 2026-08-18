@@ -1,0 +1,53 @@
+{
+  "evidence_version": 31,
+  "recorded_at": "2026-07-29T12:52:22.000Z",
+  "status": "green_before_sole_evaluator",
+  "semantic_contract": {
+    "machine_schema_version": "3.4",
+    "frontmatter_schema_version": "1.0",
+    "strict_recursive_descent_json": true,
+    "decoded_duplicate_keys_rejected": true,
+    "duplicate_diagnostic_leaks_key_or_value": false,
+    "canonical_label_exact_modifier_head": true,
+    "canonical_label_max_words": 2,
+    "runtime_form_scans": ["visible-space", "underscore", "compact"],
+    "visible_label_uniqueness": true,
+    "inherited_graph_source_map_quality_security": true
+  },
+  "authority": {
+    "current_version": 31,
+    "frozen_inputs": 10,
+    "runtime_modules": 8,
+    "frozen_runtime_record_sha256": "sha256:2ccafcc1abc58ce157f5c1c9721ba2de15744b384c36bf034464cccd224d6d73",
+    "replay_verifier_sha256": "sha256:895aa510e1df13c7848b333b1b7cf810f22ff9efaae78d9a0b47aa5b2aa7cbd8",
+    "historical_authority_versions": [25, 26, 27, 28, 29, 30],
+    "mutable_helper_historical_authorities": 0
+  },
+  "verification": {
+    "focused_tests": 179,
+    "focused_pass": 179,
+    "focused_fail": 0,
+    "focused_skipped": 0,
+    "focused_todo": 0,
+    "matrix_tests": 9,
+    "matrix_pass": 9,
+    "security_tests": 6,
+    "security_pass": 6,
+    "dead_history_tests": 4,
+    "dead_history_pass": 4,
+    "full_tests": 670,
+    "full_pass": 665,
+    "full_fail": 5,
+    "full_expected_future_skill_enoent": 5,
+    "unexpected_full_failures": 0,
+    "full_skipped": 0,
+    "full_todo": 0,
+    "skill_words": 665
+  },
+  "history": {
+    "v30_red_stable_rebound": {"tests": 6, "pass": 2, "fail": 4},
+    "v31_immutable_production_red": {"tests": 7, "pass": 2, "fail": 5},
+    "v30_prestart_successor_correction_sha256": "sha256:f251144a1c81e5bb03f5c9eff2b13aafd5afd275912977a9edd3b5f02dbc0fc3",
+    "immutable_evaluator_evidence_modified": 0
+  }
+}

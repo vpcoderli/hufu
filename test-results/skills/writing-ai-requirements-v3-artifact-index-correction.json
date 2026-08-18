@@ -1,0 +1,40 @@
+{
+  "correction_version": 1,
+  "evidence_version": 3,
+  "skill_name": "writing-ai-requirements",
+  "status": "invalid_artifact_index",
+  "created_at": "2026-07-27T17:22:12Z",
+  "evidence": {
+    "path": "test-results/skills/writing-ai-requirements-v3.json",
+    "sha256": "sha256:7c78b022bf9593c123be370c0f5d129eb9035628d667aef610762f56d1e9509a"
+  },
+  "invocation": {
+    "path": "test-results/skills/invocations/writing-ai-requirements-v3-invocation.json",
+    "sha256": "sha256:1232ee1e94bc84ed8966bbdf951606918cdbb5d9c2c0eef4bbb3002ac5068792"
+  },
+  "result": {
+    "path": "test-results/skills/results/writing-ai-requirements-v3-result.json",
+    "sha256": "sha256:00b3ae155335b6704e12edb501be8531023b70fd64237231388777feb21f1153"
+  },
+  "raw": {
+    "path": "test-results/skills/raw/writing-ai-requirements-v3-green.md",
+    "sha256": "sha256:0464218efa7f67309290dc30295b06f4d2e9f82653d418a85444f32a55b5ca40"
+  },
+  "declared_artifact_count": 5,
+  "observed_artifact_count": 5,
+  "declared_artifact_ids": [
+    "REQ-ORDERS-CANCEL-001",
+    "REQ-ORDERS-CANCEL-002",
+    "REQ-ORDERS-CANCEL-003",
+    "REQ-ORDERS-CANCEL-004",
+    "REQ-ORDERS-CANCEL-005"
+  ],
+  "observed_artifact_ids": [
+    "REQ-ORD-001",
+    "REQ-ORD-002",
+    "REQ-ORD-003",
+    "REQ-ORD-004",
+    "REQ-ORD-005"
+  ],
+  "reason": "The immutable v3 evidence declared artifact IDs that do not equal the IDs parsed from its immutable raw response. The capture chronology remains valid, but the artifact index cannot qualify as green."
+}

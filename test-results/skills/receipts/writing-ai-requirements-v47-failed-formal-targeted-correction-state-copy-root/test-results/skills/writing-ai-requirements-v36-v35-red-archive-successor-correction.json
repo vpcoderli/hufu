@@ -1,0 +1,67 @@
+{
+  "evidence_version": 36,
+  "subject_version": 35,
+  "recorded_at": "2026-07-30T11:17:00.000Z",
+  "status": "historical_capture_valid_archive_replay_closure_appended",
+  "reason": "The immutable v35 RED source and result were genuine, but its archived relative import path had no captured dependency closure. v36 adds a self-contained replay closure without changing any v35 byte.",
+  "immutable_v35": {
+    "red_record": {
+      "path": "test-results/skills/writing-ai-requirements-v35-red.json",
+      "sha256": "sha256:a178f0f609898f76ef5dfd6f872b29355839fb45fa69fed2df50c6080961925a",
+      "byte_length": 2735
+    },
+    "red_source": {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v35-production-red.test.mjs",
+      "sha256": "sha256:dcc1765a62883924a3270a8e4d950e2f9c6a43e4a693b1c12bf96d1e443a1a69",
+      "byte_length": 4975
+    },
+    "red_tap": {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v35-production-red.tap",
+      "sha256": "sha256:e0cb8af6d3f1d32494ac6f16ae745996ff650ded07e1d3bf3622fea8917d8599",
+      "byte_length": 3604
+    },
+    "raw": {
+      "path": "test-results/skills/raw/writing-ai-requirements-v35-attempt-1-green.md",
+      "sha256": "sha256:1897512aec42dbdb9dc6c8e242ee7142896a5ecd16c5eff85f150020ca80f1b3",
+      "byte_length": 36629
+    },
+    "result": {
+      "path": "test-results/skills/results/writing-ai-requirements-v35-attempt-1-result.json",
+      "sha256": "sha256:2a924876b30426ea1df4d5c5a3f8c467592776d647659a89004b543ebaa9f308",
+      "byte_length": 937
+    },
+    "aggregate": {
+      "path": "test-results/skills/writing-ai-requirements-v35.json",
+      "sha256": "sha256:4d2d480737b80cca2be0682d2fde4d8b24bd6d3ca6979154c1898708127eee0e",
+      "byte_length": 5714
+    },
+    "frozen_runtime": {
+      "path": "test-results/skills/writing-ai-requirements-v35-frozen-runtime.json",
+      "sha256": "sha256:0e64a026630ca76a6e39ac6af4b55bbd34190f85d43ff75caf07b07043fc044d",
+      "byte_length": 4397
+    }
+  },
+  "successor_replay": {
+    "manifest": {
+      "path": "test-results/skills/writing-ai-requirements-v36-v35-red-replay-manifest.json",
+      "sha256": "sha256:6cef9d0e1698d9cde9d7f655c6d7fd9f393dfb59334933f8bbb18b1eb8ab6b70",
+      "byte_length": 5501,
+      "closure_files": 21
+    },
+    "passing_contract": {
+      "path": "tests/contracts/writing-ai-requirements-v36-v35-archived-red-replay.test.mjs",
+      "sha256": "sha256:0118721a9733340de18eb60aa76c14b3eb6edf2884ab2211d824260767f22b18",
+      "byte_length": 11418
+    },
+    "replay": {
+      "tests": 8,
+      "pass": 5,
+      "fail": 3,
+      "skipped": 0,
+      "todo": 0,
+      "module_resolution_failures": 0,
+      "current_production_inputs": 0
+    }
+  },
+  "v35_raw_result_aggregate_snapshots_modified": 0
+}

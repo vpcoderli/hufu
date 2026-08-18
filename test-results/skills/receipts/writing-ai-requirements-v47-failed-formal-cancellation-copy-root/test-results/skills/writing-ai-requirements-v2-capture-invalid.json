@@ -1,0 +1,23 @@
+{
+  "evidence_version": 2,
+  "skill_name": "writing-ai-requirements",
+  "evaluated_capture": "v2",
+  "status": "capture_invalid",
+  "reason": "The v2 evidence has no controller-prepared invocation envelope and its recorded_started_at precedes the filesystem mtimes of its frozen request and snapshots, so fresh no-context provenance is not auditable.",
+  "v2_evidence": {
+    "path": "test-results/skills/writing-ai-requirements-v2.json",
+    "sha256": "sha256:ccd4cfd735c5a4b38de93b8004f1ba0049c69547e7acbe76cc41903774304cc7"
+  },
+  "v2_raw": {
+    "path": "test-results/skills/raw/writing-ai-requirements-v2-green.md",
+    "sha256": "sha256:0032564f56e23ed8beb57d4d17fced5c1a6b5a644e1502252b3b8dd328e59ebc"
+  },
+  "recorded_started_at": "2026-07-27T16:43:00Z",
+  "observed_prestart_file_mtimes": {
+    "request": "2026-07-27T16:50:58Z",
+    "skill_snapshot": "2026-07-27T16:50:46Z",
+    "schema_snapshot": "2026-07-27T16:50:46Z",
+    "validator_snapshot": "2026-07-27T16:50:46Z"
+  },
+  "preserved_v2_bytes": true
+}

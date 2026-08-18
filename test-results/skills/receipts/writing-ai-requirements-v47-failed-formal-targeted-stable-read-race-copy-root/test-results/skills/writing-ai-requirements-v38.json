@@ -1,0 +1,119 @@
+{
+  "evidence_version": 38,
+  "recorded_at": "2026-07-31T01:24:30.000Z",
+  "status": "deterministic_isolated_replay_successor_green",
+  "v37_final_seal": {
+    "path": "test-results/skills/writing-ai-requirements-v38-v37-final-seal.json",
+    "sha256": "sha256:096c81ee1f2bdb10ce5fb542d28c6b86142b89ea322fc65abb5a0294375ee383",
+    "byte_length": 13313,
+    "files": 62,
+    "modified_after_seal": 0
+  },
+  "design": {
+    "path": "docs/superpowers/specs/2026-07-31-writing-ai-requirements-v38-isolated-red-replay-design.md",
+    "sha256": "sha256:f09ca64c19d61a20ce1696aab164e2c04693c3de7938cf1b1c2d5bdcdcc8b327",
+    "byte_length": 4502
+  },
+  "plan": {
+    "path": "docs/superpowers/plans/2026-07-31-writing-ai-requirements-v38.md",
+    "sha256": "sha256:472f99851e28a49d622b802df891718f08fd4a46446459ff04f0c82d40248ffb",
+    "byte_length": 2668
+  },
+  "red": {
+    "record": {
+      "path": "test-results/skills/writing-ai-requirements-v38-red.json",
+      "sha256": "sha256:d5ef830766e6d95e29ecb2f1d799b1a21cdababc1af22620cd4f21dc39217a85",
+      "byte_length": 2183
+    },
+    "tap": {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v38-successor-red.tap",
+      "sha256": "sha256:072e1a713ac5105ddf9f676211d995bfac961fd08b431dc61858bb50b727e539",
+      "byte_length": 4752
+    },
+    "pre_green_contract_sha256": "sha256:287f99ee3a800b7b626916f56747d643e211a5ce95d9baf586b6d4ba87556c64",
+    "counts": {
+      "tests": 4,
+      "pass": 0,
+      "fail": 4,
+      "skipped": 0,
+      "todo": 0
+    },
+    "proved_missing": [
+      "fresh temporary replay root",
+      "relative_import_closure validation",
+      "manifest-bound byte copy",
+      "copied-root cwd"
+    ]
+  },
+  "sealed_v37_archive": {
+    "manifest_sha256": "sha256:117da9463ced35228cac2b2449a875725f31885f4b5a359af934444e452dd5af",
+    "manifest_byte_length": 4257,
+    "predecessor_contract_sha256": "sha256:d04047230496afa0b8091e150402587b9305a6f2098a869df1a21e5c00c508d0",
+    "archive_files": 7,
+    "archive_modules": 5,
+    "relative_import_edges": 4,
+    "archive_bytes_modified": 0
+  },
+  "green": {
+    "helper": {
+      "path": "tests/helpers/writing-ai-requirements-v38-isolated-red-replay.mjs",
+      "sha256": "sha256:b85c67bba09c3e98dda0d66d7f9b03067444b0eb43947a7d33f7e2172f0236bb",
+      "byte_length": 18708
+    },
+    "contract": {
+      "path": "tests/contracts/writing-ai-requirements-v38-isolated-red-replay.test.mjs",
+      "sha256": "sha256:d9fa4243db0b08639b410465617b675816edc95eb02b79201e571dca7e403455",
+      "byte_length": 8641
+    },
+    "archive_files_copied": 7,
+    "archive_modules_validated": 5,
+    "relative_import_edges_validated": 4,
+    "stable_o_nofollow_reads": true,
+    "exact_file_and_directory_tree": true,
+    "workspace_archive_used_as_cwd": false,
+    "current_production_inputs_copied": 0,
+    "temporary_root_removed": true,
+    "nested_replay": {
+      "tests": 20,
+      "pass": 1,
+      "fail": 19,
+      "skipped": 0,
+      "todo": 0
+    },
+    "adversarial_rejections": [
+      "missing import edge",
+      "extra import edge",
+      "missing importer",
+      "unrecorded import target",
+      "absolute file path",
+      "traversal file path",
+      "duplicate file path",
+      "current production decoy",
+      "symlink"
+    ]
+  },
+  "evaluator": {
+    "required": false,
+    "attempts": 0,
+    "fork_turns_none_attempts": 0,
+    "reason": "The defect is deterministic controller-side filesystem provenance and process isolation; no Skill, scenario, Machine Requirements, or generated response changes, and a language-model response cannot prove the child process cwd."
+  },
+  "verification": {
+    "expected_targeted": {
+      "tests": 125,
+      "pass": 125,
+      "fail": 0,
+      "skipped": 0,
+      "todo": 0
+    },
+    "expected_final_full": {
+      "tests": 920,
+      "pass": 915,
+      "fail": 5,
+      "expected_future_skill_enoent": 5,
+      "unexpected_failures": 0,
+      "skipped": 0,
+      "todo": 0
+    }
+  }
+}

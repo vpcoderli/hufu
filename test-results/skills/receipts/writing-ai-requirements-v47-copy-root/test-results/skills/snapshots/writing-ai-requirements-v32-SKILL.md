@@ -1,0 +1,150 @@
+---
+name: writing-ai-requirements
+description: Use when software goals lack approved, testable machine requirements.
+---
+
+# Writing AI Requirements
+
+## Skill Contract
+
+```yaml
+skill_contract: {"reads":["approved user goal and task boundary","valid Project Profile",".ai-sdlc/manifest.json","schemas/requirements.schema.json"],"preconditions":["Project Profile is valid","Requirements root and artifact path resolve canonically"],"writes":[".ai-sdlc/artifacts/REQ-<AAA>-<NNN>.md"],"validators":["artifact-graph register <root> <absolute-artifact-path>","artifact-graph validate <root>","artifact-graph route <root>","artifact-graph approve <root> <artifact-id> <actor> <reason>"],"on_success":"register approval-required requirements, validate, route to approval, and stop","on_failure":"preserve blockers or report tool failure; do not perform downstream work","next_state":"Requirements approval gate"}
+```
+
+This cross-runtime core governs Codex, Claude, Gemini, and other coding
+agents. Adapters translate discovery and invocation syntax only; they never change
+artifact semantics, gate order, or validation.
+
+## Requirements Contract
+
+Use the exact ten-key frontmatter envelope:
+
+```yaml
+schema_version: "1.0"
+artifact_id: REQ-<AAA>-<NNN>
+artifact_type: requirements
+project_id: <manifest-project-id>
+status: approval-required
+depends_on: ["PROF-SYS-001"]
+satisfies: []
+verified_by: []
+implemented_by: []
+supersedes: []
+```
+
+Emit exactly one `## Machine Requirements` fenced JSON block conforming to
+`schemas/requirements.schema.json`; Machine `schema_version` is `"3.5"`.
+Exact root keys are `schema_version`, `artifact_type`, `concept_catalog`,
+`goals`, `non_goals`, `global_constraints`, `terminology`, `assumptions`,
+`blocking_questions`, and `requirements`. Human explanations stay outside
+Machine Requirements. Explicit acceptance and non-goals are required.
+Earlier versions fail closed.
+
+The raw JSON parser rejects an invalid token, invalid Unicode surrogate,
+trailing input, or duplicate object key at any nesting before validation.
+Its duplicate error is fixed and never includes the key or value. Do not
+depend on last-key-wins behavior.
+
+Every proposition frame has exactly `semantic_classification`, `subject`,
+`predicate`, `object`, `qualifiers`, `source_state`, and `source_refs`.
+Frame and qualifier references are one ID string.
+
+### Catalog and frame example
+
+```json
+{
+  "catalog_entry": {
+    "concept_kind": "request",
+    "canonical_label": "cancellation_request",
+    "source_state": "approved",
+    "source_refs": [{"kind": "scenario", "source_id": "SCN-000001"}]
+  },
+  "frame": {
+    "semantic_classification": "product_behavior",
+    "subject": "RQS-000001",
+    "predicate": {"lemma": "produces", "polarity": "positive"},
+    "object": "OUT-000001",
+    "qualifiers": [],
+    "source_state": "approved",
+    "source_refs": [{"kind": "scenario", "source_id": "SCN-000001"}]
+  }
+}
+```
+
+`concept_catalog` is authoritative. IDs use
+`ACT|ENT|STA|EVT|MET|VAL|RUL|RQS|OUT|UNK|RDX` plus six ASCII digits.
+Each catalog value has exactly `concept_kind`, `canonical_label`,
+`source_state`, and `source_refs`. `canonical_label` is one lowercase ASCII
+noun string with one or two segments:
+`^[a-z][a-z0-9]{0,31}(?:_[a-z][a-z0-9]{0,31})?$`. It has no `modifier`,
+`head`, token array, or lexical metadata. Reject grammar connectors,
+predicate/common verb forms, reviewed technology aliases, secret prefixes,
+punctuation, Unicode, secrets, URLs, and credentials. Schema checks both
+segments and the compact string so splitting a forbidden word at `_` cannot
+evade validation. Runtime sanitizes and scans the raw underscore,
+underscore-to-space, and underscore-removed compact forms for technology,
+verbs, and secret prefixes. Label uniqueness uses only the canonical string.
+
+Source kind and prefix correspond: `observed/OBS`, `approved/APR`,
+`scenario/SCN`, `profile/PRF`, then six digits. `source_refs` is nonempty and unique.
+Identity-keyed maps never repeat their key inside values; empty maps are `{}`.
+
+Schema validates structure and closed local fields. Runtime resolves the concept graph and
+also rejects dangling, wrong-kind, unused catalog entries,
+unsafe labels, or a duplicate canonical label. Both layers must pass.
+
+Field-local predicates remain closed: goals use
+`product_behavior|product_state|product_rule`; non-goals use negative
+`non_goal`; definitions use `definition/defines`; uncertainty uses
+`assumption/assumes` and `question/requires_resolution`; requirements use
+`actor/acts_as`, `precondition/exists|requires|is`, `trigger/initiates`,
+`outcome/produces|reports|preserves`, and
+`failure_behavior/reports|preserves|rejects`. Acceptance reuses those fields.
+Qualifiers are only `scope`, `cardinality`, `comparison`, `condition`, or
+`temporal`. A condition embeds ID-only `subject`, `operator`, and `object`; a
+temporal qualifier embeds one event ID.
+
+Each Requirement has `quality: null | one closed node`; target and measurement
+stay in that same node.
+
+### Quality example
+
+```json
+{
+  "kind": "quality",
+  "quality_id": "QLT-000001",
+  "target": "OUT-000001",
+  "attribute": "response_time",
+  "operator": "<=",
+  "threshold": 250,
+  "unit": "milliseconds",
+  "measurement": {
+    "start_event": "EVT-000001",
+    "end_event": "EVT-000002",
+    "load_value": 100,
+    "load_unit": "requests_per_second",
+    "population": "RQS-000001",
+    "percentile": 95
+  },
+  "source_state": "approved",
+  "source_refs": [{"kind": "scenario", "source_id": "SCN-000001"}]
+}
+```
+
+For multiple quality attributes, use separate Requirement artifacts.
+`requirement_id` equals frontmatter `artifact_id`. Arrays are ordinary and
+dense; runtime requires ordinary prototypes and exact ordinary own data
+properties. Descriptor hardening is runtime-only.
+
+## Write, Register, Validate, Route
+
+Resolve canonical absolute root and artifact paths. Registration and approval
+verify stable artifact/profile bytes, content hash, inode, canonical path, and symlink status.
+
+1. Write only the artifact; never edit Manifest status.
+2. Register each artifact with `artifact-graph register`.
+3. Run `artifact-graph validate`.
+4. Run `artifact-graph route` and stop at approval.
+
+Approve only with explicit actor and reason, then route again. Approval does
+not authorize coding. For simulation, emit one artifact and run no command.

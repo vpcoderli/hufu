@@ -1,0 +1,92 @@
+{
+  "evidence_version": 33,
+  "recorded_at": "2026-07-30T09:10:00.000Z",
+  "status": "green_before_sole_evaluator",
+  "semantic_contract": {
+    "machine_schema_version": "3.6",
+    "frontmatter_schema_version": "1.0",
+    "canonical_label_type": "string",
+    "canonical_label_pattern": "^[a-z][a-z0-9]{0,31}(?:_[a-z][a-z0-9]{0,31})?$",
+    "canonical_label_max_segments": 2,
+    "composable_label_metadata": false,
+    "closed_reviewed_policy": true,
+    "arbitrary_unknown_label_recognition_claimed": false,
+    "generated_verb_forms": [
+      "base",
+      "third_person_singular",
+      "past",
+      "gerund"
+    ],
+    "catalog_label_source_state": "approved",
+    "catalog_label_requires_approved_apr_ref": true,
+    "label_approval_resolves_product_semantics": false,
+    "strict_recursive_descent_json": true,
+    "decoded_duplicate_keys_rejected": true,
+    "inherited_graph_source_map_quality_security": true
+  },
+  "generation": {
+    "policy_sha256": "sha256:c672d37111548ef1e0516d002d7ad4e004909854ff12c6cb471153074ae82f1b",
+    "generator_sha256": "sha256:0960ce0b6fff29dd8e78c68059b5f5d148c218acae8647bd336297d5fb7f372b",
+    "generated_consumers": 2,
+    "exact_policy_sha256_embedded": true,
+    "generator_check_passed": true
+  },
+  "authority": {
+    "current_version": 33,
+    "frozen_inputs": 10,
+    "runtime_modules": 8,
+    "generation_sources": 2,
+    "frozen_runtime_record_sha256": "sha256:f822a84124fdfaccded856ed17c412fdfc3ee2d31850e91985cb90e1d960a249",
+    "replay_verifier_sha256": "sha256:30e987b5dc360818a6c4ceec804f1e84a4c2202c64fefca12a425498081d9681",
+    "historical_authority_versions": [
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "mutable_helper_historical_authorities": 0
+  },
+  "verification": {
+    "focused_tests": 71,
+    "focused_pass": 71,
+    "focused_fail": 0,
+    "focused_skipped": 0,
+    "focused_todo": 0,
+    "v33_matrix_tests": 10,
+    "v33_matrix_pass": 10,
+    "v33_security_tests": 6,
+    "v33_security_pass": 6,
+    "v33_generated_policy_tests": 7,
+    "v33_generated_policy_pass": 7,
+    "v33_dead_history_tests": 4,
+    "v33_dead_history_pass": 4,
+    "full_tests": 740,
+    "full_pass": 735,
+    "full_fail": 5,
+    "full_expected_future_skill_enoent": 5,
+    "unexpected_full_failures": 0,
+    "full_skipped": 0,
+    "full_todo": 0,
+    "skill_words": 685
+  },
+  "history": {
+    "v32_semantic_correction_sha256": "sha256:0191bc148581a89114eba04daba8ec393d3a1057380fb9f9f4edb089663fc725",
+    "v31_v33_successor_correction_sha256": "sha256:361a49cfb6f0fee7e0501402ae36195ba6d41a561db20aaf0ae2fe5f435ef72e",
+    "v32_v33_successor_correction_sha256": "sha256:f17e2afbb3da6d7cdcef2310eff26b0a0d84965d093bea1c4cd12f931a7221ab",
+    "v33_immutable_production_red": {
+      "tests": 81,
+      "pass": 6,
+      "fail": 75
+    },
+    "historical_evaluator_evidence_modified": 0
+  },
+  "evaluator": {
+    "attempts_started": 0,
+    "expected_attempts": 1,
+    "expected_artifacts": 5
+  }
+}

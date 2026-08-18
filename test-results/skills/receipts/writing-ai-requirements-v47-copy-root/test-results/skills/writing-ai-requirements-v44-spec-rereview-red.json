@@ -1,0 +1,62 @@
+{
+  "evidence_version": 44,
+  "recorded_at": "2026-07-31T05:37:51.000Z",
+  "status": "formal_spec_rereview_corrections_red",
+  "immutable_predecessor_seal": {
+    "path": "test-results/skills/writing-ai-requirements-v44-v43-final-seal.json",
+    "sha256": "sha256:9d817f5c4d01fe0b3d004bd1c5d770f804ec74cc37c321aaba9ecf7fc777684e",
+    "byte_length": 5199
+  },
+  "probe_capture_red": {
+    "command": "node --test --test-reporter=tap --test-name-pattern='v44 binds genuine consistency RED and the 156-capture probe' tests/contracts/writing-ai-requirements-v44-isolated-semantic-protocol.test.mjs",
+    "tests": 1,
+    "pass": 0,
+    "fail": 1,
+    "failure_name": "v44 binds genuine consistency RED and the 156-capture probe",
+    "failure_type": "testCodeFailure",
+    "error_code": "ERR_TEST_FAILURE",
+    "error_name": "TypeError",
+    "error_message": "Cannot read properties of undefined (reading 'length')",
+    "root_cause": "the prior prototype asserted 156 captures but persisted no captures array"
+  },
+  "lane_cleanup_red": {
+    "command": "node --test --test-reporter=tap --test-name-pattern='v44 detects runtime identity drift and fixed lane failures leave no replay roots' tests/contracts/writing-ai-requirements-v44-isolated-semantic-protocol.test.mjs",
+    "tests": 1,
+    "pass": 0,
+    "fail": 1,
+    "failure_name": "tests/contracts/writing-ai-requirements-v44-isolated-semantic-protocol.test.mjs",
+    "failure_type": "testCodeFailure",
+    "error_code": "ERR_TEST_FAILURE",
+    "error_name": "SyntaxError",
+    "error_message": "The requested module does not provide an export named exerciseV44FixedLaneFailureForContract",
+    "root_cause": "the prior helper exposed no fixed data-only entry that enters the invocation parent and fails each child path"
+  },
+  "second_formal_spec_rereview_red": {
+    "recorded_at": "2026-07-31T05:57:10.000Z",
+    "capture_projection": {
+      "command": "node --test --test-reporter=tap --test-name-pattern='v44 binds genuine consistency RED and the 156-capture probe' tests/contracts/writing-ai-requirements-v44-isolated-semantic-protocol.test.mjs",
+      "tests": 1,
+      "pass": 0,
+      "fail": 1,
+      "failure_type": "testCodeFailure",
+      "error_code": "ERR_ASSERTION",
+      "error_name": "AssertionError",
+      "root_cause": "event_sequence persisted only event type strings, so failure names could not be bound to the exact test:fail index and the prior raw-field contract remained permissive"
+    },
+    "dynamic_cleanup_aggregate": {
+      "command": "node --test --test-reporter=tap --test-name-pattern='v44 aggregate binds' tests/contracts/writing-ai-requirements-v44-isolated-semantic-protocol.test.mjs",
+      "tests": 1,
+      "pass": 0,
+      "fail": 1,
+      "failure_type": "testCodeFailure",
+      "error_code": "ENOENT",
+      "error_name": "Error",
+      "root_cause": "no dynamic aggregate refresh program existed, so the prior aggregate contained copied cleanup receipts and a recorded_at earlier than bound artifact mtimes"
+    }
+  },
+  "green_state_at_red": {
+    "complete_capture_records": 0,
+    "fixed_lane_failure_points": 0,
+    "aggregate_rebound": false
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "correction_version": 26,
+  "corrects_evidence_version": 25,
+  "recorded_at": "2026-07-29T02:10:38.419Z",
+  "capture_status": "historical_observation_preserved",
+  "replay_status": "valid_frozen_v25_capture_with_semantic_defects",
+  "historical_files_modified": 0,
+  "history_policy": "The v25 invocation, raw, result, evidence, snapshots, requests, scenarios, and prior corrections remain immutable. This append-only record corrects the interpretation of that valid capture and v26 replays the exact captured bytes.",
+  "v25_evidence": {
+    "path": "test-results/skills/writing-ai-requirements-v25.json",
+    "sha256": "sha256:85552d3a4e71c69a2b21ad7908d2937202738f6f3a9a9723c331f2e8419c59cb",
+    "byte_length": 8833,
+    "mtime_ms": 1785289065847.1257,
+    "mtime": "2026-07-29T01:37:45.847Z"
+  },
+  "frozen_v25_sources": {
+    "skill": {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v25-SKILL.md",
+      "sha256": "sha256:cc233597df1205342058adee6b22d6c0e69c4706dbc33b0e64accc5d917321d9",
+      "byte_length": 7023
+    },
+    "schema": {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v25-schema.json",
+      "sha256": "sha256:6563ad2ebc91be45ca509fd64b8020f2649c807f93e6ec12de1ca34aa7b882d9",
+      "byte_length": 8936
+    },
+    "validator": {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v25-validator.mjs",
+      "sha256": "sha256:5cb762b698015d8ea841396a9964babb4435bbf73c611eaa4fd4f873afafa8e9",
+      "byte_length": 57559
+    },
+    "replay_verifier": {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v25-replay-verifier.mjs",
+      "sha256": "sha256:1bc63074152ffa4451583fbc3ff13142d12129ce0b3f729eb4d79b9ea215582a",
+      "byte_length": 20787
+    },
+    "matrix_test": {
+      "path": "tests/contracts/writing-ai-requirements-v25-clause-protocol.test.mjs",
+      "sha256": "sha256:7f3f73746ee7a3b87ac4c20de5b930f6a3868a08d0764bc4206ffc2689f81064",
+      "byte_length": 12731
+    }
+  },
+  "formal_findings": [
+    {
+      "severity": "high",
+      "finding": "unknown_technology_still_defaults_open",
+      "observed": {
+        "original_probes": 12,
+        "fields": 7,
+        "calls_per_runtime": 84,
+        "wrong_accepts_per_runtime": 56,
+        "adversarial_probes": 12,
+        "adversarial_calls_per_runtime": 84,
+        "adversarial_wrong_accepts_per_runtime": 84,
+        "runtimes": [
+          "captured-current-v25",
+          "true-frozen-v25"
+        ]
+      },
+      "correction": "The v25 ambiguity grammar was not a fail-closed protocol. Casing, exact word count, and recognized relation forms left arbitrary unseen technologies authorized."
+    },
+    {
+      "severity": "high",
+      "finding": "adjacent_unknown_technology_clause_escapes",
+      "observed": {
+        "cases_per_runtime": 98,
+        "wrong_accepts_per_runtime": 56,
+        "runtimes": [
+          "captured-current-v25",
+          "true-frozen-v25"
+        ]
+      },
+      "correction": "Exact-clause declarations did not make each machine prose leaf atomic; adjacent propositions could still escape independently."
+    },
+    {
+      "severity": "high",
+      "finding": "v24_source_refs_declaration_adapter_remains_authorized",
+      "observed": {
+        "fields": 7,
+        "schema_accepts": 0,
+        "current_runtime_accepts": 7,
+        "frozen_runtime_accepts": 7
+      },
+      "correction": "The runtime-only legacy adapter split the Schema/runtime acceptance set and authorized a removed protocol."
+    },
+    {
+      "severity": "medium",
+      "finding": "normalized_duplicate_declarations_split_schema_runtime",
+      "observed": {
+        "cases": [
+          "whitespace-equivalent",
+          "NFKC-equivalent"
+        ],
+        "schema_accepts": 2,
+        "current_runtime_accepts": 0,
+        "frozen_runtime_accepts": 0
+      },
+      "correction": "JSON Schema uniqueItems compares raw JSON while runtime compared normalized path-and-clause keys."
+    },
+    {
+      "severity": "medium",
+      "finding": "canonical_marker_normalization_order_reversed",
+      "observed": {
+        "fields": 7,
+        "current_runtime_accepts": 0,
+        "frozen_runtime_accepts": 0
+      },
+      "correction": "v25 mapped canonical markers before NFKC. The required order is NFKC, marker mapping, trim, then whitespace collapse."
+    },
+    {
+      "severity": "medium",
+      "finding": "frozen_224_call_matrix_used_mutable_helper_import",
+      "observed": {
+        "claimed_calls": 224,
+        "direct_mutable_helper_import": true,
+        "stable_data_url_verifier_load": false
+      },
+      "correction": "The v25 evidence stable-loaded the verifier for policy and lifecycle checks, but the 224-call semantic matrix itself imported the mutable helper."
+    }
+  ],
+  "v26_required_semantics": {
+    "machine_schema_version": "2.0",
+    "protocol": "field-specific closed atomic semantic leaves",
+    "root_semantic_declarations": "forbidden",
+    "current_v1_compatibility": "forbidden",
+    "normalization_order": [
+      "NFKC",
+      "canonical marker mapping",
+      "trim",
+      "whitespace collapse"
+    ],
+    "historical_v1_execution": "immutable per-version frozen verifiers only"
+  }
+}

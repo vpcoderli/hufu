@@ -1,0 +1,83 @@
+{
+  "evidence_version": 32,
+  "recorded_at": "2026-07-30T08:04:36.000Z",
+  "status": "red_before_production",
+  "design": {
+    "machine_schema_version": "3.5",
+    "canonical_label_shape": "one canonical string",
+    "canonical_label_pattern": "^[a-z][a-z0-9]{0,31}(?:_[a-z][a-z0-9]{0,31})?$",
+    "schema_negative_boundaries": [
+      "reviewed segment",
+      "reviewed compact reconstruction"
+    ],
+    "runtime_forms": [
+      "raw underscore",
+      "underscore to space",
+      "underscore removed"
+    ]
+  },
+  "preproduction_v31_identity": {
+    "all_ten_current_inputs_equal_frozen_v31_bytes": true,
+    "schema_sha256": "sha256:2cb99086fd817efc59f22b67c54af17afaf0b13c5c6c2a04099f6ec1f150a6e5",
+    "validator_sha256": "sha256:35d4a534992f2190b730b842a63a459fe2ce9a782713145eb783a44e24ff0f0a",
+    "skill_sha256": "sha256:86f8661a6309b0b757b44f93b5ed8fbf9672c6a304eb4c1850192f27dc738a10",
+    "frozen_runtime_record_sha256": "sha256:2ccafcc1abc58ce157f5c1c9721ba2de15744b384c36bf034464cccd224d6d73",
+    "replay_verifier_sha256": "sha256:895aa510e1df13c7848b333b1b7cf810f22ff9efaae78d9a0b47aa5b2aa7cbd8",
+    "frozen_inputs": 10,
+    "frozen_runtime_modules": 8
+  },
+  "append_only_correction": {
+    "path": "test-results/skills/writing-ai-requirements-v31-canonical-label-semantic-correction.json",
+    "sha256": "sha256:c101e39af392873c957fb30dcc37bed130925e8e1e2163f465d4007c08b7c824",
+    "byte_length": 2094,
+    "v31_raw_result_and_aggregate_modified": false
+  },
+  "immutable_red": {
+    "test": {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v32-production-red.test.mjs",
+      "sha256": "sha256:3aa755f2ee820c8091cba7e4e4f2a754e7535c3d46ad2e1e08f79d03aab215b8",
+      "byte_length": 8127
+    },
+    "tap": {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v32-production-red.tap",
+      "sha256": "sha256:293af42311098af140ec167e6d9826ca599a579d3a05a7a3040b8579e8dea4cc",
+      "byte_length": 20180
+    },
+    "tests": 24,
+    "pass": 3,
+    "fail": 21,
+    "skipped": 0,
+    "todo": 0,
+    "passing_controls": [
+      "exact v31 10/8 authority and correction identity",
+      "strict decoded duplicate-key rejection",
+      "ordinary v31 artifact acceptance"
+    ],
+    "failing_boundaries": {
+      "formal_attacks": 6,
+      "layers_per_attack": 3,
+      "contaminated_raw_layers": 3,
+      "layers": [
+        "Schema",
+        "exact pre-production current v31",
+        "true frozen v31"
+      ]
+    }
+  },
+  "formal_attacks": [
+    "authorization/policy",
+    "customer/produce",
+    "pro/duces",
+    "bear/er",
+    "to/ken",
+    "pri/vate"
+  ],
+  "active_contract_red": {
+    "path": "tests/contracts/writing-ai-requirements-v32-canonical-label.test.mjs",
+    "tests": 7,
+    "pass": 5,
+    "fail": 2,
+    "failure_cause": "schema 3.5 and canonical string are not implemented"
+  },
+  "production_or_skill_modified_before_red": false
+}

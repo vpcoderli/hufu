@@ -1,0 +1,150 @@
+{
+  "evidence_version": 45,
+  "recorded_at": "2026-07-31T06:25:41.664Z",
+  "status": "v44_final_seal_before_append_only_v45",
+  "authority": "content_hash_and_length_only",
+  "selection": {
+    "name_substring": "writing-ai-requirements-v44",
+    "roots": [
+      "docs/superpowers/plans",
+      "docs/superpowers/specs",
+      "test-results/skills",
+      "tests/contracts",
+      "tests/helpers"
+    ],
+    "includes_v44_aggregate": true,
+    "unique_files": 25
+  },
+  "v44_aggregate": {
+    "path": "test-results/skills/writing-ai-requirements-v44.json",
+    "sha256": "sha256:acfef2c9d4f9ece9d4a7850a8425bb3fcd4bf762cfd8083952417e612045106d",
+    "byte_length": 24951
+  },
+  "files": [
+    {
+      "path": "docs/superpowers/plans/2026-07-31-writing-ai-requirements-v44.md",
+      "sha256": "sha256:78457b3df875ec40c6e5465acd9188896ea4e5c89e673314e6443ee2dab2a1e4",
+      "byte_length": 29088
+    },
+    {
+      "path": "docs/superpowers/specs/2026-07-31-writing-ai-requirements-v44-isolated-lanes-design.md",
+      "sha256": "sha256:0d0f52bfa2838ea58e3aeee298ea52faa01efba60a502121e8c5425947682600",
+      "byte_length": 19065
+    },
+    {
+      "path": "test-results/skills/prototypes/writing-ai-requirements-v44-aggregate-refresh.mjs",
+      "sha256": "sha256:024f54a7c8442f8d8ccc0a7885f5cd614cebb29d86db67df3752132474527b9b",
+      "byte_length": 5310
+    },
+    {
+      "path": "test-results/skills/prototypes/writing-ai-requirements-v44-reporter-probe.mjs",
+      "sha256": "sha256:1ecfacca3ffd266a1cec37a1d482f16c4d821de8dadca49b18a38fb4880fa66f",
+      "byte_length": 18270
+    },
+    {
+      "path": "test-results/skills/red-contracts/writing-ai-requirements-v44-v43-failure-semantics-red.test.mjs",
+      "sha256": "sha256:b7390ecea4375b853c8f4d7fa99e5e57268e465447f92d55d85b8b19ccd64566",
+      "byte_length": 5780
+    },
+    {
+      "path": "test-results/skills/red-contracts/writing-ai-requirements-v44-v43-safety-expectation-red.test.mjs",
+      "sha256": "sha256:d5fc5b3a4f3e2267559c4b85ad333126806f1a5f0e29121b32fcc0dd0178ac3a",
+      "byte_length": 1237
+    },
+    {
+      "path": "test-results/skills/red-contracts/writing-ai-requirements-v44-v43-shared-root-red.test.mjs",
+      "sha256": "sha256:0070a6b3a1b9fcce5d1dd6fc5e8b7e861c74164717e166d08c92e10ed4798b26",
+      "byte_length": 2361
+    },
+    {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v44-failure-semantics-red.tap",
+      "sha256": "sha256:038d231e345bc00df179edc1794f859d72a8120d04739ca197153a71615da4ab",
+      "byte_length": 1020
+    },
+    {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v44-node20.0-safety-expectation-red.tap",
+      "sha256": "sha256:40d0d15a424853f4740eb3e308abd41c976a3ed52a7b91ab876876306cf85c8c",
+      "byte_length": 889
+    },
+    {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v44-node20.0-shared-root-red.tap",
+      "sha256": "sha256:2156f04a650e0e9ea69f4f083bc7b84df78ff8bacbc4c2d9c969a53b0482862f",
+      "byte_length": 781
+    },
+    {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v44-node24.14-safety-expectation-red.tap",
+      "sha256": "sha256:26dcf8a65211da67460ef528ada039450130a074e5737db8b8e2ab31f6fb6d13",
+      "byte_length": 1158
+    },
+    {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v44-node24.14-shared-root-red.tap",
+      "sha256": "sha256:f31d534e58e17499bfee575c90f13aa5d1a973f96ad244bd5cd692c056e3ac7d",
+      "byte_length": 797
+    },
+    {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v44-node25.9-safety-expectation-red.tap",
+      "sha256": "sha256:00d49a9cc748c28adaf3586e8cc3dc75c94a12297a4d523ca5e058540f71b4f2",
+      "byte_length": 1159
+    },
+    {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v44-node25.9-shared-root-red.tap",
+      "sha256": "sha256:8279d79d372211a08de6acffbda420685f1f4e8846e4c1528561c53156127200",
+      "byte_length": 796
+    },
+    {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v44-v35-semantic.jsonl",
+      "sha256": "sha256:26a90cc5bd62bad2b9649ce17b5e660607e8541995a2b02b5efecae09ac8b8ea",
+      "byte_length": 1439
+    },
+    {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v44-v36-semantic.jsonl",
+      "sha256": "sha256:6a8f6f16645e80ea4460142b451e70d0ae86e02433ab11989ad40209d2d35ead",
+      "byte_length": 1961
+    },
+    {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v44-v37-semantic.jsonl",
+      "sha256": "sha256:40ac6dbcf4a1085484a31e6e1b0b21641f7a66682100043f62004d1caacb39d7",
+      "byte_length": 4020
+    },
+    {
+      "path": "test-results/skills/writing-ai-requirements-v44-red.json",
+      "sha256": "sha256:5ff9c79e6759c324c121686afb2eac9d818e301a73e176bf46bfbcb7ea167237",
+      "byte_length": 7372
+    },
+    {
+      "path": "test-results/skills/writing-ai-requirements-v44-reporter-prototype.json",
+      "sha256": "sha256:5bf277d0c5e6ed56caf98a937d8fd24d4a1b12e4dd42d7ac65ec7603a02d80b5",
+      "byte_length": 2828723
+    },
+    {
+      "path": "test-results/skills/writing-ai-requirements-v44-spec-rereview-red.json",
+      "sha256": "sha256:bb7ee6a87111cdbc8021a752ac1890115b5e7556e4df52439f92bb89db26da55",
+      "byte_length": 3157
+    },
+    {
+      "path": "test-results/skills/writing-ai-requirements-v44-v43-final-seal.json",
+      "sha256": "sha256:9d817f5c4d01fe0b3d004bd1c5d770f804ec74cc37c321aaba9ecf7fc777684e",
+      "byte_length": 5199
+    },
+    {
+      "path": "test-results/skills/writing-ai-requirements-v44.json",
+      "sha256": "sha256:acfef2c9d4f9ece9d4a7850a8425bb3fcd4bf762cfd8083952417e612045106d",
+      "byte_length": 24951
+    },
+    {
+      "path": "tests/contracts/writing-ai-requirements-v44-isolated-semantic-protocol.test.mjs",
+      "sha256": "sha256:68ce9fc63c62835dbfe9f86fda3d7a6b2309692aca5d198fff0a34aecaaf567a",
+      "byte_length": 42379
+    },
+    {
+      "path": "tests/helpers/writing-ai-requirements-v44-copied-tree.mjs",
+      "sha256": "sha256:a98aedb74c22b6a9d9ac71492c57e8ac12ead29968bb163f5fedc1bed1a06afc",
+      "byte_length": 10133
+    },
+    {
+      "path": "tests/helpers/writing-ai-requirements-v44-isolated-semantic-protocol.mjs",
+      "sha256": "sha256:cd80d55959882d8a9534f5e223385ddc28d18d5518b6cdeb97dc038c631c9dcf",
+      "byte_length": 36377
+    }
+  ]
+}

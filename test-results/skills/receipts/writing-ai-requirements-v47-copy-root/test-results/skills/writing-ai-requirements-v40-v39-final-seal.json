@@ -1,0 +1,59 @@
+{
+  "evidence_version": 40,
+  "recorded_at": "2026-07-31T02:15:04.000Z",
+  "status": "v39_final_seal_before_append_only_v40",
+  "predecessor_chain": {
+    "v38_final_seal_path": "test-results/skills/writing-ai-requirements-v39-v38-final-seal.json",
+    "v38_final_seal_sha256": "sha256:8f9a7008ff4af50886f9bfe9d48cec7e354e5bb531534a3b5c030f8f2f17741b",
+    "v38_sealed_files": 8,
+    "v37_final_seal_path": "test-results/skills/writing-ai-requirements-v38-v37-final-seal.json",
+    "v37_final_seal_sha256": "sha256:096c81ee1f2bdb10ce5fb542d28c6b86142b89ea322fc65abb5a0294375ee383",
+    "v37_sealed_files": 62
+  },
+  "selection": {
+    "all_regular_files_with_path_fragment": "writing-ai-requirements-v39",
+    "unique_files": 8
+  },
+  "files": [
+    {
+      "path": "docs/superpowers/plans/2026-07-31-writing-ai-requirements-v39.md",
+      "sha256": "sha256:40caa42fc0ff36dbbb286b31cadbf55990973d61e8a3c234483770cd57a84fd7",
+      "byte_length": 3677
+    },
+    {
+      "path": "docs/superpowers/specs/2026-07-31-writing-ai-requirements-v39-sealed-child-environment-design.md",
+      "sha256": "sha256:64beb5f56edbd73e259918ee3566b0163fe880018e80dc8d5f3f5c29695684a9",
+      "byte_length": 6590
+    },
+    {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v39-hostile-env-red.tap",
+      "sha256": "sha256:5b035e4cc71812fd5d492077d65eccf051074e77971a4346bfbab4718c612ff4",
+      "byte_length": 4580
+    },
+    {
+      "path": "test-results/skills/writing-ai-requirements-v39-red.json",
+      "sha256": "sha256:3f8737e1f5103ec34fb52eb6c825a6a7514e8067d41128aa9b299c045a6fc41f",
+      "byte_length": 2904
+    },
+    {
+      "path": "test-results/skills/writing-ai-requirements-v39-v38-final-seal.json",
+      "sha256": "sha256:8f9a7008ff4af50886f9bfe9d48cec7e354e5bb531534a3b5c030f8f2f17741b",
+      "byte_length": 2250
+    },
+    {
+      "path": "test-results/skills/writing-ai-requirements-v39.json",
+      "sha256": "sha256:674807df273b7003ea9048b6ff7e2a687c78d92ec11241be8de3f5c7a5903181",
+      "byte_length": 4586
+    },
+    {
+      "path": "tests/contracts/writing-ai-requirements-v39-sealed-child-environment.test.mjs",
+      "sha256": "sha256:6a013a912517e03ab524ff196a45d2c69ba25806b0326bd1d8bac648a22de459",
+      "byte_length": 13441
+    },
+    {
+      "path": "tests/helpers/writing-ai-requirements-v39-sealed-child-environment.mjs",
+      "sha256": "sha256:c4852da42126703d5ce70d1e6fc64daf6315d1f2465b00d45f930180eaba40dd",
+      "byte_length": 27724
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "protocol": "ai-sdlc-v47-failed-formal-run-v1",
+  "status": "rolled_back_before_artifact_seal",
+  "failed_stage": "runtime_node_24_14_1",
+  "diagnosis": {
+    "kind": "non_reproducible_fail_closed_runtime_wrapper_rejection",
+    "completed_categories_before_rollback": 12,
+    "completed_through": "runtime_node_24_0_0",
+    "failed_runtime": "24.14.1",
+    "captured_executable": "/Users/sakya/.npm/_npx/f259af681af0b764/node_modules/node/bin/node",
+    "exact_tap_reproduction": {
+      "status": 0,
+      "tests": 119,
+      "pass": 119,
+      "fail": 0,
+      "duration_ms": 57126.66875
+    },
+    "isolated_collector_command_reproduction": {
+      "status": 0,
+      "contract_result_verified": true
+    },
+    "recovery_or_temporary_paths_found": 0,
+    "runtime_semantics_failed": false,
+    "source_correction_required": false,
+    "retry_with_successor_seal_required": true
+  },
+  "archived_source_tree_seal": {
+    "path": "test-results/skills/seals/writing-ai-requirements-v47-failed-formal-runtime-24-14-1-source-tree-seal.json",
+    "sha256": "sha256:594089545e5586600042812afd78414df322bf636693884b669c93fbeeab73c4",
+    "byte_length": 259225,
+    "record_count": 1182
+  },
+  "archived_pipeline_request": {
+    "path": "test-results/skills/receipts/writing-ai-requirements-v47-failed-formal-runtime-24-14-1-pipeline-request.json",
+    "sha256": "sha256:d0f6e073c8d108b1e26f9380ad556c54913cc5d87f6a722de715177e67b215db",
+    "byte_length": 22391,
+    "category_count": 34
+  },
+  "archived_copy_root": {
+    "path": "test-results/skills/receipts/writing-ai-requirements-v47-failed-formal-runtime-24-14-1-copy-root",
+    "file_count": 1183,
+    "source_tree_seal_verified": true,
+    "verified_seal_sha256": "sha256:594089545e5586600042812afd78414df322bf636693884b669c93fbeeab73c4"
+  },
+  "archived_caller_tmpdir": {
+    "path": "test-results/skills/receipts/writing-ai-requirements-v47-failed-formal-runtime-24-14-1-caller-tmpdir",
+    "mode": "0700",
+    "empty": true
+  },
+  "rollback_state": {
+    "aggregate_request_absent": true,
+    "artifact_seal_absent": true,
+    "aggregate_absent": true,
+    "formal_transcripts_absent": true,
+    "formal_category_receipts_absent": true
+  },
+  "successor_source_seal_required": true
+}

@@ -1,0 +1,501 @@
+{
+  "package_root": "/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc",
+  "source_tree_seal_path": "test-results/skills/seals/writing-ai-requirements-v47-source-tree-seal.json",
+  "artifact_seal_path": "test-results/skills/seals/writing-ai-requirements-v47-artifact-seal.json",
+  "request_manifest_path": "test-results/skills/receipts/writing-ai-requirements-v47-aggregate-request.json",
+  "refresher_path": "test-results/skills/refreshers/writing-ai-requirements-v47-aggregate-refresh.mjs",
+  "expected_current_runtime": "24.14.1",
+  "expected_output_path": "test-results/skills/writing-ai-requirements-v47.json",
+  "category_requests": [
+    {
+      "category": "pre_aggregate_core_current",
+      "captured_executable": "/usr/local/bin/node",
+      "requested_runtime": "24.14.1",
+      "cwd": "/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc",
+      "current_cwd": "/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc",
+      "tree_identity": "sha256:aa1145437c545530ae56c7261d5694004c673f71c797dcac5cb28c1ce580d343",
+      "caller_tmpdir_authority": null,
+      "env": {
+        "LANG": "C",
+        "LC_ALL": "C",
+        "TZ": "UTC"
+      }
+    },
+    {
+      "category": "pre_aggregate_core_copy",
+      "captured_executable": "/usr/local/bin/node",
+      "requested_runtime": "24.14.1",
+      "cwd": "/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/test-results/skills/receipts/writing-ai-requirements-v47-copy-root",
+      "current_cwd": "/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc",
+      "tree_identity": "sha256:aa1145437c545530ae56c7261d5694004c673f71c797dcac5cb28c1ce580d343",
+      "caller_tmpdir_authority": null,
+      "env": {
+        "LANG": "C",
+        "LC_ALL": "C",
+        "TZ": "UTC"
+      }
+    },
+    {
+      "category": "runtime_node_20_0_0",
+      "captured_executable": "/Users/sakya/.npm/_npx/a3dea26673f30de8/node_modules/node/bin/node",
+      "requested_runtime": "20.0.0",
+      "cwd": "/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc",
+      "current_cwd": "/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc",
+      "tree_identity": "sha256:aa1145437c545530ae56c7261d5694004c673f71c797dcac5cb28c1ce580d343",
+      "caller_tmpdir_authority": null,
+      "env": {
+        "LANG": "C",
+        "LC_ALL": "C",
+        "TZ": "UTC"
+      }
+    },
+    {
+      "category": "runtime_node_20_10_0",
+      "captured_executable": "/Users/sakya/.npm/_npx/87a687066f3e7d2a/node_modules/node/bin/node",
+      "requested_runtime": "20.10.0",
+      "cwd": "/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc",
+      "current_cwd": "/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc",
+      "tree_identity": "sha256:aa1145437c545530ae56c7261d5694004c673f71c797dcac5cb28c1ce580d343",
+      "caller_tmpdir_authority": null,
+      "env": {
+        "LANG": "C",
+        "LC_ALL": "C",
+        "TZ": "UTC"
+      }
+    },
+    {
+      "category": "runtime_node_20_20_2",
+      "captured_executable": "/Users/sakya/.npm/_npx/185e25162edaacfb/node_modules/node/bin/node",
+      "requested_runtime": "20.20.2",
+      "cwd": "/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc",
+      "current_cwd": "/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc",
+      "tree_identity": "sha256:aa1145437c545530ae56c7261d5694004c673f71c797dcac5cb28c1ce580d343",
+      "caller_tmpdir_authority": null,
+      "env": {
+        "LANG": "C",
+        "LC_ALL": "C",
+        "TZ": "UTC"
+      }
+    },
+    {
+      "category": "runtime_node_21_0_0",
+      "captured_executable": "/Users/sakya/.npm/_npx/f7e2f5ba3f47c5da/node_modules/node/bin/node",
+      "requested_runtime": "21.0.0",
+      "cwd": "/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc",
+      "current_cwd": "/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc",
+      "tree_identity": "sha256:aa1145437c545530ae56c7261d5694004c673f71c797dcac5cb28c1ce580d343",
+      "caller_tmpdir_authority": null,
+      "env": {
+        "LANG": "C",
+        "LC_ALL": "C",
+        "TZ": "UTC"
+      }
+    },
+    {
+      "category": "runtime_node_21_7_3",
+      "captured_executable": "/Users/sakya/.npm/_npx/3e456807b6051e40/node_modules/node/bin/node",
+      "requested_runtime": "21.7.3",
+      "cwd": "/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc",
+      "current_cwd": "/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc",
+      "tree_identity": "sha256:aa1145437c545530ae56c7261d5694004c673f71c797dcac5cb28c1ce580d343",
+      "caller_tmpdir_authority": null,
+      "env": {
+        "LANG": "C",
+        "LC_ALL": "C",
+        "TZ": "UTC"
+      }
+    },
+    {
+      "category": "runtime_node_22_0_0",
+      "captured_executable": "/Users/sakya/.npm/_npx/054abb958ec2ead1/node_modules/node/bin/node",
+      "requested_runtime": "22.0.0",
+      "cwd": "/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc",
+      "current_cwd": "/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc",
+      "tree_identity": "sha256:aa1145437c545530ae56c7261d5694004c673f71c797dcac5cb28c1ce580d343",
+      "caller_tmpdir_authority": null,
+      "env": {
+        "LANG": "C",
+        "LC_ALL": "C",
+        "TZ": "UTC"
+      }
+    },
+    {
+      "category": "runtime_node_22_23_2",
+      "captured_executable": "/Users/sakya/.npm/_npx/5dad66f2cb301fc2/node_modules/node/bin/node",
+      "requested_runtime": "22.23.2",
+      "cwd": "/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc",
+      "current_cwd": "/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc",
+      "tree_identity": "sha256:aa1145437c545530ae56c7261d5694004c673f71c797dcac5cb28c1ce580d343",
+      "caller_tmpdir_authority": null,
+      "env": {
+        "LANG": "C",
+        "LC_ALL": "C",
+        "TZ": "UTC"
+      }
+    },
+    {
+      "category": "runtime_node_23_0_0",
+      "captured_executable": "/Users/sakya/.npm/_npx/5789eda0523adb7c/node_modules/node/bin/node",
+      "requested_runtime": "23.0.0",
+      "cwd": "/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc",
+      "current_cwd": "/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc",
+      "tree_identity": "sha256:aa1145437c545530ae56c7261d5694004c673f71c797dcac5cb28c1ce580d343",
+      "caller_tmpdir_authority": null,
+      "env": {
+        "LANG": "C",
+        "LC_ALL": "C",
+        "TZ": "UTC"
+      }
+    },
+    {
+      "category": "runtime_node_23_11_1",
+      "captured_executable": "/Users/sakya/.npm/_npx/73a293fa64891ed0/node_modules/node/bin/node",
+      "requested_runtime": "23.11.1",
+      "cwd": "/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc",
+      "current_cwd": "/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc",
+      "tree_identity": "sha256:aa1145437c545530ae56c7261d5694004c673f71c797dcac5cb28c1ce580d343",
+      "caller_tmpdir_authority": null,
+      "env": {
+        "LANG": "C",
+        "LC_ALL": "C",
+        "TZ": "UTC"
+      }
+    },
+    {
+      "category": "runtime_node_24_0_0",
+      "captured_executable": "/Users/sakya/.npm/_npx/2c6eebc6231f3284/node_modules/node/bin/node",
+      "requested_runtime": "24.0.0",
+      "cwd": "/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc",
+      "current_cwd": "/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc",
+      "tree_identity": "sha256:aa1145437c545530ae56c7261d5694004c673f71c797dcac5cb28c1ce580d343",
+      "caller_tmpdir_authority": null,
+      "env": {
+        "LANG": "C",
+        "LC_ALL": "C",
+        "TZ": "UTC"
+      }
+    },
+    {
+      "category": "runtime_node_24_14_1",
+      "captured_executable": "/Users/sakya/.npm/_npx/f259af681af0b764/node_modules/node/bin/node",
+      "requested_runtime": "24.14.1",
+      "cwd": "/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc",
+      "current_cwd": "/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc",
+      "tree_identity": "sha256:aa1145437c545530ae56c7261d5694004c673f71c797dcac5cb28c1ce580d343",
+      "caller_tmpdir_authority": null,
+      "env": {
+        "LANG": "C",
+        "LC_ALL": "C",
+        "TZ": "UTC"
+      }
+    },
+    {
+      "category": "runtime_node_25_0_0",
+      "captured_executable": "/Users/sakya/.npm/_npx/9cdecd96bb306c6f/node_modules/node/bin/node",
+      "requested_runtime": "25.0.0",
+      "cwd": "/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc",
+      "current_cwd": "/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc",
+      "tree_identity": "sha256:aa1145437c545530ae56c7261d5694004c673f71c797dcac5cb28c1ce580d343",
+      "caller_tmpdir_authority": null,
+      "env": {
+        "LANG": "C",
+        "LC_ALL": "C",
+        "TZ": "UTC"
+      }
+    },
+    {
+      "category": "runtime_node_25_9_0",
+      "captured_executable": "/Users/sakya/.npm/_npx/8f41b8c1dcbbced9/node_modules/node/bin/node",
+      "requested_runtime": "25.9.0",
+      "cwd": "/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc",
+      "current_cwd": "/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc",
+      "tree_identity": "sha256:aa1145437c545530ae56c7261d5694004c673f71c797dcac5cb28c1ce580d343",
+      "caller_tmpdir_authority": null,
+      "env": {
+        "LANG": "C",
+        "LC_ALL": "C",
+        "TZ": "UTC"
+      }
+    },
+    {
+      "category": "cancellation_probe",
+      "captured_executable": "/usr/local/bin/node",
+      "requested_runtime": "24.14.1",
+      "cwd": "/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc",
+      "current_cwd": "/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc",
+      "tree_identity": "sha256:aa1145437c545530ae56c7261d5694004c673f71c797dcac5cb28c1ce580d343",
+      "caller_tmpdir_authority": null,
+      "env": {
+        "LANG": "C",
+        "LC_ALL": "C",
+        "TZ": "UTC"
+      }
+    },
+    {
+      "category": "pre_aggregate_core_targeted",
+      "captured_executable": "/usr/local/bin/node",
+      "requested_runtime": "24.14.1",
+      "cwd": "/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc",
+      "current_cwd": "/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc",
+      "tree_identity": "sha256:aa1145437c545530ae56c7261d5694004c673f71c797dcac5cb28c1ce580d343",
+      "caller_tmpdir_authority": null,
+      "env": {
+        "LANG": "C",
+        "LC_ALL": "C",
+        "TZ": "UTC"
+      }
+    },
+    {
+      "category": "pre_aggregate_core_full",
+      "captured_executable": "/usr/local/bin/node",
+      "requested_runtime": "24.14.1",
+      "cwd": "/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc",
+      "current_cwd": "/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc",
+      "tree_identity": "sha256:aa1145437c545530ae56c7261d5694004c673f71c797dcac5cb28c1ce580d343",
+      "caller_tmpdir_authority": null,
+      "env": {
+        "LANG": "C",
+        "LC_ALL": "C",
+        "TZ": "UTC"
+      }
+    },
+    {
+      "category": "requirements_label_generator",
+      "captured_executable": "/usr/local/bin/node",
+      "requested_runtime": "24.14.1",
+      "cwd": "/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc",
+      "current_cwd": "/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc",
+      "tree_identity": "sha256:aa1145437c545530ae56c7261d5694004c673f71c797dcac5cb28c1ce580d343",
+      "caller_tmpdir_authority": null,
+      "env": {
+        "LANG": "C",
+        "LC_ALL": "C",
+        "TZ": "UTC"
+      }
+    },
+    {
+      "category": "syntax_check_v47_quality_red",
+      "captured_executable": "/usr/local/bin/node",
+      "requested_runtime": "24.14.1",
+      "cwd": "/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc",
+      "current_cwd": "/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc",
+      "tree_identity": "sha256:aa1145437c545530ae56c7261d5694004c673f71c797dcac5cb28c1ce580d343",
+      "caller_tmpdir_authority": null,
+      "env": {
+        "LANG": "C",
+        "LC_ALL": "C",
+        "TZ": "UTC"
+      }
+    },
+    {
+      "category": "syntax_check_v47_memory_module_graph",
+      "captured_executable": "/usr/local/bin/node",
+      "requested_runtime": "24.14.1",
+      "cwd": "/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc",
+      "current_cwd": "/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc",
+      "tree_identity": "sha256:aa1145437c545530ae56c7261d5694004c673f71c797dcac5cb28c1ce580d343",
+      "caller_tmpdir_authority": null,
+      "env": {
+        "LANG": "C",
+        "LC_ALL": "C",
+        "TZ": "UTC"
+      }
+    },
+    {
+      "category": "syntax_check_v47_lane_controller",
+      "captured_executable": "/usr/local/bin/node",
+      "requested_runtime": "24.14.1",
+      "cwd": "/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc",
+      "current_cwd": "/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc",
+      "tree_identity": "sha256:aa1145437c545530ae56c7261d5694004c673f71c797dcac5cb28c1ce580d343",
+      "caller_tmpdir_authority": null,
+      "env": {
+        "LANG": "C",
+        "LC_ALL": "C",
+        "TZ": "UTC"
+      }
+    },
+    {
+      "category": "syntax_check_v47_memory_authority",
+      "captured_executable": "/usr/local/bin/node",
+      "requested_runtime": "24.14.1",
+      "cwd": "/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc",
+      "current_cwd": "/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc",
+      "tree_identity": "sha256:aa1145437c545530ae56c7261d5694004c673f71c797dcac5cb28c1ce580d343",
+      "caller_tmpdir_authority": null,
+      "env": {
+        "LANG": "C",
+        "LC_ALL": "C",
+        "TZ": "UTC"
+      }
+    },
+    {
+      "category": "syntax_check_v47_inherited_gates",
+      "captured_executable": "/usr/local/bin/node",
+      "requested_runtime": "24.14.1",
+      "cwd": "/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc",
+      "current_cwd": "/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc",
+      "tree_identity": "sha256:aa1145437c545530ae56c7261d5694004c673f71c797dcac5cb28c1ce580d343",
+      "caller_tmpdir_authority": null,
+      "env": {
+        "LANG": "C",
+        "LC_ALL": "C",
+        "TZ": "UTC"
+      }
+    },
+    {
+      "category": "syntax_check_v47_memory_evidence_contract",
+      "captured_executable": "/usr/local/bin/node",
+      "requested_runtime": "24.14.1",
+      "cwd": "/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc",
+      "current_cwd": "/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc",
+      "tree_identity": "sha256:aa1145437c545530ae56c7261d5694004c673f71c797dcac5cb28c1ce580d343",
+      "caller_tmpdir_authority": null,
+      "env": {
+        "LANG": "C",
+        "LC_ALL": "C",
+        "TZ": "UTC"
+      }
+    },
+    {
+      "category": "syntax_check_v47_aggregate_evidence_contract",
+      "captured_executable": "/usr/local/bin/node",
+      "requested_runtime": "24.14.1",
+      "cwd": "/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc",
+      "current_cwd": "/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc",
+      "tree_identity": "sha256:aa1145437c545530ae56c7261d5694004c673f71c797dcac5cb28c1ce580d343",
+      "caller_tmpdir_authority": null,
+      "env": {
+        "LANG": "C",
+        "LC_ALL": "C",
+        "TZ": "UTC"
+      }
+    },
+    {
+      "category": "syntax_check_v47_evidence_collector",
+      "captured_executable": "/usr/local/bin/node",
+      "requested_runtime": "24.14.1",
+      "cwd": "/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc",
+      "current_cwd": "/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc",
+      "tree_identity": "sha256:aa1145437c545530ae56c7261d5694004c673f71c797dcac5cb28c1ce580d343",
+      "caller_tmpdir_authority": null,
+      "env": {
+        "LANG": "C",
+        "LC_ALL": "C",
+        "TZ": "UTC"
+      }
+    },
+    {
+      "category": "syntax_check_v47_aggregate_refresher",
+      "captured_executable": "/usr/local/bin/node",
+      "requested_runtime": "24.14.1",
+      "cwd": "/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc",
+      "current_cwd": "/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc",
+      "tree_identity": "sha256:aa1145437c545530ae56c7261d5694004c673f71c797dcac5cb28c1ce580d343",
+      "caller_tmpdir_authority": null,
+      "env": {
+        "LANG": "C",
+        "LC_ALL": "C",
+        "TZ": "UTC"
+      }
+    },
+    {
+      "category": "syntax_check_v47_aggregate_validator",
+      "captured_executable": "/usr/local/bin/node",
+      "requested_runtime": "24.14.1",
+      "cwd": "/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc",
+      "current_cwd": "/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc",
+      "tree_identity": "sha256:aa1145437c545530ae56c7261d5694004c673f71c797dcac5cb28c1ce580d343",
+      "caller_tmpdir_authority": null,
+      "env": {
+        "LANG": "C",
+        "LC_ALL": "C",
+        "TZ": "UTC"
+      }
+    },
+    {
+      "category": "predecessor_seal_verification",
+      "captured_executable": "/usr/local/bin/node",
+      "requested_runtime": "24.14.1",
+      "cwd": "/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc",
+      "current_cwd": "/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc",
+      "tree_identity": "sha256:aa1145437c545530ae56c7261d5694004c673f71c797dcac5cb28c1ce580d343",
+      "caller_tmpdir_authority": null,
+      "env": {
+        "LANG": "C",
+        "LC_ALL": "C",
+        "TZ": "UTC"
+      }
+    },
+    {
+      "category": "source_tree_seal_verification",
+      "captured_executable": "/usr/local/bin/node",
+      "requested_runtime": "24.14.1",
+      "cwd": "/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc",
+      "current_cwd": "/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc",
+      "tree_identity": "sha256:aa1145437c545530ae56c7261d5694004c673f71c797dcac5cb28c1ce580d343",
+      "caller_tmpdir_authority": null,
+      "env": {
+        "LANG": "C",
+        "LC_ALL": "C",
+        "TZ": "UTC"
+      }
+    },
+    {
+      "category": "caller_tmpdir_descriptor",
+      "captured_executable": "/usr/local/bin/node",
+      "requested_runtime": "24.14.1",
+      "cwd": "/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc",
+      "current_cwd": "/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc",
+      "tree_identity": "sha256:aa1145437c545530ae56c7261d5694004c673f71c797dcac5cb28c1ce580d343",
+      "caller_tmpdir_authority": {
+        "canonical_path": "/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/test-results/skills/receipts/writing-ai-requirements-v47-caller-tmpdir",
+        "device": "16777229",
+        "inode": "46028670",
+        "mode": "0700",
+        "empty": true
+      },
+      "env": {
+        "LANG": "C",
+        "LC_ALL": "C",
+        "TZ": "UTC",
+        "TMPDIR": "/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/test-results/skills/receipts/writing-ai-requirements-v47-caller-tmpdir"
+      }
+    },
+    {
+      "category": "residue_check",
+      "captured_executable": "/usr/local/bin/node",
+      "requested_runtime": "24.14.1",
+      "cwd": "/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc",
+      "current_cwd": "/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc",
+      "tree_identity": "sha256:aa1145437c545530ae56c7261d5694004c673f71c797dcac5cb28c1ce580d343",
+      "caller_tmpdir_authority": {
+        "canonical_path": "/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/test-results/skills/receipts/writing-ai-requirements-v47-caller-tmpdir",
+        "device": "16777229",
+        "inode": "46028670",
+        "mode": "0700",
+        "empty": true
+      },
+      "env": {
+        "LANG": "C",
+        "LC_ALL": "C",
+        "TZ": "UTC",
+        "TMPDIR": "/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc/test-results/skills/receipts/writing-ai-requirements-v47-caller-tmpdir"
+      }
+    },
+    {
+      "category": "artifact_seal_verification",
+      "captured_executable": "/usr/local/bin/node",
+      "requested_runtime": "24.14.1",
+      "cwd": "/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc",
+      "current_cwd": "/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc",
+      "tree_identity": "sha256:aa1145437c545530ae56c7261d5694004c673f71c797dcac5cb28c1ce580d343",
+      "caller_tmpdir_authority": null,
+      "env": {
+        "LANG": "C",
+        "LC_ALL": "C",
+        "TZ": "UTC"
+      }
+    }
+  ]
+}

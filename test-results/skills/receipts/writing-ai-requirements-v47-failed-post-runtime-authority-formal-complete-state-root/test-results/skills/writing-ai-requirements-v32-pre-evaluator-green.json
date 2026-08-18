@@ -1,0 +1,77 @@
+{
+  "evidence_version": 32,
+  "recorded_at": "2026-07-30T08:25:00.000Z",
+  "status": "green_before_sole_evaluator",
+  "semantic_contract": {
+    "machine_schema_version": "3.5",
+    "frontmatter_schema_version": "1.0",
+    "strict_recursive_descent_json": true,
+    "decoded_duplicate_keys_rejected": true,
+    "duplicate_diagnostic_leaks_key_or_value": false,
+    "canonical_label_type": "string",
+    "canonical_label_pattern": "^[a-z][a-z0-9]{0,31}(?:_[a-z][a-z0-9]{0,31})?$",
+    "canonical_label_max_segments": 2,
+    "composable_label_metadata": false,
+    "runtime_form_scans": [
+      "raw_underscore",
+      "underscore_to_space",
+      "underscore_removed_compact"
+    ],
+    "canonical_string_uniqueness": true,
+    "formal_reconstruction_attacks_rejected": 6,
+    "inherited_graph_source_map_quality_security": true
+  },
+  "authority": {
+    "current_version": 32,
+    "frozen_inputs": 10,
+    "runtime_modules": 8,
+    "frozen_runtime_record_sha256": "sha256:1157254d6be8d6fcc3b00963cabf34c8e56b90c64d6bb29410e3e4c3f800e411",
+    "replay_verifier_sha256": "sha256:eaef109a5c61ded70217f1004d50a01390a359777d624f5b45d7309d64c4ddb8",
+    "historical_authority_versions": [
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+    ],
+    "mutable_helper_historical_authorities": 0
+  },
+  "verification": {
+    "focused_tests": 176,
+    "focused_pass": 176,
+    "focused_fail": 0,
+    "focused_skipped": 0,
+    "focused_todo": 0,
+    "matrix_tests": 10,
+    "matrix_pass": 10,
+    "security_tests": 6,
+    "security_pass": 6,
+    "dead_history_tests": 4,
+    "dead_history_pass": 4,
+    "full_tests": 708,
+    "full_pass": 703,
+    "full_fail": 5,
+    "full_expected_future_skill_enoent": 5,
+    "unexpected_full_failures": 0,
+    "full_skipped": 0,
+    "full_todo": 0,
+    "skill_words": 673
+  },
+  "history": {
+    "v31_semantic_correction_sha256": "sha256:c101e39af392873c957fb30dcc37bed130925e8e1e2163f465d4007c08b7c824",
+    "v32_immutable_production_red": {
+      "tests": 24,
+      "pass": 3,
+      "fail": 21
+    },
+    "v31_prestart_successor_correction_sha256": "sha256:8583b6e45673a2cdb14493ea1e8eb0385cd25edfd51231b6089fb011afb84428",
+    "immutable_evaluator_evidence_modified": 0
+  },
+  "evaluator": {
+    "attempts_started": 0,
+    "expected_attempts": 1,
+    "expected_artifacts": 5
+  }
+}

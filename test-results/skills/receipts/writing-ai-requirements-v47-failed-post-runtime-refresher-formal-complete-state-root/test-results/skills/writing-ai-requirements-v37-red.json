@@ -1,0 +1,91 @@
+{
+  "evidence_version": 37,
+  "recorded_at": "2026-07-30T12:46:45.000Z",
+  "status": "genuine_preproduction_red_with_independent_archive_replay",
+  "design": {
+    "path": "docs/superpowers/specs/2026-07-30-writing-ai-requirements-v37-fixed-policy-errors-design.md",
+    "sha256": "sha256:d3d6e0fd33481db9d65f694234d7d6e30db680ae40a6bb4172e3a35b7cc01338",
+    "byte_length": 9701
+  },
+  "plan": {
+    "path": "docs/superpowers/plans/2026-07-30-writing-ai-requirements-v37.md",
+    "sha256": "sha256:c9cc0b2aade9fc4ece362b6fdad33303385f32cebeea4fcd7afd2eef57267459",
+    "byte_length": 8709
+  },
+  "preproduction": {
+    "generator": {
+      "path": "scripts/generate-requirements-label-policy.mjs",
+      "sha256": "sha256:8020e6544072c535d42fd30ed815f1b4ebb7e282e785c59cd722b45255d11f3e",
+      "byte_length": 12905
+    },
+    "policy": {
+      "path": "policies/requirements-label-policy-v36.json",
+      "sha256": "sha256:c0088573a4b4f8167b1c8e5b582c87f8f0b2a99f0c33dffa9d7054b06401554d",
+      "byte_length": 5951
+    },
+    "production_files_modified_before_red": false
+  },
+  "direct_red": {
+    "entrypoint": {
+      "path": "tests/contracts/writing-ai-requirements-v37-fixed-policy-errors.test.mjs",
+      "sha256": "sha256:2e1d4cafcd0e79cb6e90f930704f8a30831907c18b45b82c4b98eeb085b5719b",
+      "byte_length": 8193
+    },
+    "tap": {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v37-production-red.tap",
+      "sha256": "sha256:dbbc59f9f68b5a39287f63d9310cc3f5cd8243e0f7691b7dfe97ebb0895069a0",
+      "byte_length": 27025
+    },
+    "tests": 20,
+    "pass": 1,
+    "fail": 19,
+    "skipped": 0,
+    "todo": 0,
+    "ordinary_control_passed": true,
+    "target_fixed_error_cases_failed": 19,
+    "module_resolution_failures": 0
+  },
+  "archive": {
+    "root": "test-results/skills/snapshots/writing-ai-requirements-v37-production-red-closure",
+    "closure_files": 7,
+    "manifest": {
+      "path": "test-results/skills/writing-ai-requirements-v37-production-red-replay-manifest.json",
+      "sha256": "sha256:117da9463ced35228cac2b2449a875725f31885f4b5a359af934444e452dd5af",
+      "byte_length": 4257
+    },
+    "passing_contract": {
+      "path": "tests/contracts/writing-ai-requirements-v37-archived-red-replay.test.mjs",
+      "sha256": "sha256:d04047230496afa0b8091e150402587b9305a6f2098a869df1a21e5c00c508d0",
+      "byte_length": 6590,
+      "tests": 3,
+      "pass": 3,
+      "fail": 0,
+      "skipped": 0,
+      "todo": 0
+    },
+    "nested_replay": {
+      "tests": 20,
+      "pass": 1,
+      "fail": 19,
+      "skipped": 0,
+      "todo": 0,
+      "current_production_inputs": 0
+    }
+  },
+  "reviewer_cases": {
+    "unknown_string_key_secret_and_newline": "red",
+    "symbol_description_non_disclosure": "red",
+    "null_array_and_primitive_normalization": "red",
+    "missing_and_extra_fixed_structure_message": "red",
+    "root_map_single_helper_first": "red",
+    "getter_zero_invocation": "preserved_but_fixed_message_red"
+  },
+  "historical_immutability": {
+    "v36_and_earlier_raw_modified": 0,
+    "v36_and_earlier_result_modified": 0,
+    "v36_and_earlier_aggregate_modified": 0,
+    "v36_and_earlier_snapshots_modified": 0,
+    "v36_and_earlier_frozen_records_modified": 0,
+    "v36_and_earlier_archives_modified": 0
+  }
+}

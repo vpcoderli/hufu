@@ -1,0 +1,55 @@
+{
+  "evidence_version": 33,
+  "recorded_at": "2026-07-30T09:12:00.000Z",
+  "status": "append_only_count_boundary_correction",
+  "reason": "The v33 pre-evaluator-green measurement was taken before adding the discovered prestart audit contract. Adding that one passing contract changes only the test and pass totals by one; it does not change the five expected future-Skill ENOENT failures or any Task4 behavior.",
+  "pre_evaluator_green": {
+    "path": "test-results/skills/writing-ai-requirements-v33-pre-evaluator-green.json",
+    "sha256": "sha256:a60ce8347a74754b4733dc9b6d3b98888edec53bf5ef1de31cf2b05c792219c2",
+    "byte_length": 2995,
+    "mtime_ms": 1785402631841.5894,
+    "mtime": "2026-07-30T09:10:31.842Z"
+  },
+  "added_contract": {
+    "path": "tests/contracts/writing-ai-requirements-v33-prestart-audit.test.mjs",
+    "tests_added": 1,
+    "expected_pass_added_after_invocation_exists": 1
+  },
+  "before": {
+    "focused": {
+      "tests": 71,
+      "pass": 71,
+      "fail": 0,
+      "skipped": 0,
+      "todo": 0
+    },
+    "full": {
+      "tests": 740,
+      "pass": 735,
+      "fail": 5,
+      "expected_future_skill_enoent": 5,
+      "unexpected_failures": 0,
+      "skipped": 0,
+      "todo": 0
+    }
+  },
+  "after_invocation": {
+    "focused": {
+      "tests": 72,
+      "pass": 72,
+      "fail": 0,
+      "skipped": 0,
+      "todo": 0
+    },
+    "full": {
+      "tests": 741,
+      "pass": 736,
+      "fail": 5,
+      "expected_future_skill_enoent": 5,
+      "unexpected_failures": 0,
+      "skipped": 0,
+      "todo": 0
+    }
+  },
+  "failure_classification_changed": false
+}

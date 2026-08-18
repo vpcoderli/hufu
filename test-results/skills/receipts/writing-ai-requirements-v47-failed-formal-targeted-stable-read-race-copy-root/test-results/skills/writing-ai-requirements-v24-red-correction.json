@@ -1,0 +1,62 @@
+{
+  "correction_version": 25,
+  "recorded_at": "2026-07-28T12:57:07.178Z",
+  "corrected_evidence_version": 24,
+  "capture_status": "historical_observation_preserved",
+  "replay_status": "nonreplayable_original_red",
+  "superseded_claim": "writing-ai-requirements-v24-red.json is independently replayable from every byte it binds",
+  "corrected_contract": "The v24 RED JSON remains an immutable historical observation, but its provisional test, helper, and validator records identify bytes that were later replaced at their mutable paths. It must not be represented as independently replayable.",
+  "reason": "The v24 RED record bound provisional hashes but did not preserve those exact bytes at immutable versioned paths before GREEN production changed them.",
+  "immutable_v24_bindings": {
+    "red_evidence": {
+      "path": "test-results/skills/writing-ai-requirements-v24-red.json",
+      "sha256": "sha256:4fcdd892092acbc0870e89e2a7616fbb2ec44cf2f219d059a04aef8c6b00f096",
+      "byte_length": 1798,
+      "mtime_ms": 1785239510910.9912,
+      "mtime": "2026-07-28T11:51:50.911Z"
+    },
+    "green_evidence": {
+      "path": "test-results/skills/writing-ai-requirements-v24.json",
+      "sha256": "sha256:de0340682a39efe60b46ee57972888872e39883864b612fc887d736bdd0636ca",
+      "byte_length": 8818,
+      "mtime_ms": 1785242161323.2686,
+      "mtime": "2026-07-28T12:36:01.323Z"
+    },
+    "matrix_test": {
+      "path": "tests/contracts/writing-ai-requirements-v24-open-structural.test.mjs",
+      "sha256": "sha256:8c3d1dc78d789e010ecba7fe93f839492385dabdd4e257c228c777fc1d5fc232",
+      "byte_length": 11020,
+      "mtime_ms": 1785240499969.441,
+      "mtime": "2026-07-28T12:08:19.969Z"
+    }
+  },
+  "v25_replacement_red": {
+    "status": "replayable",
+    "test": {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v25-red-v24-protocol.test.mjs",
+      "sha256": "sha256:51fc4fca678d591863f2f0701a01634fac4c08d0bb855bfd0a8bb9655f403d38",
+      "byte_length": 11640
+    },
+    "stdout": {
+      "path": "test-results/skills/raw/writing-ai-requirements-v25-red-v24-protocol.tap",
+      "sha256": "sha256:c8ed047146201849ec93690da7455348a765bc4c423fe5d528604e80939a1c37",
+      "byte_length": 4424
+    },
+    "frozen_v24_validator": {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v24-validator.mjs",
+      "sha256": "sha256:2bb632442061d530704609a49dc586eb3911c884aa0ed2e3cfbe2364bfa55c62",
+      "byte_length": 51919
+    },
+    "frozen_v24_helper": {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v24-replay-verifier.mjs",
+      "sha256": "sha256:0d5f40d1e6efa8313aad21181f1fe958290d05817c9384daa38e0887de925eff",
+      "byte_length": 23666
+    },
+    "frozen_v24_scenario": {
+      "path": "test-results/skills/scenarios/writing-ai-requirements-v24-attempt-1.md",
+      "sha256": "sha256:b7e47946c3d3d5983e1101e6bd4ef124dc8ae0ed6412f85cc91147d08bb6470d",
+      "byte_length": 1874
+    }
+  },
+  "historical_files_modified": 0
+}

@@ -1,0 +1,25 @@
+{
+  "evidence_version": 37,
+  "subject_version": 35,
+  "recorded_at": "2026-07-30T12:50:16.000Z",
+  "status": "current_facing_error_assertion_superseded",
+  "reason": "The v35 current-facing morphology contract required a base-specific missing-override error. v37 fixes structural failures to one non-disclosing map key message. Historical v35 RED remains immutable and independently replayable.",
+  "original_current_contract": {
+    "path": "tests/contracts/writing-ai-requirements-v35-morphology-policy.test.mjs",
+    "sha256": "sha256:dcc1765a62883924a3270a8e4d950e2f9c6a43e4a693b1c12bf96d1e443a1a69",
+    "byte_length": 4975
+  },
+  "immutable_archive_contract": {
+    "path": "test-results/skills/snapshots/writing-ai-requirements-v35-production-red.test.mjs",
+    "sha256": "sha256:dcc1765a62883924a3270a8e4d950e2f9c6a43e4a693b1c12bf96d1e443a1a69",
+    "byte_length": 4975,
+    "manifest_sha256": "sha256:6cef9d0e1698d9cde9d7f655c6d7fd9f393dfb59334933f8bbb18b1eb8ab6b70"
+  },
+  "successor_current_contract": {
+    "path": "tests/contracts/writing-ai-requirements-v35-morphology-policy.test.mjs",
+    "sha256": "sha256:b3adb9ad03cdb40960990e1ca09c36927d2fdea0f249443f8e822ffd45d327c3",
+    "byte_length": 5077,
+    "fixed_message": "Policy structure error: verb_form_overrides keys must exactly match reviewed keys"
+  },
+  "historical_v35_bytes_modified": 0
+}

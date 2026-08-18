@@ -1,0 +1,56 @@
+{
+  "evidence_version": 36,
+  "subject_version": 31,
+  "status": "historical_prestart_capture_valid_current_contract_advanced_fifth_time",
+  "recorded_at": "2026-07-30T12:06:30.000Z",
+  "reason": "The immutable v31 invocation and prior correction chain remain truthful. Five current-facing contracts advanced under v36.",
+  "successor": {
+    "version": 36,
+    "current_replay_authority": 36,
+    "historical_replay_authority": 31
+  },
+  "previous_successor_correction": {
+    "path": "test-results/skills/writing-ai-requirements-v35-v31-current-contract-successor-correction.json",
+    "sha256": "sha256:694f08b974359d9ded8870e3f29cff15bd0a305ad7bde60aa363f3dda3c57b56",
+    "byte_length": 2579
+  },
+  "previous_successor_records_sha256": "sha256:df183288acba00e01183c1d041f796adbad3d23f61375d1dd546b718061ac4e4",
+  "successor_advanced_contracts": {
+    "fixed_label_test": {
+      "path": "tests/contracts/writing-ai-requirements-v31-fixed-label.test.mjs",
+      "sha256": "sha256:53db607f57063afce48d987fd26fa2ca775d01160cc44f30eb7f595da54048aa",
+      "byte_length": 3926,
+      "mtime_ms": 1785410691404.9075,
+      "mtime": "2026-07-30T11:24:51.405Z"
+    },
+    "skill_examples_test": {
+      "path": "tests/contracts/writing-ai-requirements-v31-skill-examples.test.mjs",
+      "sha256": "sha256:04d8d84bd828ed0ed807de73730824d14dc8c7e3505f599753321fefd483ebfb",
+      "byte_length": 3566,
+      "mtime_ms": 1785410691405.2458,
+      "mtime": "2026-07-30T11:24:51.405Z"
+    },
+    "artifact_helper_test": {
+      "path": "tests/contracts/writing-ai-requirements-v31-artifact-helper.test.mjs",
+      "sha256": "sha256:4fc27b3aca9e8b44291b520b3f2852078964f5575526233259dc18df339d92ec",
+      "byte_length": 1864,
+      "mtime_ms": 1785410691404.6587,
+      "mtime": "2026-07-30T11:24:51.405Z"
+    },
+    "dead_export_test": {
+      "path": "tests/contracts/writing-ai-requirements-v31-dead-export.test.mjs",
+      "sha256": "sha256:1558400cb69cfd0fcaa953ca4e719c500fd1b35f2b6a8499da02ea8319530cc8",
+      "byte_length": 3755,
+      "mtime_ms": 1785410912741.291,
+      "mtime": "2026-07-30T11:28:32.741Z"
+    },
+    "prestart_test": {
+      "path": "tests/contracts/writing-ai-requirements-v31-prestart-audit.test.mjs",
+      "sha256": "sha256:a90abf0372b031fd8b84c8bda28f5a0c92c0a94d475a9a8daa35ac7775ede473",
+      "byte_length": 12036,
+      "mtime_ms": 1785411152103.2498,
+      "mtime": "2026-07-30T11:32:32.103Z"
+    }
+  },
+  "audit_rule": "Preserve all v31-v35 evaluator evidence; validate the v36 successor identities."
+}

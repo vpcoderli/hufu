@@ -1,0 +1,220 @@
+{
+  "evidence_version": 41,
+  "recorded_at": "2026-07-31T02:51:07.000Z",
+  "status": "deterministic_runtime_portable_transcript_successor_green",
+  "predecessor_seal": {
+    "path": "test-results/skills/writing-ai-requirements-v41-v40-final-seal.json",
+    "sha256": "sha256:1f9e8234809314d5c010c428205120112327b645c07309c63bafe4b2a7cf0c0d",
+    "byte_length": 3190,
+    "sealed_v40_files": 11,
+    "linked_v39_files": 8,
+    "linked_v38_files": 8,
+    "linked_v37_files": 62
+  },
+  "design": {
+    "path": "docs/superpowers/specs/2026-07-31-writing-ai-requirements-v41-portable-transcript-design.md",
+    "sha256": "sha256:c2f6e17268a62a9991f318f7453255e911113373e0df4546b1a3007d6e9d4f49",
+    "byte_length": 6728
+  },
+  "plan": {
+    "path": "docs/superpowers/plans/2026-07-31-writing-ai-requirements-v41.md",
+    "sha256": "sha256:b15a770915f12c693b370780f36178d3bab1a4e439992e288d90e41510869f36",
+    "byte_length": 4585
+  },
+  "red": {
+    "counts": {
+      "tests": 2,
+      "pass": 0,
+      "fail": 2,
+      "skipped": 0,
+      "todo": 0
+    },
+    "evidence": {
+      "path": "test-results/skills/writing-ai-requirements-v41-red.json",
+      "sha256": "sha256:30d12882b3466f14772344a2484b3a0267c48b713f88fb6c1ccdab724ef67e16",
+      "byte_length": 1952
+    },
+    "tap": {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v41-portability-red.tap",
+      "sha256": "sha256:fde5b0d7d7b06edea8b45863ad75c8e02f30423932af64c6f1fa5cc6cee36506",
+      "byte_length": 4208
+    },
+    "v40_rejected_correct_cases": [
+      "genuine v35 replay with actual TMPDIR=/private/tmp",
+      "genuine v35 replay with one Node internal line/column-only change"
+    ]
+  },
+  "green": {
+    "helper": {
+      "path": "tests/helpers/writing-ai-requirements-v41-portable-transcript.mjs",
+      "sha256": "sha256:42683d8fe4fc2de72b1beaa7d6e1418be13378bcea93b307ebfb292f776ee1c8",
+      "byte_length": 12702
+    },
+    "contract": {
+      "path": "tests/contracts/writing-ai-requirements-v41-portable-transcript.test.mjs",
+      "sha256": "sha256:144025c021a80be77ff29355372a49db923f54b2ab0ef6b84ede81dc2ee55c78",
+      "byte_length": 15604
+    },
+    "normalization": {
+      "path_tokens": [
+        "<COPIED_ROOT_PATH>",
+        "<COPIED_ROOT_URL>"
+      ],
+      "candidate_order": "deduplicated_longest_first",
+      "path_forms": [
+        "logical copied root",
+        "realpath physical copied root"
+      ],
+      "url_forms": [
+        "pathToFileURL(logical copied root).href",
+        "pathToFileURL(physical copied root).href"
+      ],
+      "duration_token": "<DURATION_MS>",
+      "node_position_tokens": [
+        "<LINE>",
+        "<COLUMN>"
+      ],
+      "global_backslash_rewrite": false,
+      "line_deletion_or_ignore": false
+    },
+    "temporary_roots": {
+      "default_captures_per_archive": 2,
+      "private_tmp_captures_per_archive": 2,
+      "normalized_identity_equal": true
+    },
+    "synthetic_position_identity_equal": true,
+    "transcript_snapshots": [
+      {
+        "archive_id": "v35-production-red",
+        "path": "test-results/skills/snapshots/writing-ai-requirements-v41-v35-normalized.tap",
+        "sha256": "sha256:da9bb285c1534e77cf0c62f3ad4497af510ac84593e344fa0e05cfc6cb645bdc",
+        "byte_length": 3249,
+        "path_occurrences": 3,
+        "url_occurrences": 3,
+        "duration_lines": 9,
+        "node_internal_positions": 6
+      },
+      {
+        "archive_id": "v36-own-key-red",
+        "path": "test-results/skills/snapshots/writing-ai-requirements-v41-v36-normalized.tap",
+        "sha256": "sha256:b30675b4cc871728a9c02357da8d333e445ad35ea42365c9e3eb63d976eb9ae6",
+        "byte_length": 6885,
+        "path_occurrences": 9,
+        "url_occurrences": 9,
+        "duration_lines": 11,
+        "node_internal_positions": 18
+      },
+      {
+        "archive_id": "v37-fixed-error-red",
+        "path": "test-results/skills/snapshots/writing-ai-requirements-v41-v37-normalized.tap",
+        "sha256": "sha256:0d4fbedfc5f4c058ac531c6397af21df35f45c6786c91f69ce27ba2a43f318e6",
+        "byte_length": 23294,
+        "path_occurrences": 19,
+        "url_occurrences": 38,
+        "duration_lines": 21,
+        "node_internal_positions": 42
+      }
+    ],
+    "archived_replays": [
+      {
+        "id": "v35-production-red",
+        "tests": 8,
+        "pass": 5,
+        "fail": 3,
+        "skipped": 0,
+        "todo": 0,
+        "node_internal_positions": 6
+      },
+      {
+        "id": "v36-own-key-red",
+        "tests": 10,
+        "pass": 1,
+        "fail": 9,
+        "skipped": 0,
+        "todo": 0,
+        "node_internal_positions": 18
+      },
+      {
+        "id": "v37-fixed-error-red",
+        "tests": 20,
+        "pass": 1,
+        "fail": 19,
+        "skipped": 0,
+        "todo": 0,
+        "node_internal_positions": 42
+      }
+    ],
+    "child_controls": {
+      "environment_keys": [
+        "PATH",
+        "LANG",
+        "LC_ALL",
+        "TZ",
+        "PWD"
+      ],
+      "timeout_ms": 10000,
+      "max_buffer_bytes": 3145728,
+      "temporary_roots_removed": true
+    },
+    "accepted_portable_differences": [
+      "logical copied-root path",
+      "physical copied-root path",
+      "logical copied-root file URL",
+      "physical copied-root file URL",
+      "Node internal line and column digits"
+    ],
+    "rejected_transcript_differences": [
+      "prefix",
+      "suffix",
+      "indented line",
+      "extra summary",
+      "extra plan",
+      "wrong result number",
+      "duplicate result number",
+      "reordered result numbers",
+      "additional duration line",
+      "arbitrary extra line",
+      "changed frame name",
+      "extra frame",
+      "reordered frames",
+      "changed snapshot byte"
+    ]
+  },
+  "evaluator": {
+    "required": false,
+    "attempts": 0,
+    "fork_turns_none_attempts": 0,
+    "reason": "Temporary-root resolution, exact URL rendering, narrow transcript normalization, stable snapshot reads, and byte identity are deterministic controller properties; no Skill response behavior changed."
+  },
+  "verification": {
+    "generator_check": {
+      "command": "node scripts/generate-requirements-label-policy.mjs --check",
+      "exit_status": 0
+    },
+    "v41_contract": {
+      "tests": 10,
+      "pass": 10,
+      "fail": 0,
+      "skipped": 0,
+      "todo": 0
+    },
+    "targeted": {
+      "tests": 151,
+      "pass": 151,
+      "fail": 0,
+      "skipped": 0,
+      "todo": 0
+    },
+    "full": {
+      "tests": 946,
+      "pass": 941,
+      "fail": 5,
+      "expected_future_skill_enoent": 5,
+      "unexpected_failures": 0,
+      "skipped": 0,
+      "todo": 0
+    }
+  },
+  "evaluator_artifacts_created": 0,
+  "task5_started": false
+}

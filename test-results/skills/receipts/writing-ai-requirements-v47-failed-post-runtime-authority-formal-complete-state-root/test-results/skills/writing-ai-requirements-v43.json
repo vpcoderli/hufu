@@ -1,0 +1,507 @@
+{
+  "evidence_version": 43,
+  "recorded_at": "2026-07-31T04:19:27.000Z",
+  "status": "single_cross_node_semantic_protocol_authority_green",
+  "supersession": {
+    "current_authority": "complete ordered semantic JSONL bytes",
+    "supersedes": "v40-v42 normalized TAP display bytes as cross-version authority",
+    "preserves": [
+      "v39 sealed archive closure",
+      "v39 relative import closure",
+      "v39 exact TAP structure, names, and counts",
+      "v39 five-key child environment and process limits",
+      "v39 finally cleanup",
+      "all v40-v42 historical evidence"
+    ],
+    "runtime_version_snapshot_selector": false,
+    "snapshot_fallback": false,
+    "runtime_normalization_or_ignored_lines": false
+  },
+  "predecessor_seal": {
+    "path": "test-results/skills/writing-ai-requirements-v43-v42-final-seal.json",
+    "sha256": "sha256:0c5dfdbd43667548616e2f58d0dbd412c808d65c733f4c748600751123ed7f02",
+    "byte_length": 5854,
+    "sealed_v42_files": 21,
+    "linked_v41_files": 11,
+    "linked_v40_files": 11,
+    "linked_v39_files": 8,
+    "linked_v38_files": 8,
+    "linked_v37_files": 62
+  },
+  "prototype": {
+    "path": "test-results/skills/writing-ai-requirements-v43-semantic-reporter-prototype.json",
+    "sha256": "sha256:c240dad2cd4e8dc9a31388b375adebbc2ff397349da3155e7ef300c2e36738ab",
+    "byte_length": 5039,
+    "versions": 13,
+    "roots_per_version": 2,
+    "repetitions_per_root_per_archive": 2,
+    "captures": 156,
+    "all_byte_identical_per_archive": true
+  },
+  "red": {
+    "path": "test-results/skills/writing-ai-requirements-v43-red.json",
+    "sha256": "sha256:4c1f17f0e5d5178f70f22a6ddc0b3879c39f2cbe3089a75e1d3d0c39c1100fd4",
+    "byte_length": 4451,
+    "portability_versions": [
+      "20.0.0",
+      "20.10.0",
+      "22.0.0"
+    ],
+    "portability_roots": [
+      "default",
+      "/private/tmp"
+    ],
+    "boundary_version": "24.14.1",
+    "boundary_failures": 4
+  },
+  "reporter": {
+    "transport": "fixed data:text/javascript URL",
+    "source_sha256": "sha256:5715a47a608245877b90fc6de419b1699232fdbb469a4cccf9982837d7aca907",
+    "source_byte_length": 555,
+    "data_url_sha256": "sha256:a9d18156cba34cd93d57b065fad09f5479b386f875a075c801614ea0ae65d0b9",
+    "data_url_byte_length": 982,
+    "dynamic_reporter_file_loads": 0,
+    "outcome_keys": [
+      "type",
+      "name",
+      "skip",
+      "todo"
+    ],
+    "output_keys": [
+      "type",
+      "message"
+    ],
+    "excluded_fields": [
+      "duration",
+      "location",
+      "stack",
+      "assertion_diff",
+      "node_internal_fields"
+    ]
+  },
+  "semantic_snapshots": [
+    {
+      "archive_id": "v35-production-red",
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v43-v35-semantic.jsonl",
+      "sha256": "sha256:7242e2067d5274c9c547fa81ee77d3088c1317980508df4e12bca5aefcd9af22",
+      "byte_length": 883,
+      "tests": 8,
+      "pass": 5,
+      "fail": 3,
+      "skipped": 0,
+      "todo": 0,
+      "stdout_events": 0,
+      "stderr_events": 0
+    },
+    {
+      "archive_id": "v36-own-key-red",
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v43-v36-semantic.jsonl",
+      "sha256": "sha256:d749256e9c8d8ffbc210607efd20772bf5135e9ca8b60d24ddaf26b940ebf0da",
+      "byte_length": 1077,
+      "tests": 10,
+      "pass": 1,
+      "fail": 9,
+      "skipped": 0,
+      "todo": 0,
+      "stdout_events": 0,
+      "stderr_events": 0
+    },
+    {
+      "archive_id": "v37-fixed-error-red",
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v43-v37-semantic.jsonl",
+      "sha256": "sha256:5762494d56e6126ada72434037d6506776583d449da95acd0c43b8553c6aa7ba",
+      "byte_length": 2216,
+      "tests": 20,
+      "pass": 1,
+      "fail": 19,
+      "skipped": 0,
+      "todo": 0,
+      "stdout_events": 0,
+      "stderr_events": 0
+    }
+  ],
+  "runtime_identity": {
+    "capture": "module initialization before caller options or callbacks",
+    "attestation_command": "<captured execPath> --version",
+    "attestation_spawn": "module-imported real spawnSync",
+    "semver": "strict SemVer with nonempty identifiers and major >=20",
+    "subsequent_global_policy": "module identity stays fixed; changed v39 executable is rejected",
+    "returned_live_process_rereads": 0
+  },
+  "child_controls": {
+    "environment_keys": [
+      "PATH",
+      "LANG",
+      "LC_ALL",
+      "TZ",
+      "PWD"
+    ],
+    "timeout_ms": 10000,
+    "max_buffer_bytes": 3145728,
+    "tap_runs_per_archive": 1,
+    "protocol_runs_per_archive": 1,
+    "same_copied_closure": true,
+    "hostile_node_options_inherited": false,
+    "temporary_roots_removed": true
+  },
+  "runtime_matrix": [
+    {
+      "command": "npx --yes --package node@20.0.0 node --test --test-reporter=tap tests/contracts/writing-ai-requirements-v43-semantic-protocol.test.mjs",
+      "requested_version": "20.0.0",
+      "reported_version": "20.0.0",
+      "attested_version": "20.0.0",
+      "tests": 16,
+      "pass": 16,
+      "fail": 0,
+      "skipped": 0,
+      "todo": 0,
+      "protocol_sha256": [
+        "sha256:7242e2067d5274c9c547fa81ee77d3088c1317980508df4e12bca5aefcd9af22",
+        "sha256:d749256e9c8d8ffbc210607efd20772bf5135e9ca8b60d24ddaf26b940ebf0da",
+        "sha256:5762494d56e6126ada72434037d6506776583d449da95acd0c43b8553c6aa7ba"
+      ]
+    },
+    {
+      "command": "npx --yes --package node@20.10.0 node --test --test-reporter=tap tests/contracts/writing-ai-requirements-v43-semantic-protocol.test.mjs",
+      "requested_version": "20.10.0",
+      "reported_version": "20.10.0",
+      "attested_version": "20.10.0",
+      "tests": 16,
+      "pass": 16,
+      "fail": 0,
+      "skipped": 0,
+      "todo": 0,
+      "protocol_sha256": [
+        "sha256:7242e2067d5274c9c547fa81ee77d3088c1317980508df4e12bca5aefcd9af22",
+        "sha256:d749256e9c8d8ffbc210607efd20772bf5135e9ca8b60d24ddaf26b940ebf0da",
+        "sha256:5762494d56e6126ada72434037d6506776583d449da95acd0c43b8553c6aa7ba"
+      ]
+    },
+    {
+      "command": "npx --yes --package node@20.20.2 node --test --test-reporter=tap tests/contracts/writing-ai-requirements-v43-semantic-protocol.test.mjs",
+      "requested_version": "20.20.2",
+      "reported_version": "20.20.2",
+      "attested_version": "20.20.2",
+      "tests": 16,
+      "pass": 16,
+      "fail": 0,
+      "skipped": 0,
+      "todo": 0,
+      "protocol_sha256": [
+        "sha256:7242e2067d5274c9c547fa81ee77d3088c1317980508df4e12bca5aefcd9af22",
+        "sha256:d749256e9c8d8ffbc210607efd20772bf5135e9ca8b60d24ddaf26b940ebf0da",
+        "sha256:5762494d56e6126ada72434037d6506776583d449da95acd0c43b8553c6aa7ba"
+      ]
+    },
+    {
+      "command": "npx --yes --package node@21.0.0 node --test --test-reporter=tap tests/contracts/writing-ai-requirements-v43-semantic-protocol.test.mjs",
+      "requested_version": "21.0.0",
+      "reported_version": "21.0.0",
+      "attested_version": "21.0.0",
+      "tests": 16,
+      "pass": 16,
+      "fail": 0,
+      "skipped": 0,
+      "todo": 0,
+      "protocol_sha256": [
+        "sha256:7242e2067d5274c9c547fa81ee77d3088c1317980508df4e12bca5aefcd9af22",
+        "sha256:d749256e9c8d8ffbc210607efd20772bf5135e9ca8b60d24ddaf26b940ebf0da",
+        "sha256:5762494d56e6126ada72434037d6506776583d449da95acd0c43b8553c6aa7ba"
+      ]
+    },
+    {
+      "command": "npx --yes --package node@21.7.3 node --test --test-reporter=tap tests/contracts/writing-ai-requirements-v43-semantic-protocol.test.mjs",
+      "requested_version": "21.7.3",
+      "reported_version": "21.7.3",
+      "attested_version": "21.7.3",
+      "tests": 16,
+      "pass": 16,
+      "fail": 0,
+      "skipped": 0,
+      "todo": 0,
+      "protocol_sha256": [
+        "sha256:7242e2067d5274c9c547fa81ee77d3088c1317980508df4e12bca5aefcd9af22",
+        "sha256:d749256e9c8d8ffbc210607efd20772bf5135e9ca8b60d24ddaf26b940ebf0da",
+        "sha256:5762494d56e6126ada72434037d6506776583d449da95acd0c43b8553c6aa7ba"
+      ]
+    },
+    {
+      "command": "npx --yes --package node@22.0.0 node --test --test-reporter=tap tests/contracts/writing-ai-requirements-v43-semantic-protocol.test.mjs",
+      "requested_version": "22.0.0",
+      "reported_version": "22.0.0",
+      "attested_version": "22.0.0",
+      "tests": 16,
+      "pass": 16,
+      "fail": 0,
+      "skipped": 0,
+      "todo": 0,
+      "protocol_sha256": [
+        "sha256:7242e2067d5274c9c547fa81ee77d3088c1317980508df4e12bca5aefcd9af22",
+        "sha256:d749256e9c8d8ffbc210607efd20772bf5135e9ca8b60d24ddaf26b940ebf0da",
+        "sha256:5762494d56e6126ada72434037d6506776583d449da95acd0c43b8553c6aa7ba"
+      ]
+    },
+    {
+      "command": "npx --yes --package node@22.23.2 node --test --test-reporter=tap tests/contracts/writing-ai-requirements-v43-semantic-protocol.test.mjs",
+      "requested_version": "22.23.2",
+      "reported_version": "22.23.2",
+      "attested_version": "22.23.2",
+      "tests": 16,
+      "pass": 16,
+      "fail": 0,
+      "skipped": 0,
+      "todo": 0,
+      "protocol_sha256": [
+        "sha256:7242e2067d5274c9c547fa81ee77d3088c1317980508df4e12bca5aefcd9af22",
+        "sha256:d749256e9c8d8ffbc210607efd20772bf5135e9ca8b60d24ddaf26b940ebf0da",
+        "sha256:5762494d56e6126ada72434037d6506776583d449da95acd0c43b8553c6aa7ba"
+      ]
+    },
+    {
+      "command": "npx --yes --package node@23.0.0 node --test --test-reporter=tap tests/contracts/writing-ai-requirements-v43-semantic-protocol.test.mjs",
+      "requested_version": "23.0.0",
+      "reported_version": "23.0.0",
+      "attested_version": "23.0.0",
+      "tests": 16,
+      "pass": 16,
+      "fail": 0,
+      "skipped": 0,
+      "todo": 0,
+      "protocol_sha256": [
+        "sha256:7242e2067d5274c9c547fa81ee77d3088c1317980508df4e12bca5aefcd9af22",
+        "sha256:d749256e9c8d8ffbc210607efd20772bf5135e9ca8b60d24ddaf26b940ebf0da",
+        "sha256:5762494d56e6126ada72434037d6506776583d449da95acd0c43b8553c6aa7ba"
+      ]
+    },
+    {
+      "command": "npx --yes --package node@23.11.1 node --test --test-reporter=tap tests/contracts/writing-ai-requirements-v43-semantic-protocol.test.mjs",
+      "requested_version": "23.11.1",
+      "reported_version": "23.11.1",
+      "attested_version": "23.11.1",
+      "tests": 16,
+      "pass": 16,
+      "fail": 0,
+      "skipped": 0,
+      "todo": 0,
+      "protocol_sha256": [
+        "sha256:7242e2067d5274c9c547fa81ee77d3088c1317980508df4e12bca5aefcd9af22",
+        "sha256:d749256e9c8d8ffbc210607efd20772bf5135e9ca8b60d24ddaf26b940ebf0da",
+        "sha256:5762494d56e6126ada72434037d6506776583d449da95acd0c43b8553c6aa7ba"
+      ]
+    },
+    {
+      "command": "npx --yes --package node@24.0.0 node --test --test-reporter=tap tests/contracts/writing-ai-requirements-v43-semantic-protocol.test.mjs",
+      "requested_version": "24.0.0",
+      "reported_version": "24.0.0",
+      "attested_version": "24.0.0",
+      "tests": 16,
+      "pass": 16,
+      "fail": 0,
+      "skipped": 0,
+      "todo": 0,
+      "protocol_sha256": [
+        "sha256:7242e2067d5274c9c547fa81ee77d3088c1317980508df4e12bca5aefcd9af22",
+        "sha256:d749256e9c8d8ffbc210607efd20772bf5135e9ca8b60d24ddaf26b940ebf0da",
+        "sha256:5762494d56e6126ada72434037d6506776583d449da95acd0c43b8553c6aa7ba"
+      ]
+    },
+    {
+      "command": "npx --yes --package node@24.14.1 node --test --test-reporter=tap tests/contracts/writing-ai-requirements-v43-semantic-protocol.test.mjs",
+      "requested_version": "24.14.1",
+      "reported_version": "24.14.1",
+      "attested_version": "24.14.1",
+      "tests": 16,
+      "pass": 16,
+      "fail": 0,
+      "skipped": 0,
+      "todo": 0,
+      "protocol_sha256": [
+        "sha256:7242e2067d5274c9c547fa81ee77d3088c1317980508df4e12bca5aefcd9af22",
+        "sha256:d749256e9c8d8ffbc210607efd20772bf5135e9ca8b60d24ddaf26b940ebf0da",
+        "sha256:5762494d56e6126ada72434037d6506776583d449da95acd0c43b8553c6aa7ba"
+      ]
+    },
+    {
+      "command": "npx --yes --package node@25.0.0 node --test --test-reporter=tap tests/contracts/writing-ai-requirements-v43-semantic-protocol.test.mjs",
+      "requested_version": "25.0.0",
+      "reported_version": "25.0.0",
+      "attested_version": "25.0.0",
+      "tests": 16,
+      "pass": 16,
+      "fail": 0,
+      "skipped": 0,
+      "todo": 0,
+      "protocol_sha256": [
+        "sha256:7242e2067d5274c9c547fa81ee77d3088c1317980508df4e12bca5aefcd9af22",
+        "sha256:d749256e9c8d8ffbc210607efd20772bf5135e9ca8b60d24ddaf26b940ebf0da",
+        "sha256:5762494d56e6126ada72434037d6506776583d449da95acd0c43b8553c6aa7ba"
+      ]
+    },
+    {
+      "command": "npx --yes --package node@25.9.0 node --test --test-reporter=tap tests/contracts/writing-ai-requirements-v43-semantic-protocol.test.mjs",
+      "requested_version": "25.9.0",
+      "reported_version": "25.9.0",
+      "attested_version": "25.9.0",
+      "tests": 16,
+      "pass": 16,
+      "fail": 0,
+      "skipped": 0,
+      "todo": 0,
+      "protocol_sha256": [
+        "sha256:7242e2067d5274c9c547fa81ee77d3088c1317980508df4e12bca5aefcd9af22",
+        "sha256:d749256e9c8d8ffbc210607efd20772bf5135e9ca8b60d24ddaf26b940ebf0da",
+        "sha256:5762494d56e6126ada72434037d6506776583d449da95acd0c43b8553c6aa7ba"
+      ]
+    }
+  ],
+  "verification": {
+    "generator_check": {
+      "command": "node scripts/generate-requirements-label-policy.mjs --check",
+      "exit_status": 0
+    },
+    "v43_contract": {
+      "tests": 16,
+      "pass": 16,
+      "fail": 0,
+      "skipped": 0,
+      "todo": 0
+    },
+    "targeted": {
+      "tests": 179,
+      "pass": 179,
+      "fail": 0,
+      "skipped": 0,
+      "todo": 0
+    },
+    "full": {
+      "tests": 974,
+      "pass": 969,
+      "fail": 5,
+      "expected_future_skill_enoent": 5,
+      "unexpected_failures": 0,
+      "skipped": 0,
+      "todo": 0
+    }
+  },
+  "phase_order": [
+    {
+      "phase": "v42 final seal",
+      "recorded_at": "2026-07-31T03:52:03.000Z"
+    },
+    {
+      "phase": "thirteen-version dual-root prototype",
+      "recorded_at": "2026-07-31T03:55:50.000Z"
+    },
+    {
+      "phase": "design and plan",
+      "recorded_before_red": true
+    },
+    {
+      "phase": "genuine v42 RED",
+      "recorded_at": "2026-07-31T04:03:01.000Z"
+    },
+    {
+      "phase": "v43 contract RED then GREEN",
+      "aggregate_was_last_missing_test": true
+    },
+    {
+      "phase": "aggregate and final verification",
+      "recorded_at": "2026-07-31T04:19:27.000Z"
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "docs/superpowers/plans/2026-07-31-writing-ai-requirements-v43.md",
+      "sha256": "sha256:77e0f19e4669526c3573482838bcb99b3e487a97f6c01dd015981beab2d71105",
+      "byte_length": 13464
+    },
+    {
+      "path": "docs/superpowers/specs/2026-07-31-writing-ai-requirements-v43-semantic-protocol-design.md",
+      "sha256": "sha256:ae9dc83f708d0fb8355bfd2cb10ed813311f6b1ca50682ffaa50c99e0993aa27",
+      "byte_length": 10779
+    },
+    {
+      "path": "test-results/skills/prototypes/writing-ai-requirements-v43-semantic-reporter-probe.mjs",
+      "sha256": "sha256:9143a365cb1cf6b8e2a207c0f550b46987b0e73079bdff2b4d3379ed14b8de32",
+      "byte_length": 2861
+    },
+    {
+      "path": "test-results/skills/red-contracts/writing-ai-requirements-v43-v42-boundary-red.test.mjs",
+      "sha256": "sha256:6c5e3643a24fba897b2e1ad45de99760ff9fc59a157684fd21e5c359ae82d43b",
+      "byte_length": 2391
+    },
+    {
+      "path": "test-results/skills/red-contracts/writing-ai-requirements-v43-v42-portability-red.test.mjs",
+      "sha256": "sha256:94f4b4ada5900a877628407e61390041905567dc4290305d7ac6057570ba5a51",
+      "byte_length": 1161
+    },
+    {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v43-boundary-red.tap",
+      "sha256": "sha256:ecbe42f927ae6053b9d1975440263908dbcda2009fd97505427ebb6fca37185e",
+      "byte_length": 4455
+    },
+    {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v43-node20.0-red.tap",
+      "sha256": "sha256:0a994c714f9ebdeb39dc5c964a0c86b9c943def6ba9baa395df7d2c3d4765e1a",
+      "byte_length": 4349
+    },
+    {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v43-node20.10-red.tap",
+      "sha256": "sha256:b4af14de5dc4d9f31adf807291b3750d73c3ddcd02a62a5fc534e1cd5cc2df74",
+      "byte_length": 4759
+    },
+    {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v43-node22.0-red.tap",
+      "sha256": "sha256:4fff560cf159693b289084f4d71cb8354c3d309766bc9b2c0223eff077c1046c",
+      "byte_length": 4749
+    },
+    {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v43-v35-semantic.jsonl",
+      "sha256": "sha256:7242e2067d5274c9c547fa81ee77d3088c1317980508df4e12bca5aefcd9af22",
+      "byte_length": 883
+    },
+    {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v43-v36-semantic.jsonl",
+      "sha256": "sha256:d749256e9c8d8ffbc210607efd20772bf5135e9ca8b60d24ddaf26b940ebf0da",
+      "byte_length": 1077
+    },
+    {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v43-v37-semantic.jsonl",
+      "sha256": "sha256:5762494d56e6126ada72434037d6506776583d449da95acd0c43b8553c6aa7ba",
+      "byte_length": 2216
+    },
+    {
+      "path": "test-results/skills/writing-ai-requirements-v43-red.json",
+      "sha256": "sha256:4c1f17f0e5d5178f70f22a6ddc0b3879c39f2cbe3089a75e1d3d0c39c1100fd4",
+      "byte_length": 4451
+    },
+    {
+      "path": "test-results/skills/writing-ai-requirements-v43-semantic-reporter-prototype.json",
+      "sha256": "sha256:c240dad2cd4e8dc9a31388b375adebbc2ff397349da3155e7ef300c2e36738ab",
+      "byte_length": 5039
+    },
+    {
+      "path": "test-results/skills/writing-ai-requirements-v43-v42-final-seal.json",
+      "sha256": "sha256:0c5dfdbd43667548616e2f58d0dbd412c808d65c733f4c748600751123ed7f02",
+      "byte_length": 5854
+    },
+    {
+      "path": "tests/contracts/writing-ai-requirements-v43-semantic-protocol.test.mjs",
+      "sha256": "sha256:171b803c72b3b8029444515dedc18307ed520c22b997c6836a339284b82e9eec",
+      "byte_length": 27995
+    },
+    {
+      "path": "tests/helpers/writing-ai-requirements-v43-semantic-protocol.mjs",
+      "sha256": "sha256:07320badeb0169016f2ea533ac93b9248630ebb9edc2a9ac493dc170d995b092",
+      "byte_length": 25896
+    }
+  ],
+  "evaluator": {
+    "required": false,
+    "attempts": 0,
+    "fork_turns_none_attempts": 0,
+    "reason": "The change is a deterministic replay controller and sealed protocol; Skill response behavior did not change."
+  },
+  "evaluator_artifacts_created": 0,
+  "task5_started": false
+}

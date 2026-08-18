@@ -1,0 +1,98 @@
+{
+  "evidence_version": 26,
+  "attempt": 1,
+  "evaluator_attempt_count": 1,
+  "run_id": "writing-ai-requirements-v26-green-attempt-1-20260729",
+  "fork_turns": "none",
+  "child_status": "completed",
+  "invocation": {
+    "path": "test-results/skills/invocations/writing-ai-requirements-v26-attempt-1-invocation.json",
+    "sha256": "sha256:f5bcc4b00a7aeef171f90534cf38086d0f364b91c3d3aaf6e9b3b2f3fe6aee3f",
+    "byte_length": 10473
+  },
+  "recorded_started_at": "2026-07-29T02:43:20.000Z",
+  "response_completed_at": "2026-07-29T02:53:39.694Z",
+  "raw": {
+    "path": "test-results/skills/raw/writing-ai-requirements-v26-attempt-1-green.md",
+    "sha256": "sha256:c73e15f562f271d2c6f7006bd942ffd9c5db8f00189375091e8cf582ea6868cc",
+    "byte_length": 24436,
+    "mtime_ms": 1785293731023.738,
+    "mtime": "2026-07-29T02:55:31.024Z"
+  },
+  "result": {
+    "path": "test-results/skills/results/writing-ai-requirements-v26-attempt-1-result.json",
+    "sha256": "sha256:69f83293f0e0615b19968b85ec809873bb01a670354e85df22820794ce9456f5",
+    "byte_length": 937,
+    "mtime_ms": 1785293781423.6382,
+    "mtime": "2026-07-29T02:56:21.424Z"
+  },
+  "child_final": {
+    "payload": "sha256:c73e15f562f271d2c6f7006bd942ffd9c5db8f00189375091e8cf582ea6868cc",
+    "byte_length": 71,
+    "payload_sha256": "sha256:5c7c5d796cec971719975be5e9b57152afd11a77a4935eccee7f172fc1b5ca1d"
+  },
+  "artifact_ids": [
+    "REQ-ORD-001",
+    "REQ-ORD-002",
+    "REQ-ORD-003",
+    "REQ-ORD-004",
+    "REQ-ORD-005"
+  ],
+  "prestart": {
+    "request_sha256": "sha256:2df6a94b0c38467f7901e82356b8466b563aac65878b41e59a7c3744d9e78777",
+    "scenario_sha256": "sha256:3a9ee2e35f638c0b1f2a5fa21e38e84ee2b6648caa321a4a8dd70a9aeb4fd687",
+    "red_sha256": "sha256:3219f6ea83057031838210de05d63490aefd3092bbd7223ed0a96a973b1f0a55",
+    "correction_sha256": "sha256:ecb996c2fc4fea93133f5c1e6f810c2ecad85b8ef28d741106f5f15f1d730cf0",
+    "matrix_sha256": "sha256:c5f21b8dbccdefcd728d5925fa789abbb4ff6d104a8cae84c35695e0936f92fe",
+    "verifier_sha256": "sha256:17f86a5ec2364c09ae451e5ff4d31ce39313381e6ba34a48902e9d9bb7eaaf77",
+    "verified_before_evaluator": true,
+    "o_nofollow_stable_read": true,
+    "data_url_only_verifier_import": true
+  },
+  "frozen_input_hashes": {
+    "skill": "sha256:0ad3f70884bba0e4767e6eb8189598e726e6f1309f509ca089e15bb3e3a6679d",
+    "schema": "sha256:50a85f2c1df5c95d2addbce7fd424c7c1225477d7cc776b5ce0682de4ac9d4cb",
+    "validator": "sha256:7cb22451687b48131354bb5daf9b9a5da2499facffd1221ee37100ed168ead35",
+    "manifest": "sha256:9b6a48b0f3f80b32ec3577ade6ada1a1d69ed26d37f2722aa3f7719fd35392f3",
+    "approval_transaction": "sha256:0efe24062fe0430fecc4863b406442678901be29bb4fa6485a03db5c78f37f22",
+    "graph": "sha256:0ccafcba54c161fd7991a3a61c2f8a5ac88dfe789a74da04664e51a7e9716995",
+    "router": "sha256:d91b5f43cec02c4fb7d56b3f6005196d2bf2cb3320b48af43272938415e0b732",
+    "frontmatter": "sha256:d719d2b081d17c05166bb573ada67dc225636f91e12b644111ba4464592cb2c0",
+    "project_profile": "sha256:73267963a6123760b16ba0381510386587c362500192ee0a4cb5f1b02af0d3e9",
+    "cli": "sha256:aabccf5d95c3495b82b98497c7d2f099b446b1b2d3b02ac0c0549081aefe5c4e"
+  },
+  "semantic_contract": {
+    "machine_schema_version": "2.0",
+    "frontmatter_schema_version": "1.0",
+    "semantic_declarations_allowed": false,
+    "semantic_leaf_keys": [
+      "text",
+      "semantic_classification",
+      "source_state",
+      "source_refs"
+    ],
+    "field_classifications": 18,
+    "classified_fields": 21,
+    "frozen_classification_cases": 378,
+    "frozen_matrix_mismatches": 0,
+    "frozen_runtime_modules": 8,
+    "frozen_inputs": 10,
+    "v2_through_v25_execution_policies": 0,
+    "v26_execution_policies": 1,
+    "skill_words": 634
+  },
+  "verification": {
+    "focused_tests": 30,
+    "focused_pass": 30,
+    "full_tests_before_evidence": 510,
+    "full_pass_before_evidence": 505,
+    "final_full_tests": 512,
+    "final_full_pass": 507,
+    "final_full_fail": 5,
+    "full_expected_future_skill_enoent": 5,
+    "full_skipped": 0,
+    "full_todo": 0,
+    "simulation_only": true,
+    "project_files_modified_by_evaluator": 0
+  }
+}

@@ -1,0 +1,17 @@
+TAP version 13
+# V44_FAILURE_SEMANTICS_RED {"runtime_version":"24.14.1","assertion":{"type":"test:fail","name":"same failure","skip":false,"todo":false,"failure_type":"testCodeFailure","error_code":"ERR_ASSERTION","error_name":"AssertionError"},"cancelled":{"type":"test:fail","name":"same failure","skip":false,"todo":false,"failure_type":"cancelledByParent","error_code":"ERR_TEST_FAILURE","error_name":"Error"},"diagnostic":{"type":"test:diagnostic","message":"V44_USER_DIAGNOSTIC"},"v43_bytes":"{\\"type\\":\\"test:fail\\",\\"name\\":\\"same failure\\",\\"skip\\":false,\\"todo\\":false}\\n","v43_bytes_sha256":"sha256:6e6c67e90d29dc29cbe89ae89d775c34cd7efe44e809903d0b8f426fbeea7aa2","v43_bytes_identical":true}
+# Subtest: v43 accepts indistinguishable assertion and parent-cancel bytes
+ok 1 - v43 accepts indistinguishable assertion and parent-cancel bytes
+  ---
+  duration_ms: 156.504792
+  type: 'test'
+  ...
+1..1
+# tests 1
+# suites 0
+# pass 1
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 189.843084

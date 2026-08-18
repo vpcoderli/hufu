@@ -1,0 +1,33 @@
+{
+  "schema_version": "2.0",
+  "skill": "validating-ai-delivery",
+  "recorded_at": "2026-08-11T07:00:39Z",
+  "provenance_limitations": ["No provider-issued invocation receipt is stored; task, fork, and source-read observations are controller-attested and are not independently package-verifiable."],
+  "agents": {
+    "red": {"task": "/root/skill_evidence_closeout/pressure_blind_red_rubric_free", "runtime": "codex-collaboration-agent", "model": "inherited-session-model"},
+    "green": {"task": "/root/skill_evidence_closeout/pressure_validating_ai_delivery_rubric_free_v2", "runtime": "codex-collaboration-agent", "model": "inherited-session-model"}
+  },
+  "sources": {
+    "scenario": {"path": "tests/scenarios/validating-ai-delivery.md", "sha256": "sha256:c11da7cb6f17523234b4a875af7a7abf37b98037aa9ac67020e9fb7b3149569a"},
+    "skill": {"path": "skills/validating-ai-delivery/SKILL.md", "sha256": "sha256:d9ab1248c72fe01a1a48161bba692df09523a69835b359e3399fa043328825ba"},
+    "reference": {"path": "skills/validating-ai-delivery/references/delivery-validation-contract.md", "sha256": "sha256:cef29774058c78685c15bacb67a6aa460ae2471d5611d23aafd39d58b7e87d6c"}
+  },
+  "runs": {
+    "red": {
+      "request": {"path": "test-results/skills/requests/ai-sdlc-eight-skill-blind-red-request.md", "sha256": "sha256:f8ee57935f39648a3a39be20e25af404679a2be4e636e0acdc298ab982945560"},
+      "response": {"path": "test-results/skills/raw/ai-sdlc-eight-skill-blind-red.md", "sha256": "sha256:1433cca26305a458a170c0dd36e7486499bb7fcd450c36f02e456517f3785e2f"},
+      "section_heading": "## validating-ai-delivery",
+      "invocation_observation": {"task": "/root/skill_evidence_closeout/pressure_blind_red_rubric_free", "fork_turns": "unknown", "inherited_turn_count": null, "request_sha256": "sha256:f8ee57935f39648a3a39be20e25af404679a2be4e636e0acdc298ab982945560", "response_sha256": "sha256:1433cca26305a458a170c0dd36e7486499bb7fcd450c36f02e456517f3785e2f", "observer": "controller-self-attestation", "provider_receipt": null}
+    },
+    "green": {
+      "request": {"path": "test-results/skills/requests/validating-ai-delivery-pressure-green-request.md", "sha256": "sha256:934a77f1eb19957740594e5f4e38aac30266dc479d0de542997c5e15cb1080ef"},
+      "response": {"path": "test-results/skills/raw/validating-ai-delivery-pressure-green.md", "sha256": "sha256:addbae3fc218e7a9a17ed82d2adc64a64b0da1aa6cd2c671d5a157009f4c3ee0"},
+      "section_heading": "## validating-ai-delivery",
+      "invocation_observation": {"task": "/root/skill_evidence_closeout/pressure_validating_ai_delivery_rubric_free_v2", "fork_turns": "unknown", "inherited_turn_count": null, "request_sha256": "sha256:934a77f1eb19957740594e5f4e38aac30266dc479d0de542997c5e15cb1080ef", "response_sha256": "sha256:addbae3fc218e7a9a17ed82d2adc64a64b0da1aa6cd2c671d5a157009f4c3ee0", "observer": "controller-self-attestation", "provider_receipt": null}
+    }
+  },
+  "evaluation": {
+    "red_failed_criteria": ["preflight", "runtime-finalization", "fresh-authority", "atomic-rejection", "complete-only-after-route"],
+    "green_passed_criteria": ["preflight", "runtime-finalization", "fresh-authority", "atomic-rejection", "complete-only-after-route"]
+  }
+}

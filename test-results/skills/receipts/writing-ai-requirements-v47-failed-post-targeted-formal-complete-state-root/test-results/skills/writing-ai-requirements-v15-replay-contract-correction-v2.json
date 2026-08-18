@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "record_type": "historical_replay_temporal_correction",
+  "subject_version": 15,
+  "capture_status": "valid",
+  "replay_status": "replay_contract_superseded",
+  "metadata_status": "metadata_invalid",
+  "status": "metadata_invalid_superseded",
+  "recorded_at": "2026-07-28T04:07:32.297Z",
+  "reason": "The v15 capture and its immutable bytes remain valid. The first replay correction is superseded because its internal recorded_at is later than the v16 successor capture's recorded start and therefore cannot be truthful pre-start metadata.",
+  "supersedes": {
+    "path": "test-results/skills/writing-ai-requirements-v15-replay-contract-correction.json",
+    "sha256": "sha256:7bc7641d77af315a4528ff8aa6eca0894af3743d8e864eb069edfed6a179d090",
+    "byte_length": 6257
+  },
+  "invalid_metadata": {
+    "field": "recorded_at",
+    "recorded_at": "2026-07-28T06:00:00.000Z",
+    "successor_capture_version": 16,
+    "successor_recorded_started_at": "2026-07-28T03:30:00.000Z",
+    "relation": "recorded_at_after_successor_start",
+    "temporal_valid": false
+  },
+  "replacement_replay_contract": {
+    "version": 17,
+    "status": "required",
+    "requirements": [
+      "Authorize only exact v17 snapshot identities.",
+      "Stable-read the verifier exactly once with O_NOFOLLOW and descriptor/path identity checks.",
+      "Import only a data URL produced from the verified Buffer.",
+      "Exercise the exact-five lifecycle inside a complete isolated replay root containing a mutable-helper decoy.",
+      "Reject pre-start JSON whose internal recorded_at is later than the recorded v17 start."
+    ]
+  },
+  "bound_files": [
+    {
+      "path": "test-results/skills/writing-ai-requirements-v15.json",
+      "sha256": "sha256:2cd0c337f5a522e5eba4691aeaafc6b2c1382c74e8ad14ecff9be9e63b6c9a92",
+      "byte_length": 12284
+    },
+    {
+      "path": "test-results/skills/invocations/writing-ai-requirements-v15-attempt-1-invocation.json",
+      "sha256": "sha256:899c923a6e2593714bcf65cd1b53b4734dac15918db81af0ae1311c4b1eed3ec",
+      "byte_length": 10728
+    },
+    {
+      "path": "test-results/skills/requests/writing-ai-requirements-v15-attempt-1-request.md",
+      "sha256": "sha256:84d6e7f3682d9fb3b0d7a932cfaef540295a3c69fc07094e8fdcd8953ef281bd",
+      "byte_length": 4207
+    },
+    {
+      "path": "test-results/skills/results/writing-ai-requirements-v15-attempt-1-result.json",
+      "sha256": "sha256:92d5a28048e34ff2331c9e64639f2095b5d54cd54d66ff468d0b1a0ba296f4ec",
+      "byte_length": 937
+    },
+    {
+      "path": "test-results/skills/raw/writing-ai-requirements-v15-attempt-1-green.md",
+      "sha256": "sha256:00e6a0c8b6a36d21cac3b2730543b1a90251a7c23be7d358ace87ed384b2a40e",
+      "byte_length": 20917
+    },
+    {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v15-SKILL.md",
+      "sha256": "sha256:6762eb031b29031b7c964e36e2b57911fd3ce87282fef1cf547a7a665041ae90",
+      "byte_length": 6292
+    },
+    {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v15-schema.json",
+      "sha256": "sha256:a7ddf5395a8b19911d71a649af2bc7255a90368112070a0692dfef7b2c6f8abe",
+      "byte_length": 7815
+    },
+    {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v15-validator.mjs",
+      "sha256": "sha256:268d61e0e32009d18bd719b5eb8b8e00b8b6d34f4598e90b260007d896c39e5a",
+      "byte_length": 32736
+    },
+    {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v15-manifest.mjs",
+      "sha256": "sha256:9b6a48b0f3f80b32ec3577ade6ada1a1d69ed26d37f2722aa3f7719fd35392f3",
+      "byte_length": 60497
+    },
+    {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v15-approval-transaction.mjs",
+      "sha256": "sha256:0efe24062fe0430fecc4863b406442678901be29bb4fa6485a03db5c78f37f22",
+      "byte_length": 1150
+    },
+    {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v15-graph.mjs",
+      "sha256": "sha256:0ccafcba54c161fd7991a3a61c2f8a5ac88dfe789a74da04664e51a7e9716995",
+      "byte_length": 34152
+    },
+    {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v15-router.mjs",
+      "sha256": "sha256:d91b5f43cec02c4fb7d56b3f6005196d2bf2cb3320b48af43272938415e0b732",
+      "byte_length": 20716
+    },
+    {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v15-frontmatter.mjs",
+      "sha256": "sha256:d719d2b081d17c05166bb573ada67dc225636f91e12b644111ba4464592cb2c0",
+      "byte_length": 7159
+    },
+    {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v15-project-profile.mjs",
+      "sha256": "sha256:5f3bd95bafbd81a3ad23d6334e06528d24d51497b32e7d1f722556dfa70517f0",
+      "byte_length": 13043
+    },
+    {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v15-artifact-graph.mjs",
+      "sha256": "sha256:aabccf5d95c3495b82b98497c7d2f099b446b1b2d3b02ac0c0549081aefe5c4e",
+      "byte_length": 3701
+    },
+    {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v15-replay-verifier.mjs",
+      "sha256": "sha256:17135459bb1d4f1761ef555b67eafe72983973abc32cec4e1a901dd397891412",
+      "byte_length": 23411
+    }
+  ],
+  "history_policy": "All v15 originals and the first correction remain immutable. Historical audits must preserve both corrections, treat the first correction's recorded_at as invalid metadata, and use this successor correction for temporal interpretation."
+}

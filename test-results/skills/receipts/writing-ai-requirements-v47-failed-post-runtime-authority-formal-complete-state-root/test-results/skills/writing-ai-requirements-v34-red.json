@@ -1,0 +1,69 @@
+{
+  "evidence_version": 34,
+  "recorded_at": "2026-07-30T09:45:00.000Z",
+  "status": "red_before_production",
+  "design": {
+    "machine_schema_version": "3.7",
+    "max_machine_json_bytes": 1048576,
+    "max_json_nesting_depth": 64,
+    "max_json_nodes": 50000,
+    "max_container_entries": 10000,
+    "runtime_closure_modules": 8,
+    "frozen_inputs": 10,
+    "generation_sources": 2
+  },
+  "preproduction_v33_identity": {
+    "frozen_runtime_record_sha256": "sha256:f822a84124fdfaccded856ed17c412fdfc3ee2d31850e91985cb90e1d960a249",
+    "policy_sha256": "sha256:c672d37111548ef1e0516d002d7ad4e004909854ff12c6cb471153074ae82f1b",
+    "generator_sha256": "sha256:0960ce0b6fff29dd8e78c68059b5f5d148c218acae8647bd336297d5fb7f372b",
+    "helper_sha256": "sha256:53eddeba0900f103b0b7acbb928d64f5406120d8396dd8c1bc0d8499196f8396",
+    "frozen_inputs": 10,
+    "runtime_modules": 8
+  },
+  "append_only_correction": {
+    "path": "test-results/skills/writing-ai-requirements-v33-quality-semantic-correction.json",
+    "sha256": "sha256:a8176f6618fd4a3d41045f4db069819d1815140de88efa2e4b1ae6c5351d224a",
+    "byte_length": 2907,
+    "v33_raw_result_aggregate_and_snapshots_modified": false
+  },
+  "immutable_red": {
+    "test": {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v34-production-red.test.mjs",
+      "sha256": "sha256:99a4ea52db1177060ebbb266883667a6a970101858b415c3c969293cb55c537c",
+      "byte_length": 13901
+    },
+    "tap": {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v34-production-red.tap",
+      "sha256": "sha256:e013e684fc63eee7c41816c05c0c6b39ae24b6f6cec40aabf2e01e25a0cddbae",
+      "byte_length": 20757
+    },
+    "tests": 18,
+    "pass": 5,
+    "fail": 13,
+    "skipped": 0,
+    "todo": 0,
+    "passing_controls": [
+      "exact v33 10/8 authority and correction identity",
+      "bounded JSON and dense-array controls",
+      "current Requirement and existing assumption resolves controls",
+      "audited future verb/technology/secret additions",
+      "unknown outer verb override rejection"
+    ],
+    "failing_boundaries": [
+      "32 MiB sparse-array child process survives",
+      "Machine JSON byte limit",
+      "Machine JSON nesting limit",
+      "Machine JSON node limit",
+      "Machine JSON array entry limit",
+      "Machine JSON object entry limit",
+      "dangling resolves rejection",
+      "duplicate resolves rejection",
+      "decoded duplicate policy-key rejection",
+      "unknown policy root-key rejection",
+      "empty core policy-array rejection",
+      "typo verb-override key rejection",
+      "admit missing audited override rejection"
+    ]
+  },
+  "production_schema_runtime_skill_or_generator_modified_before_red": false
+}

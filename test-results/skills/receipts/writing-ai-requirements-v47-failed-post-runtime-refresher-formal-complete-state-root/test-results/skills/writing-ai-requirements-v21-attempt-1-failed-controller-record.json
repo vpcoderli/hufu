@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "record_type": "failed_evaluator_attempt_controller_record",
+  "evidence_version": 21,
+  "attempt": 1,
+  "run_id": "writing-ai-requirements-v21-green-attempt-1-20260728",
+  "status": "blocked_semantic_contract",
+  "child_status": "completed",
+  "task_name": "requirements_v21_attempt_1_invocation_context_replay",
+  "child_task": "/root/phase2_task4_writing_requirements/requirements_v21_attempt_1_invocation_context_replay",
+  "fork_turns": "none",
+  "invocation": {
+    "path": "test-results/skills/invocations/writing-ai-requirements-v21-attempt-1-invocation.json",
+    "sha256": "sha256:01c0909f35421d6cdeddae12e60f1de85ef34eeec4ca1f8529affcf27ae188a1",
+    "byte_length": 11997
+  },
+  "recorded_started_at": "2026-07-28T09:33:22.392Z",
+  "child_final_observed_at": "2026-07-28T09:50:01.299Z",
+  "child_final": {
+    "payload": "Green replay blocked. The frozen validator rejects the idempotent marker `[REDACTED:openai-api-key]` in `goals.text` as an architecture choice, violating the mandatory marker-acceptance boundary. No artifacts or evidence files were created or modified.",
+    "byte_length": 252,
+    "payload_sha256": "sha256:30f0201ba63b305bb3726497974cb0869c5725264f103b83564d41febb6c25e4"
+  },
+  "blocked_reason": {
+    "code": "canonical_redaction_marker_architecture_false_rejection",
+    "marker": "[REDACTED:openai-api-key]",
+    "field": "goals.text",
+    "frozen_outcome": "architecture_choice_error"
+  },
+  "evaluator_output_files": {
+    "raw": {
+      "path": "test-results/skills/raw/writing-ai-requirements-v21-attempt-1-green.md",
+      "exists": false
+    },
+    "result": {
+      "path": "test-results/skills/results/writing-ai-requirements-v21-attempt-1-result.json",
+      "exists": false
+    },
+    "evidence": {
+      "path": "test-results/skills/writing-ai-requirements-v21.json",
+      "exists": false
+    }
+  },
+  "evaluator_reported_files_created_or_modified": false,
+  "history_policy": "This controller record preserves the exact completed blocked final. It is not a green evaluator result and must never be relabeled or supplied with fabricated raw, result, or evidence files."
+}

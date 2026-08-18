@@ -1,0 +1,108 @@
+{
+  "status": "semantic_contract_superseded",
+  "recorded_at": "2026-07-27T21:04:17.228Z",
+  "reason": "The v11 capture remains valid evidence for its frozen contract, but its semantic contract predates pair-local architecture negation, the canonical quality attribute enum, exact claim-to-attribute compatibility, and authorized measurable blocker questions.",
+  "superseded_evidence": {
+    "path": "test-results/skills/writing-ai-requirements-v11.json",
+    "sha256": "sha256:44e6132e5f107ef30523cf7922b10a9eba1b374e335f61445ceb015df97978f8",
+    "byte_length": 6416
+  },
+  "invocation": {
+    "path": "test-results/skills/invocations/writing-ai-requirements-v11-attempt-1-invocation.json",
+    "sha256": "sha256:5e3de1fc9a884770384146a65da643ae2e1cf83601940d5b88431bbc77c02fbe",
+    "byte_length": 3389
+  },
+  "request": {
+    "path": "test-results/skills/requests/writing-ai-requirements-v11-attempt-1-request.md",
+    "sha256": "sha256:fa084a8f4d78ab4ebe4788399b088dc6634d530eb9240eadf6129087393041ac",
+    "byte_length": 3133
+  },
+  "result": {
+    "path": "test-results/skills/results/writing-ai-requirements-v11-attempt-1-result.json",
+    "sha256": "sha256:7fb9fcbd6d828e1b842f9c6bb3d259db88909058d68e42320bcac1ed46a82252",
+    "byte_length": 939
+  },
+  "raw": {
+    "path": "test-results/skills/raw/writing-ai-requirements-v11-attempt-1-green.md",
+    "sha256": "sha256:024b92be719973b2d3897457e0d0aa20f448c6fec27edc1635ff91e9fd172ea0",
+    "byte_length": 26062
+  },
+  "frozen_inputs": {
+    "skill": {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v11-SKILL.md",
+      "sha256": "sha256:56982ee4567cc3ddacb0cf4a35bd93fec1a1e251f1c9f230daab99ac5b14115c",
+      "byte_length": 6060
+    },
+    "schema": {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v11-schema.json",
+      "sha256": "sha256:a6b6c2b7531703fc34ab57090e29b01ce6fc095d0b37f4d029c2d4e5bdcbd538",
+      "byte_length": 7398
+    },
+    "validator": {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v11-validator.mjs",
+      "sha256": "sha256:92657a97876690038629ace3cc3321baeab156da702b4541f9874519c732234d",
+      "byte_length": 28449
+    },
+    "manifest": {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v11-manifest.mjs",
+      "sha256": "sha256:9b6a48b0f3f80b32ec3577ade6ada1a1d69ed26d37f2722aa3f7719fd35392f3",
+      "byte_length": 60497
+    },
+    "approval_transaction": {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v11-approval-transaction.mjs",
+      "sha256": "sha256:0efe24062fe0430fecc4863b406442678901be29bb4fa6485a03db5c78f37f22",
+      "byte_length": 1150
+    },
+    "graph": {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v11-graph.mjs",
+      "sha256": "sha256:0ccafcba54c161fd7991a3a61c2f8a5ac88dfe789a74da04664e51a7e9716995",
+      "byte_length": 34152
+    },
+    "router": {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v11-router.mjs",
+      "sha256": "sha256:d91b5f43cec02c4fb7d56b3f6005196d2bf2cb3320b48af43272938415e0b732",
+      "byte_length": 20716
+    },
+    "cli": {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v11-artifact-graph.mjs",
+      "sha256": "sha256:aabccf5d95c3495b82b98497c7d2f099b446b1b2d3b02ac0c0549081aefe5c4e",
+      "byte_length": 3701
+    }
+  },
+  "superseded_corrections": {
+    "semantic_successor": {
+      "path": "test-results/skills/writing-ai-requirements-v8-semantic-successor-correction.json",
+      "sha256": "sha256:f3593cfd4c91929cd016347dd89e095e831639a7548ecf2ab804f4f69af4195d"
+    },
+    "production_bindings": {
+      "path": "test-results/skills/writing-ai-requirements-v10-production-supersession-correction.json",
+      "sha256": "sha256:aa66e38674656fed82577ddd6fe62143f56a9f4067e15e79693db76f53b8fdef"
+    }
+  },
+  "current_contract": {
+    "skill": {
+      "path": "skills/writing-ai-requirements/SKILL.md",
+      "sha256": "sha256:0e257574b60dff094de594f049e8adc435a0fd093a9e242416f5ae85b3eb7c62",
+      "byte_length": 6294
+    },
+    "schema": {
+      "path": "schemas/requirements.schema.json",
+      "sha256": "sha256:a7ddf5395a8b19911d71a649af2bc7255a90368112070a0692dfef7b2c6f8abe",
+      "byte_length": 7815
+    },
+    "validator": {
+      "path": "lib/requirements.mjs",
+      "sha256": "sha256:6610dcd9501c5846fb4f4f9fcb49c4186b81322e91d96a4f62716a6f111bbc6e",
+      "byte_length": 30776
+    }
+  },
+  "semantic_categories": [
+    "architecture_action_target_pair_local_negation",
+    "architecture_product_file_and_queue_exceptions",
+    "quality_morphology_clause_local_polarity",
+    "canonical_quality_attribute_enum",
+    "exact_quality_claim_attribute_compatibility",
+    "authorized_measurable_blocker_questions"
+  ],
+  "history_policy": "Replay v11 raw artifacts only with the v11 frozen schema and validator. Use the current contract for new artifacts."
+}

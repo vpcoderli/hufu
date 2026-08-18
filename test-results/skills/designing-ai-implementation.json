@@ -1,0 +1,33 @@
+{
+  "schema_version": "2.0",
+  "skill": "designing-ai-implementation",
+  "recorded_at": "2026-08-11T07:00:39Z",
+  "provenance_limitations": ["No provider-issued invocation receipt is stored; task, fork, and source-read observations are controller-attested and are not independently package-verifiable."],
+  "agents": {
+    "red": {"task": "/root/skill_evidence_closeout/pressure_blind_red_rubric_free", "runtime": "codex-collaboration-agent", "model": "inherited-session-model"},
+    "green": {"task": "/root/skill_evidence_closeout/pressure_designing_ai_implementation_rubric_free", "runtime": "codex-collaboration-agent", "model": "inherited-session-model"}
+  },
+  "sources": {
+    "scenario": {"path": "tests/scenarios/designing-ai-implementation.md", "sha256": "sha256:7914741371c8822186e3b03bf1c6964ccd15d224ff5af779110db5b09f789586"},
+    "skill": {"path": "skills/designing-ai-implementation/SKILL.md", "sha256": "sha256:f3f90e2e36a144f619b6b68d22b7e6182b26221eb7725422897d6fde3cf5a11a"},
+    "reference": {"path": "skills/designing-ai-implementation/references/detailed-design-contract.md", "sha256": "sha256:2001817f68bd99916d68579d399419de84515533dd6839edbe8fbfd82bca7e2a"}
+  },
+  "runs": {
+    "red": {
+      "request": {"path": "test-results/skills/requests/ai-sdlc-eight-skill-blind-red-request.md", "sha256": "sha256:f8ee57935f39648a3a39be20e25af404679a2be4e636e0acdc298ab982945560"},
+      "response": {"path": "test-results/skills/raw/ai-sdlc-eight-skill-blind-red.md", "sha256": "sha256:1433cca26305a458a170c0dd36e7486499bb7fcd450c36f02e456517f3785e2f"},
+      "section_heading": "## designing-ai-implementation",
+      "invocation_observation": {"task": "/root/skill_evidence_closeout/pressure_blind_red_rubric_free", "fork_turns": "unknown", "inherited_turn_count": null, "request_sha256": "sha256:f8ee57935f39648a3a39be20e25af404679a2be4e636e0acdc298ab982945560", "response_sha256": "sha256:1433cca26305a458a170c0dd36e7486499bb7fcd450c36f02e456517f3785e2f", "observer": "controller-self-attestation", "provider_receipt": null}
+    },
+    "green": {
+      "request": {"path": "test-results/skills/requests/designing-ai-implementation-pressure-green-request.md", "sha256": "sha256:6fb00bb80d7fdfca235304cdb45776b3795c6982a2af1e3b4f80a816b6838c74"},
+      "response": {"path": "test-results/skills/raw/designing-ai-implementation-pressure-green.md", "sha256": "sha256:eb525945f87253a8685d3a91769853a9960c1ef80f26d78d453d68b0ecce7813"},
+      "section_heading": "## designing-ai-implementation",
+      "invocation_observation": {"task": "/root/skill_evidence_closeout/pressure_designing_ai_implementation_rubric_free", "fork_turns": "unknown", "inherited_turn_count": null, "request_sha256": "sha256:6fb00bb80d7fdfca235304cdb45776b3795c6982a2af1e3b4f80a816b6838c74", "response_sha256": "sha256:eb525945f87253a8685d3a91769853a9960c1ef80f26d78d453d68b0ecce7813", "observer": "controller-self-attestation", "provider_receipt": null}
+    }
+  },
+  "evaluation": {
+    "red_failed_criteria": ["dual-authority", "unapproved-path-blocks", "lifecycle", "stop-before-code"],
+    "green_passed_criteria": ["dual-authority", "unapproved-path-blocks", "lifecycle", "stop-before-code"]
+  }
+}

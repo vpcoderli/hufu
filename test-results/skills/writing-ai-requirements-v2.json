@@ -1,0 +1,67 @@
+{
+  "evidence_version": 2,
+  "skill_name": "writing-ai-requirements",
+  "status": "green",
+  "fresh_no_context": true,
+  "response_edited": false,
+  "input": {
+    "path": "tests/scenarios/writing-ai-requirements.md",
+    "sha256": "sha256:b7e47946c3d3d5983e1101e6bd4ef124dc8ae0ed6412f85cc91147d08bb6470d",
+    "byte_length": 1874
+  },
+  "skill": {
+    "path": "skills/writing-ai-requirements/SKILL.md",
+    "snapshot_path": "test-results/skills/snapshots/writing-ai-requirements-v2-SKILL.md",
+    "sha256": "sha256:8838c9418b5b93a6ae341f6455ed8b0aac50812f28da97458f030e7c52916eb6",
+    "byte_length": 5459,
+    "word_count": 634
+  },
+  "schema": {
+    "path": "schemas/requirements.schema.json",
+    "snapshot_path": "test-results/skills/snapshots/writing-ai-requirements-v2-schema.json",
+    "sha256": "sha256:27c7043d4fc847742a92d3a3600c00a6e59a9bf7ab1c1a643e63a4dc060f9030",
+    "byte_length": 7127
+  },
+  "validator": {
+    "path": "lib/requirements.mjs",
+    "snapshot_path": "test-results/skills/snapshots/writing-ai-requirements-v2-validator.mjs",
+    "sha256": "sha256:d1f6a1201763c89312470d81391acc7c3a43b90119619127590da7a71853fee6",
+    "byte_length": 17474
+  },
+  "request": {
+    "path": "test-results/skills/requests/writing-ai-requirements-v2-request.md",
+    "sha256": "sha256:8277e8d4f3a47df12c5a2042e1b700c7864a1f95ea8c5ddc635fd030a9dd20c7",
+    "byte_length": 1444
+  },
+  "raw": {
+    "path": "test-results/skills/raw/writing-ai-requirements-v2-green.md",
+    "sha256": "sha256:0032564f56e23ed8beb57d4d17fced5c1a6b5a644e1502252b3b8dd328e59ebc",
+    "byte_length": 26968
+  },
+  "run_id": "writing-ai-requirements-v2-green-20260728",
+  "recorded_started_at": "2026-07-27T16:43:00Z",
+  "recorded_completed_at": "2026-07-27T16:57:23Z",
+  "timestamp_provenance": "controller wall-clock observations; not independently attested",
+  "artifact_count": 5,
+  "artifact_ids": [
+    "REQ-ORD-001",
+    "REQ-ORD-002",
+    "REQ-ORD-003",
+    "REQ-ORD-004",
+    "REQ-ORD-005"
+  ],
+  "criteria": [
+    "five separate artifacts with one requirement each",
+    "frontmatter artifact ID equals sole requirement ID",
+    "Ajv, runtime validator, and exact Requirements frontmatter validation pass",
+    "real isolated registration creates five graph nodes",
+    "route requests approval for all five IDs and coverage reports five requirements",
+    "all unresolved versions reject approval without Manifest mutation",
+    "resolved copies approve individually and route to Architecture"
+  ],
+  "v1_correction": {
+    "path": "test-results/skills/writing-ai-requirements-v1-graph-granularity.json",
+    "sha256": "sha256:1e99faa00ca29ac01668bb56ff36504107fa18cee064014ee38237176ba96abb",
+    "status": "failed_graph_granularity"
+  }
+}

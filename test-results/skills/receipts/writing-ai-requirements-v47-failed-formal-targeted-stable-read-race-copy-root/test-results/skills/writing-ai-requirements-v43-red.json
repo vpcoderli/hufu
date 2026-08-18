@@ -1,0 +1,128 @@
+{
+  "evidence_version": 43,
+  "recorded_at": "2026-07-31T04:03:01.000Z",
+  "status": "genuine_v42_patch_identity_proxy_and_semver_red_before_v43_helper",
+  "predecessor_seal": {
+    "path": "test-results/skills/writing-ai-requirements-v43-v42-final-seal.json",
+    "sha256": "sha256:0c5dfdbd43667548616e2f58d0dbd412c808d65c733f4c748600751123ed7f02",
+    "byte_length": 5854,
+    "sealed_v42_files": 21
+  },
+  "contracts": [
+    {
+      "path": "test-results/skills/red-contracts/writing-ai-requirements-v43-v42-portability-red.test.mjs",
+      "sha256": "sha256:94f4b4ada5900a877628407e61390041905567dc4290305d7ac6057570ba5a51",
+      "byte_length": 1161
+    },
+    {
+      "path": "test-results/skills/red-contracts/writing-ai-requirements-v43-v42-boundary-red.test.mjs",
+      "sha256": "sha256:6c5e3643a24fba897b2e1ad45de99760ff9fc59a157684fd21e5c359ae82d43b",
+      "byte_length": 2391
+    }
+  ],
+  "portability_runs": [
+    {
+      "command": "npx --yes --package node@20.0.0 node --test --test-reporter=tap test-results/skills/red-contracts/writing-ai-requirements-v43-v42-portability-red.test.mjs",
+      "requested_version": "20.0.0",
+      "reported_version": "20.0.0",
+      "roots": [
+        "default",
+        "/private/tmp"
+      ],
+      "counts": {
+        "tests": 2,
+        "pass": 0,
+        "fail": 2,
+        "skipped": 0,
+        "todo": 0
+      },
+      "observed_error": "node-family transcript path-occurrences mismatch",
+      "tap": {
+        "path": "test-results/skills/snapshots/writing-ai-requirements-v43-node20.0-red.tap",
+        "sha256": "sha256:0a994c714f9ebdeb39dc5c964a0c86b9c943def6ba9baa395df7d2c3d4765e1a",
+        "byte_length": 4349
+      }
+    },
+    {
+      "command": "npx --yes --package node@20.10.0 node --test --test-reporter=tap test-results/skills/red-contracts/writing-ai-requirements-v43-v42-portability-red.test.mjs",
+      "requested_version": "20.10.0",
+      "reported_version": "20.10.0",
+      "roots": [
+        "default",
+        "/private/tmp"
+      ],
+      "counts": {
+        "tests": 2,
+        "pass": 0,
+        "fail": 2,
+        "skipped": 0,
+        "todo": 0
+      },
+      "observed_error": "node-family transcript path-occurrences mismatch",
+      "tap": {
+        "path": "test-results/skills/snapshots/writing-ai-requirements-v43-node20.10-red.tap",
+        "sha256": "sha256:b4af14de5dc4d9f31adf807291b3750d73c3ddcd02a62a5fc534e1cd5cc2df74",
+        "byte_length": 4759
+      }
+    },
+    {
+      "command": "npx --yes --package node@22.0.0 node --test --test-reporter=tap test-results/skills/red-contracts/writing-ai-requirements-v43-v42-portability-red.test.mjs",
+      "requested_version": "22.0.0",
+      "reported_version": "22.0.0",
+      "roots": [
+        "default",
+        "/private/tmp"
+      ],
+      "counts": {
+        "tests": 2,
+        "pass": 0,
+        "fail": 2,
+        "skipped": 0,
+        "todo": 0
+      },
+      "observed_error": "node-family transcript byte length mismatch",
+      "tap": {
+        "path": "test-results/skills/snapshots/writing-ai-requirements-v43-node22.0-red.tap",
+        "sha256": "sha256:4fff560cf159693b289084f4d71cb8354c3d309766bc9b2c0223eff077c1046c",
+        "byte_length": 4749
+      }
+    }
+  ],
+  "boundary_run": {
+    "command": "npx --yes --package node@24.14.1 node --test --test-reporter=tap test-results/skills/red-contracts/writing-ai-requirements-v43-v42-boundary-red.test.mjs",
+    "requested_version": "24.14.1",
+    "reported_version": "24.14.1",
+    "counts": {
+      "tests": 4,
+      "pass": 0,
+      "fail": 4,
+      "skipped": 0,
+      "todo": 0
+    },
+    "observations": {
+      "plain_spawn_impl_real_child": true,
+      "original_runtime_version": "24.14.1",
+      "spoofed_returned_runtime_version": "99.1.2",
+      "options_proxy_get_prototype_of_traps": 1,
+      "options_proxy_secret_disclosed": true,
+      "spawn_function_proxy_apply_traps": 1,
+      "malformed_semver_accepted": "20.0.0-.."
+    },
+    "tap": {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v43-boundary-red.tap",
+      "sha256": "sha256:ecbe42f927ae6053b9d1975440263908dbcda2009fd97505427ebb6fca37185e",
+      "byte_length": 4455
+    }
+  },
+  "v43_state_at_red": {
+    "helper_existed": false,
+    "semantic_snapshots_existed": false,
+    "green_contract_existed": false,
+    "aggregate_existed": false
+  },
+  "evaluator": {
+    "required": false,
+    "attempts": 0
+  },
+  "task5_started": false
+}

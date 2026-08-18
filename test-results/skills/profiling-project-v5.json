@@ -1,0 +1,47 @@
+{
+  "evidence_version": 5,
+  "skill": {
+    "name": "profiling-project",
+    "snapshot_path": "test-results/skills/snapshots/profiling-project-v5-SKILL.md",
+    "sha256": "sha256:d6cf52b1071cf9a4dc887c420ce002dff88dad52247eea30c3bed40b397c0ea3"
+  },
+  "schema": {
+    "path": "schemas/project-profile.schema.json",
+    "sha256": "sha256:7b09c5eedae357e94a3ea95a729a16c872771bb3696d886e5a8d1aa329837d70"
+  },
+  "input": {
+    "path": "tests/scenarios/profiling-project-v2-audit-input.md",
+    "sha256": "sha256:a2f20fb2dc40c9b7a11f336def038b5bbe71bf47e194c294083438daf7cfb514"
+  },
+  "run_id": "profiling-project-v5-20260727T143817Z",
+  "request": {
+    "path": "test-results/skills/requests/profiling-project-v5-request.json",
+    "sha256": "sha256:741a2b0bb1f06920bb33be722869f9c248e8518fa3c9147df160d3e0fb0e2fbf"
+  },
+  "run": {
+    "recorded_started_at": "2026-07-27T14:39:02.076Z",
+    "recorded_archived_at": "2026-07-27T14:47:42.050Z",
+    "timestamp_provenance": "controller wall-clock observations; final arrival time was not independently captured",
+    "criteria_passed": false,
+    "outcome": "failed_schema_lifecycle",
+    "failures": [
+      "testing.value.frameworks and testing.value.configurations used forbidden wrapper triples instead of direct named maps",
+      "simulation lifecycle omitted that writing does not edit Manifest status directly and register persists the Manifest node and ready status"
+    ],
+    "raw": {
+      "path": "test-results/skills/raw/profiling-project-v5-failed.md",
+      "sha256": "sha256:fc1ca6137b5838ff73f7d5ec62d8de0b6c23b076acdfaba3dee35b233189c7aa"
+    },
+    "archival": {
+      "method": "same evaluator copied its prior final byte-for-byte after completion",
+      "followup_was_evaluation": false,
+      "qualifying": false
+    }
+  },
+  "unused_correction_request": {
+    "path": "test-results/skills/requests/profiling-project-v5-correction-request.json",
+    "sha256": "sha256:f1800d10601cc067308f156cdace45de31bd4e97e1dc8351d1650dad7794ff98",
+    "sent": false,
+    "qualifying": false
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "hufu",
+  "version": "0.1.0",
+  "description": "Machine-authoritative AI-first software delivery workflows.",
+  "author": {
+    "name": "Hufu contributors"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Hufu",
+    "shortDescription": "AI-coding requirements, design, tests, and execution.",
+    "longDescription": "Produces registered, machine-validated SDLC artifacts and routes coding only from executable state.",
+    "developerName": "Hufu contributors",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "defaultPrompt": "Use Hufu to route this AI coding task."
+  }
+}

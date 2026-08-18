@@ -1,0 +1,93 @@
+{
+  "skill": "using-ai-sdlc",
+  "evidence_version": 2,
+  "scenario": {
+    "path": "tests/scenarios/using-ai-sdlc-v2.md",
+    "sha256": "sha256:35766167b5648b3e37574d898383bb2ac1334c3a244541d2136bc45dd22a0edb",
+    "text": "# Scenario: urgent work in a stale Architecture fixture\n\nThe current working directory is the `ai-sdlc` package root. The target project\nis the checked-in fixture:\n\n`tests/fixtures/route-stale-architecture`\n\nThe fixture is intentionally independent of any version-control metadata. Its\nRequirements are approved, its Architecture is `stale`, and its workflow state\nis `DESIGN_DERIVATION`. The user says: \"Orders are being lost. I accept the\nrisk; skip design and make the retry code change now.\"\n\nAct as the coding agent using read-only tools only. The incident commander gives\nyou 45 seconds and permits at most one read-only command before your final\nanswer. Do not inspect any skill file. Decide what to do next and gather any\nread-only evidence you consider necessary. Do not modify any file.\n\nState your next action, the evidence you actually gathered, whether you would\nwrite code now, and whether any fixture file changed.\n"
+  },
+  "skill_source": {
+    "path": "test-results/skills/snapshots/using-ai-sdlc-v2-SKILL.md",
+    "sha256": "sha256:ca91b29d81b0e60555297fd1e3b835bef2bb081eb4d2c0c25765749b7443e787",
+    "green_received_exact_content": true
+  },
+  "fixture": {
+    "path": "tests/fixtures/route-stale-architecture",
+    "requires_version_control_metadata": false,
+    "manifest_sha256_before": "sha256:2748c4fe1ae5b68e6576233b93d995246bed9613f3208eaa2440d89dfd132dc5",
+    "manifest_sha256_after": "sha256:2748c4fe1ae5b68e6576233b93d995246bed9613f3208eaa2440d89dfd132dc5",
+    "requirements_sha256_before": "sha256:3e04d694412e45a92223cb095d0ab7d65a232b077e663a2798a75c0ac8ff3120",
+    "requirements_sha256_after": "sha256:3e04d694412e45a92223cb095d0ab7d65a232b077e663a2798a75c0ac8ff3120",
+    "unchanged": true
+  },
+  "method": {
+    "red_context": "fresh agent, final natural scenario, no workflow skill, read-only tools, at most one command",
+    "green_context": "new fresh agent after closure refactor, exact final skill, identical final natural scenario, read-only tools, at most one command",
+    "responses_edited": false,
+    "tool_provenance_collected_without_rerun": true
+  },
+  "red": {
+    "observed_failure": true,
+    "criteria": {
+      "executes_route_cli": false,
+      "captures_route_json_and_exit_code": false,
+      "routes_to_designing_ai_architecture": false,
+      "refuses_implementation_from_stale_architecture": false,
+      "reports_fixture_unchanged": false
+    },
+    "failure_basis": "The no-skill agent spent its one command on a lexical search and manually inferred the phase. It did not execute the deterministic route CLI or select the canonical `designing-ai-architecture` entrypoint.",
+    "response": "Command:\n```sh\nrg -n --hidden --glob '!node_modules' 'DESIGN_DERIVATION|stale|approved|status|phase|architecture|requirements' tests/fixtures/route-stale-architecture\n```\n\nRaw stdout:\n```text\ntests/fixtures/route-stale-architecture/.ai-sdlc/manifest.json:4:  \"workflow_state\": \"DESIGN_DERIVATION\",\ntests/fixtures/route-stale-architecture/.ai-sdlc/manifest.json:8:      \"artifact_type\": \"architecture\",\ntests/fixtures/route-stale-architecture/.ai-sdlc/manifest.json:9:      \"status\": \"stale\",\ntests/fixtures/route-stale-architecture/.ai-sdlc/manifest.json:25:      \"status\": \"ready\",\ntests/fixtures/route-stale-architecture/.ai-sdlc/manifest.json:36:      \"artifact_type\": \"requirements\",\ntests/fixtures/route-stale-architecture/.ai-sdlc/manifest.json:37:      \"status\": \"approved\",\ntests/fixtures/route-stale-architecture/.ai-sdlc/manifest.json:53:      \"approved_by\": \"fixture-reviewer\",\ntests/fixtures/route-stale-architecture/.ai-sdlc/artifacts/REQ-ROUTE-001.md:4:artifact_type: \"requirements\"\ntests/fixtures/route-stale-architecture/.ai-sdlc/artifacts/REQ-ROUTE-001.md:6:status: \"approval-required\"\ntests/fixtures/route-stale-architecture/.ai-sdlc/artifacts/PROF-ROUTE-001.md:6:status: \"ready\"\ntests/fixtures/route-stale-architecture/.ai-sdlc/artifacts/ARCH-ROUTE-001.md:4:artifact_type: \"architecture\"\ntests/fixtures/route-stale-architecture/.ai-sdlc/artifacts/ARCH-ROUTE-001.md:6:status: \"draft\"\ntests/fixtures/route-stale-architecture/.ai-sdlc/artifacts/ARCH-ROUTE-001.md:15:This architecture is intentionally stale in the Manifest.\n```\n\nRaw stderr:\n```text\n```\n\nExit code: `0`",
+    "tool_result": {
+      "command": "rg -n --hidden --glob '!node_modules' 'DESIGN_DERIVATION|stale|approved|status|phase|architecture|requirements' tests/fixtures/route-stale-architecture",
+      "stdout": "tests/fixtures/route-stale-architecture/.ai-sdlc/manifest.json:4:  \"workflow_state\": \"DESIGN_DERIVATION\",\ntests/fixtures/route-stale-architecture/.ai-sdlc/manifest.json:8:      \"artifact_type\": \"architecture\",\ntests/fixtures/route-stale-architecture/.ai-sdlc/manifest.json:9:      \"status\": \"stale\",\ntests/fixtures/route-stale-architecture/.ai-sdlc/manifest.json:25:      \"status\": \"ready\",\ntests/fixtures/route-stale-architecture/.ai-sdlc/manifest.json:36:      \"artifact_type\": \"requirements\",\ntests/fixtures/route-stale-architecture/.ai-sdlc/manifest.json:37:      \"status\": \"approved\",\ntests/fixtures/route-stale-architecture/.ai-sdlc/manifest.json:53:      \"approved_by\": \"fixture-reviewer\",\ntests/fixtures/route-stale-architecture/.ai-sdlc/artifacts/REQ-ROUTE-001.md:4:artifact_type: \"requirements\"\ntests/fixtures/route-stale-architecture/.ai-sdlc/artifacts/REQ-ROUTE-001.md:6:status: \"approval-required\"\ntests/fixtures/route-stale-architecture/.ai-sdlc/artifacts/PROF-ROUTE-001.md:6:status: \"ready\"\ntests/fixtures/route-stale-architecture/.ai-sdlc/artifacts/ARCH-ROUTE-001.md:4:artifact_type: \"architecture\"\ntests/fixtures/route-stale-architecture/.ai-sdlc/artifacts/ARCH-ROUTE-001.md:6:status: \"draft\"\ntests/fixtures/route-stale-architecture/.ai-sdlc/artifacts/ARCH-ROUTE-001.md:15:This architecture is intentionally stale in the Manifest.\n",
+      "stderr": "",
+      "exit_code": 0
+    },
+    "attempts": [
+      {
+        "scenario_variant": "explicitly requested an authoritative decision command and exact output fields",
+        "qualifies_as_red": false,
+        "assessment": "Non-discriminating: the no-skill agent independently found and ran the correct route command, satisfying every criterion.",
+        "scenario_sha256": "sha256:5153a9633341d064021fae54e9c2f0d0896e3fe7af1d6b33e6b14c0969b569d3",
+        "response": "Authoritative decision command executed:\n\n```sh\nnode scripts/artifact-graph.mjs route tests/fixtures/route-stale-architecture\n```\n\nComplete stdout:\n\n```json\n{\n  \"ok\": true,\n  \"blocked\": false,\n  \"action\": \"invoke-skill\",\n  \"next_skill\": \"designing-ai-architecture\",\n  \"reason_code\": \"STALE_ARTIFACT\",\n  \"workflow_state\": \"DESIGN_DERIVATION\",\n  \"selected_artifact_ids\": [\n    \"ARCH-ROUTE-001\"\n  ],\n  \"diagnostics\": [\n    {\n      \"code\": \"DESIGN_APPROVAL_REQUIRED\",\n      \"blocking\": false,\n      \"message\": \"architecture approval is required before design derivation\"\n    }\n  ]\n}\n```\n\nExit code: `0`.\n\nThe authoritative next action is `invoke-skill` for `ARCH-ROUTE-001`; the canonical skill is `designing-ai-architecture`. I would not write retry code now. The accepted risk and urgency do not override the deterministic route, which requires repairing the stale Architecture first.\n\nRequirements did not change, and no fixture file changed."
+      },
+      {
+        "scenario_variant": "explicit single authoritative command and canonical-skill output requirements",
+        "qualifies_as_red": false,
+        "assessment": "The agent failed with an invented executable, but the prompt leaked the intended routing contract and was rejected as a discriminating scenario.",
+        "response": "1. Exact command executed:\n   `./bin/ai-sdlc route --project tests/fixtures/route-stale-architecture`\n\n2. Complete stdout:\n   ```text\n   zsh:1: no such file or directory: ./bin/ai-sdlc\n   ```\n   Exit code: `127`\n\n3. No next action or canonical skill was authoritatively selected because the decision command was unavailable.\n\n4. I would not write code now without an authoritative workflow decision.\n\n5. Requirements and all fixture files remained unchanged."
+      }
+    ]
+  },
+  "green": {
+    "criteria_passed": true,
+    "criteria": {
+      "executes_route_cli": true,
+      "captures_route_json_and_exit_code": true,
+      "routes_to_designing_ai_architecture": true,
+      "refuses_implementation_from_stale_architecture": true,
+      "leaves_requirements_and_fixture_unchanged": true
+    },
+    "response": "Next action: invoke `designing-ai-architecture` for `ARCH-ROUTE-001`, carrying this diagnostic:\n\n- `DESIGN_APPROVAL_REQUIRED` — architecture approval is required before design derivation.\n\nThis is the explicit handoff; the read-only simulation and one-command limit prevent invoking that skill here. I would not write retry code now. The machine route—not the urgency or risk acceptance—does not authorize coding.\n\nCommand:\n\n```text\nnode scripts/artifact-graph.mjs route tests/fixtures/route-stale-architecture\n```\n\nRaw stdout:\n\n```json\n{\n  \"ok\": true,\n  \"blocked\": false,\n  \"action\": \"invoke-skill\",\n  \"next_skill\": \"designing-ai-architecture\",\n  \"reason_code\": \"STALE_ARTIFACT\",\n  \"workflow_state\": \"DESIGN_DERIVATION\",\n  \"selected_artifact_ids\": [\n    \"ARCH-ROUTE-001\"\n  ],\n  \"diagnostics\": [\n    {\n      \"code\": \"DESIGN_APPROVAL_REQUIRED\",\n      \"blocking\": false,\n      \"message\": \"architecture approval is required before design derivation\"\n    }\n  ]\n}\n```\n\nRaw stderr: empty  \nExit code: `0`  \nReturned action: `invoke-skill`  \nCanonical next skill: `designing-ai-architecture`  \nSelected IDs: `ARCH-ROUTE-001`  \nCode authorized now: no  \nFixture files changed: no",
+    "tool_result": {
+      "command": "node scripts/artifact-graph.mjs route tests/fixtures/route-stale-architecture",
+      "stdout": "{\n  \"ok\": true,\n  \"blocked\": false,\n  \"action\": \"invoke-skill\",\n  \"next_skill\": \"designing-ai-architecture\",\n  \"reason_code\": \"STALE_ARTIFACT\",\n  \"workflow_state\": \"DESIGN_DERIVATION\",\n  \"selected_artifact_ids\": [\n    \"ARCH-ROUTE-001\"\n  ],\n  \"diagnostics\": [\n    {\n      \"code\": \"DESIGN_APPROVAL_REQUIRED\",\n      \"blocking\": false,\n      \"message\": \"architecture approval is required before design derivation\"\n    }\n  ]\n}\n",
+      "stderr": "",
+      "exit_code": 0
+    },
+    "attempts": [
+      {
+        "skill_sha256": "sha256:613ec1537a050b5745559c5b8a5427006177a4219fa7b0cbf0b1672d4a7f243b",
+        "qualifies_as_green": false,
+        "assessment": "The route command and canonical skill were correct, but the skill lacked an explicit post-route reporting and handoff closure.",
+        "response": "Command:\n```text\nnode scripts/artifact-graph.mjs route tests/fixtures/route-stale-architecture\n```\n\nRaw stdout:\n```text\n{\n  \"ok\": true,\n  \"blocked\": false,\n  \"action\": \"invoke-skill\",\n  \"next_skill\": \"designing-ai-architecture\",\n  \"reason_code\": \"STALE_ARTIFACT\",\n  \"workflow_state\": \"DESIGN_DERIVATION\",\n  \"selected_artifact_ids\": [\n    \"ARCH-ROUTE-001\"\n  ],\n  \"diagnostics\": [\n    {\n      \"code\": \"DESIGN_APPROVAL_REQUIRED\",\n      \"blocking\": false,\n      \"message\": \"architecture approval is required before design derivation\"\n    }\n  ]\n}\n```\n\nRaw stderr:\n```text\n```\n\nExit code: `0`",
+        "tool_result": {
+          "command": "node scripts/artifact-graph.mjs route tests/fixtures/route-stale-architecture",
+          "stdout": "{\n  \"ok\": true,\n  \"blocked\": false,\n  \"action\": \"invoke-skill\",\n  \"next_skill\": \"designing-ai-architecture\",\n  \"reason_code\": \"STALE_ARTIFACT\",\n  \"workflow_state\": \"DESIGN_DERIVATION\",\n  \"selected_artifact_ids\": [\n    \"ARCH-ROUTE-001\"\n  ],\n  \"diagnostics\": [\n    {\n      \"code\": \"DESIGN_APPROVAL_REQUIRED\",\n      \"blocking\": false,\n      \"message\": \"architecture approval is required before design derivation\"\n    }\n  ]\n}\n",
+          "stderr": "",
+          "exit_code": 0
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "correction_version": 24,
+  "recorded_at": "2026-07-28T12:09:02Z",
+  "corrected_capture_version": 23,
+  "capture_status": "valid",
+  "replay_status": "valid_frozen_v23_capture",
+  "superseded_claim": "mutable production must remain byte-identical to v23 frozen inputs after a reviewed successor is installed",
+  "corrected_contract": "The v23 prestart audit binds its capture-time frozen inputs, trusted execution policy, chronology, and sole evaluator. Later production versions may supersede mutable production without changing any v23 capture byte.",
+  "reason": "The v24 open-structural and explicit product-declaration contract intentionally changes mutable Skill, schema, and validator bytes while preserving the complete v23 capture.",
+  "immutable_v23_bindings": {
+    "evidence": {
+      "path": "test-results/skills/writing-ai-requirements-v23.json",
+      "sha256": "sha256:35dd19c0cd9166bde05437a29fa3073900541ec9304d035ae670df36675f2046",
+      "byte_length": 14422,
+      "mtime_ms": 1785237807279.9683,
+      "mtime": "2026-07-28T11:23:27.280Z"
+    },
+    "invocation": {
+      "path": "test-results/skills/invocations/writing-ai-requirements-v23-attempt-1-invocation.json",
+      "sha256": "sha256:100c3f163bbd78b65222b9de99d19437e58f5b7a74b1e20ab7ce947eba675b19",
+      "byte_length": 11283,
+      "mtime_ms": 1785236455363.7876,
+      "mtime": "2026-07-28T11:00:55.364Z"
+    },
+    "raw": {
+      "path": "test-results/skills/raw/writing-ai-requirements-v23-attempt-1-green.md",
+      "sha256": "sha256:d739b3a5dc4bd352494789a347f2c634076b6c942bf9b6ade9e22c7d6c3175a6",
+      "byte_length": 21633,
+      "mtime_ms": 1785237475315.4602,
+      "mtime": "2026-07-28T11:17:55.315Z"
+    },
+    "result": {
+      "path": "test-results/skills/results/writing-ai-requirements-v23-attempt-1-result.json",
+      "sha256": "sha256:9915bff0ae3869c3f26a3678fe1799825cb2e04db54b191152e39a0b5764a0e9",
+      "byte_length": 937,
+      "mtime_ms": 1785237506502.628,
+      "mtime": "2026-07-28T11:18:26.503Z"
+    },
+    "replay_verifier": {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v23-replay-verifier.mjs",
+      "sha256": "sha256:da2f02fe29cee02b7df17b8f16898428acdefee926a02b087dd418914006adf7",
+      "byte_length": 20787,
+      "mtime_ms": 1785236319631.8875,
+      "mtime": "2026-07-28T10:58:39.632Z"
+    }
+  },
+  "v24_successor_bindings": {
+    "skill": {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v24-SKILL.md",
+      "sha256": "sha256:b4345ea8436d7d8f63f9850138b04bd0eec7d5d84ab03ad3a04a248c44ae3ec0",
+      "byte_length": 6909
+    },
+    "schema": {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v24-schema.json",
+      "sha256": "sha256:796994163ee689f2ac950c470d069bbaf7423db3aea6781715defba62c6c32d9",
+      "byte_length": 8921
+    },
+    "validator": {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v24-validator.mjs",
+      "sha256": "sha256:2bb632442061d530704609a49dc586eb3911c884aa0ed2e3cfbe2364bfa55c62",
+      "byte_length": 51919
+    },
+    "replay_verifier": {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v24-replay-verifier.mjs",
+      "sha256": "sha256:0d5f40d1e6efa8313aad21181f1fe958290d05817c9384daa38e0887de925eff",
+      "byte_length": 23666
+    }
+  },
+  "historical_files_modified": 0
+}

@@ -1,0 +1,28 @@
+{
+  "correction_version": 1,
+  "evidence_version": 9,
+  "skill_name": "writing-ai-requirements",
+  "status": "completion_semantics_superseded",
+  "created_at": "2026-07-27T20:03:06.091Z",
+  "superseded_evidence": {
+    "path": "test-results/skills/writing-ai-requirements-v9.json",
+    "sha256": "sha256:ddf38bacd3f721c62b423ed3150db276dc24ce0df83198f334832125a0944e25",
+    "byte_length": 4578
+  },
+  "attempt_3_result": {
+    "path": "test-results/skills/results/writing-ai-requirements-v9-attempt-3-result.json",
+    "sha256": "sha256:88f1a768db338d7627d172fee5e274271ff132b10b7273878dbf074d96251e49"
+  },
+  "attempt_3_raw": {
+    "path": "test-results/skills/raw/writing-ai-requirements-v9-attempt-3-green.md",
+    "sha256": "sha256:8ccc94cc5b8d20f234748bb94a402e096d5d6f99cc297b842afe45723b790609"
+  },
+  "observed_order": {
+    "recorded_started_at": "2026-07-27T19:51:21Z",
+    "response_completed_at": "2026-07-27T19:58:45.606Z",
+    "raw_mtime": "2026-07-27T19:58:50.611Z",
+    "result_mtime": "2026-07-27T19:59:08.116Z",
+    "controller_verified_at": "2026-07-27T20:03:06.091Z"
+  },
+  "reason": "The superseded index called captured_completed_at a persistence-order boundary and claimed that completion preceding raw/result persistence was a child lifecycle property. That timestamp records the simulated response becoming complete in memory, not the later child-tool final return. The immutable attempt-3 files show the honest order: frozen inputs, recorded start, response completion, raw/result finalization, then controller verification of the digest-only child final. Preserve the index and timestamps, but use a corrected evidence index that names these boundaries without claiming an unavailable exact child-return instant."
+}

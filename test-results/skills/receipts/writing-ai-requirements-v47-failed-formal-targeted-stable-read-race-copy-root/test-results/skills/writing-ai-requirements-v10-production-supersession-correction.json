@@ -1,0 +1,28 @@
+{
+  "correction_version": 1,
+  "evidence_version": 10,
+  "skill_name": "writing-ai-requirements",
+  "status": "production_bindings_superseded",
+  "created_at": "2026-07-27T20:08:40Z",
+  "evidence": {
+    "path": "test-results/skills/writing-ai-requirements-v10.json",
+    "sha256": "sha256:5a8b110154356ee1c04ce3da26398bf084c9412aae35f694e6b027ae3f905468"
+  },
+  "frozen_skill": {
+    "path": "test-results/skills/snapshots/writing-ai-requirements-v9-SKILL.md",
+    "sha256": "sha256:8668c94146d28b6657f49974c8cd5682a5cf542d01195629cecd6b008023b7db"
+  },
+  "frozen_validator": {
+    "path": "test-results/skills/snapshots/writing-ai-requirements-v9-validator.mjs",
+    "sha256": "sha256:1833e928fad829422cc315b8a8b1673ddfcb3d6a78282a7b13e63c9f90870d54"
+  },
+  "current_skill": {
+    "path": "skills/writing-ai-requirements/SKILL.md",
+    "sha256": "sha256:56982ee4567cc3ddacb0cf4a35bd93fec1a1e251f1c9f230daab99ac5b14115c"
+  },
+  "current_validator": {
+    "path": "lib/requirements.mjs",
+    "sha256": "sha256:92657a97876690038629ace3cc3321baeab156da702b4541f9874519c732234d"
+  },
+  "reason": "The v10 index honestly corrected timing semantics for immutable v9 attempt 3, but final compatibility testing exposed provenance/criterion boundary regressions and a missing visible non-goals authoring phrase. Production Skill and validator bytes advanced to close those gaps, so v10 remains valid historical behavior evidence but no longer binds final production."
+}

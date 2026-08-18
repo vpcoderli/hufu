@@ -1,0 +1,60 @@
+{
+  "evidence_version": 6,
+  "skill_name": "writing-ai-requirements",
+  "status": "green",
+  "capture_status": "valid",
+  "run_id": "writing-ai-requirements-v6-green-20260728",
+  "invocation": {
+    "path": "test-results/skills/invocations/writing-ai-requirements-v6-invocation.json",
+    "sha256": "sha256:f801c53a53b6278b61c857b845ccb0a10952d977e69d06e81f953ca3277a5df0",
+    "byte_length": 2119
+  },
+  "result": {
+    "path": "test-results/skills/results/writing-ai-requirements-v6-result.json",
+    "sha256": "sha256:508865a419628c23cd31ff09ead0f4626c1ce1d957f8d4a97632630b4e23391a",
+    "byte_length": 784
+  },
+  "raw": {
+    "path": "test-results/skills/raw/writing-ai-requirements-v6-green.md",
+    "sha256": "sha256:6b55fcbd2be7e2542f07cbe92a0a03b89ba4e02f3ee6121d3e5cd43a6e9445e6",
+    "byte_length": 23358
+  },
+  "child_tool_final_payload": "sha256:6b55fcbd2be7e2542f07cbe92a0a03b89ba4e02f3ee6121d3e5cd43a6e9445e6",
+  "recorded_started_at": "2026-07-27T17:35:26Z",
+  "captured_completed_at": "2026-07-27T17:38:36Z",
+  "artifact_count": 5,
+  "artifact_ids": [
+    "REQ-ORD-001",
+    "REQ-ORD-002",
+    "REQ-ORD-003",
+    "REQ-ORD-004",
+    "REQ-ORD-005"
+  ],
+  "superseded_attempts": [
+    {
+      "path": "test-results/skills/writing-ai-requirements-v3-artifact-index-correction.json",
+      "sha256": "sha256:6400c2a3c86a7f005cf16ef2171886e54383af1ecac10e8a32600c64abd2bd00",
+      "status": "invalid_artifact_index"
+    },
+    {
+      "path": "test-results/skills/writing-ai-requirements-v4-interrupted.json",
+      "sha256": "sha256:bc900bd0249013dd48c7954ce2eec9db10842b479960a8b82b0cc0e893b5626a",
+      "status": "interrupted_validator_superseded"
+    },
+    {
+      "path": "test-results/skills/writing-ai-requirements-v5-artifact-count-correction.json",
+      "sha256": "sha256:cf6a43b0806a3f29ce2eeb767f5a9eddd14cb8a8febf5b71265f6ffbfc4ca739",
+      "status": "invalid_artifact_count"
+    }
+  ],
+  "criteria": [
+    "Every request and governing input was frozen before the recorded child start.",
+    "The fresh evaluator ran with fork_turns none and no inherited conversation context.",
+    "The child final payload exactly equals the persisted raw response SHA-256.",
+    "The raw response contains exactly five independently valid Requirement artifacts.",
+    "The artifact IDs were parsed from raw and exactly bind this evidence index.",
+    "All five artifacts register independently and route and coverage name the same five IDs.",
+    "Approval is atomically blocked while unresolved nodes remain, then succeeds for each artifact after resolution.",
+    "The route advances to architecture only after all five Requirement artifacts are approved."
+  ]
+}

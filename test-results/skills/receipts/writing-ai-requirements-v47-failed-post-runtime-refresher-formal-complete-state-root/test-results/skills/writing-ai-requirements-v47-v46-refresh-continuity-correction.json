@@ -1,0 +1,93 @@
+{
+  "evidence_version": 47,
+  "recorded_at": "2026-08-03T01:15:08.448Z",
+  "status": "append_only_continuity_correction",
+  "event": {
+    "description": "the v47 recovery step interpreted recompute as refresh and executed the sealed v46 aggregate refresher once before the v47 predecessor seal was created",
+    "scope": "test-results/skills/writing-ai-requirements-v46.json only",
+    "refresh_command": [
+      "/usr/local/bin/node",
+      "test-results/skills/refreshers/writing-ai-requirements-v46-aggregate-refresh.mjs"
+    ],
+    "additional_v46_writes_detected": false,
+    "old_bytes_available": false,
+    "byte_for_byte_diff_claimed": false
+  },
+  "prior_reviewed_aggregate": {
+    "path": "test-results/skills/writing-ai-requirements-v46.json",
+    "sha256": "sha256:e2f67b36630a9ec39ef25c3aa61125cc94a2545da2fc50e4bf1b1413f9e436fa",
+    "byte_length": 20622,
+    "source": "prior formal specification and quality review continuity record"
+  },
+  "current_sealed_aggregate": {
+    "path": "test-results/skills/writing-ai-requirements-v46.json",
+    "sha256": "sha256:f8f33ea4b161893a3c1047872139710b4a9d12e2d8be73fc74b5a9fb197adce2",
+    "byte_length": 20622,
+    "mtime": "2026-08-03T01:11:59.854Z",
+    "recorded_at": "2026-08-03T01:11:59.847Z",
+    "status": "quality_corrections_verified",
+    "authority": "content_hash_and_length_only",
+    "declared_file_records": 17,
+    "file_records_sorted_unique": true,
+    "file_records_match_current_bytes": true
+  },
+  "read_only_change_audit": {
+    "method": "re-hash and stat all 18 current predecessor-seal records after the one refresher execution",
+    "only_record_with_2026_08_03_mtime": "test-results/skills/writing-ai-requirements-v46.json",
+    "other_17_records_latest_mtime": "2026-07-31T09:26:09.467Z",
+    "other_17_records_match_current_seal": true,
+    "conclusion": "the recovery action triggered the v46 refresher only; no other v46 sealed record has a contemporaneous mtime or current-seal hash mismatch"
+  },
+  "independent_semantic_recalculation": {
+    "aggregate_file_records": {
+      "declared": 17,
+      "sorted_unique": true,
+      "hash_and_length_matches": 17
+    },
+    "v45_predecessor_seal": {
+      "path": "test-results/skills/writing-ai-requirements-v46-v45-final-seal.json",
+      "declared_sha256": "sha256:5806c164e64f0b196eef1a9a978320e1a9cd5cfd4fffaf3bad8592d52edc664e",
+      "actual_sha256": "sha256:5806c164e64f0b196eef1a9a978320e1a9cd5cfd4fffaf3bad8592d52edc664e",
+      "byte_length": 4486,
+      "sealed_files": 19,
+      "all_files_match": true
+    },
+    "current_contract": {
+      "argv": [
+        "/usr/local/bin/node",
+        "--test",
+        "--test-reporter=tap",
+        "tests/contracts/writing-ai-requirements-v46-quality-corrections.test.mjs"
+      ],
+      "status": 0,
+      "stdout_sha256": "sha256:6efbc92ccab5915214da304783f392baf033a6adc3832c764b1a0e98098d59db",
+      "stdout_byte_length": 2701,
+      "stderr_sha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_byte_length": 0,
+      "counts": {
+        "tests": 14,
+        "pass": 14,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "todo": 0
+      }
+    },
+    "verification_section_shape": {
+      "current_contract": "14/14/0/0/0/0",
+      "copied_content_contract": "14/14/0/0/0/0",
+      "exact_runtime_matrix": "13 versions; v45 18 tests; v46 14 tests; 0 fail",
+      "targeted": "229/229/0",
+      "full": "1024 tests; 1019 pass; 5 declared future-Skill ENOENT; 0 declared unexpected failures"
+    },
+    "verification_scope_note": "the current contract and both predecessor seals were freshly executed or re-hashed; the copied, matrix, targeted, and full values are structurally re-parsed here but remain v46 refresher declarations and are not promoted to fresh authority by this correction"
+  },
+  "v47_authority": {
+    "predecessor_seal": "test-results/skills/writing-ai-requirements-v47-v46-final-seal.json",
+    "current_v46_aggregate_is_authoritative": true,
+    "continuity_receipt_must_be_in_v47_source_and_evidence_boundaries": true,
+    "requires_new_specification_review": true,
+    "requires_new_quality_review": true,
+    "no_further_v46_writes": true
+  }
+}

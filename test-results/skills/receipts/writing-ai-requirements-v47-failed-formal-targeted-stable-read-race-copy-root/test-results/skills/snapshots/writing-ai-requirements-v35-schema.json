@@ -1,0 +1,1811 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ai-sdlc.local/schemas/requirements.schema.json",
+  "$comment": "Requirements machine schema 3.7. The concept catalog is authoritative; canonical labels use a byte-bound closed reviewed deny policy and approved label provenance. Unknown verbs, technologies, and secret formats are not algorithmically classified. Runtime resolves the graph.",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "artifact_type",
+    "concept_catalog",
+    "goals",
+    "non_goals",
+    "global_constraints",
+    "terminology",
+    "assumptions",
+    "blocking_questions",
+    "requirements"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "3.7"
+    },
+    "artifact_type": {
+      "const": "requirements"
+    },
+    "concept_catalog": {
+      "$ref": "#/$defs/conceptCatalog"
+    },
+    "goals": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/productFrame"
+      }
+    },
+    "non_goals": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/nonGoalFrame"
+      }
+    },
+    "global_constraints": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/productRuleFrame"
+      }
+    },
+    "terminology": {
+      "$ref": "#/$defs/terminologyMap"
+    },
+    "assumptions": {
+      "$ref": "#/$defs/assumptionMap"
+    },
+    "blocking_questions": {
+      "$ref": "#/$defs/questionMap"
+    },
+    "requirements": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 1,
+      "items": {
+        "$ref": "#/$defs/requirement"
+      }
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "conceptId": {
+      "type": "string",
+      "pattern": "^(?:ACT|ENT|STA|EVT|MET|VAL|RUL|RQS|OUT|UNK|RDX)-[0-9]{6}$"
+    },
+    "termId": {
+      "type": "string",
+      "pattern": "^TRM-[0-9]{6}$"
+    },
+    "qualityId": {
+      "type": "string",
+      "pattern": "^QLT-[0-9]{6}$"
+    },
+    "requirementId": {
+      "type": "string",
+      "pattern": "^REQ-[A-Z]{3}-[0-9]{3}$"
+    },
+    "assumptionId": {
+      "type": "string",
+      "pattern": "^ASM-[A-Z]{3}-[0-9]{3}$"
+    },
+    "questionId": {
+      "type": "string",
+      "pattern": "^BQ-[A-Z]{3}-[0-9]{3}$"
+    },
+    "resolvableId": {
+      "type": "string",
+      "pattern": "^(?:REQ|ASM)-[A-Z]{3}-[0-9]{3}$"
+    },
+    "sourceRef": {
+      "oneOf": [
+        {
+          "type": "object",
+          "required": [
+            "kind",
+            "source_id"
+          ],
+          "properties": {
+            "kind": {
+              "const": "observed"
+            },
+            "source_id": {
+              "type": "string",
+              "pattern": "^OBS-[0-9]{6}$"
+            }
+          },
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "required": [
+            "kind",
+            "source_id"
+          ],
+          "properties": {
+            "kind": {
+              "const": "approved"
+            },
+            "source_id": {
+              "type": "string",
+              "pattern": "^APR-[0-9]{6}$"
+            }
+          },
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "required": [
+            "kind",
+            "source_id"
+          ],
+          "properties": {
+            "kind": {
+              "const": "scenario"
+            },
+            "source_id": {
+              "type": "string",
+              "pattern": "^SCN-[0-9]{6}$"
+            }
+          },
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "required": [
+            "kind",
+            "source_id"
+          ],
+          "properties": {
+            "kind": {
+              "const": "profile"
+            },
+            "source_id": {
+              "type": "string",
+              "pattern": "^PRF-[0-9]{6}$"
+            }
+          },
+          "additionalProperties": false
+        }
+      ]
+    },
+    "sourceRefs": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/sourceRef"
+      },
+      "uniqueItems": true
+    },
+    "concept": {
+      "$ref": "#/$defs/conceptId"
+    },
+    "canonicalLabel": {
+      "$comment": "generated from requirements-label-policy-v35 sha256:57959fbf87475f0941b3844fd99a56b3186387f9128c7e07778cec91c2bc2c77",
+      "allOf": [
+        {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9]{0,31}(?:_[a-z][a-z0-9]{0,31})?$"
+        },
+        {
+          "not": {
+            "anyOf": [
+              {
+                "pattern": "^(?:(?:requires_resolution|two_phase_commit|elastic_search|infrastructure|message_broker|authorization|data_platform|elasticsearch|implementing|credentials|implemented|post_gresql|private_key|prohibiting|credential|fire_store|implements|initiating|kubernetes|permitting|postgresql|preserving|privatekey|prohibited|snow_flake|terra_form|typescript|accepting|algorithm|cassandra|component|container|dynamo_db|firestore|framework|implement|initiated|initiates|otherwise|permitted|post_gres|preserved|preserves|producing|prohibits|quicksort|rabbit_mq|red_panda|rejecting|remaining|reporting|requiring|selecting|snowflake|terraform|accepted|allowing|assuming|blocking|changing|choosing|database|defining|deleting|dynamodb|endpoint|existing|exposing|function|initiate|mongo_db|password|platform|postgres|preserve|produced|produces|prohibit|provided|rabbitmq|redpanda|rejected|remained|reported|required|requires|selected|accepts|acts_as|allowed|angular|assumed|assumes|blocked|changed|changes|chooses|cluster|defined|defines|deleted|deletes|existed|exposed|exposes|graphql|however|library|mongodb|node_js|permits|private|produce|rejects|remains|reports|require|rocksdb|runtime|selects|service|sk_proj|accept|acting|allows|assume|bearer|before|blocks|broker|change|choose|define|delete|docker|during|engine|exists|expose|having|module|my_sql|nodejs|openai|oracle|passwd|permit|rabbit|reject|remain|report|secret|select|skproj|sqlite|unless|acted|after|allow|azure|basic|being|block|chose|class|exist|kafka|mysql|queue|react|redis|store|token|until|acts|akia|been|deno|file|grpc|have|nats|node|once|rest|then|were|when|xoxb|2pc|act|and|api|are|aws|gcp|ghp|had|has|jwt|k8s|key|sqs|ssh|vue|was|be|if|is|js|mq|or|pk|s3|sk)(?:_[a-z][a-z0-9]{0,31})?|[a-z][a-z0-9]{0,31}_(?:requires_resolution|two_phase_commit|elastic_search|infrastructure|message_broker|authorization|data_platform|elasticsearch|implementing|credentials|implemented|post_gresql|private_key|prohibiting|credential|fire_store|implements|initiating|kubernetes|permitting|postgresql|preserving|privatekey|prohibited|snow_flake|terra_form|typescript|accepting|algorithm|cassandra|component|container|dynamo_db|firestore|framework|implement|initiated|initiates|otherwise|permitted|post_gres|preserved|preserves|producing|prohibits|quicksort|rabbit_mq|red_panda|rejecting|remaining|reporting|requiring|selecting|snowflake|terraform|accepted|allowing|assuming|blocking|changing|choosing|database|defining|deleting|dynamodb|endpoint|existing|exposing|function|initiate|mongo_db|password|platform|postgres|preserve|produced|produces|prohibit|provided|rabbitmq|redpanda|rejected|remained|reported|required|requires|selected|accepts|acts_as|allowed|angular|assumed|assumes|blocked|changed|changes|chooses|cluster|defined|defines|deleted|deletes|existed|exposed|exposes|graphql|however|library|mongodb|node_js|permits|private|produce|rejects|remains|reports|require|rocksdb|runtime|selects|service|sk_proj|accept|acting|allows|assume|bearer|before|blocks|broker|change|choose|define|delete|docker|during|engine|exists|expose|having|module|my_sql|nodejs|openai|oracle|passwd|permit|rabbit|reject|remain|report|secret|select|skproj|sqlite|unless|acted|after|allow|azure|basic|being|block|chose|class|exist|kafka|mysql|queue|react|redis|store|token|until|acts|akia|been|deno|file|grpc|have|nats|node|once|rest|then|were|when|xoxb|2pc|act|and|api|are|aws|gcp|ghp|had|has|jwt|k8s|key|sqs|ssh|vue|was|be|if|is|js|mq|or|pk|s3|sk))$"
+              },
+              {
+                "pattern": "^(?:r_?e_?q_?u_?i_?r_?e_?s_?r_?e_?s_?o_?l_?u_?t_?i_?o_?n|i_?n_?f_?r_?a_?s_?t_?r_?u_?c_?t_?u_?r_?e|t_?w_?o_?p_?h_?a_?s_?e_?c_?o_?m_?m_?i_?t|a_?u_?t_?h_?o_?r_?i_?z_?a_?t_?i_?o_?n|e_?l_?a_?s_?t_?i_?c_?s_?e_?a_?r_?c_?h|m_?e_?s_?s_?a_?g_?e_?b_?r_?o_?k_?e_?r|d_?a_?t_?a_?p_?l_?a_?t_?f_?o_?r_?m|i_?m_?p_?l_?e_?m_?e_?n_?t_?i_?n_?g|c_?r_?e_?d_?e_?n_?t_?i_?a_?l_?s|i_?m_?p_?l_?e_?m_?e_?n_?t_?e_?d|p_?r_?o_?h_?i_?b_?i_?t_?i_?n_?g|c_?r_?e_?d_?e_?n_?t_?i_?a_?l|i_?m_?p_?l_?e_?m_?e_?n_?t_?s|i_?n_?i_?t_?i_?a_?t_?i_?n_?g|k_?u_?b_?e_?r_?n_?e_?t_?e_?s|p_?e_?r_?m_?i_?t_?t_?i_?n_?g|p_?o_?s_?t_?g_?r_?e_?s_?q_?l|p_?r_?e_?s_?e_?r_?v_?i_?n_?g|p_?r_?i_?v_?a_?t_?e_?k_?e_?y|p_?r_?o_?h_?i_?b_?i_?t_?e_?d|t_?y_?p_?e_?s_?c_?r_?i_?p_?t|a_?c_?c_?e_?p_?t_?i_?n_?g|a_?l_?g_?o_?r_?i_?t_?h_?m|c_?a_?s_?s_?a_?n_?d_?r_?a|c_?o_?m_?p_?o_?n_?e_?n_?t|c_?o_?n_?t_?a_?i_?n_?e_?r|f_?i_?r_?e_?s_?t_?o_?r_?e|f_?r_?a_?m_?e_?w_?o_?r_?k|i_?m_?p_?l_?e_?m_?e_?n_?t|i_?n_?i_?t_?i_?a_?t_?e_?d|i_?n_?i_?t_?i_?a_?t_?e_?s|o_?t_?h_?e_?r_?w_?i_?s_?e|p_?e_?r_?m_?i_?t_?t_?e_?d|p_?r_?e_?s_?e_?r_?v_?e_?d|p_?r_?e_?s_?e_?r_?v_?e_?s|p_?r_?o_?d_?u_?c_?i_?n_?g|p_?r_?o_?h_?i_?b_?i_?t_?s|q_?u_?i_?c_?k_?s_?o_?r_?t|r_?e_?j_?e_?c_?t_?i_?n_?g|r_?e_?m_?a_?i_?n_?i_?n_?g|r_?e_?p_?o_?r_?t_?i_?n_?g|r_?e_?q_?u_?i_?r_?i_?n_?g|s_?e_?l_?e_?c_?t_?i_?n_?g|s_?n_?o_?w_?f_?l_?a_?k_?e|t_?e_?r_?r_?a_?f_?o_?r_?m|a_?c_?c_?e_?p_?t_?e_?d|a_?l_?l_?o_?w_?i_?n_?g|a_?s_?s_?u_?m_?i_?n_?g|b_?l_?o_?c_?k_?i_?n_?g|c_?h_?a_?n_?g_?i_?n_?g|c_?h_?o_?o_?s_?i_?n_?g|d_?a_?t_?a_?b_?a_?s_?e|d_?e_?f_?i_?n_?i_?n_?g|d_?e_?l_?e_?t_?i_?n_?g|d_?y_?n_?a_?m_?o_?d_?b|e_?n_?d_?p_?o_?i_?n_?t|e_?x_?i_?s_?t_?i_?n_?g|e_?x_?p_?o_?s_?i_?n_?g|f_?u_?n_?c_?t_?i_?o_?n|i_?n_?i_?t_?i_?a_?t_?e|p_?a_?s_?s_?w_?o_?r_?d|p_?l_?a_?t_?f_?o_?r_?m|p_?o_?s_?t_?g_?r_?e_?s|p_?r_?e_?s_?e_?r_?v_?e|p_?r_?o_?d_?u_?c_?e_?d|p_?r_?o_?d_?u_?c_?e_?s|p_?r_?o_?h_?i_?b_?i_?t|p_?r_?o_?v_?i_?d_?e_?d|r_?a_?b_?b_?i_?t_?m_?q|r_?e_?d_?p_?a_?n_?d_?a|r_?e_?j_?e_?c_?t_?e_?d|r_?e_?m_?a_?i_?n_?e_?d|r_?e_?p_?o_?r_?t_?e_?d|r_?e_?q_?u_?i_?r_?e_?d|r_?e_?q_?u_?i_?r_?e_?s|s_?e_?l_?e_?c_?t_?e_?d|a_?c_?c_?e_?p_?t_?s|a_?l_?l_?o_?w_?e_?d|a_?n_?g_?u_?l_?a_?r|a_?s_?s_?u_?m_?e_?d|a_?s_?s_?u_?m_?e_?s|b_?l_?o_?c_?k_?e_?d|c_?h_?a_?n_?g_?e_?d|c_?h_?a_?n_?g_?e_?s|c_?h_?o_?o_?s_?e_?s|c_?l_?u_?s_?t_?e_?r|d_?e_?f_?i_?n_?e_?d|d_?e_?f_?i_?n_?e_?s|d_?e_?l_?e_?t_?e_?d|d_?e_?l_?e_?t_?e_?s|e_?x_?i_?s_?t_?e_?d|e_?x_?p_?o_?s_?e_?d|e_?x_?p_?o_?s_?e_?s|g_?r_?a_?p_?h_?q_?l|h_?o_?w_?e_?v_?e_?r|l_?i_?b_?r_?a_?r_?y|m_?o_?n_?g_?o_?d_?b|p_?e_?r_?m_?i_?t_?s|p_?r_?i_?v_?a_?t_?e|p_?r_?o_?d_?u_?c_?e|r_?e_?j_?e_?c_?t_?s|r_?e_?m_?a_?i_?n_?s|r_?e_?p_?o_?r_?t_?s|r_?e_?q_?u_?i_?r_?e|r_?o_?c_?k_?s_?d_?b|r_?u_?n_?t_?i_?m_?e|s_?e_?l_?e_?c_?t_?s|s_?e_?r_?v_?i_?c_?e|a_?c_?c_?e_?p_?t|a_?c_?t_?i_?n_?g|a_?c_?t_?s_?a_?s|a_?l_?l_?o_?w_?s|a_?s_?s_?u_?m_?e|b_?e_?a_?r_?e_?r|b_?e_?f_?o_?r_?e|b_?l_?o_?c_?k_?s|b_?r_?o_?k_?e_?r|c_?h_?a_?n_?g_?e|c_?h_?o_?o_?s_?e|d_?e_?f_?i_?n_?e|d_?e_?l_?e_?t_?e|d_?o_?c_?k_?e_?r|d_?u_?r_?i_?n_?g|e_?n_?g_?i_?n_?e|e_?x_?i_?s_?t_?s|e_?x_?p_?o_?s_?e|h_?a_?v_?i_?n_?g|m_?o_?d_?u_?l_?e|n_?o_?d_?e_?j_?s|o_?p_?e_?n_?a_?i|o_?r_?a_?c_?l_?e|p_?a_?s_?s_?w_?d|p_?e_?r_?m_?i_?t|r_?a_?b_?b_?i_?t|r_?e_?j_?e_?c_?t|r_?e_?m_?a_?i_?n|r_?e_?p_?o_?r_?t|s_?e_?c_?r_?e_?t|s_?e_?l_?e_?c_?t|s_?k_?p_?r_?o_?j|s_?q_?l_?i_?t_?e|u_?n_?l_?e_?s_?s|a_?c_?t_?e_?d|a_?f_?t_?e_?r|a_?l_?l_?o_?w|a_?z_?u_?r_?e|b_?a_?s_?i_?c|b_?e_?i_?n_?g|b_?l_?o_?c_?k|c_?h_?o_?s_?e|c_?l_?a_?s_?s|e_?x_?i_?s_?t|k_?a_?f_?k_?a|m_?y_?s_?q_?l|q_?u_?e_?u_?e|r_?e_?a_?c_?t|r_?e_?d_?i_?s|s_?t_?o_?r_?e|t_?o_?k_?e_?n|u_?n_?t_?i_?l|a_?c_?t_?s|a_?k_?i_?a|b_?e_?e_?n|d_?e_?n_?o|f_?i_?l_?e|g_?r_?p_?c|h_?a_?v_?e|n_?a_?t_?s|n_?o_?d_?e|o_?n_?c_?e|r_?e_?s_?t|t_?h_?e_?n|w_?e_?r_?e|w_?h_?e_?n|x_?o_?x_?b|2_?p_?c|a_?c_?t|a_?n_?d|a_?p_?i|a_?r_?e|a_?w_?s|g_?c_?p|g_?h_?p|h_?a_?d|h_?a_?s|j_?w_?t|k_?8_?s|k_?e_?y|s_?q_?s|s_?s_?h|v_?u_?e|w_?a_?s|b_?e|i_?f|i_?s|j_?s|m_?q|o_?r|p_?k|s_?3|s_?k)$"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "catalogEntry": {
+      "type": "object",
+      "required": [
+        "concept_kind",
+        "canonical_label",
+        "source_state",
+        "source_refs"
+      ],
+      "properties": {
+        "concept_kind": {
+          "enum": [
+            "actor",
+            "domain_entity",
+            "state",
+            "event",
+            "metric",
+            "value",
+            "rule",
+            "request",
+            "outcome",
+            "unknown",
+            "redaction"
+          ]
+        },
+        "canonical_label": {
+          "$ref": "#/$defs/canonicalLabel"
+        },
+        "source_state": {
+          "const": "approved"
+        },
+        "source_refs": {
+          "$comment": "generated provenance boundary from requirements-label-policy-v35 sha256:57959fbf87475f0941b3844fd99a56b3186387f9128c7e07778cec91c2bc2c77",
+          "allOf": [
+            {
+              "$ref": "#/$defs/sourceRefs"
+            }
+          ],
+          "contains": {
+            "type": "object",
+            "required": [
+              "kind",
+              "source_id"
+            ],
+            "properties": {
+              "kind": {
+                "const": "approved"
+              },
+              "source_id": {
+                "pattern": "^APR-[0-9]{6}$"
+              }
+            }
+          },
+          "minContains": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "actorCatalogEntry": {
+      "allOf": [
+        {
+          "$ref": "#/$defs/catalogEntry"
+        },
+        {
+          "properties": {
+            "concept_kind": {
+              "const": "actor"
+            }
+          }
+        }
+      ]
+    },
+    "entityCatalogEntry": {
+      "allOf": [
+        {
+          "$ref": "#/$defs/catalogEntry"
+        },
+        {
+          "properties": {
+            "concept_kind": {
+              "const": "domain_entity"
+            }
+          }
+        }
+      ]
+    },
+    "stateCatalogEntry": {
+      "allOf": [
+        {
+          "$ref": "#/$defs/catalogEntry"
+        },
+        {
+          "properties": {
+            "concept_kind": {
+              "const": "state"
+            }
+          }
+        }
+      ]
+    },
+    "eventCatalogEntry": {
+      "allOf": [
+        {
+          "$ref": "#/$defs/catalogEntry"
+        },
+        {
+          "properties": {
+            "concept_kind": {
+              "const": "event"
+            }
+          }
+        }
+      ]
+    },
+    "metricCatalogEntry": {
+      "allOf": [
+        {
+          "$ref": "#/$defs/catalogEntry"
+        },
+        {
+          "properties": {
+            "concept_kind": {
+              "const": "metric"
+            }
+          }
+        }
+      ]
+    },
+    "valueCatalogEntry": {
+      "allOf": [
+        {
+          "$ref": "#/$defs/catalogEntry"
+        },
+        {
+          "properties": {
+            "concept_kind": {
+              "const": "value"
+            }
+          }
+        }
+      ]
+    },
+    "ruleCatalogEntry": {
+      "allOf": [
+        {
+          "$ref": "#/$defs/catalogEntry"
+        },
+        {
+          "properties": {
+            "concept_kind": {
+              "const": "rule"
+            }
+          }
+        }
+      ]
+    },
+    "requestCatalogEntry": {
+      "allOf": [
+        {
+          "$ref": "#/$defs/catalogEntry"
+        },
+        {
+          "properties": {
+            "concept_kind": {
+              "const": "request"
+            }
+          }
+        }
+      ]
+    },
+    "outcomeCatalogEntry": {
+      "allOf": [
+        {
+          "$ref": "#/$defs/catalogEntry"
+        },
+        {
+          "properties": {
+            "concept_kind": {
+              "const": "outcome"
+            }
+          }
+        }
+      ]
+    },
+    "unknownCatalogEntry": {
+      "allOf": [
+        {
+          "$ref": "#/$defs/catalogEntry"
+        },
+        {
+          "properties": {
+            "concept_kind": {
+              "const": "unknown"
+            }
+          }
+        }
+      ]
+    },
+    "redactionCatalogEntry": {
+      "allOf": [
+        {
+          "$ref": "#/$defs/catalogEntry"
+        },
+        {
+          "properties": {
+            "concept_kind": {
+              "const": "redaction"
+            }
+          }
+        }
+      ]
+    },
+    "conceptCatalog": {
+      "type": "object",
+      "minProperties": 1,
+      "patternProperties": {
+        "^ACT-[0-9]{6}$": {
+          "$ref": "#/$defs/actorCatalogEntry"
+        },
+        "^ENT-[0-9]{6}$": {
+          "$ref": "#/$defs/entityCatalogEntry"
+        },
+        "^STA-[0-9]{6}$": {
+          "$ref": "#/$defs/stateCatalogEntry"
+        },
+        "^EVT-[0-9]{6}$": {
+          "$ref": "#/$defs/eventCatalogEntry"
+        },
+        "^MET-[0-9]{6}$": {
+          "$ref": "#/$defs/metricCatalogEntry"
+        },
+        "^VAL-[0-9]{6}$": {
+          "$ref": "#/$defs/valueCatalogEntry"
+        },
+        "^RUL-[0-9]{6}$": {
+          "$ref": "#/$defs/ruleCatalogEntry"
+        },
+        "^RQS-[0-9]{6}$": {
+          "$ref": "#/$defs/requestCatalogEntry"
+        },
+        "^OUT-[0-9]{6}$": {
+          "$ref": "#/$defs/outcomeCatalogEntry"
+        },
+        "^UNK-[0-9]{6}$": {
+          "$ref": "#/$defs/unknownCatalogEntry"
+        },
+        "^RDX-[0-9]{6}$": {
+          "$ref": "#/$defs/redactionCatalogEntry"
+        }
+      },
+      "additionalProperties": false
+    },
+    "predicate": {
+      "type": "object",
+      "required": [
+        "lemma",
+        "polarity"
+      ],
+      "properties": {
+        "lemma": {
+          "enum": [
+            "allows",
+            "accepts",
+            "rejects",
+            "reports",
+            "exposes",
+            "produces",
+            "preserves",
+            "changes",
+            "is",
+            "has",
+            "remains",
+            "requires",
+            "permits",
+            "prohibits",
+            "selects",
+            "chooses",
+            "implements",
+            "defines",
+            "assumes",
+            "blocks",
+            "requires_resolution",
+            "acts_as",
+            "exists",
+            "initiates"
+          ]
+        },
+        "polarity": {
+          "enum": [
+            "positive",
+            "negative"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "scopeQualifier": {
+      "type": "object",
+      "required": [
+        "qualifier_kind",
+        "concept"
+      ],
+      "properties": {
+        "qualifier_kind": {
+          "const": "scope"
+        },
+        "concept": {
+          "$ref": "#/$defs/concept"
+        }
+      },
+      "additionalProperties": false
+    },
+    "cardinalityQualifier": {
+      "type": "object",
+      "required": [
+        "qualifier_kind",
+        "operator",
+        "value"
+      ],
+      "properties": {
+        "qualifier_kind": {
+          "const": "cardinality"
+        },
+        "operator": {
+          "enum": [
+            "exactly",
+            "at_least",
+            "at_most"
+          ]
+        },
+        "value": {
+          "type": "integer",
+          "minimum": 0
+        }
+      },
+      "additionalProperties": false
+    },
+    "comparisonQualifier": {
+      "type": "object",
+      "required": [
+        "qualifier_kind",
+        "operator",
+        "value",
+        "unit"
+      ],
+      "properties": {
+        "qualifier_kind": {
+          "const": "comparison"
+        },
+        "operator": {
+          "enum": [
+            "lt",
+            "lte",
+            "eq",
+            "gte",
+            "gt"
+          ]
+        },
+        "value": {
+          "type": "number"
+        },
+        "unit": {
+          "enum": [
+            "count",
+            "percent",
+            "milliseconds",
+            "seconds",
+            "minutes",
+            "bytes",
+            "kilobytes",
+            "megabytes",
+            "requests_per_second",
+            "events_per_second"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "conditionOperand": {
+      "type": "object",
+      "required": [
+        "subject",
+        "operator",
+        "object"
+      ],
+      "properties": {
+        "subject": {
+          "$ref": "#/$defs/concept"
+        },
+        "operator": {
+          "enum": [
+            "is",
+            "is_not"
+          ]
+        },
+        "object": {
+          "$ref": "#/$defs/concept"
+        }
+      },
+      "additionalProperties": false
+    },
+    "conditionQualifier": {
+      "type": "object",
+      "required": [
+        "qualifier_kind",
+        "relation",
+        "condition"
+      ],
+      "properties": {
+        "qualifier_kind": {
+          "const": "condition"
+        },
+        "relation": {
+          "enum": [
+            "if",
+            "unless"
+          ]
+        },
+        "condition": {
+          "$ref": "#/$defs/conditionOperand"
+        }
+      },
+      "additionalProperties": false
+    },
+    "eventConcept": {
+      "$ref": "#/$defs/concept"
+    },
+    "temporalQualifier": {
+      "type": "object",
+      "required": [
+        "qualifier_kind",
+        "relation",
+        "event"
+      ],
+      "properties": {
+        "qualifier_kind": {
+          "const": "temporal"
+        },
+        "relation": {
+          "enum": [
+            "before",
+            "after",
+            "during",
+            "until"
+          ]
+        },
+        "event": {
+          "$ref": "#/$defs/eventConcept"
+        }
+      },
+      "additionalProperties": false
+    },
+    "qualifier": {
+      "oneOf": [
+        {
+          "$ref": "#/$defs/scopeQualifier"
+        },
+        {
+          "$ref": "#/$defs/cardinalityQualifier"
+        },
+        {
+          "$ref": "#/$defs/comparisonQualifier"
+        },
+        {
+          "$ref": "#/$defs/conditionQualifier"
+        },
+        {
+          "$ref": "#/$defs/temporalQualifier"
+        }
+      ]
+    },
+    "frame": {
+      "type": "object",
+      "required": [
+        "semantic_classification",
+        "subject",
+        "predicate",
+        "object",
+        "qualifiers",
+        "source_state",
+        "source_refs"
+      ],
+      "properties": {
+        "semantic_classification": {
+          "enum": [
+            "product_behavior",
+            "product_state",
+            "product_rule",
+            "non_goal",
+            "definition",
+            "assumption",
+            "assumption_impact",
+            "question",
+            "question_impact",
+            "actor",
+            "precondition",
+            "trigger",
+            "outcome",
+            "failure_behavior"
+          ]
+        },
+        "subject": {
+          "$ref": "#/$defs/concept"
+        },
+        "predicate": {
+          "$ref": "#/$defs/predicate"
+        },
+        "object": {
+          "$ref": "#/$defs/concept"
+        },
+        "qualifiers": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/qualifier"
+          }
+        },
+        "source_state": {
+          "enum": [
+            "observed",
+            "approved",
+            "assumed",
+            "unknown"
+          ]
+        },
+        "source_refs": {
+          "$ref": "#/$defs/sourceRefs"
+        }
+      },
+      "additionalProperties": false
+    },
+    "productBehaviorFrame": {
+      "allOf": [
+        {
+          "$ref": "#/$defs/frame"
+        },
+        {
+          "properties": {
+            "semantic_classification": {
+              "const": "product_behavior"
+            },
+            "subject": {
+              "properties": {
+                "concept_kind": {
+                  "enum": [
+                    "actor",
+                    "domain_entity",
+                    "request",
+                    "event"
+                  ]
+                }
+              }
+            },
+            "predicate": {
+              "properties": {
+                "lemma": {
+                  "enum": [
+                    "allows",
+                    "accepts",
+                    "rejects",
+                    "reports",
+                    "exposes",
+                    "produces",
+                    "preserves",
+                    "changes"
+                  ]
+                },
+                "polarity": {
+                  "const": "positive"
+                }
+              }
+            },
+            "object": {
+              "properties": {
+                "concept_kind": {
+                  "enum": [
+                    "domain_entity",
+                    "state",
+                    "event",
+                    "request",
+                    "outcome",
+                    "value",
+                    "unknown",
+                    "redaction"
+                  ]
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "productStateFrame": {
+      "allOf": [
+        {
+          "$ref": "#/$defs/frame"
+        },
+        {
+          "properties": {
+            "semantic_classification": {
+              "const": "product_state"
+            },
+            "subject": {
+              "properties": {
+                "concept_kind": {
+                  "enum": [
+                    "domain_entity",
+                    "state",
+                    "request",
+                    "outcome"
+                  ]
+                }
+              }
+            },
+            "predicate": {
+              "properties": {
+                "lemma": {
+                  "enum": [
+                    "is",
+                    "has",
+                    "remains"
+                  ]
+                },
+                "polarity": {
+                  "const": "positive"
+                }
+              }
+            },
+            "object": {
+              "properties": {
+                "concept_kind": {
+                  "enum": [
+                    "state",
+                    "value",
+                    "outcome",
+                    "unknown"
+                  ]
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "productRuleFrame": {
+      "allOf": [
+        {
+          "$ref": "#/$defs/frame"
+        },
+        {
+          "properties": {
+            "semantic_classification": {
+              "const": "product_rule"
+            },
+            "subject": {
+              "properties": {
+                "concept_kind": {
+                  "enum": [
+                    "actor",
+                    "domain_entity",
+                    "rule",
+                    "request"
+                  ]
+                }
+              }
+            },
+            "predicate": {
+              "properties": {
+                "lemma": {
+                  "enum": [
+                    "requires",
+                    "permits",
+                    "prohibits"
+                  ]
+                }
+              }
+            },
+            "object": {
+              "properties": {
+                "concept_kind": {
+                  "enum": [
+                    "actor",
+                    "domain_entity",
+                    "state",
+                    "event",
+                    "value",
+                    "rule",
+                    "request",
+                    "outcome",
+                    "unknown",
+                    "redaction"
+                  ]
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "productFrame": {
+      "oneOf": [
+        {
+          "$ref": "#/$defs/productBehaviorFrame"
+        },
+        {
+          "$ref": "#/$defs/productStateFrame"
+        },
+        {
+          "$ref": "#/$defs/productRuleFrame"
+        }
+      ]
+    },
+    "nonGoalFrame": {
+      "allOf": [
+        {
+          "$ref": "#/$defs/frame"
+        },
+        {
+          "properties": {
+            "semantic_classification": {
+              "const": "non_goal"
+            },
+            "subject": {
+              "properties": {
+                "concept_kind": {
+                  "enum": [
+                    "rule",
+                    "unknown"
+                  ]
+                }
+              }
+            },
+            "predicate": {
+              "properties": {
+                "lemma": {
+                  "enum": [
+                    "selects",
+                    "chooses",
+                    "implements"
+                  ]
+                },
+                "polarity": {
+                  "const": "negative"
+                }
+              }
+            },
+            "object": {
+              "properties": {
+                "concept_kind": {
+                  "enum": [
+                    "rule",
+                    "unknown"
+                  ]
+                }
+              }
+            },
+            "source_state": {
+              "enum": [
+                "approved",
+                "observed"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "definitionFrame": {
+      "allOf": [
+        {
+          "$ref": "#/$defs/frame"
+        },
+        {
+          "properties": {
+            "semantic_classification": {
+              "const": "definition"
+            },
+            "subject": {
+              "properties": {
+                "concept_kind": {
+                  "enum": [
+                    "domain_entity",
+                    "state",
+                    "event",
+                    "metric",
+                    "value",
+                    "rule",
+                    "request",
+                    "outcome",
+                    "unknown"
+                  ]
+                }
+              }
+            },
+            "predicate": {
+              "properties": {
+                "lemma": {
+                  "const": "defines"
+                },
+                "polarity": {
+                  "const": "positive"
+                }
+              }
+            },
+            "object": {
+              "properties": {
+                "concept_kind": {
+                  "enum": [
+                    "domain_entity",
+                    "state",
+                    "event",
+                    "metric",
+                    "value",
+                    "rule",
+                    "request",
+                    "outcome",
+                    "unknown"
+                  ]
+                }
+              }
+            },
+            "source_state": {
+              "enum": [
+                "approved",
+                "observed"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "assumptionFrame": {
+      "allOf": [
+        {
+          "$ref": "#/$defs/frame"
+        },
+        {
+          "properties": {
+            "semantic_classification": {
+              "const": "assumption"
+            },
+            "subject": {
+              "properties": {
+                "concept_kind": {
+                  "enum": [
+                    "domain_entity",
+                    "state",
+                    "event",
+                    "metric",
+                    "value",
+                    "rule",
+                    "request",
+                    "outcome",
+                    "unknown"
+                  ]
+                }
+              }
+            },
+            "predicate": {
+              "properties": {
+                "lemma": {
+                  "const": "assumes"
+                },
+                "polarity": {
+                  "const": "positive"
+                }
+              }
+            },
+            "object": {
+              "properties": {
+                "concept_kind": {
+                  "enum": [
+                    "domain_entity",
+                    "state",
+                    "event",
+                    "metric",
+                    "value",
+                    "rule",
+                    "request",
+                    "outcome",
+                    "unknown"
+                  ]
+                }
+              }
+            },
+            "source_state": {
+              "enum": [
+                "assumed",
+                "unknown"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "assumptionImpactFrame": {
+      "allOf": [
+        {
+          "$ref": "#/$defs/frame"
+        },
+        {
+          "properties": {
+            "semantic_classification": {
+              "const": "assumption_impact"
+            },
+            "subject": {
+              "properties": {
+                "concept_kind": {
+                  "enum": [
+                    "domain_entity",
+                    "state",
+                    "event",
+                    "metric",
+                    "value",
+                    "rule",
+                    "request",
+                    "outcome",
+                    "unknown"
+                  ]
+                }
+              }
+            },
+            "predicate": {
+              "properties": {
+                "lemma": {
+                  "enum": [
+                    "blocks",
+                    "changes"
+                  ]
+                },
+                "polarity": {
+                  "const": "positive"
+                }
+              }
+            },
+            "object": {
+              "properties": {
+                "concept_kind": {
+                  "enum": [
+                    "state",
+                    "metric",
+                    "rule",
+                    "request",
+                    "outcome",
+                    "unknown"
+                  ]
+                }
+              }
+            },
+            "source_state": {
+              "enum": [
+                "assumed",
+                "unknown"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "questionFrame": {
+      "allOf": [
+        {
+          "$ref": "#/$defs/frame"
+        },
+        {
+          "properties": {
+            "semantic_classification": {
+              "const": "question"
+            },
+            "subject": {
+              "properties": {
+                "concept_kind": {
+                  "const": "unknown"
+                }
+              }
+            },
+            "predicate": {
+              "properties": {
+                "lemma": {
+                  "const": "requires_resolution"
+                },
+                "polarity": {
+                  "const": "positive"
+                }
+              }
+            },
+            "object": {
+              "properties": {
+                "concept_kind": {
+                  "const": "unknown"
+                }
+              }
+            },
+            "source_state": {
+              "const": "unknown"
+            }
+          }
+        }
+      ]
+    },
+    "questionImpactFrame": {
+      "allOf": [
+        {
+          "$ref": "#/$defs/frame"
+        },
+        {
+          "properties": {
+            "semantic_classification": {
+              "const": "question_impact"
+            },
+            "subject": {
+              "properties": {
+                "concept_kind": {
+                  "const": "unknown"
+                }
+              }
+            },
+            "predicate": {
+              "properties": {
+                "lemma": {
+                  "enum": [
+                    "blocks",
+                    "changes"
+                  ]
+                },
+                "polarity": {
+                  "const": "positive"
+                }
+              }
+            },
+            "object": {
+              "properties": {
+                "concept_kind": {
+                  "enum": [
+                    "state",
+                    "metric",
+                    "rule",
+                    "request",
+                    "outcome",
+                    "unknown"
+                  ]
+                }
+              }
+            },
+            "source_state": {
+              "const": "unknown"
+            }
+          }
+        }
+      ]
+    },
+    "actorFrame": {
+      "allOf": [
+        {
+          "$ref": "#/$defs/frame"
+        },
+        {
+          "properties": {
+            "semantic_classification": {
+              "const": "actor"
+            },
+            "subject": {
+              "properties": {
+                "concept_kind": {
+                  "const": "actor"
+                }
+              }
+            },
+            "predicate": {
+              "properties": {
+                "lemma": {
+                  "const": "acts_as"
+                },
+                "polarity": {
+                  "const": "positive"
+                }
+              }
+            },
+            "object": {
+              "properties": {
+                "concept_kind": {
+                  "const": "actor"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "preconditionFrame": {
+      "allOf": [
+        {
+          "$ref": "#/$defs/frame"
+        },
+        {
+          "properties": {
+            "semantic_classification": {
+              "const": "precondition"
+            },
+            "subject": {
+              "properties": {
+                "concept_kind": {
+                  "enum": [
+                    "actor",
+                    "domain_entity",
+                    "state",
+                    "request",
+                    "outcome",
+                    "rule"
+                  ]
+                }
+              }
+            },
+            "predicate": {
+              "properties": {
+                "lemma": {
+                  "enum": [
+                    "exists",
+                    "requires",
+                    "is"
+                  ]
+                }
+              }
+            },
+            "object": {
+              "properties": {
+                "concept_kind": {
+                  "enum": [
+                    "state",
+                    "event",
+                    "rule",
+                    "value",
+                    "unknown"
+                  ]
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "triggerFrame": {
+      "allOf": [
+        {
+          "$ref": "#/$defs/frame"
+        },
+        {
+          "properties": {
+            "semantic_classification": {
+              "const": "trigger"
+            },
+            "subject": {
+              "properties": {
+                "concept_kind": {
+                  "enum": [
+                    "actor",
+                    "event",
+                    "request"
+                  ]
+                }
+              }
+            },
+            "predicate": {
+              "properties": {
+                "lemma": {
+                  "const": "initiates"
+                },
+                "polarity": {
+                  "const": "positive"
+                }
+              }
+            },
+            "object": {
+              "properties": {
+                "concept_kind": {
+                  "enum": [
+                    "request",
+                    "event"
+                  ]
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "outcomeFrame": {
+      "allOf": [
+        {
+          "$ref": "#/$defs/frame"
+        },
+        {
+          "properties": {
+            "semantic_classification": {
+              "const": "outcome"
+            },
+            "subject": {
+              "properties": {
+                "concept_kind": {
+                  "enum": [
+                    "domain_entity",
+                    "event",
+                    "request"
+                  ]
+                }
+              }
+            },
+            "predicate": {
+              "properties": {
+                "lemma": {
+                  "enum": [
+                    "produces",
+                    "reports",
+                    "preserves"
+                  ]
+                }
+              }
+            },
+            "object": {
+              "properties": {
+                "concept_kind": {
+                  "enum": [
+                    "domain_entity",
+                    "state",
+                    "event",
+                    "request",
+                    "outcome",
+                    "value",
+                    "unknown",
+                    "redaction"
+                  ]
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "failureFrame": {
+      "allOf": [
+        {
+          "$ref": "#/$defs/frame"
+        },
+        {
+          "properties": {
+            "semantic_classification": {
+              "const": "failure_behavior"
+            },
+            "subject": {
+              "properties": {
+                "concept_kind": {
+                  "enum": [
+                    "event",
+                    "request",
+                    "outcome",
+                    "unknown"
+                  ]
+                }
+              }
+            },
+            "predicate": {
+              "properties": {
+                "lemma": {
+                  "enum": [
+                    "reports",
+                    "preserves",
+                    "rejects"
+                  ]
+                }
+              }
+            },
+            "object": {
+              "properties": {
+                "concept_kind": {
+                  "enum": [
+                    "state",
+                    "request",
+                    "outcome",
+                    "value",
+                    "unknown",
+                    "redaction"
+                  ]
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "term": {
+      "type": "object",
+      "required": [
+        "definition"
+      ],
+      "properties": {
+        "definition": {
+          "$ref": "#/$defs/definitionFrame"
+        }
+      },
+      "additionalProperties": false
+    },
+    "assumption": {
+      "type": "object",
+      "required": [
+        "statement",
+        "impact",
+        "blocking"
+      ],
+      "properties": {
+        "statement": {
+          "$ref": "#/$defs/assumptionFrame"
+        },
+        "impact": {
+          "$ref": "#/$defs/assumptionImpactFrame"
+        },
+        "blocking": {
+          "type": "boolean"
+        }
+      },
+      "additionalProperties": false
+    },
+    "question": {
+      "type": "object",
+      "required": [
+        "question",
+        "impact",
+        "resolves"
+      ],
+      "properties": {
+        "question": {
+          "$ref": "#/$defs/questionFrame"
+        },
+        "impact": {
+          "$ref": "#/$defs/questionImpactFrame"
+        },
+        "resolves": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/resolvableId"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "terminologyMap": {
+      "type": "object",
+      "patternProperties": {
+        "^TRM-[0-9]{6}$": {
+          "$ref": "#/$defs/term"
+        }
+      },
+      "additionalProperties": false
+    },
+    "assumptionMap": {
+      "type": "object",
+      "patternProperties": {
+        "^ASM-[A-Z]{3}-[0-9]{3}$": {
+          "$ref": "#/$defs/assumption"
+        }
+      },
+      "additionalProperties": false
+    },
+    "questionMap": {
+      "type": "object",
+      "patternProperties": {
+        "^BQ-[A-Z]{3}-[0-9]{3}$": {
+          "$ref": "#/$defs/question"
+        }
+      },
+      "additionalProperties": false
+    },
+    "acceptance": {
+      "type": "object",
+      "required": [
+        "given",
+        "when",
+        "then"
+      ],
+      "properties": {
+        "given": {
+          "$ref": "#/$defs/preconditionFrame"
+        },
+        "when": {
+          "$ref": "#/$defs/triggerFrame"
+        },
+        "then": {
+          "$ref": "#/$defs/outcomeFrame"
+        }
+      },
+      "additionalProperties": false
+    },
+    "behavioralConstraint": {
+      "type": "object",
+      "required": [
+        "kind",
+        "statement"
+      ],
+      "properties": {
+        "kind": {
+          "const": "behavioral"
+        },
+        "statement": {
+          "$ref": "#/$defs/productRuleFrame"
+        }
+      },
+      "additionalProperties": false
+    },
+    "measurement": {
+      "type": "object",
+      "required": [
+        "start_event",
+        "end_event",
+        "load_value",
+        "load_unit",
+        "population",
+        "percentile"
+      ],
+      "properties": {
+        "start_event": {
+          "$ref": "#/$defs/eventConcept"
+        },
+        "end_event": {
+          "$ref": "#/$defs/eventConcept"
+        },
+        "load_value": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "load_unit": {
+          "enum": [
+            "requests_per_second",
+            "events_per_second",
+            "concurrent_requests",
+            "concurrent_users"
+          ]
+        },
+        "population": {
+          "$ref": "#/$defs/concept"
+        },
+        "percentile": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "maximum": 100
+        }
+      },
+      "additionalProperties": false
+    },
+    "qualityNode": {
+      "type": "object",
+      "required": [
+        "kind",
+        "quality_id",
+        "target",
+        "attribute",
+        "operator",
+        "threshold",
+        "unit",
+        "measurement",
+        "source_state",
+        "source_refs"
+      ],
+      "properties": {
+        "kind": {
+          "const": "quality"
+        },
+        "quality_id": {
+          "$ref": "#/$defs/qualityId"
+        },
+        "target": {
+          "$ref": "#/$defs/concept"
+        },
+        "attribute": {
+          "enum": [
+            "performance",
+            "latency",
+            "throughput",
+            "response_time",
+            "resilience",
+            "robustness",
+            "reliability",
+            "availability",
+            "scalability",
+            "efficiency",
+            "safety",
+            "security",
+            "usability",
+            "fault_tolerance"
+          ]
+        },
+        "operator": {
+          "enum": [
+            "<",
+            "<=",
+            "=",
+            ">=",
+            ">"
+          ]
+        },
+        "threshold": {
+          "type": "number"
+        },
+        "unit": {
+          "enum": [
+            "count",
+            "percent",
+            "milliseconds",
+            "seconds",
+            "minutes",
+            "bytes",
+            "kilobytes",
+            "megabytes",
+            "requests_per_second",
+            "events_per_second"
+          ]
+        },
+        "measurement": {
+          "$ref": "#/$defs/measurement"
+        },
+        "source_state": {
+          "enum": [
+            "observed",
+            "approved",
+            "assumed",
+            "unknown"
+          ]
+        },
+        "source_refs": {
+          "$ref": "#/$defs/sourceRefs"
+        }
+      },
+      "additionalProperties": false
+    },
+    "requirement": {
+      "type": "object",
+      "required": [
+        "requirement_id",
+        "statement",
+        "actor",
+        "preconditions",
+        "trigger",
+        "outcomes",
+        "failure_behavior",
+        "constraints",
+        "quality",
+        "acceptance",
+        "blocking"
+      ],
+      "properties": {
+        "requirement_id": {
+          "$ref": "#/$defs/requirementId"
+        },
+        "statement": {
+          "$ref": "#/$defs/productFrame"
+        },
+        "actor": {
+          "$ref": "#/$defs/actorFrame"
+        },
+        "preconditions": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/preconditionFrame"
+          }
+        },
+        "trigger": {
+          "$ref": "#/$defs/triggerFrame"
+        },
+        "outcomes": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/outcomeFrame"
+          }
+        },
+        "failure_behavior": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/failureFrame"
+          }
+        },
+        "constraints": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/behavioralConstraint"
+          }
+        },
+        "quality": {
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "$ref": "#/$defs/qualityNode"
+            }
+          ]
+        },
+        "acceptance": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/acceptance"
+          }
+        },
+        "blocking": {
+          "type": "boolean"
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "protocol": "ai-sdlc-v47-failed-formal-run-v1",
+  "status": "rolled_back_before_artifact_seal",
+  "failed_stage": "pre_aggregate_core_targeted",
+  "diagnosis": {
+    "kind": "targeted_parallel_root_snapshot_collision",
+    "completed_categories_before_rollback": 16,
+    "completed_through": "cancellation_probe",
+    "formal_collector_status": 1,
+    "formal_collector_signal": null,
+    "formal_collector_stderr": "v47 evidence collector contract is invalid\n",
+    "post_rollback_same_command_reproduction": {
+      "status": 1,
+      "signal": null,
+      "stdout_byte_length": 134796,
+      "stderr_byte_length": 0,
+      "not_ok_count": 10,
+      "formal_state_limit": "collector rollback removed the aggregate request manifest and category prefix before this reproduction",
+      "parallel_collision_evidence": [
+        "v45 package copy observed a disappearing .v47-stable-read-* path",
+        "v46 package copy observed a disappearing .v47-stable-read-* path",
+        "v47 memory package copy observed a disappearing .v47-stable-read-* path"
+      ],
+      "legacy_closure_evidence": "v45 aggregate comparison observed nested v47 prepared-copy paths"
+    },
+    "production_collector_category_parallelism_involved": true,
+    "source_correction_required": true
+  },
+  "archived_source_tree_seal": {
+    "path": "test-results/skills/seals/writing-ai-requirements-v47-failed-formal-targeted-stable-read-race-source-tree-seal.json",
+    "sha256": "sha256:291dd1d71da733afc8b377346a2f3796f6501e3249d2d08c3c0cc8422a4940d8",
+    "byte_length": 260937,
+    "record_count": 1189
+  },
+  "archived_pipeline_request": {
+    "path": "test-results/skills/receipts/writing-ai-requirements-v47-failed-formal-targeted-stable-read-race-pipeline-request.json",
+    "sha256": "sha256:609fed9bc33ca654e879de90aa45d94ee1bc93e3b2a86b3b370ef2b454a346c2",
+    "byte_length": 22391,
+    "category_count": 34
+  },
+  "archived_copy_root": {
+    "path": "test-results/skills/receipts/writing-ai-requirements-v47-failed-formal-targeted-stable-read-race-copy-root",
+    "file_count": 1190,
+    "source_tree_seal_verified": true,
+    "verified_seal_sha256": "sha256:291dd1d71da733afc8b377346a2f3796f6501e3249d2d08c3c0cc8422a4940d8"
+  },
+  "archived_caller_tmpdir": {
+    "path": "test-results/skills/receipts/writing-ai-requirements-v47-failed-formal-targeted-stable-read-race-caller-tmpdir",
+    "mode": "0700",
+    "empty": true
+  },
+  "rollback_state": {
+    "aggregate_request_absent": true,
+    "artifact_seal_absent": true,
+    "aggregate_absent": true,
+    "formal_transcripts_absent": true,
+    "formal_category_receipts_absent": true
+  },
+  "successor_source_seal_required": true
+}

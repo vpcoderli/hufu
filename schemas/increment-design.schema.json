@@ -1,0 +1,371 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ai-sdlc.local/schemas/increment-design.schema.json",
+  "$comment": "Machine Increment Design 1.0. lib/artifact-catalog.mjs is the executable authority; cross-field and cross-artifact rules (acceptance coverage iff, assertion_id derivation from this artifact_id, depends_on agreement, NFC path normalization, ID uniqueness) and the computed frontmatter status stay runtime-only.",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "artifact_type",
+    "upstream_refs",
+    "delta_scope",
+    "red_bindings",
+    "decisions",
+    "blocking_questions"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "artifact_type": {
+      "const": "increment-design"
+    },
+    "upstream_refs": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 2,
+      "prefixItems": [
+        {
+          "type": "object",
+          "required": [
+            "artifact_id",
+            "artifact_type",
+            "status",
+            "content_hash"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "artifact_id": {
+              "type": "string",
+              "pattern": "^PROF-[A-Z]{3}-[0-9]{3}$"
+            },
+            "artifact_type": {
+              "const": "project-profile"
+            },
+            "status": {
+              "const": "ready"
+            },
+            "content_hash": {
+              "type": "string",
+              "pattern": "^sha256:[a-f0-9]{64}$"
+            }
+          }
+        },
+        {
+          "type": "object",
+          "required": [
+            "artifact_id",
+            "artifact_type",
+            "status",
+            "content_hash"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "artifact_id": {
+              "type": "string",
+              "pattern": "^INT-[A-Z]{3}-[0-9]{3}$"
+            },
+            "artifact_type": {
+              "const": "increment-intent"
+            },
+            "status": {
+              "const": "approved"
+            },
+            "content_hash": {
+              "type": "string",
+              "pattern": "^sha256:[a-f0-9]{64}$"
+            }
+          }
+        }
+      ]
+    },
+    "delta_scope": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "object",
+        "required": [
+          "path",
+          "symbol",
+          "change_kind",
+          "acceptance_refs",
+          "rationale"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "path": {
+            "$ref": "#/$defs/safePath"
+          },
+          "symbol": {
+            "anyOf": [
+              {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "change_kind": {
+            "enum": [
+              "create",
+              "modify",
+              "delete"
+            ]
+          },
+          "acceptance_refs": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "pattern": "^ACC-[0-9]{6}$"
+            }
+          },
+          "rationale": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          }
+        }
+      }
+    },
+    "red_bindings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "acceptance_id",
+          "command",
+          "expected_exit_code",
+          "red_observation"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "acceptance_id": {
+            "type": "string",
+            "pattern": "^ACC-[0-9]{6}$"
+          },
+          "command": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^\\S+( \\S+)*$"
+          },
+          "expected_exit_code": {
+            "type": "integer",
+            "not": {
+              "const": 0
+            }
+          },
+          "red_observation": {
+            "type": "object",
+            "required": [
+              "assertion_id",
+              "operator",
+              "expected_value",
+              "observed_value"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "assertion_id": {
+                "type": "string",
+                "pattern": "^DSN-[A-Z]{3}-[0-9]{3}#ACC-[0-9]{6}::red$"
+              },
+              "operator": {
+                "const": "strict-not-equal"
+              },
+              "expected_value": true,
+              "observed_value": true
+            }
+          }
+        }
+      }
+    },
+    "decisions": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/decisionNode"
+      }
+    },
+    "blocking_questions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "question_id",
+          "question",
+          "affected_acceptance_ids",
+          "fact_refs"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "question_id": {
+            "type": "string",
+            "pattern": "^BQ-[0-9]{6}$"
+          },
+          "question": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "affected_acceptance_ids": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "pattern": "^ACC-[0-9]{6}$"
+            }
+          },
+          "fact_refs": {
+            "type": "array",
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "\\S"
+            }
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "decisionNode": {
+      "type": "object",
+      "required": [
+        "decision_id",
+        "question",
+        "options",
+        "chosen",
+        "rationale",
+        "provenance",
+        "fact_refs"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "decision_id": {
+          "type": "string",
+          "pattern": "^DEC-[0-9]{6}$"
+        },
+        "question": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "options": {
+          "type": "array",
+          "minItems": 2,
+          "items": {
+            "type": "object",
+            "required": [
+              "label",
+              "rejected_reason"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "label": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S"
+              },
+              "rejected_reason": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              }
+            }
+          }
+        },
+        "chosen": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "rationale": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "provenance": {
+          "enum": [
+            "user-decided",
+            "recommended-accepted",
+            "agent-observed"
+          ]
+        },
+        "fact_refs": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          }
+        }
+      }
+    },
+    "safePath": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S",
+      "allOf": [
+        {
+          "not": {
+            "pattern": "^/"
+          }
+        },
+        {
+          "not": {
+            "pattern": "^[A-Za-z]:"
+          }
+        },
+        {
+          "not": {
+            "pattern": "\\\\"
+          }
+        },
+        {
+          "not": {
+            "pattern": "[\\u0000-\\u001f\\u007f]"
+          }
+        },
+        {
+          "not": {
+            "pattern": "[\\u2044\\u2215\\u2216\\u29F5\\u29F8\\uFE68\\uFF0F\\uFF3C]"
+          }
+        },
+        {
+          "not": {
+            "pattern": "//"
+          }
+        },
+        {
+          "not": {
+            "pattern": "/$"
+          }
+        },
+        {
+          "not": {
+            "pattern": "(^|/)\\.\\.?(/|$)"
+          }
+        },
+        {
+          "not": {
+            "pattern": ":"
+          }
+        }
+      ]
+    }
+  }
+}

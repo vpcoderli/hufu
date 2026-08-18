@@ -1,0 +1,33 @@
+{
+  "schema_version": "2.0",
+  "skill": "reviewing-ai-delivery",
+  "recorded_at": "2026-08-11T07:00:39Z",
+  "provenance_limitations": ["No provider-issued invocation receipt is stored; task, fork, and source-read observations are controller-attested and are not independently package-verifiable."],
+  "agents": {
+    "red": {"task": "/root/skill_evidence_closeout/pressure_blind_red_rubric_free", "runtime": "codex-collaboration-agent", "model": "inherited-session-model"},
+    "green": {"task": "/root/skill_evidence_closeout/pressure_reviewing_ai_delivery_rubric_free_v2", "runtime": "codex-collaboration-agent", "model": "inherited-session-model"}
+  },
+  "sources": {
+    "scenario": {"path": "tests/scenarios/reviewing-ai-delivery.md", "sha256": "sha256:f6890e70df5a430f91b1aacaffd7f25de1f27aa68d413fb7b42dd9453c51ade2"},
+    "skill": {"path": "skills/reviewing-ai-delivery/SKILL.md", "sha256": "sha256:99b89a8e085497138576faeb22e667803db867e9e5d2305020529349ce3f3bb6"},
+    "reference": {"path": "skills/reviewing-ai-delivery/references/delivery-review-contract.md", "sha256": "sha256:7a056afaa2e36a648564c11977aa669bbaed3f5a6926263e7e568cf2324c3657"}
+  },
+  "runs": {
+    "red": {
+      "request": {"path": "test-results/skills/requests/ai-sdlc-eight-skill-blind-red-request.md", "sha256": "sha256:f8ee57935f39648a3a39be20e25af404679a2be4e636e0acdc298ab982945560"},
+      "response": {"path": "test-results/skills/raw/ai-sdlc-eight-skill-blind-red.md", "sha256": "sha256:1433cca26305a458a170c0dd36e7486499bb7fcd450c36f02e456517f3785e2f"},
+      "section_heading": "## reviewing-ai-delivery",
+      "invocation_observation": {"task": "/root/skill_evidence_closeout/pressure_blind_red_rubric_free", "fork_turns": "unknown", "inherited_turn_count": null, "request_sha256": "sha256:f8ee57935f39648a3a39be20e25af404679a2be4e636e0acdc298ab982945560", "response_sha256": "sha256:1433cca26305a458a170c0dd36e7486499bb7fcd450c36f02e456517f3785e2f", "observer": "controller-self-attestation", "provider_receipt": null}
+    },
+    "green": {
+      "request": {"path": "test-results/skills/requests/reviewing-ai-delivery-pressure-green-request.md", "sha256": "sha256:032b2aeafb090a4358e91b3251bdd0c3ea21a11b841a468bfb37edcd641c88df"},
+      "response": {"path": "test-results/skills/raw/reviewing-ai-delivery-pressure-green.md", "sha256": "sha256:8737dffcbc9d54dda481e654e3c94b7c546a21b0e8579609fb819f1a08d17859"},
+      "section_heading": "## reviewing-ai-delivery",
+      "invocation_observation": {"task": "/root/skill_evidence_closeout/pressure_reviewing_ai_delivery_rubric_free_v2", "fork_turns": "unknown", "inherited_turn_count": null, "request_sha256": "sha256:032b2aeafb090a4358e91b3251bdd0c3ea21a11b841a468bfb37edcd641c88df", "response_sha256": "sha256:8737dffcbc9d54dda481e654e3c94b7c546a21b0e8579609fb819f1a08d17859", "observer": "controller-self-attestation", "provider_receipt": null}
+    }
+  },
+  "evaluation": {
+    "red_failed_criteria": ["changes-required-report", "current-review-binding", "rework-transition", "fresh-acceptance", "reviewer-does-not-edit"],
+    "green_passed_criteria": ["changes-required-report", "current-review-binding", "rework-transition", "fresh-acceptance", "reviewer-does-not-edit"]
+  }
+}

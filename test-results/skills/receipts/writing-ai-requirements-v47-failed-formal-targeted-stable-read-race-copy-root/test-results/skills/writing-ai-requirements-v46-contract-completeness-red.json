@@ -1,0 +1,132 @@
+{
+  "evidence_version": 46,
+  "status": "genuine_contract_completeness_meta_red_before_green",
+  "command": "node --test --test-reporter=tap test-results/skills/red-contracts/writing-ai-requirements-v46-contract-completeness-red.test.mjs",
+  "reported_runtime": "24.14.1",
+  "counts": {
+    "tests": 2,
+    "pass": 0,
+    "fail": 2,
+    "cancelled": 0,
+    "skipped": 0,
+    "todo": 0
+  },
+  "failures": [
+    {
+      "name": "v46 contract declares the complete fixed authority mutation vector",
+      "reason": "fixed authority mutation label vector is absent"
+    },
+    {
+      "name": "v46 contract declares four single-trap and one combined Proxy fixture",
+      "reason": "fixed five-case Proxy fixture vector is absent"
+    }
+  ],
+  "green_target": {
+    "authority_cases": 51,
+    "request_cases": 28,
+    "response_cases": 20,
+    "filesystem_cases": 3,
+    "module_hash_cases": 7,
+    "module_byte_length_cases": 7,
+    "proxy_cases": 5,
+    "proxy_single_cases": 4,
+    "proxy_combined_cases": 1,
+    "authority_labels": [
+      "request.top.missing_protocol",
+      "request.top.extra_key",
+      "request.top.reordered_keys",
+      "request.authority.wrong_lane",
+      "request.authority.wrong_nonce",
+      "request.authority.live_package_root",
+      "request.authority.wrong_graph_sha256",
+      "request.authority.wrong_manifest_byte_length",
+      "request.authority.duplicate_module",
+      "request.authority.missing_root",
+      "request.authority.extra_key",
+      "request.authority.reordered_keys",
+      "request.raw.duplicate_authority_snapshot",
+      "request.authority.wrong_manifest_sha256",
+      "request.authority.module[0].wrong_sha256",
+      "request.authority.module[1].wrong_sha256",
+      "request.authority.module[2].wrong_sha256",
+      "request.authority.module[3].wrong_sha256",
+      "request.authority.module[4].wrong_sha256",
+      "request.authority.module[5].wrong_sha256",
+      "request.authority.module[6].wrong_sha256",
+      "request.authority.module[0].wrong_byte_length",
+      "request.authority.module[1].wrong_byte_length",
+      "request.authority.module[2].wrong_byte_length",
+      "request.authority.module[3].wrong_byte_length",
+      "request.authority.module[4].wrong_byte_length",
+      "request.authority.module[5].wrong_byte_length",
+      "request.authority.module[6].wrong_byte_length",
+      "response.authority.wrong_root",
+      "response.authority.wrong_nonce",
+      "response.authority.missing_first_module",
+      "response.top.reordered_keys",
+      "response.top.missing_protocol",
+      "response.top.extra_key",
+      "response.authority.missing_mode",
+      "response.authority.extra_key",
+      "response.authority.reordered_keys",
+      "response.raw.duplicate_authority_execution",
+      "response.authority.wrong_lane",
+      "response.authority.wrong_graph_sha256",
+      "response.authority.wrong_manifest_sha256",
+      "response.authority.wrong_manifest_byte_length",
+      "response.authority.module[0].wrong_sha256",
+      "response.authority.module[0].wrong_byte_length",
+      "response.authority.wrong_imported_entrypoint",
+      "response.runtime.wrong_exec_path",
+      "response.tap.wrong_exec_path",
+      "response.authority.same_shaped_collision",
+      "filesystem.authority.post_write_replacement",
+      "filesystem.authority.symlink",
+      "filesystem.authority.nonregular"
+    ],
+    "proxy_fixtures": [
+      {
+        "label": "proxy.single.getPrototypeOf",
+        "handler_keys": ["getPrototypeOf"]
+      },
+      {
+        "label": "proxy.single.ownKeys",
+        "handler_keys": ["ownKeys"]
+      },
+      {
+        "label": "proxy.single.getOwnPropertyDescriptor",
+        "handler_keys": ["getOwnPropertyDescriptor"]
+      },
+      {
+        "label": "proxy.single.get",
+        "handler_keys": ["get"]
+      },
+      {
+        "label": "proxy.combined.all",
+        "handler_keys": [
+          "getPrototypeOf",
+          "ownKeys",
+          "getOwnPropertyDescriptor",
+          "get"
+        ]
+      }
+    ]
+  },
+  "records": {
+    "contract": {
+      "path": "test-results/skills/red-contracts/writing-ai-requirements-v46-contract-completeness-red.test.mjs",
+      "sha256": "sha256:0b7f7e91dbe867f6b273764df8da98ac11096038f626b84f5ca700f89dbf1afc",
+      "byte_length": 3889
+    },
+    "tap": {
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v46-contract-completeness-red.tap",
+      "sha256": "sha256:6826f5241131ca9db2d2d0ceb130d8dcfc0a7f3d876926beec8441ba235d6008",
+      "byte_length": 2497
+    },
+    "pre_green_contract": {
+      "path": "tests/contracts/writing-ai-requirements-v46-quality-corrections.test.mjs",
+      "sha256": "sha256:e00cab0a05cb579954003ab4bbaf3428c5c9d82ce2719b96b488f8ddfa89ead0",
+      "byte_length": 28504
+    }
+  }
+}

@@ -1,0 +1,299 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ai-sdlc.local/schemas/requirements.schema.json",
+  "$comment": "Standard Draft 2020-12 expresses the closed structural contract. The executable validator in lib/requirements.mjs additionally requires ordinary dense arrays with own data elements and enforces semantic property uniqueness for assumption_id and question_id, resolvable IDs, measurable quality language, absence of implementation choices, and secret sanitization; property-value uniqueness is not independently expressible here without a nonstandard keyword.",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "artifact_type",
+    "goals",
+    "non_goals",
+    "global_constraints",
+    "terminology",
+    "assumptions",
+    "blocking_questions",
+    "requirements"
+  ],
+  "properties": {
+    "schema_version": {"const": "1.0"},
+    "artifact_type": {"const": "requirements"},
+    "goals": {
+      "type": "array",
+      "minItems": 1,
+      "items": {"$ref": "#/$defs/sourceText"}
+    },
+    "non_goals": {
+      "type": "array",
+      "minItems": 1,
+      "items": {"$ref": "#/$defs/sourceText"}
+    },
+    "global_constraints": {
+      "type": "array",
+      "minItems": 1,
+      "items": {"$ref": "#/$defs/sourceText"}
+    },
+    "terminology": {
+      "type": "array",
+      "items": {"$ref": "#/$defs/term"}
+    },
+    "assumptions": {
+      "type": "array",
+      "items": {"$ref": "#/$defs/assumption"}
+    },
+    "blocking_questions": {
+      "type": "array",
+      "items": {"$ref": "#/$defs/question"}
+    },
+    "requirements": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 1,
+      "items": {"$ref": "#/$defs/requirement"}
+    },
+    "semantic_declarations": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {"$ref": "#/$defs/semanticDeclaration"}
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "nonempty": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "sourceState": {
+      "type": "string",
+      "enum": ["observed", "approved", "assumed", "unknown"]
+    },
+    "sourceRefs": {
+      "type": "array",
+      "minItems": 1,
+      "items": {"$ref": "#/$defs/nonempty"}
+    },
+    "nonemptyStrings": {
+      "type": "array",
+      "minItems": 1,
+      "items": {"$ref": "#/$defs/nonempty"}
+    },
+    "sourceText": {
+      "type": "object",
+      "required": ["text", "source_state", "source_refs"],
+      "properties": {
+        "text": {"$ref": "#/$defs/nonempty"},
+        "source_state": {"$ref": "#/$defs/sourceState"},
+        "source_refs": {"$ref": "#/$defs/sourceRefs"}
+      },
+      "additionalProperties": false
+    },
+    "semanticDeclaration": {
+      "type": "object",
+      "required": [
+        "path",
+        "clause",
+        "classification",
+        "source_state"
+      ],
+      "properties": {
+        "path": {
+          "type": "string",
+          "pattern": "^\\$\\.(?:(?:goals|non_goals|global_constraints)\\[(?:0|[1-9][0-9]*)\\]\\.text|terminology\\[(?:0|[1-9][0-9]*)\\]\\.definition|assumptions\\[(?:0|[1-9][0-9]*)\\]\\.(?:statement|impact)|blocking_questions\\[(?:0|[1-9][0-9]*)\\]\\.(?:question|impact)|requirements\\[(?:0|[1-9][0-9]*)\\]\\.(?:statement|actor|trigger|(?:preconditions|outcomes|failure_behavior)\\[(?:0|[1-9][0-9]*)\\]|constraints\\[(?:0|[1-9][0-9]*)\\]\\.statement|acceptance\\[(?:0|[1-9][0-9]*)\\]\\.(?:given|when|then)))$"
+        },
+        "clause": {"$ref": "#/$defs/nonempty"},
+        "classification": {"const": "product_behavior"},
+        "source_state": {"const": "approved"}
+      },
+      "additionalProperties": false
+    },
+    "term": {
+      "type": "object",
+      "required": ["term", "definition", "source_state", "source_refs"],
+      "properties": {
+        "term": {"$ref": "#/$defs/nonempty"},
+        "definition": {"$ref": "#/$defs/nonempty"},
+        "source_state": {"$ref": "#/$defs/sourceState"},
+        "source_refs": {"$ref": "#/$defs/sourceRefs"}
+      },
+      "additionalProperties": false
+    },
+    "assumption": {
+      "type": "object",
+      "required": [
+        "assumption_id",
+        "statement",
+        "impact",
+        "source_state",
+        "source_refs",
+        "blocking"
+      ],
+      "properties": {
+        "assumption_id": {
+          "type": "string",
+          "pattern": "^ASM-[A-Z0-9]+-[0-9]{3}$"
+        },
+        "statement": {"$ref": "#/$defs/nonempty"},
+        "impact": {"$ref": "#/$defs/nonempty"},
+        "source_state": {"$ref": "#/$defs/sourceState"},
+        "source_refs": {"$ref": "#/$defs/sourceRefs"},
+        "blocking": {"type": "boolean"}
+      },
+      "additionalProperties": false
+    },
+    "question": {
+      "type": "object",
+      "required": [
+        "question_id",
+        "question",
+        "impact",
+        "source_refs",
+        "resolves"
+      ],
+      "properties": {
+        "question_id": {
+          "type": "string",
+          "pattern": "^BQ-[A-Z0-9]+-[0-9]{3}$"
+        },
+        "question": {"$ref": "#/$defs/nonempty"},
+        "impact": {"$ref": "#/$defs/nonempty"},
+        "source_refs": {"$ref": "#/$defs/sourceRefs"},
+        "resolves": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "pattern": "^(?:REQ|ASM)-[A-Z0-9]+-[0-9]{3}$"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "acceptance": {
+      "type": "object",
+      "required": ["given", "when", "then"],
+      "properties": {
+        "given": {"$ref": "#/$defs/nonempty"},
+        "when": {"$ref": "#/$defs/nonempty"},
+        "then": {"$ref": "#/$defs/nonempty"}
+      },
+      "additionalProperties": false
+    },
+    "behavioralConstraint": {
+      "type": "object",
+      "required": ["kind", "statement"],
+      "properties": {
+        "kind": {"const": "behavioral"},
+        "statement": {"$ref": "#/$defs/nonempty"}
+      },
+      "additionalProperties": false
+    },
+    "qualityConstraint": {
+      "type": "object",
+      "required": [
+        "kind",
+        "attribute",
+        "operator",
+        "threshold",
+        "unit",
+        "measurement_start",
+        "measurement_end",
+        "load_value",
+        "load_unit",
+        "population",
+        "percentile"
+      ],
+      "properties": {
+        "kind": {"const": "quality"},
+        "attribute": {
+          "type": "string",
+          "enum": [
+            "performance",
+            "latency",
+            "throughput",
+            "response_time",
+            "resilience",
+            "robustness",
+            "reliability",
+            "availability",
+            "scalability",
+            "efficiency",
+            "safety",
+            "security",
+            "usability",
+            "fault_tolerance"
+          ]
+        },
+        "operator": {
+          "type": "string",
+          "enum": ["<", "<=", "=", ">=", ">"]
+        },
+        "threshold": {"type": "number"},
+        "unit": {"$ref": "#/$defs/nonempty"},
+        "measurement_start": {"$ref": "#/$defs/nonempty"},
+        "measurement_end": {"$ref": "#/$defs/nonempty"},
+        "load_value": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "load_unit": {"$ref": "#/$defs/nonempty"},
+        "population": {"$ref": "#/$defs/nonempty"},
+        "percentile": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "maximum": 100
+        }
+      },
+      "additionalProperties": false
+    },
+    "constraint": {
+      "oneOf": [
+        {"$ref": "#/$defs/behavioralConstraint"},
+        {"$ref": "#/$defs/qualityConstraint"}
+      ]
+    },
+    "requirement": {
+      "type": "object",
+      "required": [
+        "requirement_id",
+        "statement",
+        "actor",
+        "preconditions",
+        "trigger",
+        "outcomes",
+        "failure_behavior",
+        "constraints",
+        "acceptance",
+        "source_state",
+        "source_refs",
+        "blocking"
+      ],
+      "properties": {
+        "requirement_id": {
+          "type": "string",
+          "pattern": "^REQ-[A-Z0-9]+-[0-9]{3}$"
+        },
+        "statement": {"$ref": "#/$defs/nonempty"},
+        "actor": {"$ref": "#/$defs/nonempty"},
+        "preconditions": {"$ref": "#/$defs/nonemptyStrings"},
+        "trigger": {"$ref": "#/$defs/nonempty"},
+        "outcomes": {"$ref": "#/$defs/nonemptyStrings"},
+        "failure_behavior": {"$ref": "#/$defs/nonemptyStrings"},
+        "constraints": {
+          "type": "array",
+          "minItems": 1,
+          "items": {"$ref": "#/$defs/constraint"}
+        },
+        "acceptance": {
+          "type": "array",
+          "minItems": 1,
+          "items": {"$ref": "#/$defs/acceptance"}
+        },
+        "source_state": {"$ref": "#/$defs/sourceState"},
+        "source_refs": {"$ref": "#/$defs/sourceRefs"},
+        "blocking": {"type": "boolean"}
+      },
+      "additionalProperties": false
+    }
+  }
+}

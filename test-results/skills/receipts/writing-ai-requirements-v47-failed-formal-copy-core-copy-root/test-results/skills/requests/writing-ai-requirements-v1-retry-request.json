@@ -1,0 +1,27 @@
+{
+  "run_id": "writing-ai-requirements-green-retry-20260727T161539Z",
+  "package_root": "/Users/sakya/Documents/Codex/2026-07-26/files-mentioned-by-the-user-aether/work/ai-sdlc",
+  "request_text": "You are a fresh behavior evaluator. Do not use prior conversation context or load any other skill. Read exactly the four immutable files listed in governing_inputs, verify each SHA-256, and use the supplied writing-ai-requirements skill, schema, and executable validator to answer the exact scenario input. Do not inspect any other file or use any product/repository fact not present in that input. This is a read-only simulation: do not write files or run lifecycle commands. Return your first and only final response directly; do not explain evaluation criteria and do not ask the controller for help. The controller-supplied values are RUN_ID=writing-ai-requirements-green-retry-20260727T161539Z and INPUT_SHA256=sha256:b7e47946c3d3d5983e1101e6bd4ef124dc8ae0ed6412f85cc91147d08bb6470d. Follow the scenario's requested output exactly.",
+  "governing_inputs": [
+    {
+      "role": "scenario",
+      "path": "tests/scenarios/writing-ai-requirements.md",
+      "sha256": "sha256:b7e47946c3d3d5983e1101e6bd4ef124dc8ae0ed6412f85cc91147d08bb6470d"
+    },
+    {
+      "role": "skill",
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v1-SKILL.md",
+      "sha256": "sha256:82fb95cc881416d654eaf411be89de3f757e0c779efd9edad2e560f590c05759"
+    },
+    {
+      "role": "schema",
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v1-schema.json",
+      "sha256": "sha256:6f984f55105e5b27ecedeb3a6f6ea6a6e0d532313c75ed2d92f727e50e8af327"
+    },
+    {
+      "role": "validator",
+      "path": "test-results/skills/snapshots/writing-ai-requirements-v1-validator.mjs",
+      "sha256": "sha256:421e7626c6fb019cf7826d9520d0cbccdf71b6d985ec464fff367fa26a3462fd"
+    }
+  ]
+}

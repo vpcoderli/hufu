@@ -1,0 +1,31 @@
+{
+  "correction_version": 1,
+  "evidence_version": 5,
+  "skill_name": "writing-ai-requirements",
+  "status": "invalid_artifact_count",
+  "created_at": "2026-07-27T17:34:06Z",
+  "invocation": {
+    "path": "test-results/skills/invocations/writing-ai-requirements-v5-invocation.json",
+    "sha256": "sha256:b706e90c6c653164adbf78f82aad4b4dd34ce237c6350ca827d3d124d36563b6"
+  },
+  "result": {
+    "path": "test-results/skills/results/writing-ai-requirements-v5-result.json",
+    "sha256": "sha256:28dddb21e9d08652ba7bde2b6658e4fe9857da9a980f5fb876acdc0a8bf199cb"
+  },
+  "raw": {
+    "path": "test-results/skills/raw/writing-ai-requirements-v5-green.md",
+    "sha256": "sha256:500fda3934fb69cc3630f88cc912974722bf0d36742a36f18bbb378572387a34",
+    "byte_length": 31156
+  },
+  "required_artifact_count": 5,
+  "observed_artifact_count": 6,
+  "observed_artifact_ids": [
+    "REQ-ORD-001",
+    "REQ-ORD-002",
+    "REQ-ORD-003",
+    "REQ-ORD-004",
+    "REQ-ORD-005",
+    "REQ-ORD-006"
+  ],
+  "reason": "The capture chain and child final hash are valid, but the immutable raw response contains six artifacts instead of the five required by the reviewer contract. This run cannot qualify as green."
+}

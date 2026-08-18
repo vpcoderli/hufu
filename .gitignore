@@ -1,0 +1,13 @@
+# Dependencies
+node_modules/
+
+# Orchestration scratch (SDD ledgers/briefs/review packages — session-internal, never shipped)
+.superpowers/
+
+# OS noise
+.DS_Store
+._*
+
+# Logs / temp
+*.log
+npm-debug.log*

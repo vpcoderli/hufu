@@ -1,0 +1,999 @@
+import { sanitizeStream } from './project-profile.mjs';
+import { parseFrontmatter } from './frontmatter.mjs';
+
+const SOURCE_STATES = new Set(['observed', 'approved', 'assumed', 'unknown']);
+const ROOT_KEYS = new Set([
+  'artifact_type',
+  'assumptions',
+  'blocking_questions',
+  'global_constraints',
+  'goals',
+  'non_goals',
+  'requirements',
+  'schema_version',
+  'terminology',
+]);
+const SOURCE_TEXT_KEYS = new Set(['source_refs', 'source_state', 'text']);
+const TERM_KEYS = new Set([
+  'definition',
+  'source_refs',
+  'source_state',
+  'term',
+]);
+const ASSUMPTION_KEYS = new Set([
+  'assumption_id',
+  'blocking',
+  'impact',
+  'source_refs',
+  'source_state',
+  'statement',
+]);
+const QUESTION_KEYS = new Set([
+  'impact',
+  'question',
+  'question_id',
+  'resolves',
+  'source_refs',
+]);
+const REQUIREMENT_KEYS = new Set([
+  'acceptance',
+  'actor',
+  'blocking',
+  'constraints',
+  'failure_behavior',
+  'outcomes',
+  'preconditions',
+  'requirement_id',
+  'source_refs',
+  'source_state',
+  'statement',
+  'trigger',
+]);
+const ACCEPTANCE_KEYS = new Set(['given', 'then', 'when']);
+const BEHAVIORAL_CONSTRAINT_KEYS = new Set(['kind', 'statement']);
+const QUALITY_CONSTRAINT_KEYS = new Set([
+  'attribute',
+  'kind',
+  'load_unit',
+  'load_value',
+  'measurement_end',
+  'measurement_start',
+  'operator',
+  'percentile',
+  'population',
+  'threshold',
+  'unit',
+]);
+const REQUIREMENTS_FRONTMATTER_KEYS = new Set([
+  'artifact_id',
+  'artifact_type',
+  'depends_on',
+  'implemented_by',
+  'project_id',
+  'satisfies',
+  'schema_version',
+  'status',
+  'supersedes',
+  'verified_by',
+]);
+const EMPTY_REQUIREMENTS_RELATIONS = [
+  'satisfies',
+  'verified_by',
+  'implemented_by',
+  'supersedes',
+];
+const REQUIREMENT_ID = /^REQ-[A-Z0-9]+-[0-9]{3}$/;
+const ASSUMPTION_ID = /^ASM-[A-Z0-9]+-[0-9]{3}$/;
+const QUESTION_ID = /^BQ-[A-Z0-9]+-[0-9]{3}$/;
+const QUALITY_ATTRIBUTES = new Set([
+  'performance',
+  'latency',
+  'throughput',
+  'response_time',
+  'resilience',
+  'robustness',
+  'reliability',
+  'availability',
+  'scalability',
+  'efficiency',
+  'safety',
+  'security',
+  'usability',
+  'fault_tolerance',
+]);
+const QUALITY_CLAIMS = [
+  {
+    name: 'performance',
+    pattern: /\b(?:fast|performant|performance)\b/i,
+    attributes: new Set([
+      'performance',
+      'latency',
+      'throughput',
+      'response_time',
+    ]),
+  },
+  {
+    name: 'resilience',
+    pattern: /\b(?:resilient|resilience)\b/i,
+    attributes: new Set(['resilience']),
+  },
+  {
+    name: 'robustness',
+    pattern: /\b(?:robust|robustness)\b/i,
+    attributes: new Set(['robustness']),
+  },
+  {
+    name: 'reliability',
+    pattern: /\b(?:reliable|reliability)\b/i,
+    attributes: new Set(['reliability']),
+  },
+  {
+    name: 'availability',
+    pattern: /\bavailability\b|\b(?:be|remain|stay)\s+available\b|\b(?:system|service|endpoint|feature|cancellation)\s+(?:is|are)\s+available\b/i,
+    attributes: new Set(['availability']),
+  },
+  {
+    name: 'scalability',
+    pattern: /\b(?:scalable|scalability)\b/i,
+    attributes: new Set(['scalability']),
+  },
+  {
+    name: 'latency',
+    pattern: /\blow[- ]latency\b/i,
+    attributes: new Set(['latency', 'response_time']),
+  },
+  {
+    name: 'response time',
+    pattern: /\b(?:near[- ]instant|responsive|responsiveness)\b/i,
+    attributes: new Set(['response_time', 'latency']),
+  },
+  {
+    name: 'throughput',
+    pattern: /\b(?:high[- ]throughput|throughput)\b/i,
+    attributes: new Set(['throughput', 'performance']),
+  },
+  {
+    name: 'efficiency',
+    pattern: /\b(?:efficient|efficiency)\b/i,
+    attributes: new Set(['efficiency']),
+  },
+  {
+    name: 'safety',
+    pattern: /\b(?:safe|safety)\b/i,
+    attributes: new Set(['safety']),
+  },
+  {
+    name: 'security',
+    pattern: /\b(?:secure|security)\b/i,
+    attributes: new Set(['security']),
+  },
+  {
+    name: 'usability',
+    pattern: /\b(?:user[- ]friendly|easy\s+to\s+use|intuitive|usability|usable)\b/i,
+    attributes: new Set(['usability']),
+  },
+  {
+    name: 'fault tolerance',
+    pattern: /\b(?:fault[- ]tolerant|fault tolerance)\b/i,
+    attributes: new Set(['fault_tolerance']),
+  },
+];
+const ALL_ARCHITECTURE_FAMILIES = [
+  'algorithm',
+  'component',
+  'endpoint',
+  'file',
+  'messaging',
+  'path',
+  'storage',
+  'technology',
+];
+const ARCHITECTURE_TERMS = [
+  {
+    family: 'messaging',
+    pattern: /\b(?:kafka|rabbitmq|sqs|queues?)\b/gi,
+  },
+  {
+    family: 'storage',
+    pattern: /\b(?:dynamodb|postgres(?:ql)?|mysql|mongodb|redis|databases?)\b/gi,
+  },
+  {
+    family: 'file',
+    pattern: /\bfiles?\b/gi,
+  },
+  {
+    family: 'endpoint',
+    pattern: /\b(?:apis?|endpoints?|rest|graphql)\b/gi,
+  },
+  {
+    family: 'algorithm',
+    pattern: /\b(?:algorithms?|two[- ]phase commit|2pc|quicksort)\b/gi,
+    direct: /\b(?:two[- ]phase commit|2pc|quicksort)\b/i,
+  },
+  {
+    family: 'component',
+    pattern: /\b(?:components?|services?|classes|modules?|functions?)\b/gi,
+  },
+  {
+    family: 'endpoint',
+    pattern: /\b(?:get|post|put|patch|delete)\b(?:\s+requests?)?(?:\s+(?:at|to|on))?\s+\/\S+/gi,
+    direct: true,
+  },
+  {
+    family: 'path',
+    pattern: /(?:^|[\s"'`])(?:\.{0,2}\/)?(?:src|lib|app|packages?)\/[\w./-]+\.[a-z0-9]+\b/gi,
+    direct: true,
+  },
+];
+const ARCHITECTURE_ACTIONS = [
+  {
+    families: ALL_ARCHITECTURE_FAMILIES,
+    pattern: /\b(?:use[ds]?|using|choose[sn]?|choosing|select(?:s|ed|ing)?|adopt(?:s|ed|ing)?)\b/gi,
+  },
+  {
+    families: ['messaging'],
+    pattern: /\b(?:rout(?:e|es|ed|ing)|publish(?:es|ed|ing)?|produc(?:e|es|ed|ing)|send(?:s|ing)?|sent|carr(?:y|ies|ied|ying)|transport(?:s|ed|ing)?|receiv(?:e|es|ed|ing)|handl(?:e|es|ed|ing)|deliver(?:s|ed|ing)?|flow(?:s|ed|ing)?|buffer(?:s|ed|ing)?)\b/gi,
+  },
+  {
+    families: ['file', 'storage'],
+    pattern: /\b(?:persist(?:s|ed|ing)?|stor(?:e|es|ed|ing)|sav(?:e|es|ed|ing)|writ(?:e|es|ing)|wrote|written|read(?:s|ing)?|liv(?:e|es|ed|ing)|hold(?:s|ing)?|held)\b/gi,
+  },
+  {
+    families: ['endpoint'],
+    pattern: /\b(?:call(?:s|ed|ing)?|invok(?:e|es|ed|ing)|expos(?:e|es|ed|ing))\b/gi,
+  },
+  {
+    families: ['algorithm'],
+    pattern: /\b(?:execut(?:e|es|ed|ing)|evaluat(?:e|es|ed|ing))\b/gi,
+  },
+  {
+    families: ['component', 'endpoint'],
+    pattern: /\bhandl(?:e|es|ed|ing)\b/gi,
+  },
+  {
+    families: ALL_ARCHITECTURE_FAMILIES,
+    pattern: /\b(?:add(?:s|ed|ing)?|creat(?:e|es|ed|ing)|implement(?:s|ed|ing)?)\b/gi,
+  },
+];
+const CLAUSE_BOUNDARY = new RegExp(
+  '[,;:!?\\n]+|\\.(?=\\s|$)|\\b(?:and|but|however|yet|whereas|although|then|while|subsequently|later)\\b',
+  'gi',
+);
+const MODAL_NEGATION_BEFORE_ACTION =
+  /\b(?:(?:do|does|did|is|are|was|were|must|shall|will|should|may|can|could|would)\s+not|need\s+not|never|without|rather\s+than|not)\s*$/i;
+const PASSIVE_NEGATION_BETWEEN =
+  /^\s*(?:is|are|was|were|must|shall|will|should|may|can|could|would)\s+not(?:\s+\w+ly)?\s*$/i;
+const POSTFIX_ARCHITECTURE_NEGATION =
+  /^\s*(?:is|are|was|were)\s+not\s+(?:required|used|selected|chosen|adopted)\b/i;
+const QUALITY_AFFIRMATIVE_ACTION =
+  /\b(?:provide(?:s|d|ing)?|ensure(?:s|d|ing)?|deliver(?:s|ed|ing)?|maintain(?:s|ed|ing)?|improv(?:e|es|ed|ing)|support(?:s|ed|ing)?|be)\b/i;
+const QUALITY_NEGATION_BEFORE =
+  /\b(?:(?:do|does|did|is|are|was|were|must|shall|will|should|may|can|could|would)\s+not|need\s+not|never|no|unsupported|unapproved)\b|\bwithout\s+(?:requiring|needing|being|providing|ensuring|delivering|maintaining)\b/i;
+const QUALITY_NEGATION_AFTER =
+  /\b(?:(?:is|are|was|were|must|shall|will|should|may|can|could|would)\s+(?:explicitly\s+)?not\s+(?:(?:a\s+)?(?:goal|requirement|objective|claim)|(?:be\s+)?required|needed)|need\s+not\s+be|is\s+unnecessary)\b/i;
+
+function isObject(value) {
+  return value !== null && typeof value === 'object' && !Array.isArray(value);
+}
+
+function ownDataProperty(object, key) {
+  try {
+    const descriptor = Object.getOwnPropertyDescriptor(object, key);
+    if (
+      descriptor === undefined
+      || !Object.hasOwn(descriptor, 'value')
+    ) {
+      return { valid: false, value: undefined };
+    }
+    return { valid: true, value: descriptor.value };
+  } catch {
+    return { valid: false, value: undefined };
+  }
+}
+
+function ordinaryArraySnapshot(value) {
+  try {
+    if (
+      !Array.isArray(value)
+      || Object.getPrototypeOf(value) !== Array.prototype
+    ) {
+      return { valid: false, values: [] };
+    }
+  } catch {
+    return { valid: false, values: [] };
+  }
+  const length = ownDataProperty(value, 'length');
+  if (
+    !length.valid
+    || !Number.isSafeInteger(length.value)
+    || length.value < 0
+  ) {
+    return { valid: false, values: [] };
+  }
+  const values = [];
+  for (let index = 0; index < length.value; index += 1) {
+    const item = ownDataProperty(value, String(index));
+    if (!item.valid) {
+      return { valid: false, values: [] };
+    }
+    values.push(item.value);
+  }
+  return { valid: true, values };
+}
+
+function closeObject(value, expected, currentPath, errors) {
+  if (!isObject(value)) {
+    errors.push(`${currentPath} must be an object`);
+    return false;
+  }
+  for (const key of Object.keys(value)) {
+    if (!expected.has(key)) errors.push(`${currentPath}.${key} is not allowed`);
+  }
+  for (const key of expected) {
+    if (!Object.hasOwn(value, key)) errors.push(`${currentPath}.${key} is required`);
+  }
+  return true;
+}
+
+function nonempty(value, currentPath, errors) {
+  if (typeof value !== 'string' || value.trim() === '') {
+    errors.push(`${currentPath} must be a nonempty string`);
+    return false;
+  }
+  return true;
+}
+
+function stringArray(value, currentPath, errors, { min = 0 } = {}) {
+  const snapshot = ordinaryArraySnapshot(value);
+  if (!snapshot.valid) {
+    errors.push(`${currentPath} must be an ordinary dense string array`);
+    return false;
+  }
+  if (snapshot.values.length < min) {
+    errors.push(`${currentPath} must not be empty`);
+  }
+  snapshot.values.forEach(
+    (item, index) => nonempty(item, `${currentPath}[${index}]`, errors),
+  );
+  return snapshot.values.every(
+    (item) => typeof item === 'string' && item.trim() !== '',
+  );
+}
+
+function sourceFields(value, currentPath, errors) {
+  if (!SOURCE_STATES.has(value.source_state)) {
+    errors.push(`${currentPath}.source_state is invalid`);
+  }
+  stringArray(value.source_refs, `${currentPath}.source_refs`, errors, { min: 1 });
+}
+
+function sourceText(value, currentPath, errors) {
+  if (!closeObject(value, SOURCE_TEXT_KEYS, currentPath, errors)) return;
+  nonempty(value.text, `${currentPath}.text`, errors);
+  sourceFields(value, currentPath, errors);
+}
+
+function arrayOf(value, currentPath, errors, validate, { min = 0 } = {}) {
+  const snapshot = ordinaryArraySnapshot(value);
+  if (!snapshot.valid) {
+    errors.push(`${currentPath} must be an ordinary dense array`);
+    return [];
+  }
+  if (snapshot.values.length < min) {
+    errors.push(`${currentPath} must not be empty`);
+  }
+  snapshot.values.forEach(
+    (item, index) => validate(item, `${currentPath}[${index}]`, errors),
+  );
+  return snapshot.values;
+}
+
+function validateTerm(value, currentPath, errors) {
+  if (!closeObject(value, TERM_KEYS, currentPath, errors)) return;
+  nonempty(value.term, `${currentPath}.term`, errors);
+  nonempty(value.definition, `${currentPath}.definition`, errors);
+  sourceFields(value, currentPath, errors);
+}
+
+function validateAssumption(value, currentPath, errors) {
+  if (!closeObject(value, ASSUMPTION_KEYS, currentPath, errors)) return;
+  if (!ASSUMPTION_ID.test(value.assumption_id)) {
+    errors.push(`${currentPath}.assumption_id is invalid`);
+  }
+  nonempty(value.statement, `${currentPath}.statement`, errors);
+  nonempty(value.impact, `${currentPath}.impact`, errors);
+  sourceFields(value, currentPath, errors);
+  if (typeof value.blocking !== 'boolean') {
+    errors.push(`${currentPath}.blocking must be a boolean`);
+  }
+}
+
+function validateQuestion(value, currentPath, errors) {
+  if (!closeObject(value, QUESTION_KEYS, currentPath, errors)) return;
+  if (!QUESTION_ID.test(value.question_id)) {
+    errors.push(`${currentPath}.question_id is invalid`);
+  }
+  nonempty(value.question, `${currentPath}.question`, errors);
+  nonempty(value.impact, `${currentPath}.impact`, errors);
+  stringArray(value.source_refs, `${currentPath}.source_refs`, errors, { min: 1 });
+  stringArray(value.resolves, `${currentPath}.resolves`, errors, { min: 1 });
+}
+
+function validateAcceptance(value, currentPath, errors) {
+  if (!closeObject(value, ACCEPTANCE_KEYS, currentPath, errors)) return;
+  for (const field of ACCEPTANCE_KEYS) {
+    nonempty(value[field], `${currentPath}.${field}`, errors);
+  }
+}
+
+function validateConstraint(value, currentPath, errors) {
+  if (!isObject(value)) {
+    errors.push(`${currentPath} must be a constraint object`);
+    return;
+  }
+  if (value.kind === 'behavioral') {
+    if (!closeObject(value, BEHAVIORAL_CONSTRAINT_KEYS, currentPath, errors)) {
+      return;
+    }
+    nonempty(value.statement, `${currentPath}.statement`, errors);
+    return;
+  }
+  if (value.kind === 'quality') {
+    if (!closeObject(value, QUALITY_CONSTRAINT_KEYS, currentPath, errors)) {
+      return;
+    }
+    for (const field of [
+      'attribute',
+      'unit',
+      'measurement_start',
+      'measurement_end',
+      'load_unit',
+      'population',
+    ]) {
+      nonempty(value[field], `${currentPath}.${field}`, errors);
+    }
+    if (!QUALITY_ATTRIBUTES.has(value.attribute)) {
+      errors.push(`${currentPath}.attribute is invalid`);
+    }
+    if (!['<', '<=', '=', '>=', '>'].includes(value.operator)) {
+      errors.push(`${currentPath}.operator is invalid`);
+    }
+    if (typeof value.threshold !== 'number' || !Number.isFinite(value.threshold)) {
+      errors.push(`${currentPath}.threshold must be a finite number`);
+    }
+    if (
+      typeof value.load_value !== 'number'
+      || !Number.isFinite(value.load_value)
+      || value.load_value <= 0
+    ) {
+      errors.push(`${currentPath}.load_value must be a positive finite number`);
+    }
+    if (
+      typeof value.percentile !== 'number'
+      || !Number.isFinite(value.percentile)
+      || value.percentile <= 0
+      || value.percentile > 100
+    ) {
+      errors.push(`${currentPath}.percentile must be greater than 0 and at most 100`);
+    }
+    return;
+  }
+  errors.push(`${currentPath}.kind must be behavioral or quality`);
+}
+
+function validateRequirement(value, currentPath, errors) {
+  if (!closeObject(value, REQUIREMENT_KEYS, currentPath, errors)) return;
+  if (!REQUIREMENT_ID.test(value.requirement_id)) {
+    errors.push(`${currentPath}.requirement_id is invalid`);
+  }
+  for (const field of ['statement', 'actor', 'trigger']) {
+    nonempty(value[field], `${currentPath}.${field}`, errors);
+  }
+  for (const field of ['preconditions', 'outcomes', 'failure_behavior']) {
+    stringArray(value[field], `${currentPath}.${field}`, errors, { min: 1 });
+  }
+  arrayOf(
+    value.constraints,
+    `${currentPath}.constraints`,
+    errors,
+    validateConstraint,
+    { min: 1 },
+  );
+  arrayOf(
+    value.acceptance,
+    `${currentPath}.acceptance`,
+    errors,
+    validateAcceptance,
+    { min: 1 },
+  );
+  sourceFields(value, currentPath, errors);
+  if (typeof value.blocking !== 'boolean') {
+    errors.push(`${currentPath}.blocking must be a boolean`);
+  }
+}
+
+function walkStrings(value, visit, currentPath = '$') {
+  if (typeof value === 'string') {
+    visit(value, currentPath);
+    return;
+  }
+  if (Array.isArray(value)) {
+    const snapshot = ordinaryArraySnapshot(value);
+    if (!snapshot.valid) return;
+    snapshot.values.forEach(
+      (item, index) => walkStrings(item, visit, `${currentPath}[${index}]`),
+    );
+    return;
+  }
+  if (isObject(value)) {
+    for (const [key, item] of Object.entries(value)) {
+      walkStrings(item, visit, `${currentPath}.${key}`);
+    }
+  }
+}
+
+function qualityCriterionMatches(requirement, quality) {
+  const constraints = ordinaryArraySnapshot(requirement?.constraints);
+  if (!constraints.valid) return false;
+  return constraints.values.some(
+    (constraint) => (
+      isObject(constraint)
+      && constraint.kind === 'quality'
+      && typeof constraint.attribute === 'string'
+      && quality.attributes.has(constraint.attribute)
+      && QUALITY_CONSTRAINT_KEYS.size === Object.keys(constraint).length
+      && [...QUALITY_CONSTRAINT_KEYS].every(
+        (key) => Object.hasOwn(constraint, key),
+      )
+    ),
+  );
+}
+
+function splitSemanticClauses(text) {
+  return text
+    .split(CLAUSE_BOUNDARY)
+    .map((clause) => clause.trim())
+    .filter((clause) => clause !== '');
+}
+
+function collectArchitectureActions(clause) {
+  return ARCHITECTURE_ACTIONS.flatMap(({ families, pattern }) => (
+    [...clause.matchAll(new RegExp(pattern.source, pattern.flags))]
+      .map((match) => ({
+        end: match.index + match[0].length,
+        families,
+        index: match.index,
+        text: match[0],
+      }))
+  ));
+}
+
+function collectArchitectureTerms(clause) {
+  return ARCHITECTURE_TERMS.flatMap(({ direct, family, pattern }) => (
+    [...clause.matchAll(new RegExp(pattern.source, pattern.flags))]
+      .map((match) => ({
+        direct: direct === true || (direct instanceof RegExp && direct.test(match[0])),
+        end: match.index + match[0].length,
+        family,
+        index: match.index,
+        text: match[0],
+      }))
+  ));
+}
+
+function spanDistance(left, right) {
+  if (left.end < right.index) return right.index - left.end;
+  if (right.end < left.index) return left.index - right.end;
+  return 0;
+}
+
+function nearestCompatibleAction(term, actions) {
+  return actions
+    .filter((action) => action.families.includes(term.family))
+    .sort((left, right) => (
+      spanDistance(left, term) - spanDistance(right, term)
+      || left.index - right.index
+    ))[0];
+}
+
+function fileTermIsProductInput(clause, term, actions) {
+  if (term.family !== 'file') return false;
+  if (
+    !(
+      /\b(?:\w+\s+)?files?\s+(?:for|to)\s+upload\b/i.test(clause)
+      || /\bfiles?\s+attachments?\b/i.test(clause)
+    )
+  ) {
+    return false;
+  }
+  const persistsState = /\b(?:state|data|outcomes?)\b/i.test(clause)
+    && actions.some(
+      (action) => (
+        action.families.includes('file')
+        && /\b(?:persist|store|save|write|wrote|written|read)/i.test(action.text)
+      ),
+    );
+  return !persistsState;
+}
+
+function messagingTermIsProductValue(clause, term) {
+  return (
+    term.family === 'messaging'
+    && /\bqueue\s+(?:position|rank|number)\b/i.test(clause)
+  );
+}
+
+function architecturePairIsNegative(clause, term, action) {
+  const pairStart = Math.min(term.index, action.index);
+  const pairEnd = Math.max(term.end, action.end);
+  if (MODAL_NEGATION_BEFORE_ACTION.test(clause.slice(0, action.index))) {
+    return true;
+  }
+  if (
+    term.index < action.index
+    && PASSIVE_NEGATION_BETWEEN.test(
+      clause.slice(term.end, action.index),
+    )
+  ) {
+    return true;
+  }
+  if (
+    action.index < term.index
+    && POSTFIX_ARCHITECTURE_NEGATION.test(clause.slice(pairEnd))
+  ) {
+    return true;
+  }
+  return (
+    pairStart === term.index
+    && /^\s*no\b/i.test(clause)
+  );
+}
+
+function clauseHasAffirmativeImplementationChoice(clause) {
+  const actions = collectArchitectureActions(clause);
+  return collectArchitectureTerms(clause).some((term) => {
+    if (fileTermIsProductInput(clause, term, actions)) return false;
+    if (messagingTermIsProductValue(clause, term)) return false;
+    const action = nearestCompatibleAction(term, actions);
+    if (action !== undefined) {
+      return !architecturePairIsNegative(clause, term, action);
+    }
+    if (!term.direct) return false;
+    return !(
+      MODAL_NEGATION_BEFORE_ACTION.test(clause.slice(0, term.index))
+      || /^\s*no\b/i.test(clause)
+    );
+  });
+}
+
+function affirmativeImplementationMatches(text) {
+  return splitSemanticClauses(text).filter(clauseHasAffirmativeImplementationChoice);
+}
+
+function qualityClaimIsNegative(clause, currentPath, match) {
+  if (
+    currentPath.startsWith('$.non_goals[')
+    && !QUALITY_AFFIRMATIVE_ACTION.test(clause)
+  ) {
+    return true;
+  }
+  const before = clause.slice(0, match.index);
+  const after = clause.slice(match.index + match[0].length);
+  return (
+    (
+      (
+        /^\s*define\b/i.test(clause)
+        && /\bmeasur\w*\b/i.test(clause)
+      )
+      || (
+        /^\s*establish\b/i.test(clause)
+        && /\b(?:objective|attribute|target|outcomes?)\b/i.test(clause)
+      )
+    )
+    ||
+    QUALITY_NEGATION_BEFORE.test(before)
+    || QUALITY_NEGATION_AFTER.test(after)
+  );
+}
+
+function measurableQualityQuestion(text) {
+  if (typeof text !== 'string') return false;
+  if (/\bnumeric\s+threshold\b/i.test(text)) return true;
+  return [
+    /\bthreshold\b/i,
+    /\boperator\b/i,
+    /\bunit\b/i,
+    /\bload\b/i,
+    /\bpopulation\b/i,
+    /\bpercentile\b/i,
+    /\bmeasurement\s+window\b/i,
+  ].every((pattern) => pattern.test(text));
+}
+
+function authorizedQualityQuestionPaths(document) {
+  const requirements = ordinaryArraySnapshot(document.requirements);
+  const assumptions = ordinaryArraySnapshot(document.assumptions);
+  const questions = ordinaryArraySnapshot(document.blocking_questions);
+  if (!requirements.valid || !assumptions.valid || !questions.valid) {
+    return new Set();
+  }
+  const blockingIds = new Set([
+    ...requirements.values,
+    ...assumptions.values,
+  ].filter(
+    (node) => (
+      isObject(node)
+      && node.blocking === true
+      && (
+        typeof node.requirement_id === 'string'
+        || typeof node.assumption_id === 'string'
+      )
+    ),
+  ).map((node) => node.requirement_id ?? node.assumption_id));
+  return new Set(questions.values.flatMap((question, index) => {
+    if (!isObject(question) || !measurableQualityQuestion(question.question)) {
+      return [];
+    }
+    const resolves = ordinaryArraySnapshot(question.resolves);
+    if (
+      !resolves.valid
+      || !resolves.values.some((id) => blockingIds.has(id))
+    ) {
+      return [];
+    }
+    return [`$.blocking_questions[${index}].question`];
+  }));
+}
+
+function validateSemanticText(document, errors) {
+  const requirementSnapshot = ordinaryArraySnapshot(document.requirements);
+  const requirements = requirementSnapshot.valid
+    ? requirementSnapshot.values.filter(isObject)
+    : [];
+  const requirementByPath = new Map(
+    (requirementSnapshot.valid ? requirementSnapshot.values : [])
+      .map((requirement, index) => [
+        `$.requirements[${index}]`,
+        requirement,
+      ])
+      .filter(([, requirement]) => isObject(requirement)),
+  );
+  const authorizedQuestionPaths = authorizedQualityQuestionPaths(document);
+  walkStrings(document, (text, currentPath) => {
+    if (sanitizeStream(text).value !== text) {
+      errors.push(`${currentPath} contains an unsanitized secret`);
+    }
+    if (
+      /\.source_refs\[\d+\]$/.test(currentPath)
+      || /^\$\.terminology\[\d+\]\.term$/.test(currentPath)
+    ) {
+      return;
+    }
+    if (affirmativeImplementationMatches(text).length > 0) {
+      errors.push(`${currentPath} contains an architecture or implementation choice`);
+    }
+    for (const clause of splitSemanticClauses(text)) {
+      for (const quality of QUALITY_CLAIMS) {
+        const matcher = new RegExp(
+          quality.pattern.source,
+          quality.pattern.flags.includes('g')
+            ? quality.pattern.flags
+            : `${quality.pattern.flags}g`,
+        );
+        for (const match of clause.matchAll(matcher)) {
+          if (authorizedQuestionPaths.has(currentPath)) continue;
+          if (qualityClaimIsNegative(clause, currentPath, match)) continue;
+          const requirementEntry = [...requirementByPath.entries()].find(
+            ([prefix]) => currentPath.startsWith(prefix),
+          );
+          const requirement = requirementEntry?.[1] ?? requirements[0];
+          if (qualityCriterionMatches(requirement, quality)) {
+            continue;
+          }
+          errors.push(`${currentPath} uses unmeasured quality ${quality.name}`);
+          break;
+        }
+      }
+    }
+  });
+}
+
+function validateRequirementsUnsafe(document) {
+  const errors = [];
+  if (!closeObject(document, ROOT_KEYS, '$', errors)) return errors;
+  if (document.schema_version !== '1.0') {
+    errors.push('$.schema_version must be "1.0"');
+  }
+  if (document.artifact_type !== 'requirements') {
+    errors.push('$.artifact_type must be requirements');
+  }
+  for (const field of ['goals', 'non_goals', 'global_constraints']) {
+    arrayOf(document[field], `$.${field}`, errors, sourceText, { min: 1 });
+  }
+  arrayOf(document.terminology, '$.terminology', errors, validateTerm);
+  arrayOf(document.assumptions, '$.assumptions', errors, validateAssumption);
+  arrayOf(
+    document.blocking_questions,
+    '$.blocking_questions',
+    errors,
+    validateQuestion,
+  );
+  arrayOf(
+    document.requirements,
+    '$.requirements',
+    errors,
+    validateRequirement,
+    { min: 1 },
+  );
+  const requirementSnapshot = ordinaryArraySnapshot(document.requirements);
+  const assumptionSnapshot = ordinaryArraySnapshot(document.assumptions);
+  const questionSnapshot = ordinaryArraySnapshot(document.blocking_questions);
+  if (!requirementSnapshot.valid || !questionSnapshot.valid) {
+    return errors;
+  }
+  if (requirementSnapshot.values.length !== 1) {
+    errors.push('$.requirements must contain exactly one requirement');
+  }
+  const requirementIds = requirementSnapshot.values
+    .filter(isObject)
+    .map((item) => item.requirement_id)
+    .filter((item) => typeof item === 'string');
+  const duplicates = requirementIds.filter(
+    (id, index) => requirementIds.indexOf(id) !== index,
+  );
+  if (duplicates.length > 0) errors.push('$.requirements has duplicate requirement_id');
+  if (assumptionSnapshot.valid) {
+    const assumptionIds = assumptionSnapshot.values
+      .filter(isObject)
+      .map((item) => item.assumption_id)
+      .filter((item) => typeof item === 'string');
+    if (new Set(assumptionIds).size !== assumptionIds.length) {
+      errors.push('$.assumptions has duplicate assumption_id');
+    }
+  }
+  const questionIds = questionSnapshot.values
+    .filter(isObject)
+    .map((item) => item.question_id)
+    .filter((item) => typeof item === 'string');
+  if (new Set(questionIds).size !== questionIds.length) {
+    errors.push('$.blocking_questions has duplicate question_id');
+  }
+  const assumptionIds = assumptionSnapshot.valid
+    ? assumptionSnapshot.values
+      .filter(isObject)
+      .map((item) => item.assumption_id)
+      .filter((item) => typeof item === 'string')
+    : [];
+  const idSet = new Set([...requirementIds, ...assumptionIds]);
+  questionSnapshot.values.forEach((question, index) => {
+    if (!isObject(question)) return;
+    const resolves = ordinaryArraySnapshot(question.resolves);
+    if (!resolves.valid) return;
+    resolves.values.forEach((id) => {
+      if (!idSet.has(id)) {
+        errors.push(`$.blocking_questions[${index}].resolves references unknown blocking node`);
+      }
+    });
+  });
+  validateSemanticText(document, errors);
+  return errors;
+}
+
+export function validateRequirements(document) {
+  try {
+    return validateRequirementsUnsafe(document);
+  } catch {
+    return ['$ could not be safely inspected'];
+  }
+}
+
+export function parseRequirements(source) {
+  if (typeof source !== 'string') {
+    throw new TypeError('Requirements source must be a string');
+  }
+  const matches = [
+    ...source.matchAll(
+      /(?:^|\r?\n)## Machine Requirements[^\S\r\n]*\r?\n+(?:[^\S\r\n]*\r?\n)*```json[^\S\r\n]*\r?\n([\s\S]*?)\r?\n```(?:\r?\n|$)/g,
+    ),
+  ];
+  if (matches.length !== 1) {
+    throw new Error('Requirements must contain exactly one Machine Requirements JSON block');
+  }
+  try {
+    return JSON.parse(matches[0][1]);
+  } catch {
+    throw new Error('Machine Requirements JSON is invalid');
+  }
+}
+
+export function assertValidRequirementsSource(source) {
+  const errors = validateRequirements(parseRequirements(source));
+  if (errors.length > 0) {
+    throw new Error(`Machine Requirements validation failed: ${errors.join('; ')}`);
+  }
+}
+
+export function assertValidRequirementsArtifactSource(source) {
+  const { attributes } = parseFrontmatter(source);
+  const keys = Object.keys(attributes);
+  if (
+    keys.length !== REQUIREMENTS_FRONTMATTER_KEYS.size
+    || keys.some((key) => !REQUIREMENTS_FRONTMATTER_KEYS.has(key))
+  ) {
+    throw new Error('Requirements frontmatter must contain exactly the 10 core keys');
+  }
+  if (
+    attributes.schema_version !== '1.0'
+    || attributes.artifact_type !== 'requirements'
+    || attributes.status !== 'approval-required'
+  ) {
+    throw new Error(
+      'Requirements frontmatter schema_version, artifact_type, or status is invalid',
+    );
+  }
+  if (
+    typeof attributes.artifact_id !== 'string'
+    || !REQUIREMENT_ID.test(attributes.artifact_id)
+  ) {
+    throw new Error('Requirements frontmatter artifact_id is invalid');
+  }
+  if (
+    typeof attributes.project_id !== 'string'
+    || attributes.project_id.trim() === ''
+  ) {
+    throw new Error('Requirements frontmatter project_id is invalid');
+  }
+  if (
+    !Array.isArray(attributes.depends_on)
+    || attributes.depends_on.length !== 1
+    || typeof attributes.depends_on[0] !== 'string'
+  ) {
+    throw new Error(
+      'Requirements frontmatter depends_on must contain exactly one project profile',
+    );
+  }
+  for (const relation of EMPTY_REQUIREMENTS_RELATIONS) {
+    if (!Array.isArray(attributes[relation]) || attributes[relation].length !== 0) {
+      throw new Error(`Requirements frontmatter ${relation} must be empty`);
+    }
+  }
+  const document = parseRequirements(source);
+  if (
+    Array.isArray(document?.requirements)
+    && document.requirements.length === 1
+    && isObject(document.requirements[0])
+    && document.requirements[0].requirement_id !== attributes.artifact_id
+  ) {
+    throw new Error(
+      'Requirements frontmatter artifact_id must equal the sole requirement_id',
+    );
+  }
+  const errors = validateRequirements(document);
+  if (errors.length > 0) {
+    throw new Error(`Machine Requirements validation failed: ${errors.join('; ')}`);
+  }
+  return { attributes, document };
+}
+
+export function assertRequirementsApprovalReadySource(source) {
+  const document = parseRequirements(source);
+  const errors = validateRequirements(document);
+  if (errors.length > 0) {
+    throw new Error(`Machine Requirements validation failed: ${errors.join('; ')}`);
+  }
+  const unresolved = [
+    ...document.assumptions
+      .filter((item) => item.blocking)
+      .map((item) => item.assumption_id),
+    ...document.requirements
+      .filter((item) => item.blocking)
+      .map((item) => item.requirement_id),
+    ...document.blocking_questions.map((item) => item.question_id),
+  ];
+  if (unresolved.length > 0) {
+    throw new Error(
+      `Requirements approval blocked by unresolved nodes: ${unresolved.sort().join(', ')}`,
+    );
+  }
+  return document;
+}

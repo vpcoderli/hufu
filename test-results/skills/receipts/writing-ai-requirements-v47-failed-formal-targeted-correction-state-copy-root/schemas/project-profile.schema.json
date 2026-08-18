@@ -1,0 +1,861 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ai-sdlc.local/schemas/project-profile.schema.json",
+  "$comment": "The executable validator in lib/project-profile.mjs enforces this closed contract, recursive unknown-null semantics, and deterministic stream redaction.",
+  "type": "object",
+  "required": [
+    "mode",
+    "root",
+    "version_control",
+    "languages",
+    "runtimes",
+    "package_managers",
+    "commands",
+    "entrypoints",
+    "modules",
+    "public_interfaces",
+    "persistence",
+    "migrations",
+    "ci",
+    "deployment_topology",
+    "repository_instructions",
+    "source_layout",
+    "test_layout",
+    "naming_conventions",
+    "protected_scope",
+    "prohibited_changes",
+    "testing",
+    "baseline_checks",
+    "evidence"
+  ],
+  "properties": {
+    "mode": {
+      "$ref": "#/$defs/modeTriple"
+    },
+    "root": {
+      "$ref": "#/$defs/scalarTriple"
+    },
+    "version_control": {
+      "$ref": "#/$defs/scalarTriple"
+    },
+    "languages": {
+      "$ref": "#/$defs/collectionTriple"
+    },
+    "runtimes": {
+      "$ref": "#/$defs/collectionTriple"
+    },
+    "package_managers": {
+      "$ref": "#/$defs/collectionTriple"
+    },
+    "commands": {
+      "$ref": "#/$defs/commandsTriple"
+    },
+    "entrypoints": {
+      "$ref": "#/$defs/collectionTriple"
+    },
+    "modules": {
+      "$ref": "#/$defs/collectionTriple"
+    },
+    "public_interfaces": {
+      "$ref": "#/$defs/collectionTriple"
+    },
+    "persistence": {
+      "$ref": "#/$defs/scalarTriple"
+    },
+    "migrations": {
+      "$ref": "#/$defs/scalarTriple"
+    },
+    "ci": {
+      "$ref": "#/$defs/collectionTriple"
+    },
+    "deployment_topology": {
+      "$ref": "#/$defs/collectionTriple"
+    },
+    "repository_instructions": {
+      "$ref": "#/$defs/collectionTriple"
+    },
+    "source_layout": {
+      "$ref": "#/$defs/collectionTriple"
+    },
+    "test_layout": {
+      "$ref": "#/$defs/collectionTriple"
+    },
+    "naming_conventions": {
+      "$ref": "#/$defs/collectionTriple"
+    },
+    "protected_scope": {
+      "$ref": "#/$defs/collectionTriple"
+    },
+    "prohibited_changes": {
+      "$ref": "#/$defs/collectionTriple"
+    },
+    "testing": {
+      "$ref": "#/$defs/testingTriple"
+    },
+    "baseline_checks": {
+      "$ref": "#/$defs/baselineChecksTriple"
+    },
+    "evidence": {
+      "$ref": "#/$defs/collectionTriple"
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "state": {
+      "type": "string",
+      "enum": [
+        "observed",
+        "approved",
+        "assumed",
+        "unknown"
+      ]
+    },
+    "source": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "scalarTriple": {
+      "type": "object",
+      "required": [
+        "value",
+        "state",
+        "source"
+      ],
+      "properties": {
+        "value": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "state": {
+          "$ref": "#/$defs/state"
+        },
+        "source": {
+          "$ref": "#/$defs/source"
+        }
+      },
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "state": {
+                "const": "unknown"
+              }
+            },
+            "required": [
+              "state"
+            ]
+          },
+          "then": {
+            "properties": {
+              "value": {
+                "type": "null"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "modeTriple": {
+      "allOf": [
+        {
+          "$ref": "#/$defs/scalarTriple"
+        },
+        {
+          "properties": {
+            "value": {
+              "enum": [
+                "existing",
+                "greenfield"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "collectionValue": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/scalarTriple"
+      }
+    },
+    "collectionTriple": {
+      "type": "object",
+      "required": [
+        "value",
+        "state",
+        "source"
+      ],
+      "properties": {
+        "value": {
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "$ref": "#/$defs/collectionValue"
+            }
+          ]
+        },
+        "state": {
+          "$ref": "#/$defs/state"
+        },
+        "source": {
+          "$ref": "#/$defs/source"
+        }
+      },
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "state": {
+                "const": "unknown"
+              }
+            },
+            "required": [
+              "state"
+            ]
+          },
+          "then": {
+            "properties": {
+              "value": {
+                "type": "null"
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "value": {
+                "$ref": "#/$defs/collectionValue"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "namedTripleMap": {
+      "type": "object",
+      "minProperties": 1,
+      "propertyNames": {
+        "pattern": "^[a-z][a-z0-9_-]*$"
+      },
+      "additionalProperties": {
+        "$ref": "#/$defs/scalarTriple"
+      }
+    },
+    "namedMapTriple": {
+      "type": "object",
+      "required": [
+        "value",
+        "state",
+        "source"
+      ],
+      "properties": {
+        "value": {
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "$ref": "#/$defs/namedTripleMap"
+            }
+          ]
+        },
+        "state": {
+          "$ref": "#/$defs/state"
+        },
+        "source": {
+          "$ref": "#/$defs/source"
+        }
+      },
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "state": {
+                "const": "unknown"
+              }
+            },
+            "required": [
+              "state"
+            ]
+          },
+          "then": {
+            "properties": {
+              "value": {
+                "type": "null"
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "value": {
+                "$ref": "#/$defs/namedTripleMap"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "commandsValue": {
+      "type": "object",
+      "required": [
+        "install",
+        "start",
+        "lint",
+        "typecheck",
+        "build",
+        "test",
+        "deploy",
+        "rollback"
+      ],
+      "properties": {
+        "install": {
+          "$ref": "#/$defs/scalarTriple"
+        },
+        "start": {
+          "$ref": "#/$defs/scalarTriple"
+        },
+        "lint": {
+          "$ref": "#/$defs/scalarTriple"
+        },
+        "typecheck": {
+          "$ref": "#/$defs/scalarTriple"
+        },
+        "build": {
+          "$ref": "#/$defs/scalarTriple"
+        },
+        "test": {
+          "$ref": "#/$defs/namedMapTriple"
+        },
+        "deploy": {
+          "$ref": "#/$defs/scalarTriple"
+        },
+        "rollback": {
+          "$ref": "#/$defs/scalarTriple"
+        }
+      },
+      "additionalProperties": false
+    },
+    "commandsTriple": {
+      "type": "object",
+      "required": [
+        "value",
+        "state",
+        "source"
+      ],
+      "properties": {
+        "value": {
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "$ref": "#/$defs/commandsValue"
+            }
+          ]
+        },
+        "state": {
+          "$ref": "#/$defs/state"
+        },
+        "source": {
+          "$ref": "#/$defs/source"
+        }
+      },
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "state": {
+                "const": "unknown"
+              }
+            },
+            "required": [
+              "state"
+            ]
+          },
+          "then": {
+            "properties": {
+              "value": {
+                "type": "null"
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "value": {
+                "$ref": "#/$defs/commandsValue"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "testingValue": {
+      "type": "object",
+      "required": [
+        "frameworks",
+        "configurations"
+      ],
+      "properties": {
+        "frameworks": {
+          "$ref": "#/$defs/namedTripleMap"
+        },
+        "configurations": {
+          "$ref": "#/$defs/namedTripleMap"
+        }
+      },
+      "additionalProperties": false
+    },
+    "testingTriple": {
+      "type": "object",
+      "required": [
+        "value",
+        "state",
+        "source"
+      ],
+      "properties": {
+        "value": {
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "$ref": "#/$defs/testingValue"
+            }
+          ]
+        },
+        "state": {
+          "$ref": "#/$defs/state"
+        },
+        "source": {
+          "$ref": "#/$defs/source"
+        }
+      },
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "state": {
+                "const": "unknown"
+              }
+            },
+            "required": [
+              "state"
+            ]
+          },
+          "then": {
+            "properties": {
+              "value": {
+                "type": "null"
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "value": {
+                "$ref": "#/$defs/testingValue"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "sanitizedStreamValue": {
+      "type": "string",
+      "allOf": [
+        {
+          "not": {
+            "pattern": "\\b[Bb][Ee][Aa][Rr][Ee][Rr][ \\t]+[A-Za-z0-9._~+/-]+=*"
+          }
+        },
+        {
+          "not": {
+            "pattern": "\\b[A-Za-z][A-Za-z0-9+.-]*://[^/\\s:@]+:[^@\\s/]+@"
+          }
+        },
+        {
+          "not": {
+            "pattern": "\\b([Aa][Pp][Ii][_-]?[Kk][Ee][Yy]|[Aa][Cc][Cc][Ee][Ss][Ss][_-]?[Tt][Oo][Kk][Ee][Nn]|[Aa][Uu][Tt][Hh][_-]?[Tt][Oo][Kk][Ee][Nn]|[Ss][Ee][Cc][Rr][Ee][Tt]|[Pp][Aa][Ss][Ss][Ww][Oo][Rr][Dd]|[Pp][Aa][Ss][Ss][Ww][Dd])[ \\t]*[:=][ \\t]*(?!\\[REDACTED:)(\"[^\"\\n]*\"|'[^'\\n]*'|[^\\s\\n]+)"
+          }
+        },
+        {
+          "not": {
+            "pattern": "\\beyJ[A-Za-z0-9_-]{8,}\\.[A-Za-z0-9_-]{8,}\\.[A-Za-z0-9_-]{8,}\\b"
+          }
+        },
+        {
+          "not": {
+            "pattern": "(^|[^A-Za-z0-9_-])sk-proj-[A-Za-z0-9_-]{8,}([^A-Za-z0-9_-]|$)"
+          }
+        },
+        {
+          "not": {
+            "pattern": "(^|[^A-Za-z0-9_])ghp_[A-Za-z0-9]{20,}([^A-Za-z0-9]|$)"
+          }
+        },
+        {
+          "not": {
+            "pattern": "(^|[^A-Za-z0-9-])xoxb-[A-Za-z0-9-]{16,}([^A-Za-z0-9-]|$)"
+          }
+        },
+        {
+          "not": {
+            "pattern": "(^|[^A-Z0-9])AKIA[A-Z0-9]{16}([^A-Z0-9]|$)"
+          }
+        },
+        {
+          "not": {
+            "pattern": "\\b[Aa][Uu][Tt][Hh][Oo][Rr][Ii][Zz][Aa][Tt][Ii][Oo][Nn][ \\t]*:[ \\t]*[Bb][Aa][Ss][Ii][Cc][ \\t]+[A-Za-z0-9+/]{4,}={0,2}([^A-Za-z0-9+/=]|$)"
+          }
+        },
+        {
+          "not": {
+            "pattern": "-----BEGIN ([A-Z0-9]+ )*PRIVATE KEY-----[\\s\\S]*-----END ([A-Z0-9]+ )*PRIVATE KEY-----"
+          }
+        }
+      ]
+    },
+    "redactionReasons": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "enum": [
+          "aws-access-key-id",
+          "basic-auth",
+          "bearer-token",
+          "credential-assignment",
+          "github-token",
+          "jwt",
+          "openai-api-key",
+          "private-key",
+          "slack-token",
+          "uri-credentials"
+        ]
+      }
+    },
+    "streamTriple": {
+      "type": "object",
+      "required": [
+        "value",
+        "state",
+        "source",
+        "redacted",
+        "redaction_reason"
+      ],
+      "properties": {
+        "value": {
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "$ref": "#/$defs/sanitizedStreamValue"
+            }
+          ]
+        },
+        "state": {
+          "$ref": "#/$defs/state"
+        },
+        "source": {
+          "$ref": "#/$defs/source"
+        },
+        "redacted": {
+          "type": "boolean"
+        },
+        "redaction_reason": {
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "$ref": "#/$defs/redactionReasons"
+            }
+          ]
+        }
+      },
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "state": {
+                "const": "unknown"
+              }
+            },
+            "required": [
+              "state"
+            ]
+          },
+          "then": {
+            "properties": {
+              "value": {
+                "type": "null"
+              },
+              "redacted": {
+                "const": false
+              },
+              "redaction_reason": {
+                "type": "null"
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "value": {
+                "$ref": "#/$defs/sanitizedStreamValue"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "redacted": {
+                "const": false
+              }
+            },
+            "required": [
+              "redacted"
+            ]
+          },
+          "then": {
+            "properties": {
+              "redaction_reason": {
+                "type": "null"
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "value": {
+                "allOf": [
+                  {
+                    "$ref": "#/$defs/sanitizedStreamValue"
+                  },
+                  {
+                    "pattern": "\\[REDACTED:"
+                  }
+                ]
+              },
+              "redaction_reason": {
+                "$ref": "#/$defs/redactionReasons"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "integerTriple": {
+      "type": "object",
+      "required": [
+        "value",
+        "state",
+        "source"
+      ],
+      "properties": {
+        "value": {
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "integer"
+            }
+          ]
+        },
+        "state": {
+          "$ref": "#/$defs/state"
+        },
+        "source": {
+          "$ref": "#/$defs/source"
+        }
+      },
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "state": {
+                "const": "unknown"
+              }
+            },
+            "required": [
+              "state"
+            ]
+          },
+          "then": {
+            "properties": {
+              "value": {
+                "type": "null"
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "value": {
+                "type": "integer"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "baselinePayload": {
+      "type": "object",
+      "required": [
+        "command",
+        "working_directory",
+        "stdout",
+        "stderr",
+        "exit_code"
+      ],
+      "properties": {
+        "command": {
+          "$ref": "#/$defs/scalarTriple"
+        },
+        "working_directory": {
+          "$ref": "#/$defs/scalarTriple"
+        },
+        "stdout": {
+          "$ref": "#/$defs/streamTriple"
+        },
+        "stderr": {
+          "$ref": "#/$defs/streamTriple"
+        },
+        "exit_code": {
+          "$ref": "#/$defs/integerTriple"
+        }
+      },
+      "additionalProperties": false
+    },
+    "baselineCheckTriple": {
+      "type": "object",
+      "required": [
+        "value",
+        "state",
+        "source"
+      ],
+      "properties": {
+        "value": {
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "$ref": "#/$defs/baselinePayload"
+            }
+          ]
+        },
+        "state": {
+          "$ref": "#/$defs/state"
+        },
+        "source": {
+          "$ref": "#/$defs/source"
+        }
+      },
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "state": {
+                "const": "unknown"
+              }
+            },
+            "required": [
+              "state"
+            ]
+          },
+          "then": {
+            "properties": {
+              "value": {
+                "type": "null"
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "value": {
+                "$ref": "#/$defs/baselinePayload"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "baselineCheckMap": {
+      "type": "object",
+      "minProperties": 1,
+      "propertyNames": {
+        "pattern": "^[a-z][a-z0-9_-]*$"
+      },
+      "additionalProperties": {
+        "$ref": "#/$defs/baselineCheckTriple"
+      }
+    },
+    "baselineChecksTriple": {
+      "type": "object",
+      "required": [
+        "value",
+        "state",
+        "source"
+      ],
+      "properties": {
+        "value": {
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "$ref": "#/$defs/baselineCheckMap"
+            }
+          ]
+        },
+        "state": {
+          "$ref": "#/$defs/state"
+        },
+        "source": {
+          "$ref": "#/$defs/source"
+        }
+      },
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "state": {
+                "const": "unknown"
+              }
+            },
+            "required": [
+              "state"
+            ]
+          },
+          "then": {
+            "properties": {
+              "value": {
+                "type": "null"
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "value": {
+                "$ref": "#/$defs/baselineCheckMap"
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
