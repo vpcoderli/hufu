@@ -311,4 +311,4 @@ npm run validate:fixture # 对内置 fixture 的运行时自检
 
 ## 许可证
 
-尚未选定许可证（`package.json` 为 `private: true`）。公开发布本仓库前，请选择一个许可证（工具类项目常用 MIT / Apache-2.0）并添加 `LICENSE` 文件；在此之前，版权归 Hufu contributors 保留。
+[MIT](LICENSE) © 2026 vpcoderli。`package.json` 保持 `private: true` 仅为防止意外发布到 npm，不影响本仓库的开源许可。

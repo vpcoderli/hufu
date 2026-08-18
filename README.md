@@ -412,7 +412,6 @@ opening a PR:
 
 ## License
 
-No license has been selected yet (`package.json` is `private: true`). Before
-publishing this repository publicly, choose a license (MIT/Apache-2.0 are
-conventional for tooling) and add a `LICENSE` file; until then, all rights
-reserved by the Hufu contributors.
+[MIT](LICENSE) © 2026 vpcoderli. The `package.json` stays `private: true`
+only to prevent accidental npm publication; it does not affect this
+repository's license.
